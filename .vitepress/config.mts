@@ -161,8 +161,12 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
   return sidebar
 }
 
-function buildHkexRawUrlMap(companies: CompanyMeta[]): Map<string, string> {
-  const map = new Map<string, string>()
+function buildHkexMaps(companies: CompanyMeta[]): {
+  rawUrlMap: Map<string, string>
+  mdToPdfUrlMap: Map<string, string>
+} {
+  const rawUrlMap = new Map<string, string>()
+  const mdToPdfUrlMap = new Map<string, string>()
   for (const c of companies) {
     const manifestPath = path.join(COMPANIES_DIR, c.dirName, '公告', 'manifest.jsonl')
     if (!fs.existsSync(manifestPath)) continue
@@ -175,15 +179,18 @@ function buildHkexRawUrlMap(companies: CompanyMeta[]): Map<string, string> {
         const remoteUrl: string | undefined = rec.url_zh || rec.url_en || rec.local?.source_url
         if (!remoteUrl) continue
         if (rec.local?.pdf) {
-          map.set(`${c.dirName}/公告/${rec.local.pdf}`, remoteUrl)
+          rawUrlMap.set(`${c.dirName}/公告/${rec.local.pdf}`, remoteUrl)
         }
         if (rec.local?.index) {
-          map.set(`${c.dirName}/公告/${rec.local.index}`, remoteUrl)
+          rawUrlMap.set(`${c.dirName}/公告/${rec.local.index}`, remoteUrl)
+        }
+        if (rec.markdown?.path) {
+          mdToPdfUrlMap.set(`${c.dirName}/公告/${rec.markdown.path}`, remoteUrl)
         }
         if (Array.isArray(rec.local?.parts)) {
           for (const part of rec.local.parts) {
             if (part?.pdf && part?.url) {
-              map.set(`${c.dirName}/公告/${part.pdf}`, part.url)
+              rawUrlMap.set(`${c.dirName}/公告/${part.pdf}`, part.url)
             }
           }
         }
@@ -192,11 +199,25 @@ function buildHkexRawUrlMap(companies: CompanyMeta[]): Map<string, string> {
       }
     }
   }
-  return map
+  return { rawUrlMap, mdToPdfUrlMap }
+}
+
+function copyDirRecursive(src: string, dest: string) {
+  if (!fs.existsSync(src)) return
+  fs.mkdirSync(dest, { recursive: true })
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, entry.name)
+    const d = path.join(dest, entry.name)
+    if (entry.isDirectory()) {
+      copyDirRecursive(s, d)
+    } else if (entry.isFile()) {
+      fs.copyFileSync(s, d)
+    }
+  }
 }
 
 const companies = listCompanies()
-const hkexRawUrlMap = buildHkexRawUrlMap(companies)
+const { rawUrlMap: hkexRawUrlMap, mdToPdfUrlMap } = buildHkexMaps(companies)
 
 export default defineConfig({
   base: '/investment-research/',
@@ -247,20 +268,21 @@ export default defineConfig({
                 const hkexUrl = hkexRawUrlMap.get(`${companyName}/${cleaned}`)
                 if (hkexUrl) {
                   token.attrs[hrefIdx][1] = hkexUrl
-                  token.attrSet('target', '_blank')
-                  token.attrSet('rel', 'noopener noreferrer')
+                  token.attrSet('target', '_self')
                 }
               }
-              // 2) 公告/markdown/* -> 映射到 GitHub 仓库原生 Markdown 预览
+              // 2) 公告/markdown/* -> 映射到站内直读页 viewer.html（同域名打开，不跳 github.com）
               else if (cleaned.startsWith('公告/markdown/')) {
                 const repoRel = `公司/${companyName}/${cleaned}`
-                const encodedRepoRel = repoRel
-                  .split('/')
-                  .map((seg) => encodeURIComponent(seg))
-                  .join('/')
-                token.attrs[hrefIdx][1] = `${GITHUB_REPO}/blob/main/${encodedRepoRel}`
-                token.attrSet('target', '_blank')
-                token.attrSet('rel', 'noopener noreferrer')
+                const backUrl = `/investment-research/${encodeURIComponent('公司')}/${encodeURIComponent(companyName)}/`
+                const hkexPdf = mdToPdfUrlMap.get(`${companyName}/${cleaned}`) || ''
+                const qs = new URLSearchParams({
+                  file: repoRel,
+                  back: backUrl,
+                  ...(hkexPdf ? { pdf: hkexPdf } : {}),
+                }).toString()
+                token.attrs[hrefIdx][1] = `/investment-research/viewer.html?${qs}`
+                token.attrSet('target', '_self')
               }
             }
           }
@@ -268,6 +290,18 @@ export default defineConfig({
         return defaultRender(tokens, idx, options, env, self)
       }
     },
+  },
+
+  buildEnd(siteConfig) {
+    fs.copyFileSync(
+      path.join(__dirname, 'viewer.html'),
+      path.join(siteConfig.outDir, 'viewer.html'),
+    )
+    for (const c of companies) {
+      const srcMd = path.join(COMPANIES_DIR, c.dirName, '公告', 'markdown')
+      const dstMd = path.join(siteConfig.outDir, 'raw-md', '公司', c.dirName, '公告', 'markdown')
+      copyDirRecursive(srcMd, dstMd)
+    }
   },
 
   themeConfig: {

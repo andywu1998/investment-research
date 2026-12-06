@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>公告全文阅读 · 投资研究档案</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f6f6f7;
+      --text: #213547;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --brand: #3451b2;
+      --brand-hover: #2c4499;
+      --code-bg: #f1f5f9;
+      --mark-bg: #fef08a;
+      --mark-active: #f97316;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b1b1f;
+        --bg-soft: #202127;
+        --text: #dfdfd6;
+        --text-muted: #98989f;
+        --border: #2e2e32;
+        --brand: #a8b1ff;
+        --brand-hover: #c3caff;
+        --code-bg: #26262c;
+        --mark-bg: #854d0e;
+        --mark-active: #ea580c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 11px;
+      font-size: 13px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn:hover { border-color: var(--brand); color: var(--brand); }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .btn-primary:hover { background: var(--brand-hover); color: #fff; }
+    .title-wrap {
+      flex: 1 1 220px;
+      min-width: 0;
+      font-size: 14px;
+      font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .search-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .search-box input {
+      width: 150px;
+      padding: 5px 8px;
+      font-size: 13px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+    }
+    .search-count {
+      font-size: 12px;
+      color: var(--text-muted);
+      min-width: 48px;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    .status {
+      padding: 40px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+    .page-divider {
+      margin: 28px 0 16px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-soft);
+      border-left: 3px solid var(--brand);
+      border-radius: 0 4px 4px 0;
+    }
+    .md-body h1, .md-body h2, .md-body h3, .md-body h4 {
+      margin-top: 1.5em;
+      margin-bottom: 0.6em;
+      line-height: 1.35;
+    }
+    .md-body h1 { font-size: 1.6em; border-bottom: 1px solid var(--border); padding-bottom: 0.3em; }
+    .md-body h2 { font-size: 1.35em; }
+    .md-body h3 { font-size: 1.15em; }
+    .md-body p { margin: 0.7em 0; word-break: break-word; }
+    .md-body pre {
+      background: var(--code-bg);
+      padding: 12px 14px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .md-body code {
+      background: var(--code-bg);
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .md-body pre code { background: none; padding: 0; }
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    .md-body table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 13px;
+    }
+    .md-body th, .md-body td {
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .md-body th { background: var(--bg-soft); font-weight: 600; }
+    .md-body blockquote {
+      margin: 12px 0;
+      padding: 4px 14px;
+      border-left: 3px solid var(--border);
+      color: var(--text-muted);
+    }
+    .md-body hr { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+    .raw-view {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.6;
+      background: var(--bg-soft);
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    mark.hit { background: var(--mark-bg); color: inherit; padding: 0 2px; border-radius: 2px; }
+    mark.hit.active { background: var(--mark-active); color: #fff; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a id="backBtn" class="btn" href="./">← 返回</a>
+    <div id="docTitle" class="title-wrap">加载中...</div>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="页内搜索..." />
+      <span id="searchCount" class="search-count"></span>
+      <button id="prevHit" class="btn" type="button" title="上一个">↑</button>
+      <button id="nextHit" class="btn" type="button" title="下一个">↓</button>
+    </div>
+    <button id="toggleMode" class="btn" type="button">切换纯文本</button>
+    <a id="pdfBtn" class="btn btn-primary" style="display:none" href="#">港交所 PDF</a>
+    <a id="ghBtn" class="btn" style="display:none" href="#">GitHub</a>
+  </header>
+  <main>
+    <div id="content" class="status">正在加载公告全文...</div>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const file = params.get('file') || '';
+    const back = params.get('back') || './';
+    const pdf = params.get('pdf') || '';
+    const GITHUB_REPO = 'https://github.com/andywu1998/investment-research';
+
+    const backBtn = document.getElementById('backBtn');
+    const docTitle = document.getElementById('docTitle');
+    const pdfBtn = document.getElementById('pdfBtn');
+    const ghBtn = document.getElementById('ghBtn');
+    const toggleBtn = document.getElementById('toggleMode');
+    const contentEl = document.getElementById('content');
+    const searchInput = document.getElementById('searchInput');
+    const searchCount = document.getElementById('searchCount');
+
+    backBtn.href = back;
+    backBtn.addEventListener('click', (e) => {
+      if (document.referrer && document.referrer.startsWith(location.origin) && history.length > 1) {
+        e.preventDefault();
+        history.back();
+      }
+    });
+
+    if (pdf) {
+      pdfBtn.href = pdf;
+      pdfBtn.style.display = 'inline-flex';
+    }
+
+    let rawText = '';
+    let isRawMode = false;
+    let renderedHtml = '';
+    let hits = [];
+    let hitIdx = -1;
+
+    function escHtml(s) {
+      return s
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function inlineMd(s) {
+      return escHtml(s)
+        .replace(/`([^`]+)`/g, '<code>$1</code>')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2">$1</a>');
+    }
+
+    function renderMarkdown(md) {
+      const lines = md.replace(/\r\n/g, '\n').split('\n');
+      const out = [];
+      let i = 0;
+      let inCode = false;
+      let codeBuf = [];
+
+      while (i < lines.length) {
+        const line = lines[i];
+
+        if (line.trim().startsWith('```')) {
+          if (inCode) {
+            out.push('<pre><code>' + escHtml(codeBuf.join('\n')) + '</code></pre>');
+            codeBuf = [];
+            inCode = false;
+          } else {
+            inCode = true;
+          }
+          i++;
+          continue;
+        }
+        if (inCode) {
+          codeBuf.push(line);
+          i++;
+          continue;
+        }
+
+        const pageMatch = line.trim().match(/^<!--?\s*page:\s*(\d+)\s*-->$/i);
+        if (pageMatch) {
+          out.push(`<div class="page-divider">第 ${pageMatch[1]} 页</div>`);
+          i++;
+          continue;
+        }
+
+        const hMatch = line.match(/^(#{1,4})\s+(.+)$/);
+        if (hMatch) {
+          const lvl = hMatch[1].length;
+          out.push(`<h${lvl}>${inlineMd(hMatch[2])}</h${lvl}>`);
+          i++;
+          continue;
+        }
+
+        if (/^---+$/.test(line.trim())) {
+          out.push('<hr />');
+          i++;
+          continue;
+        }
+
+        // GFM table detection
+        if (line.includes('|') && i + 1 < lines.length && /^\s*\|?[\s:-]+\|[\s|:-]*$/.test(lines[i + 1])) {
+          const splitRow = (r) => r.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+          const headers = splitRow(line);
+          i += 2;
+          const rows = [];
+          while (i < lines.length && lines[i].includes('|') && lines[i].trim() !== '') {
+            rows.push(splitRow(lines[i]));
+            i++;
+          }
+          let tbl = '<div class="table-wrap"><table><thead><tr>';
+          for (const h of headers) tbl += `<th>${inlineMd(h)}</th>`;
+          tbl += '</tr></thead><tbody>';
+          for (const r of rows) {
+            tbl += '<tr>';
+            for (let c = 0; c < headers.length; c++) {
+              tbl += `<td>${inlineMd(r[c] || '')}</td>`;
+            }
+            tbl += '</tr>';
+          }
+          tbl += '</tbody></table></div>';
+          out.push(tbl);
+          continue;
+        }
+
+        if (line.startsWith('> ')) {
+          out.push(`<blockquote>${inlineMd(line.slice(2))}</blockquote>`);
+          i++;
+          continue;
+        }
+
+        if (line.trim() === '') {
+          i++;
+          continue;
+        }
+
+        // Preserve aligned plain-text lines (common in pdftotext -layout)
+        if (/^\s{4,}/.test(line) || /\s{4,}/.test(line)) {
+          const block = [line];
+          i++;
+          while (i < lines.length && lines[i].trim() !== '' && !lines[i].trim().match(/^<!--?\s*page:/i) && !lines[i].match(/^#{1,4}\s/)) {
+            block.push(lines[i]);
+            i++;
+          }
+          out.push('<pre>' + escHtml(block.join('\n')) + '</pre>');
+          continue;
+        }
+
+        out.push(`<p>${inlineMd(line)}</p>`);
+        i++;
+      }
+
+      if (inCode && codeBuf.length) {
+        out.push('<pre><code>' + escHtml(codeBuf.join('\n')) + '</code></pre>');
+      }
+      return out.join('\n');
+    }
+
+    function paint() {
+      if (isRawMode) {
+        contentEl.className = 'raw-view';
+        contentEl.textContent = rawText;
+        toggleBtn.textContent = '切换渲染视图';
+      } else {
+        contentEl.className = 'md-body';
+        contentEl.innerHTML = renderedHtml;
+        toggleBtn.textContent = '切换纯文本';
+      }
+      if (searchInput.value.trim()) applySearch(searchInput.value.trim());
+    }
+
+    function applySearch(q) {
+      hits = [];
+      hitIdx = -1;
+      if (!q) {
+        searchCount.textContent = '';
+        paintBase();
+        return;
+      }
+      paintBase();
+      const walker = document.createTreeWalker(contentEl, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      let n;
+      while ((n = walker.nextNode())) nodes.push(n);
+      const lowerQ = q.toLowerCase();
+      for (const node of nodes) {
+        const text = node.nodeValue;
+        const lower = text.toLowerCase();
+        if (!lower.includes(lowerQ)) continue;
+        const frag = document.createDocumentFragment();
+        let pos = 0;
+        let idx;
+        while ((idx = lower.indexOf(lowerQ, pos)) !== -1) {
+          if (idx > pos) frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+          const m = document.createElement('mark');
+          m.className = 'hit';
+          m.textContent = text.slice(idx, idx + q.length);
+          frag.appendChild(m);
+          hits.push(m);
+          pos = idx + q.length;
+        }
+        if (pos < text.length) frag.appendChild(document.createTextNode(text.slice(pos)));
+        node.parentNode.replaceChild(frag, node);
+      }
+      if (hits.length > 0) {
+        jumpHit(0);
+      } else {
+        searchCount.textContent = '0/0';
+      }
+    }
+
+    function paintBase() {
+      if (isRawMode) {
+        contentEl.className = 'raw-view';
+        contentEl.textContent = rawText;
+      } else {
+        contentEl.className = 'md-body';
+        contentEl.innerHTML = renderedHtml;
+      }
+    }
+
+    function jumpHit(next) {
+      if (!hits.length) return;
+      if (hitIdx >= 0 && hits[hitIdx]) hits[hitIdx].classList.remove('active');
+      hitIdx = (next + hits.length) % hits.length;
+      hits[hitIdx].classList.add('active');
+      hits[hitIdx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      searchCount.textContent = `${hitIdx + 1}/${hits.length}`;
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      isRawMode = !isRawMode;
+      paint();
+    });
+
+    let timer = null;
+    searchInput.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => applySearch(searchInput.value.trim()), 200);
+    });
+    document.getElementById('nextHit').addEventListener('click', () => jumpHit(hitIdx + 1));
+    document.getElementById('prevHit').addEventListener('click', () => jumpHit(hitIdx - 1));
+
+    async function init() {
+      if (!file || file.includes('..')) {
+        docTitle.textContent = '参数错误';
+        contentEl.textContent = '缺少有效的文件路径参数。';
+        return;
+      }
+      const baseName = file.split('/').pop().replace(/\.md$/i, '');
+      docTitle.textContent = baseName;
+      document.title = `${baseName} · 投资研究档案`;
+
+      const encodedPath = file.split('/').map((s) => encodeURIComponent(s)).join('/');
+      ghBtn.href = `${GITHUB_REPO}/blob/main/${encodedPath}`;
+      ghBtn.style.display = 'inline-flex';
+
+      try {
+        const resp = await fetch(`./raw-md/${encodedPath}`);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        rawText = await resp.text();
+        renderedHtml = renderMarkdown(rawText);
+        paint();
+      } catch (err) {
+        contentEl.textContent = `加载失败（${err.message}），可尝试点击右上角 GitHub 或港交所 PDF 查看。`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
