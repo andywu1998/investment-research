@@ -1,0 +1,22 @@
+{
+  "name_zh": "騰訊控股",
+  "name_hans": "腾讯控股",
+  "name_en": "Tencent Holdings Limited",
+  "code": "00700",
+  "exchange": "HKEX",
+  "hkex_stock_id": 7609,
+  "listing_date": "2004-06-16",
+  "industry": "互联网平台 / 游戏 / 社交 / 金融科技与企业服务 / AI",
+  "website": "https://www.tencent.com",
+  "ir_page": "https://www.tencent.com/zh-cn/investors.html",
+  "notes": "港股主板蓝筹（00700.HK，另有人民币双柜台 80700.HK，港交所公告统一在 00700 名下披露）。上市日 2004-06-16，历史公告与日常股份回购翌日披露极多；本档案默认收录 2024-01-01 至今的完整披露（覆盖 2023–2025 年报及 2024–2026 各期中报/季报），如需更早年份可用 fetch_manifest.py --from 2021-01-01 扩展。",
+  "aliases": [
+    "腾讯",
+    "腾讯控股",
+    "騰訊控股",
+    "Tencent",
+    "Tencent Holdings",
+    "700",
+    "00700"
+  ]
+}

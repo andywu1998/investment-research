@@ -1,0 +1,92 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 6602.57,
+    "FY2025": 7517.66,
+    "Q1 2025": 1800.22,
+    "Q2 2025": 1845.04,
+    "Q3 2025": 1928.69,
+    "Q4 2025": 1943.71,
+    "H1 2025": 3645.26,
+    "Q1 2026": 1964.58,
+    "Q2 2026": 2047.85,
+    "Q3 2026": 2073.36,
+    "H1 2026": 4012.43
+  },
+  "ttm": {
+    "formula": "Q4 2025 + Q1 2026 + Q2 2026 + Q3 2026",
+    "components": [
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+    ]
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_cny": 751766,
+      "announcement_id": "12056833",
+      "where": "2025 年度全年業績公佈 · 第 2 页「收入」"
+    },
+    "FY2024": {
+      "value_million_cny": 660257,
+      "announcement_id": "12056833",
+      "where": "2025 年度全年業績公佈 · 第 2 页 2024 年比较数字"
+    },
+    "Q4 2025": {
+      "value_million_cny": 194371,
+      "announcement_id": "12056833",
+      "where": "2025 年度全年業績公佈 · 第 1 页截至 2025-12-31 止三个月「收入」"
+    },
+    "Q1 2026": {
+      "value_million_cny": 196458,
+      "announcement_id": "12157227",
+      "where": "2026 年第一季度業績公佈 · 第 1 页「收入」"
+    },
+    "Q1 2025": {
+      "value_million_cny": 180022,
+      "announcement_id": "12157227",
+      "where": "2026 年第一季度業績公佈 · 第 1 页 2025 年同期比较数字"
+    },
+    "Q2 2026": {
+      "value_million_cny": 204785,
+      "announcement_id": "12280991",
+      "where": "2026 年中期業績公佈 · 第 1 页截至 2026-06-30 止三个月「收入」"
+    },
+    "Q2 2025": {
+      "value_million_cny": 184504,
+      "announcement_id": "12280991",
+      "where": "2026 年中期業績公佈 · 第 1 页 2025 年同期比较数字"
+    },
+    "H1 2026": {
+      "value_million_cny": 401243,
+      "announcement_id": "12280991",
+      "where": "2026 年中期業績公佈 · 第 2 页截至 2026-06-30 止六个月「收入」"
+    },
+    "H1 2025": {
+      "value_million_cny": 364526,
+      "announcement_id": "12280991",
+      "where": "2026 年中期業績公佈 · 第 2 页 2025 年同期比较数字"
+    },
+    "Q3 2026": {
+      "value_million_cny": 207336,
+      "announcement_id": "12416824",
+      "where": "2026 年第三季度業績公佈 · 第 1 页截至 2026-09-30 止三个月「收入」"
+    },
+    "Q3 2025": {
+      "value_million_cny": 192869,
+      "announcement_id": "12416824",
+      "where": "2026 年第三季度業績公佈 · 第 1 页 2025 年同期比较数字"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "腾讯按人民币报告、港股市值按港元计价；成熟高盈利平台公司后续重点结合 Non-IFRS 归母净利润、自由现金流与回购注销率评估估值（PS 仅作统一口径参考）。"
+}
