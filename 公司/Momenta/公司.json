@@ -1,0 +1,24 @@
+{
+  "name_zh": "MOMENTA－W",
+  "name_hans": "MOMENTA－W",
+  "name_en": "Momenta Global Limited",
+  "code": "06880",
+  "exchange": "HKEX",
+  "hkex_stock_id": 1000308818,
+  "listing_date": "2026-07-08",
+  "industry": "智能驾驶软件 / 城市 NOA / Robotaxi",
+  "website": "https://www.momenta.cn",
+  "ir_page": "https://www.momenta.cn",
+  "notes": "同股不同权（-W）公司，2026-07-08 在港交所上市。港交所披露易内部 stockId=1000308818；该号会变时用 prefix.do 重新解析（见 scripts/fetch_manifest.py）。公司英文名 Momenta Global Limited，品牌通常写作 Momenta。",
+  "aliases": [
+    "Momenta",
+    "momenta",
+    "Momenta Global",
+    "Momenta Global Limited",
+    "MOMENTA",
+    "MOMENTA-W",
+    "MOMENTA－W",
+    "06880",
+    "6880"
+  ]
+}

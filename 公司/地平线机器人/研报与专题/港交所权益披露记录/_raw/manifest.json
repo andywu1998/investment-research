@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "directory": "投资/公司/地平线机器人/研报与专题/港交所权益披露记录/_raw",
+  "file_count": 2,
+  "total_bytes": 31237,
+  "files": [
+    {
+      "name": "fetch_di.py",
+      "size_bytes": 6732,
+      "sha256": "c9a1f242471afbb4c65ed5d83e39597ba106139b321c58a0400902eb75b47e4c",
+      "git_tracked": true
+    },
+    {
+      "name": "horizon_9660_DI_全量.csv",
+      "size_bytes": 24505,
+      "sha256": "230ec497ce138fdf97c24697f608eebc9b592e20c3d306fff83bd4a4bb418dd3",
+      "git_tracked": true
+    }
+  ]
+}

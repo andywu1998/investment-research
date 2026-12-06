@@ -1,0 +1,54 @@
+{
+  "_note": "财务口径的唯一出处：valuation.py 只读这里，不解析行文。数字全部取自本公司披露，sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查；单位亿元人民币。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2023": 7.42745,
+    "FY2024": 13.24688,
+    "FY2025": 24.12523,
+    "H1 2025": 9.10548,
+    "H1 2026": 16.01895
+  },
+  "ttm": {
+    "formula": "FY2025 + H1 2026 - H1 2025",
+    "fy": "FY2025",
+    "h1_current": "H1 2026",
+    "h1_prior": "H1 2025"
+  },
+  "sources": {
+    "FY2023": {
+      "value_thousand_cny": 742745,
+      "announcement_id": "12237290",
+      "where": "PHIP 第 17 页「收入」表"
+    },
+    "FY2024": {
+      "value_thousand_cny": 1324688,
+      "announcement_id": "12237290",
+      "where": "PHIP 第 17 页「收入」表"
+    },
+    "FY2025": {
+      "value_thousand_cny": 2412523,
+      "announcement_id": "12237290",
+      "where": "PHIP 第 17 页「收入」表"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 910548,
+      "announcement_id": "12308102",
+      "where": "2026 中期业绩公告第 9 页「收入」比较数字"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 1601895,
+      "announcement_id": "12308102",
+      "where": "2026 中期业绩公告第 9 页「收入」"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "Momenta 按人民币报告、市值按港元计价，PS 对汇率敏感；2026-07-08 才上市，当前 TTM 用 FY2025 + H1 2026 − H1 2025 滚动。",
+  "note": "公司于 2026-07-08 在港交所上市，2026 年尚无全年业绩；首份中期报告已纳入。优先引用单 PDF 版 PHIP（id 12237290），目录版 12237289 内容相同。"
+}

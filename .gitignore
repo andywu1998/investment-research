@@ -1,0 +1,23 @@
+# PDF 原件仅保留在本机磁盘，不推送到公开仓库（避免仓库超限及版权问题）
+# 港交所公告 PDF 可随时通过各公司目录下的 scripts/download.py 按 manifest.jsonl 重新拉取
+*.pdf
+*.PDF
+
+# Python 虚拟环境与缓存
+.venv*/
+__pycache__/
+*.py[cod]
+
+# 本地临时文件、日志与环境配置
+.DS_Store
+.tmp/
+*.log
+.env
+.env.*
+
+# 音视频大文件不进 Git
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm

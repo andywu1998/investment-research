@@ -1,0 +1,22 @@
+{
+  "name_zh": "小鵬集團－Ｗ",
+  "name_hans": "小鹏集团－Ｗ",
+  "name_en": "XPeng Inc.",
+  "code": "09868",
+  "exchange": "HKEX",
+  "hkex_stock_id": 1000101487,
+  "listing_date": "2021-07-07",
+  "industry": "智能电动汽车 / 物理AI",
+  "website": "https://www.xiaopeng.com",
+  "ir_page": "https://ir.xiaopeng.com",
+  "notes": "同股不同权（-W）公司：A 类普通股在港交所上市（09868），B 类普通股不上市、由创始团队持有；每股 B 类投票权高于 A 类。美股 ADR 为 XPEV。港股于 2021-07-07 上市。港交所披露易内部 stockId=1000101487；该号会变时用 prefix.do 重新解析（见 scripts/fetch_manifest.py）。2026 年公告中公司中文名已由「小鵬汽車－Ｗ」改为「小鵬集團－Ｗ」。",
+  "aliases": [
+    "小鹏",
+    "小鹏汽车",
+    "小鹏集团",
+    "小鹏集团-W",
+    "XPeng",
+    "XPEV",
+    "9868"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 408.66,
+    "FY2025": 767.2,
+    "Q1 2025": 158.11,
+    "Q2 2025": 182.74,
+    "Q3 2025": 203.81,
+    "Q4 2025": 222.54,
+    "H1 2025": 340.85,
+    "Q1 2026": 130.34,
+    "Q2 2026": 197.44,
+    "Q3 2026": 242.76,
+    "H1 2026": 327.77
+  },
+  "ttm": {
+    "formula": "Q4 2025 + Q1 2026 + Q2 2026 + Q3 2026",
+    "components": [
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+    ]
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 76719742,
+      "announcement_id": "12060629",
+      "where": "2025 年度業績公告「總收入」"
+    },
+    "FY2024": {
+      "value_thousand_cny": 40866309,
+      "announcement_id": "11574680",
+      "where": "2024 年度業績公告「總收入」"
+    },
+    "Q1 2026": {
+      "value_thousand_cny": 13033781,
+      "announcement_id": "12174348",
+      "where": "2026 年第一季度業績公告「總收入」"
+    },
+    "Q1 2025": {
+      "value_thousand_cny": 15810628,
+      "announcement_id": "12174348",
+      "where": "2026 年第一季度業績公告內的 2025 年比較數字"
+    },
+    "Q2 2026": {
+      "value_thousand_cny": 19743593,
+      "announcement_id": "12296478",
+      "where": "2026 年第二季度業績公告「總收入」"
+    },
+    "Q2 2025": {
+      "value_thousand_cny": 18274405,
+      "announcement_id": "12296478",
+      "where": "2026 年第二季度業績公告內的 2025 年比較數字"
+    },
+    "Q3 2026": {
+      "value_thousand_cny": 24276048,
+      "announcement_id": "12414225",
+      "where": "2026 年第三季度業績公告「總收入」"
+    },
+    "Q3 2025": {
+      "value_thousand_cny": 20380950,
+      "announcement_id": "11918188",
+      "where": "2025 年第三季度業績公告「總收入」"
+    },
+    "Q4 2025": {
+      "value_thousand_cny": 22253759,
+      "announcement_id": "12060629",
+      "where": "2025 年度總收入 − 2025 年前三季度收入；Q1 2025 与 Q2 2025 取季度公告，Q3 2025 取季度公告"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 32777374,
+      "announcement_id": "12296465",
+      "where": "2026 中期業績公告「總收入」"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 34085033,
+      "announcement_id": "12296465",
+      "where": "2026 中期業績公告內的 2025 年比較數字"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "小鹏按人民币报告、市值按港元计价，PS 对汇率敏感；季度收入波动大，TTM 比单季更能反映规模。",
+  "note": "公司 2026 年中文名由「小鵬汽車－Ｗ」改为「小鵬集團－Ｗ」；历史公告仍使用旧名。"
+}

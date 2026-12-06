@@ -1,0 +1,21 @@
+{
+  "name_zh": "地平線機器人－Ｗ",
+  "name_hans": "地平线机器人－Ｗ",
+  "name_en": "Horizon Robotics",
+  "code": "09660",
+  "exchange": "HKEX",
+  "hkex_stock_id": 1000238030,
+  "listing_date": "2024-10-24",
+  "industry": "智能驾驶计算方案 / 车载智能芯片",
+  "website": "https://www.horizon.auto",
+  "ir_page": "https://www.horizon.auto/investor-relations/announcement",
+  "notes": "同股不同权（-W）公司：A 类股由创始团队持有、不上市交易，B 类股（09660）在联交所买卖。港交所披露易内部 stockId=1000238030；该号会变时用 prefix.do 重新解析（见 scripts/fetch_manifest.py）。",
+  "aliases": [
+    "地平线",
+    "地平线机器人",
+    "地平线机器人-W",
+    "Horizon Robotics",
+    "Horizon",
+    "9660"
+  ]
+}

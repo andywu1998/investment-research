@@ -1,0 +1,7 @@
+来源: Mobileye Global Inc. Form 10-K (FY2025, 截至 2025-12-27), filed 2026-02-12
+URL: https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm
+--- 原文摘录 (10-K FY2025) ---
+"For the year ended December 27, 2025, we shipped approximately 35.7 million of our EyeQ(TM) SoC and SuperVision(TM) systems, of which the substantial majority were EyeQ(TM) SoCs. This represents an increase from approximately 29.0 million of our systems that we shipped in 2024 and a decrease from approximately 37.4 [million in 2023]."
+"Our revenue of $1,894 million for the year ended December 27, 2025 was up 15% year-over-year..."
+"EyeQ(TM) SoC sales represented approximately 91% and 86% of our revenue for the years 2025 and 2024, respectively."
+"Average System Price, calculated as the sum of revenue related to EyeQ(TM) and SuperVision(TM) systems divided by the number of systems delivered, decreased by 6% mainly due to lower percentage of SuperVision(TM) related revenue as compared to 2024."

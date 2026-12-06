@@ -1,0 +1,42 @@
+T1c06,
+
+-   ADAS penetration in Europe PV sales reached 67% in Q1 2025, with Level 2 autonomy now common in mid-to-high-end vehicles.
+-   Chinese OEMs are disrupting the market by offering L1/L2 as standard or low-cost options.
+-   Germany leads in Level 3 deployment, but high costs and limited usability restrict adoption to under 0.5% of new vehicle sales.
+
+ London, Beijing, Buenos Aires, Fort Collins, Hong Kong, New Delhi, Seoul, Taipei, Tokyo – June 13, 2025 
+
+Driven by rising consumer demand for enhanced safety and convenience features, and new EU safety norms, Europe ’s ADAS-equipped passenger vehicle sales rose by 7% YoY in Q1 2025 to take a 67% share of the overall passenger vehicle sales in the continent, according to Counterpoint Research’s Europe Autonomous Vehicle Tracker , Q1 2025. This 67% figure includes sales of new cars equipped with either Level 1 or Level 2 ADAS systems. Level 2 autonomy has become ubiquitous in mid-to-high-end vehicles, achieving 38% sales penetration in Q1 2025, compared to 33% in Q1 2024. BMW and Mercedes-Benz are pushing the envelope by offering Level 3 autonomy in Germany.
+
+Senior Analyst Murtuza Ali said, “Rising regulatory mandates combined with consumer appetite for smarter safety systems have accelerated ADAS rollout. OEMs are now offering Level 1 and Level 2 ADAS as foundational features across premium and upper-mid segments.”
+
+[]
+
+Diverging OEM strategies: Legacy vs New entrants 
+
+Legacy European automakers continue to adopt a tiered ADAS strategy, with OEMs like Mercedes-Benz, BMW and Volkswagen offering basic L1/L2 features (lane keep assist, adaptive cruise) as standard typically on higher trims, or as options bundled into technology packages for which consumers have to pay more.
+
+In contrast, relatively new Chinese entrants like BYD, NIO, Xpeng and Leapmotor are reshaping expectations by offering advanced ADAS and partial autonomy as standard or low-cost options across broader lineups. For example, In Q1 2025, NIO and Xpeng delivered vehicles in Germany and the Netherlands with the L1/L2 autonomy level as standard, even on mid-range trims. “Chinese OEMs are democratizing access to ADAS while compelling legacy brands to overhaul their bundling and pricing strategies,” said Senior Analyst Mohit Sharma.
+
+Germany: Leading in L3 autonomy but missing significant volumes 
+
+Germany stands as the European frontrunner in L3 deployment, thanks to early regulatory clarity and strategic OEM investment. Mercedes-Benz with its S-Class and EQS models and BMW with its 7 series models currently remain the only automakers selling a certified Level 3 system. Yet, adoption remains constrained, with less than 0.5% of new vehicles sold in Germany in Q1 2025 being L3 capable. This can be attributed to the high cost of the option (around €6,000) and limited operational design domains (ODDs) – maximum speed of 95 km/h and on highways only
+
+Outlook 
+
+Europe’s ADAS landscape in 2025 reflects a dual trajectory of incremental, premium-first autonomy from legacy brands versus a rapid rollout and democratization of feature-rich autonomy by new Chinese players. While Germany has laid the regulatory and technological groundwork for true L3 autonomy, broader European adoption of L3 will require lowering the cost of technology, a pan-European policy alignment, and an increase in public trust in automation.
+
+The comprehensive and in-depth ‘Counterpoint Research Europe Autonomous Vehicle Tracker, Q1 2025’ is now available for purchase at report.counterpointresearch.com
+Feel free to reach us at press@counterpointresearch.com for questions regarding our latest research and insights.
+
+Background 
+
+Counterpoint Research is a global market research firm specializing in products across the technology ecosystem. We advise a diverse range of clients – from smartphone OEMs to chipmakers and channel players to Big Tech – through our offices located in the world’s major innovation hubs, manufacturing clusters and commercial centers. Our analyst team, led by seasoned experts, engages with stakeholders across the enterprise – from the C-suite to professionals in strategy, analyst relations (AR), market intelligence (MI), business intelligence (BI), product and marketing – to deliver services spanning market data, industry thought leadership and consulting. Our core areas of coverage include AI, Automotive, Consumer Electronics, Displays, eSIM, IoT, Location Platforms, Macroeconomics, Manufacturing, Networks and Infrastructure, Semiconductors, Smartphones and Wearables. Visit our Insights page to explore our publicly available market data, insights and thought leadership, and to understand our focus, meet our analysts and start a conversation.
+
+Follow Counterpoint Research
+
+press@counterpointresearch.com
+
+[]
+
+7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Two-thirds of PVs Sold in Europe in Q1 2025 Came With ADAS; Chinese OEMs Democratizing Market\",\"author\":[{\"@type\":\"Person\",\"name\":\"Mohit Sharma\"}],\"datePublished\":\"2025-06-13T00:00:00.000Z\",\"dateModified\":\"2025-06-25T15:49:39.000Z\",\"image\":\"https://static.counterpointresearch.com/statics/images/admin/thumbnailFile_1749800441_OXptj_0.png\",\"description\":\"ADAS penetration in Europe PV sales reached 67% in Q1 2025, with Level 2 autonomy now common in mid-to-high-end vehicles.\",\"keywords\":[\"Automotive\"],\"isAccessibleForFree\":true}"}}],["$","$L24",null,{"handle":"two-thirds-of-pv-sold-in-europe-in-q1-2025-came-with-adas-chinese-oems-democratizing-market"}],["$","$L25",null,{"requestedLocale":"en","responseLanguage":"US","postId":10676}],["$","div",null,{"className":"bg-white w-full ","children":["$","div",null,{"className":"max-w-[1440px] mx-auto px-5 md:px-15","children":["$","div",null,{"className":"pt-8 md:pt-18 pb-10 border-b-2 border-[rgba(0,0,0,0.23)]","children":["$","div",null,{"className":"flex flex-col items-start gap-4","children":[["$","$L26",null,{"variant":"filled-blue","children":"Insight"}],["$","h1",null,{"className":"text-[24px] md:text-[40px] leading-[1.35] font-semibold tracking-[-0.02em] text-[#202020]","children":"Two-thirds of PVs Sold in Europe in Q1 2025 Came With ADAS; Chinese OEMs Democratizing Market"}],""]}]}]}]}],["$","div",null,{"className":"max-w-[1440px] mx-auto px-5 md:px-15 pt-14 md:pt-18 pb-40 flex flex-col xl:gap-y-20","children":[["$","div",null,{"className":"flex flex-col gap-y-20","children":[["$","div",null,{"className":"flex flex-col-reverse xl:flex-row gap-y-10 xl:gap-y-0 xl:gap-x-14 w-full","children":[["$","$27",null,{"fallback":["$","div",null,{"className":"flex-1 animate-pulse space-y-4","children":[["$","div",null,{"className":"h-4 bg-gray-200 rounded w-3/4"}],["$","div",null,{"className":"h-4 bg-gray-200 rounded"}],["$","div",null,{"className":"h-4 bg-gray-200 rounded w-5/6"}]]}],"children":["$","div",null,{"className":"flex-1 min-w-0 flex flex-col gap-y-12","children":[["$","section",null,{"className":"flex-1 min-w-0 w-full ","id":"content-container","children":["$","div",null,{"className":"article-body","children":["$","$L28",null,{"html":"$29"}]}]}],false]}]}],["$","$27",null,{"fallback":["$","div",null,{"className":"w-full xl:w-[300px] h-96 bg-gray-100 animate-pulse rounded"}],"children":["$","div",null,{"className":"flex flex-col gap-y-4 xl:w-[300px] xl:shrink-0","children":[["$","$L2a",null,{"postType":"INSIGHT","publishedDate":"2025-06-13T00:00:00.000Z","postId":10676,"isBookmarked":false,"bookmarkNumber":0}],["$","div",null,{"className":"hidden xl:block","children":["$","$L2b",null,{"categoryType":"RESEARCH_NOTES_BLOGS"}]}]]}]}]]}],["$","$27",null,{"fallback":["$","div",null,{"className":"w-full h-64 bg-gray-100 animate-pulse rounded"}],"children":"$L2c"}],["$","div",null,{"className":"xl:hidden","children":["$","$L2b",null,{"categoryType":"RESEARCH_NOTES_BLOGS"}]}]]}],["$","$L2d",null,{}]]}]]

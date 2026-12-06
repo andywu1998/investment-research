@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "directory": "投资/公司/地平线机器人/研报与专题/2026-11-19_伯恩斯坦_L2++起飞但竞争加剧/_raw",
+  "file_count": 10,
+  "total_bytes": 2421036,
+  "files": [
+    {
+      "name": "图表/page-01.png",
+      "size_bytes": 458781,
+      "sha256": "84b2470addec4149b7543fb0bbceed2e53d3488fd1fc84e823cd68d474bb2ded",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-03.png",
+      "size_bytes": 254689,
+      "sha256": "e5c43c97a31d5c0b073f535585333241b6d14f00d560706114cba41c91060e9d",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-04.png",
+      "size_bytes": 248150,
+      "sha256": "0469b07a7319b5d009d8a93fb23a858b6aed8c174e9bc28139de14a93175ea70",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-05.png",
+      "size_bytes": 124903,
+      "sha256": "0447132c7ee9fd0e5c95fc9d7410b9c00276e1558b084980767ebd960da381a7",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-06.png",
+      "size_bytes": 218984,
+      "sha256": "581891f974e984c35e5d005aabeafdfb4178ab869996b513f17ef736919bc4f8",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-07.png",
+      "size_bytes": 243635,
+      "sha256": "6321743b1451bcdcd497dd6bfe8eae563a078bf2d8afccaae0fc1bc4eb275431",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-08.png",
+      "size_bytes": 286596,
+      "sha256": "86cc3545a2181b89a6bedc1df86444c26237a94bce7f7080a1908dbf03f3e2ce",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-09.png",
+      "size_bytes": 248469,
+      "sha256": "a51dff1a02d9ae97b9671b792dfa85ba473d6fface6c3d089aaf228d6e37d708",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-10.png",
+      "size_bytes": 71807,
+      "sha256": "29858b65c1e2be6a1a62ea6cc71d033e445b531f3464982be4bc4542915e7888",
+      "git_tracked": true
+    },
+    {
+      "name": "图表/page-13.png",
+      "size_bytes": 265022,
+      "sha256": "c6253c65ab0f9bc886bccb4c755d93ac8b6f8ff91c4f25de898f6190ad3c346b",
+      "git_tracked": true
+    }
+  ]
+}

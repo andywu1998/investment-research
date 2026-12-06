@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "directory": "投资/公司/地平线机器人/研报与专题/芯片价格与收入推算/_raw",
+  "file_count": 21,
+  "total_bytes": 793445,
+  "files": [
+    {
+      "name": "chip-prices/36kr-adas-chip-jina.txt",
+      "size_bytes": 9700,
+      "sha256": "f5b116efc04adcd2c5208984f2fd2ed1cb18d0fbec91b40b7301d8fcb179c023",
+      "git_tracked": true
+    },
+    {
+      "name": "chip-prices/horizon-j6-pricing-ifeng.html",
+      "size_bytes": 73530,
+      "sha256": "4efa598bdd1a7cd572d2d77fc271b6141ba074948e7ad7ae3c5c20e26b03a7cf",
+      "git_tracked": true
+    },
+    {
+      "name": "chip-prices/mobileye-asp-eefocus.html",
+      "size_bytes": 155827,
+      "sha256": "e66fe0ca5f8b3bded2b94bb9cd36286c4ff55b583983228fe57d5116e5c803a3",
+      "git_tracked": true
+    },
+    {
+      "name": "chip-prices/nvidia-orin-pricing-tencent.html",
+      "size_bytes": 350000,
+      "sha256": "54ab3406fd007a78c75c2d43d7dc516a0b6b0b622496ddc4935175e7741678cc",
+      "git_tracked": true
+    },
+    {
+      "name": "chip-prices/nvidia-orin-y-mydrivers.html",
+      "size_bytes": 64306,
+      "sha256": "a7f88c00e02353e2942c7566ac09b0c24b449a14ca3ded340174ef8af8320d17",
+      "git_tracked": true
+    },
+    {
+      "name": "chip-prices/nvidia-thor-pricing-toutiao-jina.txt",
+      "size_bytes": 4867,
+      "sha256": "31888c2f9e8e0058aed38112eb75e5249183788ba12b4b8c4ec2322e0865fc65",
+      "git_tracked": true
+    },
+    {
+      "name": "company-disclosure/horizon-2026h1-asp-excerpt.txt",
+      "size_bytes": 573,
+      "sha256": "89a2d81c7dcd7d93f31f2a015592735d695463e32bae8e7ef9e3ad243cb0ecef",
+      "git_tracked": true
+    },
+    {
+      "name": "company-disclosure/horizon-2026h1-eastmoney-jina.txt",
+      "size_bytes": 42686,
+      "sha256": "093b7d21ada35db87d015b27da90feac6010cdeb27b3e8f2807d20971757881f",
+      "git_tracked": true
+    },
+    {
+      "name": "company-disclosure/mobileye-10k-fy2025-asp-excerpt.txt",
+      "size_bytes": 1019,
+      "sha256": "dfd32259602168d0620e67fbbe80994f25675c4e810251204ab69de7f0b9babe",
+      "git_tracked": true
+    },
+    {
+      "name": "company-disclosure/mobileye-10q-q2fy2026-asp-excerpt.txt",
+      "size_bytes": 749,
+      "sha256": "7152933b3af5f5923d800290b747214ed9c99eebadf484ae499417f7fba5e734",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-adas-94-2035.txt",
+      "size_bytes": 9449,
+      "sha256": "a98d89c927d3ab05778aeedac53f0de95bba2656cfd7e7da994a7a6aa1e3c5b0",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-adas-china-l3.txt",
+      "size_bytes": 6512,
+      "sha256": "ef54c13b5c4a0224f5d760855d43bac9e32a8e42c0b1c7658ea065d36c703c6a",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-adas-sensors-61b.txt",
+      "size_bytes": 8870,
+      "sha256": "0229fe46181c7dc5758dce326e28b5e4fa686003eeea2f19a56e65021231dc97",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-adassoc-2035.txt",
+      "size_bytes": 9162,
+      "sha256": "9136d46f46b79d04bca7baf813eeb55035b0c8cde68ec756db901d1da69812e9",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-autochina2026.txt",
+      "size_bytes": 5165,
+      "sha256": "84a4fbb26f17fb33bcab64edcc1b25d2632f204e02df2c2c1f0972dd943c149f",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-bev-2035.txt",
+      "size_bytes": 7086,
+      "sha256": "11ca34f7f8dc8e7de3b6c2c4a0b7ddb59495bbf83638b904358c339bd6db50c7",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-cockpit-adas-cost_zh.txt",
+      "size_bytes": 11053,
+      "sha256": "6e3da5118fcfc0718caa1b12750cad8a585aca07e636e49158abb4fe5a4a4fbc",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-europe-adas-q1-2025.txt",
+      "size_bytes": 8029,
+      "sha256": "bbacf3c8f1f254eb6cace19cadb190062e371ffb8a5d8b4185a2cff6fc783945",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-l2plus-vs-l3.txt",
+      "size_bytes": 4510,
+      "sha256": "2ad7d48151b65e3e23b02fc736425be4bffc71ca0f6922b922195e7f5800a9cc",
+      "git_tracked": true
+    },
+    {
+      "name": "counterpoint/cp-nvidia-l4.txt",
+      "size_bytes": 15277,
+      "sha256": "c8d01ead0e2c15e513a9d053d66f4da9b317f8435988c063926a051419ce0a6a",
+      "git_tracked": true
+    },
+    {
+      "name": "gasgoo/gasgoo-20260728-l2-70.5.txt",
+      "size_bytes": 5075,
+      "sha256": "0f68c98bd9ee735690ea5aedc9b4986533ffcdec4168c29c7ba53c81a7f8d85f",
+      "git_tracked": true
+    }
+  ]
+}

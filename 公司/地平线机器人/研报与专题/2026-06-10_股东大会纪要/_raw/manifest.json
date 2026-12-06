@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "directory": "投资/公司/地平线机器人/研报与专题/2026-06-10_股东大会纪要/_raw",
+  "file_count": 1,
+  "total_bytes": 67136,
+  "files": [
+    {
+      "name": "地平线机器人202606.10.funasr.segments.jsonl",
+      "size_bytes": 67136,
+      "sha256": "9716265181be1c3a6e4f41b35d7af970e1a401c2efa1f411f2c93843645a5eb0",
+      "git_tracked": true
+    }
+  ]
+}

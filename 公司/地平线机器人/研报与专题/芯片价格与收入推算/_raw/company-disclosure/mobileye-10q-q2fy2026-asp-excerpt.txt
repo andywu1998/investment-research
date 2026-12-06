@@ -1,0 +1,5 @@
+来源: Mobileye Global Inc. Form 10-Q (Q2 FY2026, 截至 2026-06-27), filed 2026-07-23
+URL: https://www.sec.gov/Archives/edgar/data/1910139/000110465926086264/mbly-20260627x10q.htm
+--- 原文摘录 ---
+"Average System Price. Average System Price, calculated as the sum of revenue related to EyeQ(TM) and SuperVision(TM) systems divided by the number of systems delivered, decreased by approximately 2%, primarily due to the higher portion of EyeQ(TM) sales to Chinese OEMs, partially offset by a higher percentage of SuperVision(TM) related revenue as compared to the second quarter of 2025."
+"...in the six months ended June 27, 2026 ... Average System Price decreased by 1%, mainly due to the higher portion of EyeQ(TM) sales to Chinese OEMs..."

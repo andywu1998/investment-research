@@ -1,0 +1,39 @@
+T24d9,
+
+-   BEV sales are expected to grow 25% YoY in 2025 to reach a 16% share in the face of a slowdown in the broader PV market.
+-   By 2035, BEVs are expected to account for nearly half of all sales.
+-   China will continue to be the biggest market, but Europe and the US will also be key contributors.
+-   The fastest growth will come from India, Latin America, Southeast Asia and Japan.
+
+Seoul, Beijing, Buenos Aires, Hong Kong, London, New Delhi, San Diego, Taipei, Tokyo – January 29, 2025
+
+Global passenger vehicle (PV) sales in 2024 remained stagnant, growing by just 1% YoY, according to Counterpoint Research’s latest Global Passenger Vehicle Forecast. Geopolitical tensions, fear of looming recession and reduced consumer spending in key markets have all contributed to this temporary slowdown in the global automotive market. According to the forecast, the PV market is expected to grow at a CAGR of 3% between 2025 and 2030 and a CAGR of 2% between 2030 and 2035, surpassing 105 million sales by 2035.
+
+However, while the overall PV market struggles, the EV segment tells a different story. Thanks to booming EV demand in China, global EV sales jumped by 22% YoY compared to last year. Global sales of battery electric vehicles (BEVs) and plug-in hybrids (PHEVs) experienced 10% and 49% YoY growth, respectively.
+
+[]
+
+Abhik Mukherjee, Research Analyst at Counterpoint, said: “Major Western automakers are struggling to make profits from their BEV units. To tackle this, they are shifting gears and focusing more on PHEVs for now. This strategy gives them time to fix issues like supply chain gaps and optimize their BEV production processes. Even with a temporary slowdown in 2024, BEV sales, however, are likely to keep climbing. We expect to see passenger BEV sales reach over 16% share in 2025. Automakers are working hard to solve their profitability challenges by improving production methods, teaming up with battery manufacturers and establishing localized supply chains. These efforts aim to cut costs, make BEVs more affordable and strengthen the supply chain for the future.”
+
+Global BEV sales are expected to grow at a CAGR of 17% between 2025 and 2030, followed by a CAGR of 9% between 2030 and 2035. In contrast, PHEV sales are projected to achieve a CAGR of 15% between 2025 and 2030 but will begin to decline afterward as BEV adoption gains sufficient traction.
+
+[]
+
+Discussing regional trends, Soumen Mandal, Senior Analyst at Counterpoint, said, “By 2035, BEV sales penetration in China is expected to reach over 60%. However, the fastest growth is expected from India, Latin America, Japan and Southeast Asia. In India and Japan, local brands are likely to lead the charge, while Chinese brands are expected to dominate the markets in Southeast Asia and Latin America. BEV penetration in China, Europe and South Korea is expected to remain over the global average.”
+
+Mandal added, “Meanwhile, the US is determined to protect its domestic automotive industry and will likely block Chinese OEMs from entering its market. Europe has already imposed additional tariffs to restrict the sales of Chinese brands and is expected to continue this approach in the future unless Chinese automakers invest in establishing manufacturing plants for vehicles and components within the region.”
+
+Notes:
+*Sales here refer to wholesale figures, i.e. deliveries out of factories by respective brands.
+*EVs here include battery EVs (BEVs) and plug-in hybrid EVs (PHEVs).
+
+Background
+
+Counterpoint Technology Market Research is a global research firm specializing in products in the technology, media and telecom (TMT) industry. It services major technology and financial firms with a mix of monthly reports, customized projects and detailed analyses of the mobile and technology markets. Its key analysts are seasoned experts in the high-tech industry.
+
+Follow Counterpoint Research
+press(at)counterpointresearch.com
+
+[]
+
+7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"One in Every Two Cars Will be a BEV in 2035, China to Lead Penetration\",\"author\":{\"@type\":\"Organization\",\"name\":\"Counterpoint Research\"},\"datePublished\":\"2025-01-29T00:00:00.000Z\",\"dateModified\":\"2026-09-16T07:19:23.149Z\",\"image\":\"https://static.counterpointresearch.com/statics/images/admin/thumbnailFile_1738304178_ybaYo_0.png\",\"description\":\"BEV sales are expected to grow 25% YoY in 2025 to reach a 16% share in the face of a slowdown in the broader PV market.\",\"keywords\":[\"Automotive\"],\"isAccessibleForFree\":true}"}}],["$","$L24",null,{"handle":"one-in-every-two-cars-will-be-a-bev-in-2035-china-to-lead-penetration"}],["$","$L25",null,{"requestedLocale":"en","responseLanguage":"US","postId":9841}],["$","div",null,{"className":"bg-white w-full ","children":["$","div",null,{"className":"max-w-[1440px] mx-auto px-5 md:px-15","children":["$","div",null,{"className":"pt-8 md:pt-18 pb-10 border-b-2 border-[rgba(0,0,0,0.23)]","children":["$","div",null,{"className":"flex flex-col items-start gap-4","children":[["$","$L26",null,{"variant":"filled-blue","children":"Insight"}],["$","h1",null,{"className":"text-[24px] md:text-[40px] leading-[1.35] font-semibold tracking-[-0.02em] text-[#202020]","children":"One in Every Two Cars Will be a BEV in 2035, China to Lead Penetration"}],""]}]}]}]}],["$","div",null,{"className":"max-w-[1440px] mx-auto px-5 md:px-15 pt-14 md:pt-18 pb-40 flex flex-col xl:gap-y-20","children":[["$","div",null,{"className":"flex flex-col gap-y-20","children":[["$","div",null,{"className":"flex flex-col-reverse xl:flex-row gap-y-10 xl:gap-y-0 xl:gap-x-14 w-full","children":[["$","$27",null,{"fallback":["$","div",null,{"className":"flex-1 animate-pulse space-y-4","children":[["$","div",null,{"className":"h-4 bg-gray-200 rounded w-3/4"}],["$","div",null,{"className":"h-4 bg-gray-200 rounded"}],["$","div",null,{"className":"h-4 bg-gray-200 rounded w-5/6"}]]}],"children":["$","div",null,{"className":"flex-1 min-w-0 flex flex-col gap-y-12","children":[["$","section",null,{"className":"flex-1 min-w-0 w-full ","id":"content-container","children":["$","div",null,{"className":"article-body","children":["$","$L28",null,{"html":"$29"}]}]}],false]}]}],["$","$27",null,{"fallback":["$","div",null,{"className":"w-full xl:w-[300px] h-96 bg-gray-100 animate-pulse rounded"}],"children":["$","div",null,{"className":"flex flex-col gap-y-4 xl:w-[300px] xl:shrink-0","children":[["$","$L2a",null,{"postType":"INSIGHT","publishedDate":"2025-01-29T00:00:00.000Z","postId":9841,"isBookmarked":false,"bookmarkNumber":0}],["$","div",null,{"className":"hidden xl:block","children":["$","$L2b",null,{"categoryType":"RESEARCH_NOTES_BLOGS"}]}]]}]}]]}],["$","$27",null,{"fallback":["$","div",null,{"className":"w-full h-64 bg-gray-100 animate-pulse rounded"}],"children":"$L2c"}],["$","div",null,{"className":"xl:hidden","children":["$","$L2b",null,{"categoryType":"RESEARCH_NOTES_BLOGS"}]}]]}],["$","$L2d",null,{}]]}]]

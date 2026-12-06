@@ -1,0 +1,42 @@
+[
+  {
+    "effective_date": "2022-03-21",
+    "ttm_revenue_rmb": 466720000.0,
+    "basis": "FY2021"
+  },
+  {
+    "effective_date": "2023-03-21",
+    "ttm_revenue_rmb": 905676000.0,
+    "basis": "FY2022"
+  },
+  {
+    "effective_date": "2024-03-20",
+    "ttm_revenue_rmb": 1551607000.0,
+    "basis": "FY2023"
+  },
+  {
+    "effective_date": "2024-08-31",
+    "ttm_revenue_rmb": 2114715000.0,
+    "basis": "TTM@2024-06 (H22023+H12024)"
+  },
+  {
+    "effective_date": "2025-03-24",
+    "ttm_revenue_rmb": 2383554000.0,
+    "basis": "FY2024"
+  },
+  {
+    "effective_date": "2025-08-28",
+    "ttm_revenue_rmb": 2995022000.0,
+    "basis": "TTM@2025-06 (H22024+H12025)"
+  },
+  {
+    "effective_date": "2026-03-20",
+    "ttm_revenue_rmb": 3758268000.0,
+    "basis": "FY2025"
+  },
+  {
+    "effective_date": "2026-09-01",
+    "ttm_revenue_rmb": 4267185000.0,
+    "basis": "TTM@2026-06 (H22025+H12026)"
+  }
+]

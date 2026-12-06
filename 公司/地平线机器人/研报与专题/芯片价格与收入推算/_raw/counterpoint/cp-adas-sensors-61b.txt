@@ -1,0 +1,44 @@
+T2698,
+
+-   The global ADAS and autonomous vehicle sensor market is expected to grow strongly over the coming years, driven by wider adoption of advanced safety and automated driving features.
+-   According to Counterpoint Research’s Global Autonomous Vehicle Sensors Forecast, Q3 2025, the ADAS and autonomous vehicle sensor market is expected to reach $61 billion by 2035.
+-   Camera sensors will remain the most widely used, while LiDAR and imaging radar will grow the fastest in value, as carmakers increasingly combine multiple sensors to improve detection accuracy and system reliability.
+
+Seoul, Beijing, Berlin, Buenos Aires, Fort Collins, Hong Kong, London, New Delhi, Taipei, Tokyo – Dec 24, 2025
+
+The global market for autonomous vehicle sensors, including cameras, radar, imaging radar and LiDAR, is expected to grow at a strong pace through 2035. This growth will be driven by tightening vehicle safety regulations, rapid advances in sensor and semiconductor technologies, and the rising adoption of Level 2+ systems (hands-free driving for highway and/or assisted driving in dense urban areas), as well as fully autonomous vehicles at SAE Levels 3 and 4.
+
+According to Counterpoint Research’s Global Autonomous Vehicle Sensors Forecast, Q3 2025, the global market for Advanced Driver Assistance Systems (ADAS) and autonomous driving (AD) sensors is expected to reach $61 billion by 2035.
+
+[]
+
+Camera sensors are expected to remain the largest segment by volume, while growing to a $20-billion market size by 2035, supported by widespread deployment in braking, lane-keeping, and driver monitoring systems. However, LiDAR and imaging radar are projected to remain among the fastest-growing segments by value, with an expected combined market size of $28 billion by 2035, as automakers pursue higher-resolution perception and redundancy for advanced automated driving functions.
+
+“Autonomous vehicle sensor architectures are becoming increasingly complex, with OEMs moving decisively toward multi-sensor fusion. Also, imaging radar and solid-state LiDAR are fast reaching the cost and reliability thresholds required for mass production,” said Senior Analyst Mohit Sharma.
+
+Counterpoint’s Global Autonomous Vehicle Sensors Forecast highlights 4D imaging radar as a key growth technology, offering improved angular resolution and object classification compared with traditional radar, while maintaining robust performance in poor visibility conditions. Solid-state LiDAR adoption is also accelerating, supported by fast-declining component costs from Chinese manufacturers such as Huawei, Hesai and RoboSense, along with improved integration into centralized vehicle computing platforms.
+
+In terms of volume, China leads the global adoption of ADAS and AD sensors, including cameras, radars and LiDARs, driven by higher penetration of Level 2+ vehicles and an expected future increase in fully autonomous vehicles at Levels 3 and 4. Europe and North America are also key markets, with a stronger focus on safety and autonomous driving regulations, and are expected to be at the forefront of camera, imaging radar and LiDAR deployments.
+
+The growing convergence of sensors, perception software and centralized vehicle computing is also an important factor automakers are considering when evaluating sensor partners, as they accelerate their transition toward software-defined vehicle (SDV) architectures to support advanced automation and over-the-air feature upgrades.
+
+“Sensor innovation is closely tied to the rise of SDVs and centralized compute architectures. Suppliers that can align hardware performance with perception software, functional safety and scalable manufacturing will be best positioned to capture value as vehicle autonomy advances,” said Senior Analyst Murtuza Ali.
+
+The expanding autonomous vehicle market presents significant growth opportunities for sensor suppliers, while OEMs are expected to evaluate multi-source strategies to optimize costs. Suppliers that secure early design wins and support scalable manufacturing will benefit as autonomous vehicles move toward the mass-market phase over the next decade.
+
+The comprehensive and in-depth ‘Global Autonomous Vehicle Sensors Forecast, Q3 2025’ report is now available for purchase at report.counterpointresearch.com
+
+Feel free to reach us at press@counterpointresearch.com for questions regarding our latest research and insights.
+
+ 
+
+About Counterpoint Research
+
+Counterpoint Research is a global market research firm specializing in products across the technology ecosystem. We advise a diverse range of clients – from smartphone OEMs to chipmakers and channel players to Big Tech – through our offices located in the world's major innovation hubs, manufacturing clusters and commercial centers. Our analyst team, led by seasoned experts, engages with stakeholders across the enterprise – from the C-suite to professionals in strategy, analyst relations (AR), market intelligence (MI), business intelligence (BI), product and marketing – to deliver services spanning market data, industry thought leadership and consulting. Our core areas of coverage include AI, Automotive, Consumer Electronics, Displays, eSIM, IoT, Location Platforms, Macroeconomics, Manufacturing, Networks and Infrastructure, Semiconductors, Smartphones and Wearables. Visit our Insights page to explore our publicly available market data, insights and thought leadership, and to understand our focus, meet our analysts and start a conversation.
+
+Follow Counterpoint Research
+
+Twitter
+LinkedIn
+
+7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"ADAS, AD Sensors Market to Reach $61 Billion by 2035 on Growing Demand for Automated Driving Features\",\"author\":[{\"@type\":\"Person\",\"name\":\"Murtuza Ali\"},{\"@type\":\"Person\",\"name\":\"Mohit Sharma\"}],\"datePublished\":\"2025-12-23T19:00:00.000Z\",\"dateModified\":\"2025-12-24T13:38:13.209Z\",\"image\":\"https://static.counterpointresearch.com/statics/images/admin/9534a190-e0cc-11f0-b8b5-0def3bfdbc68.JPG\",\"description\":\"The global ADAS and autonomous vehicle sensor market is expected to grow strongly over the coming years, driven by wider adoption of advanced safety and automated driving features.\",\"keywords\":[\"Automotive\"],\"isAccessibleForFree\":true}"}}],["$","$L24",null,{"handle":"adas-ad-sensors-market-to-reach-61-billion-by-2035"}],["$","$L25",null,{"requestedLocale":"en","responseLanguage":"US","postId":12079}],["$","div",null,{"className":"bg-white w-full ","children":["$","div",null,{"className":"max-w-[1440px] mx-auto px-5 md:px-15","children":["$","div",null,{"className":"pt-8 md:pt-18 pb-10 border-b-2 border-[rgba(0,0,0,0.23)]","children":["$","div",null,{"className":"flex flex-col items-start gap-4","children":[["$","$L26",null,{"variant":"filled-blue","children":"Insight"}],["$","h1",null,{"className":"text-[24px] md:text-[40px] leading-[1.35] font-semibold tracking-[-0.02em] text-[#202020]","children":"ADAS, AD Sensors Market to Reach $61 Billion by 2035 on Growing Demand for Automated Driving Features"}],""]}]}]}]}],["$","div",null,{"className":"max-w-[1440px] mx-auto px-5 md:px-15 pt-14 md:pt-18 pb-40 flex flex-col xl:gap-y-20","children":[["$","div",null,{"className":"flex flex-col gap-y-20","children":[["$","div",null,{"className":"flex flex-col-reverse xl:flex-row gap-y-10 xl:gap-y-0 xl:gap-x-14 w-full","children":[["$","$27",null,{"fallback":["$","div",null,{"className":"flex-1 animate-pulse space-y-4","children":[["$","div",null,{"className":"h-4 bg-gray-200 rounded w-3/4"}],["$","div",null,{"className":"h-4 bg-gray-200 rounded"}],["$","div",null,{"className":"h-4 bg-gray-200 rounded w-5/6"}]]}],"children":["$","div",null,{"className":"flex-1 min-w-0 flex flex-col gap-y-12","children":[["$","section",null,{"className":"flex-1 min-w-0 w-full ","id":"content-container","children":["$","div",null,{"className":"article-body","children":["$","$L28",null,{"html":"$29"}]}]}],false]}]}],["$","$27",null,{"fallback":["$","div",null,{"className":"w-full xl:w-[300px] h-96 bg-gray-100 animate-pulse rounded"}],"children":["$","div",null,{"className":"flex flex-col gap-y-4 xl:w-[300px] xl:shrink-0","children":[["$","$L2a",null,{"postType":"INSIGHT","publishedDate":"2025-12-23T19:00:00.000Z","postId":12079,"isBookmarked":false,"bookmarkNumber":0}],["$","div",null,{"className":"hidden xl:block","children":["$","$L2b",null,{"categoryType":"RESEARCH_NOTES_BLOGS"}]}]]}]}]]}],["$","$27",null,{"fallback":["$","div",null,{"className":"w-full h-64 bg-gray-100 animate-pulse rounded"}],"children":"$L2c"}],["$","div",null,{"className":"xl:hidden","children":["$","$L2b",null,{"categoryType":"RESEARCH_NOTES_BLOGS"}]}]]}],["$","$L2d",null,{}]]}]]
