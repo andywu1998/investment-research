@@ -1,0 +1,330 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { defineConfig, type DefaultTheme } from 'vitepress'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const ROOT_DIR = path.resolve(__dirname, '..')
+const COMPANIES_DIR = path.join(ROOT_DIR, '公司')
+const GITHUB_REPO = 'https://github.com/andywu1998/investment-research'
+
+interface CompanyMeta {
+  dirName: string
+  code?: string
+  exchange?: string
+}
+
+function readCompanyMeta(dirName: string): CompanyMeta {
+  const jsonPath = path.join(COMPANIES_DIR, dirName, '公司.json')
+  if (fs.existsSync(jsonPath)) {
+    try {
+      const data = JSON.parse(fs.readFileSync(jsonPath, 'utf-8'))
+      return {
+        dirName,
+        code: data.code,
+        exchange: data.exchange,
+      }
+    } catch {
+      // ignore malformed json
+    }
+  }
+  return { dirName }
+}
+
+function listCompanies(): CompanyMeta[] {
+  if (!fs.existsSync(COMPANIES_DIR)) return []
+  return fs
+    .readdirSync(COMPANIES_DIR, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && !d.name.startsWith('.'))
+    .map((d) => readCompanyMeta(d.name))
+    .sort((a, b) => a.dirName.localeCompare(b.dirName, 'zh-CN'))
+}
+
+function toWebLink(relPath: string): string {
+  return '/' + relPath.replace(/\\/g, '/').replace(/\.md$/i, '')
+}
+
+function cleanLabel(fileName: string): string {
+  const base = fileName.replace(/\.md$/i, '')
+  if (base === 'README') return '总览'
+  return base
+}
+
+function listMdFilesInDir(absDir: string, relBase: string, sortDesc = false): DefaultTheme.SidebarItem[] {
+  if (!fs.existsSync(absDir)) return []
+  const entries = fs
+    .readdirSync(absDir, { withFileTypes: true })
+    .filter((e) => e.isFile() && e.name.endsWith('.md'))
+    .map((e) => e.name)
+
+  const readme = entries.filter((n) => n === 'README.md')
+  const others = entries
+    .filter((n) => n !== 'README.md')
+    .sort((a, b) => (sortDesc ? b.localeCompare(a, 'zh-CN') : a.localeCompare(b, 'zh-CN')))
+
+  return [...readme, ...others].map((name) => ({
+    text: cleanLabel(name),
+    link: toWebLink(path.join(relBase, name)),
+  }))
+}
+
+function listResearchItems(companyDir: string): DefaultTheme.SidebarItem[] {
+  const relBase = path.join('公司', companyDir, '研报与专题')
+  const absBase = path.join(ROOT_DIR, relBase)
+  if (!fs.existsSync(absBase)) return []
+
+  const items: DefaultTheme.SidebarItem[] = []
+  if (fs.existsSync(path.join(absBase, 'README.md'))) {
+    items.push({ text: '专题总览', link: toWebLink(path.join(relBase, 'README.md')) })
+  }
+
+  const subdirs = fs
+    .readdirSync(absBase, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && !d.name.startsWith('.') && d.name !== '_raw')
+    .map((d) => d.name)
+    .sort((a, b) => b.localeCompare(a, 'zh-CN'))
+
+  for (const sub of subdirs) {
+    const subRel = path.join(relBase, sub)
+    const subAbs = path.join(absBase, sub)
+    const mdItems = listMdFilesInDir(subAbs, subRel)
+    if (mdItems.length === 1) {
+      items.push({ text: sub, link: mdItems[0].link })
+    } else if (mdItems.length > 1) {
+      items.push({
+        text: sub,
+        collapsed: true,
+        items: mdItems,
+      })
+    }
+  }
+  return items
+}
+
+function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
+  const sidebar: DefaultTheme.SidebarItem[] = [
+    {
+      text: '投资研究总览',
+      items: [
+        { text: '档案总览', link: '/' },
+        { text: '检索与落点规范', link: '/AGENTS' },
+      ],
+    },
+  ]
+
+  for (const c of companies) {
+    const label = c.code ? `${c.dirName} (${c.code}.HK)` : c.dirName
+    const companyRel = path.join('公司', c.dirName)
+    const companyAbs = path.join(ROOT_DIR, companyRel)
+    const items: DefaultTheme.SidebarItem[] = []
+
+    if (fs.existsSync(path.join(companyAbs, 'README.md'))) {
+      items.push({ text: '公司总览', link: toWebLink(path.join(companyRel, 'README.md')) })
+    }
+
+    const noteItems = listMdFilesInDir(
+      path.join(companyAbs, '笔记'),
+      path.join(companyRel, '笔记'),
+      true,
+    )
+    if (noteItems.length > 0) {
+      items.push({ text: '自研笔记', collapsed: false, items: noteItems })
+    }
+
+    const researchItems = listResearchItems(c.dirName)
+    if (researchItems.length > 0) {
+      items.push({ text: '研报与专题', collapsed: true, items: researchItems })
+    }
+
+    if (fs.existsSync(path.join(companyAbs, 'index.md'))) {
+      items.push({ text: '港交所公告索引', link: toWebLink(path.join(companyRel, 'index.md')) })
+    }
+
+    const docItems: DefaultTheme.SidebarItem[] = []
+    if (fs.existsSync(path.join(companyAbs, 'AGENTS.md'))) {
+      docItems.push({ text: '检索规范 (AGENTS)', link: toWebLink(path.join(companyRel, 'AGENTS.md')) })
+    }
+    docItems.push(
+      ...listMdFilesInDir(path.join(companyAbs, 'docs'), path.join(companyRel, 'docs')),
+    )
+    if (docItems.length > 0) {
+      items.push({ text: '建库与规范', collapsed: true, items: docItems })
+    }
+
+    sidebar.push({
+      text: label,
+      collapsed: false,
+      items,
+    })
+  }
+
+  return sidebar
+}
+
+function buildHkexRawUrlMap(companies: CompanyMeta[]): Map<string, string> {
+  const map = new Map<string, string>()
+  for (const c of companies) {
+    const manifestPath = path.join(COMPANIES_DIR, c.dirName, '公告', 'manifest.jsonl')
+    if (!fs.existsSync(manifestPath)) continue
+    const lines = fs.readFileSync(manifestPath, 'utf-8').split('\n')
+    for (const line of lines) {
+      const trimmed = line.trim()
+      if (!trimmed) continue
+      try {
+        const rec = JSON.parse(trimmed)
+        const remoteUrl: string | undefined = rec.url_zh || rec.url_en || rec.local?.source_url
+        if (!remoteUrl) continue
+        if (rec.local?.pdf) {
+          map.set(`${c.dirName}/公告/${rec.local.pdf}`, remoteUrl)
+        }
+        if (rec.local?.index) {
+          map.set(`${c.dirName}/公告/${rec.local.index}`, remoteUrl)
+        }
+        if (Array.isArray(rec.local?.parts)) {
+          for (const part of rec.local.parts) {
+            if (part?.pdf && part?.url) {
+              map.set(`${c.dirName}/公告/${part.pdf}`, part.url)
+            }
+          }
+        }
+      } catch {
+        // skip invalid line
+      }
+    }
+  }
+  return map
+}
+
+const companies = listCompanies()
+const hkexRawUrlMap = buildHkexRawUrlMap(companies)
+
+export default defineConfig({
+  base: '/investment-research/',
+  lang: 'zh-CN',
+  title: '投资研究档案',
+  description: '港股重点跟踪公司自研笔记、专题推算与港交所披露索引',
+  lastUpdated: true,
+  cleanUrls: true,
+  ignoreDeadLinks: true,
+
+  rewrites: {
+    'README.md': 'index.md',
+  },
+
+  srcExclude: [
+    '**/公告/markdown/**',
+    '**/_raw/**',
+    '**/.venv*/**',
+    'node_modules/**',
+  ],
+
+  markdown: {
+    config(md) {
+      const defaultRender =
+        md.renderer.rules.link_open ||
+        ((tokens, idx, options, _env, self) => self.renderToken(tokens, idx, options))
+
+      md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+        const token = tokens[idx]
+        const hrefIdx = token.attrIndex('href')
+        if (hrefIdx >= 0 && token.attrs) {
+          const rawHref = token.attrs[hrefIdx][1]
+          if (rawHref && !/^(https?:|mailto:|#)/i.test(rawHref)) {
+            let decoded = rawHref
+            try {
+              decoded = decodeURIComponent(rawHref)
+            } catch {
+              // keep rawHref
+            }
+            const relPath: string = env?.relativePath || ''
+            const companyMatch = relPath.match(/^公司\/([^/]+)\//)
+            if (companyMatch) {
+              const companyName = companyMatch[1]
+              const cleaned = decoded.replace(/^\.\//, '')
+
+              // 1) 公告/raw/* -> 映射到港交所披露易官方原文 URL
+              if (cleaned.startsWith('公告/raw/')) {
+                const hkexUrl = hkexRawUrlMap.get(`${companyName}/${cleaned}`)
+                if (hkexUrl) {
+                  token.attrs[hrefIdx][1] = hkexUrl
+                  token.attrSet('target', '_blank')
+                  token.attrSet('rel', 'noopener noreferrer')
+                }
+              }
+              // 2) 公告/markdown/* -> 映射到 GitHub 仓库原生 Markdown 预览
+              else if (cleaned.startsWith('公告/markdown/')) {
+                const repoRel = `公司/${companyName}/${cleaned}`
+                const encodedRepoRel = repoRel
+                  .split('/')
+                  .map((seg) => encodeURIComponent(seg))
+                  .join('/')
+                token.attrs[hrefIdx][1] = `${GITHUB_REPO}/blob/main/${encodedRepoRel}`
+                token.attrSet('target', '_blank')
+                token.attrSet('rel', 'noopener noreferrer')
+              }
+            }
+          }
+        }
+        return defaultRender(tokens, idx, options, env, self)
+      }
+    },
+  },
+
+  themeConfig: {
+    nav: [
+      { text: '总览', link: '/' },
+      {
+        text: '跟踪公司',
+        items: companies.map((c) => ({
+          text: c.code ? `${c.dirName} (${c.code}.HK)` : c.dirName,
+          link: toWebLink(path.join('公司', c.dirName, 'README.md')),
+        })),
+      },
+      { text: '规范', link: '/AGENTS' },
+    ],
+
+    sidebar: buildSidebar(companies),
+
+    outline: {
+      level: [2, 3],
+      label: '本页目录',
+    },
+
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: {
+            buttonText: '搜索研究档案',
+            buttonAriaLabel: '搜索研究档案',
+          },
+          modal: {
+            noResultsText: '未找到相关内容',
+            resetButtonTitle: '清除查询条件',
+            footer: {
+              selectText: '选择',
+              navigateText: '切换',
+              closeText: '关闭',
+            },
+          },
+        },
+      },
+    },
+
+    docFooter: {
+      prev: '上一篇',
+      next: '下一篇',
+    },
+
+    lastUpdated: {
+      text: '最后更新',
+    },
+
+    editLink: {
+      pattern: `${GITHUB_REPO}/edit/main/:path`,
+      text: '在 GitHub 上查看 / 编辑',
+    },
+
+    socialLinks: [{ icon: 'github', link: GITHUB_REPO }],
+  },
+})
