@@ -23,4 +23,5 @@ wiki:
 | [小鹏集团](./公司/小鹏集团/README.md) | `09868.HK` | [自研笔记](./公司/小鹏集团/笔记/README.md) · [研报与专题](./公司/小鹏集团/研报与专题/README.md) · [公告索引](./公司/小鹏集团/index.md) |
 | [Momenta](./公司/Momenta/README.md) | `06880.HK` | [自研笔记](./公司/Momenta/笔记/README.md) · [研报与专题](./公司/Momenta/研报与专题/README.md) · [公告索引](./公司/Momenta/index.md) |
 | [腾讯控股](./公司/腾讯控股/README.md) | `00700.HK` | [自研笔记](./公司/腾讯控股/笔记/README.md) · [研报与专题](./公司/腾讯控股/研报与专题/README.md) · [公告索引](./公司/腾讯控股/index.md) |
+| [爱芯元智](./公司/爱芯元智/README.md) | `00600.HK` | [自研笔记](./公司/爱芯元智/笔记/README.md) · [研报与专题](./公司/爱芯元智/研报与专题/README.md) · [公告索引](./公司/爱芯元智/index.md) |
 <!-- AUTO-INDEX:END -->

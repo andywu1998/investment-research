@@ -1,0 +1,49 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 4.73,
+    "FY2025": 5.62,
+    "H1 2025": 1.43,
+    "H1 2026": 4.02
+  },
+  "ttm": {
+    "formula": "最新年报 − 上年同期半年报 + 本期半年报",
+    "fy": "FY2025",
+    "h1_current": "H1 2026",
+    "h1_prior": "H1 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 561689,
+      "announcement_id": "12072418",
+      "where": "截至2025年12月31日止年度的年度業績公告 · 第 1 页「收入」",
+      "markdown": "公告/markdown/2026/0327_12072418_截至2025年12月31日止年度的年度業績公告.md"
+    },
+    "FY2024": {
+      "value_thousand_cny": 472892,
+      "announcement_id": "12072418",
+      "where": "截至2025年12月31日止年度的年度業績公告 · 第 1 页 2024 年比较数字"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 402315,
+      "announcement_id": "12277963",
+      "where": "截至2026年6月30日止六個月的中期業績公告 · 第 1 页「收入」",
+      "markdown": "公告/markdown/2026/0809_12277963_截至2026年6月30日止六個月的中期業績公告.md"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 142762,
+      "announcement_id": "12277963",
+      "where": "截至2026年6月30日止六個月的中期業績公告 · 第 1 页 2025 年同期比较数字"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "爱芯元智按人民币报告、港股市值按港元计价，PS 对汇率敏感。当前处于高研发投入亏损期，除 PS(TTM) 外建议结合毛利率变化（2026H1 29.0% vs 2025FY 21.6%）及智能汽车/边缘 AI 新兴业务增速评估。"
+}

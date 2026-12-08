@@ -1,0 +1,24 @@
+{
+  "name_zh": "愛芯元智",
+  "name_hans": "爱芯元智",
+  "name_en": "Axera Semiconductor Co., Ltd.",
+  "code": "00600",
+  "exchange": "HKEX",
+  "hkex_stock_id": 1000291040,
+  "listing_date": "2026-02-10",
+  "industry": "边缘与端侧 AI 推理芯片 / 智能汽车芯片 / AI 视觉感知 SoC",
+  "website": "https://www.axera-tech.com",
+  "ir_page": "https://www.axera-tech.com",
+  "notes": "港股主板上市（00600.HK，2026-02-10 挂牌）。港交所披露易内部 stockId=1000291040；该号会变时用 prefix.do 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "爱芯元智",
+    "愛芯元智",
+    "爱芯",
+    "爱芯元智半导体",
+    "Axera",
+    "AXERA",
+    "Axera Semiconductor",
+    "600",
+    "00600"
+  ]
+}
