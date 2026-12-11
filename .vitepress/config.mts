@@ -128,8 +128,7 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
     {
       text: '投资研究总览',
       items: [
-        { text: '档案总览', link: '/' },
-        { text: '关于', link: '/about' },
+        { text: '关于与使用指南', link: '/' },
         { text: '检索与落点规范', link: '/AGENTS' },
       ],
     },
@@ -333,8 +332,7 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: '总览', link: '/' },
-      { text: '关于', link: '/about' },
+      { text: '首页', link: '/' },
       {
         text: '跟踪公司',
         items: companies.map((c) => {

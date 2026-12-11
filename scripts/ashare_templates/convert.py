@@ -38,7 +38,13 @@ DATA = ROOT / "公告"
 RAW = DATA / "raw"
 MD = DATA / "markdown"
 MANIFEST = DATA / "manifest.jsonl"
-VENV_PY = ROOT / ".venv" / "bin" / "python"
+VENV_CANDIDATES = [
+    ROOT / ".venv" / "bin" / "python",
+    ROOT / ".venv" / "Scripts" / "python.exe",
+    ROOT.parents[1] / ".venv" / "bin" / "python",
+    ROOT.parents[1] / ".venv" / "Scripts" / "python.exe",
+]
+VENV_PY = next((p for p in VENV_CANDIDATES if p.exists()), VENV_CANDIDATES[0])
 COMPANY = json.loads((ROOT / "公司.json").read_text(encoding="utf-8"))
 
 FORM_CATEGORIES = {"月報表", "翌日披露報表"}
