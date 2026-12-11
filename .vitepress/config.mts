@@ -297,6 +297,7 @@ export default defineConfig({
   },
 
   srcExclude: [
+    '私密/**',
     '**/公告/markdown/**',
     '**/_raw/**',
     '**/.venv*/**',

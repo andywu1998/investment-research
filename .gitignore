@@ -23,6 +23,9 @@ __pycache__/
 *.avi
 *.webm
 
+# 仅留本机的私密调研资料（按公司分目录：私密/<公司名>/），严禁推送到公开仓库
+私密/
+
 # VitePress 依赖与构建产物
 node_modules/
 .vitepress/cache/
