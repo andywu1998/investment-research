@@ -109,6 +109,16 @@ function listResearchItems(companyDir: string): DefaultTheme.SidebarItem[] {
     items.push({ text: '专题总览', link: toWebLink(path.join(relBase, 'README.md')) })
   }
 
+  const rootMdFiles = fs
+    .readdirSync(absBase, { withFileTypes: true })
+    .filter((f) => f.isFile() && f.name.endsWith('.md') && f.name !== 'README.md')
+    .map((f) => f.name)
+    .sort((a, b) => b.localeCompare(a, 'zh-CN'))
+
+  for (const fn of rootMdFiles) {
+    items.push({ text: cleanLabel(fn), link: toWebLink(path.join(relBase, fn)) })
+  }
+
   const subdirs = fs
     .readdirSync(absBase, { withFileTypes: true })
     .filter((d) => d.isDirectory() && !d.name.startsWith('.') && d.name !== '_raw')
@@ -138,6 +148,7 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
       text: '投资研究总览',
       items: [
         { text: '关于与使用指南', link: '/' },
+        { text: '笔记与研报目录', link: '/catalog' },
         { text: '检索与落点规范', link: '/AGENTS' },
       ],
     },
@@ -362,6 +373,7 @@ export default defineConfig({
     companyStats,
     nav: [
       { text: '首页', link: '/' },
+      { text: '笔记与研报目录', link: '/catalog' },
       {
         text: '跟踪公司',
         items: companies.map((c) => {

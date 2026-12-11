@@ -39,6 +39,44 @@ const HomeStatsBanner = {
             { style: { marginTop: '4px', fontSize: '14px', color: 'var(--vp-c-text-2)' } },
             `已自动收录 ${stats.total} 家跟踪公司${breakdown} · 官方公告全量 Markdown 归档 · 零代码用 WorkBuddy 提问并带页码出处`,
           ),
+          h(
+            'div',
+            {
+              style: {
+                marginTop: '14px',
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                gap: '12px',
+              },
+            },
+            [
+              h(
+                'a',
+                {
+                  href: '/investment-research/catalog',
+                  style: {
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
+                    padding: '8px 16px',
+                    borderRadius: '8px',
+                    background: 'var(--vp-c-brand-1)',
+                    color: '#ffffff',
+                    fontSize: '14px',
+                    fontWeight: '600',
+                    textDecoration: 'none',
+                  },
+                },
+                '📚 浏览全部笔记与研报目录 →',
+              ),
+              h(
+                'span',
+                { style: { fontSize: '13px', color: 'var(--vp-c-text-2)' } },
+                '只看自研笔记与研报专题，不含交易所官方公告',
+              ),
+            ],
+          ),
         ],
       )
     }
