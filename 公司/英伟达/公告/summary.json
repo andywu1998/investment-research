@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-11T16:05:24+08:00",
+  "stock": {
+    "code": "NVDA.US",
+    "name": "英伟达",
+    "name_hans": "英伟达",
+    "name_en": "NVIDIA CORP"
+  },
+  "records": 37,
+  "date_range": [
+    "2025-01-17",
+    "2026-12-09"
+  ],
+  "by_year": {
+    "2025": 15,
+    "2026": 22
+  },
+  "by_theme": {
+    "业绩与定期报告 (10-K / 10-Q / 20-F)": 8,
+    "重大事项与业绩快讯 (8-K / 6-K)": 25,
+    "股东大会与治理 (DEF 14A)": 4,
+    "其他 SEC 申报文件": 0
+  },
+  "by_category": {
+    "8-K": 25,
+    "10-Q": 6,
+    "10-K": 2,
+    "DEF 14A": 2,
+    "DEFA14A": 2
+  },
+  "bytes": 15953032,
+  "pages": 674,
+  "markdown_converted": 37
+}

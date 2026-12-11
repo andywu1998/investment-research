@@ -1,7 +1,8 @@
-# PDF 原件仅保留在本机磁盘，不推送到公开仓库（避免仓库超限及版权问题）
-# 港交所公告 PDF 可随时通过各公司目录下的 scripts/download.py 按 manifest.jsonl 重新拉取
+# 公告原件（PDF / 美股 SEC HTML）仅保留在本机磁盘，不推送到公开仓库
+# 可随时通过各公司目录下的 scripts/download.py 按 manifest.jsonl 重新拉取
 *.pdf
 *.PDF
+**/公告/raw/
 
 # Python 虚拟环境与缓存（含 .venv 软链）
 .venv*

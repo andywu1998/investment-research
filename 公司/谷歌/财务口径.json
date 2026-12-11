@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2023": 3073.94,
+    "FY2024": 3500.18,
+    "FY2025": 4028.36,
+    "9M 2025": 2890.07,
+    "9M 2026": 3572.69
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 402836,
+      "accession_number": "0001652044-26-000018",
+      "where": "FY2025 Form 10-K (Ended Dec 31, 2025) · section 50 Consolidated Statements of Income"
+    },
+    "FY2024": {
+      "value_million_usd": 350018,
+      "accession_number": "0001652044-26-000018",
+      "where": "FY2025 Form 10-K · section 50 comparative"
+    },
+    "FY2023": {
+      "value_million_usd": 307394,
+      "accession_number": "0001652044-26-000018",
+      "where": "FY2025 Form 10-K · section 50 comparative"
+    },
+    "9M 2026": {
+      "value_million_usd": 357269,
+      "accession_number": "0001652044-26-000084",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 30, 2026) · section 5 Consolidated Statements of Income"
+    },
+    "9M 2025": {
+      "value_million_usd": 289007,
+      "accession_number": "0001652044-26-000084",
+      "where": "Q3 2026 Form 10-Q · section 5 comparative"
+    }
+  },
+  "comparability": "Alphabet Inc.（GOOGL）按自然年报告，美元报告、美元计价，无需汇率换算。"
+}

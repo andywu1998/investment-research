@@ -1,0 +1,18 @@
+{
+  "name_zh": "英伟达",
+  "name_hans": "英伟达",
+  "name_en": "NVIDIA CORP",
+  "code": "NVDA",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001045810",
+  "industry": "AI 芯片 / GPU / 数据中心加速计算平台",
+  "website": "https://www.nvidia.com",
+  "ir_page": "https://www.nvidia.com",
+  "notes": "美股（NVDA.US / NASDAQ）。SEC EDGAR CIK=0001045810。默认收录 2025-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "英伟达",
+    "NVDA",
+    "NVDA.US",
+    "NVIDIA CORP"
+  ]
+}

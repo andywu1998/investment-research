@@ -1,0 +1,322 @@
+#!/usr/bin/env python3
+"""将 SEC EDGAR 原件（HTML / iXBRL）转为干净的英文原文 Markdown，落到 公告/markdown/。
+
+纯 Python 标准库实现（零外部依赖）：
+- 自动跳过 <script>、<style>、<ix:header>、<ix:hidden> 与 display:none 隐藏节点；
+- 保留标题、段落与完整 Markdown 表格；
+- 自动插入 <!-- page: N --> 标记以兼容 query.py / check.py / viewer.html；
+- 保留英文原文，不做翻译。
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import re
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "公告"
+MD = DATA / "markdown"
+MANIFEST = DATA / "manifest.jsonl"
+COMPANY = json.loads((ROOT / "公司.json").read_text(encoding="utf-8"))
+
+SKIP_TAGS = {"script", "style", "head", "title", "noscript", "ix:header", "ix:hidden", "ix:resources"}
+BLOCK_TAGS = {"p", "div", "section", "article", "header", "footer", "blockquote", "li", "h1", "h2", "h3", "h4", "h5", "h6"}
+HEADING_MAP = {"h1": "# ", "h2": "## ", "h3": "### ", "h4": "#### ", "h5": "##### ", "h6": "###### "}
+HIDDEN_RE = re.compile(r"display\s*:\s*none", re.I)
+PAGE_BREAK_RE = re.compile(r"page-break-(?:before|after)\s*:\s*always", re.I)
+
+
+def clean_ws(s: str) -> str:
+    s = html.unescape(s).replace("\xa0", " ").replace("\u200b", "")
+    return re.sub(r"[ \t\r\n]+", " ", s).strip()
+
+
+def format_table(rows: list[list[str]]) -> str:
+    # Remove completely empty rows & empty columns
+    cleaned_rows = []
+    for r in rows:
+        cells = [clean_ws(c).replace("|", "\\|") for c in r]
+        # Merge standalone currency symbol '$' or '(' / ')' adjacent cells cleanly
+        merged: list[str] = []
+        i = 0
+        while i < len(cells):
+            cur = cells[i]
+            if cur in ("$", "€", "£") and i + 1 < len(cells) and cells[i + 1]:
+                merged.append(cur + cells[i + 1])
+                i += 2
+            elif cur == "%" and merged:
+                merged[-1] = merged[-1] + "%"
+                i += 1
+            elif cur == ")" and merged:
+                merged[-1] = merged[-1] + ")"
+                i += 1
+            else:
+                merged.append(cur)
+                i += 1
+        if any(merged):
+            cleaned_rows.append(merged)
+    if not cleaned_rows:
+        return ""
+
+    max_cols = max(len(r) for r in cleaned_rows)
+    padded = [r + [""] * (max_cols - len(r)) for r in cleaned_rows]
+    # Drop all-empty columns
+    keep_cols = [c for c in range(max_cols) if any(r[c] for r in padded)]
+    if not keep_cols:
+        return ""
+    final_rows = [[r[c] for c in keep_cols] for r in padded]
+    # Single-column layout tables -> render as normal paragraphs
+    if len(keep_cols) == 1:
+        return "\n\n".join(r[0] for r in final_rows if r[0])
+
+    header = final_rows[0]
+    sep = ["---"] * len(header)
+    lines = ["| " + " | ".join(header) + " |", "| " + " | ".join(sep) + " |"]
+    for r in final_rows[1:]:
+        lines.append("| " + " | ".join(r) + " |")
+    return "\n".join(lines)
+
+
+class SecHtmlToMarkdown(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.skip_depth = 0
+        self.hidden_stack: list[bool] = []
+        self.blocks: list[str] = []
+        self.buf: list[str] = []
+        self.in_table = 0
+        self.table_rows: list[list[str]] = []
+        self.cur_row: list[str] | None = None
+        self.cur_cell: list[str] | None = None
+        self.heading_prefix = ""
+        self.in_li = False
+
+    def flush_buf(self) -> None:
+        txt = clean_ws("".join(self.buf))
+        self.buf = []
+        if not txt:
+            return
+        if self.heading_prefix:
+            self.blocks.append(f"{self.heading_prefix}{txt}")
+            self.heading_prefix = ""
+        elif self.in_li:
+            self.blocks.append(f"- {txt}")
+        else:
+            self.blocks.append(txt)
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        t = tag.lower()
+        attr_map = {k.lower(): (v or "") for k, v in attrs}
+        style = attr_map.get("style", "")
+        is_hidden = t in SKIP_TAGS or bool(HIDDEN_RE.search(style))
+        self.hidden_stack.append(is_hidden)
+        if is_hidden:
+            self.skip_depth += 1
+            return
+        if self.skip_depth > 0:
+            return
+
+        if t == "hr" or PAGE_BREAK_RE.search(style):
+            if self.in_table == 0:
+                self.flush_buf()
+                self.blocks.append("<<<PAGE_BREAK>>>")
+
+        if t == "table":
+            if self.in_table == 0:
+                self.flush_buf()
+                self.table_rows = []
+            self.in_table += 1
+            return
+        if self.in_table > 0:
+            if t == "tr" and self.in_table == 1:
+                self.cur_row = []
+            elif t in ("td", "th") and self.in_table == 1:
+                self.cur_cell = []
+            elif t == "br" and self.cur_cell is not None:
+                self.cur_cell.append(" ")
+            return
+
+        if t == "br":
+            self.buf.append("\n")
+        elif t in HEADING_MAP:
+            self.flush_buf()
+            self.heading_prefix = HEADING_MAP[t]
+        elif t == "li":
+            self.flush_buf()
+            self.in_li = True
+        elif t in BLOCK_TAGS:
+            self.flush_buf()
+
+    def handle_endtag(self, tag: str) -> None:
+        t = tag.lower()
+        if self.hidden_stack:
+            was_hidden = self.hidden_stack.pop()
+            if was_hidden:
+                self.skip_depth = max(0, self.skip_depth - 1)
+                return
+        if self.skip_depth > 0:
+            return
+
+        if t == "table":
+            if self.in_table == 1:
+                tbl = format_table(self.table_rows)
+                if tbl:
+                    self.blocks.append(tbl)
+                self.table_rows = []
+                self.cur_row = None
+                self.cur_cell = None
+            self.in_table = max(0, self.in_table - 1)
+            return
+
+        if self.in_table > 0:
+            if t in ("td", "th") and self.in_table == 1 and self.cur_cell is not None:
+                if self.cur_row is not None:
+                    self.cur_row.append("".join(self.cur_cell))
+                self.cur_cell = None
+            elif t == "tr" and self.in_table == 1 and self.cur_row is not None:
+                self.table_rows.append(self.cur_row)
+                self.cur_row = None
+            return
+
+        if t == "li":
+            self.flush_buf()
+            self.in_li = False
+        elif t in BLOCK_TAGS:
+            self.flush_buf()
+
+    def handle_data(self, data: str) -> None:
+        if self.skip_depth > 0:
+            return
+        if self.in_table > 0:
+            if self.cur_cell is not None:
+                self.cur_cell.append(data)
+            return
+        self.buf.append(data)
+
+
+def paginate_blocks(blocks: list[str]) -> tuple[str, int]:
+    """把块序列按 SEC 分页符（或约 3500 字符一块）切成带 <!-- page: N --> 的正文。"""
+    pages: list[list[str]] = [[]]
+    cur_chars = 0
+    has_explicit_breaks = any(b == "<<<PAGE_BREAK>>>" for b in blocks)
+
+    for b in blocks:
+        if b == "<<<PAGE_BREAK>>>":
+            if pages[-1]:
+                pages.append([])
+                cur_chars = 0
+            continue
+        if not has_explicit_breaks and cur_chars >= 3500 and pages[-1]:
+            pages.append([])
+            cur_chars = 0
+        pages[-1].append(b)
+        cur_chars += len(b)
+
+    pages = [p for p in pages if p] or [[""]]
+    rendered = []
+    for idx, p in enumerate(pages, 1):
+        rendered.append(f"<!-- page: {idx} -->\n\n" + "\n\n".join(p))
+    return "\n\n".join(rendered), len(pages)
+
+
+def q(v: str) -> str:
+    return json.dumps(v or "", ensure_ascii=False)
+
+
+def convert_row(row: dict) -> dict:
+    local = row.get("local") or {}
+    if local.get("unavailable") or not local.get("html"):
+        return {"skipped": local.get("note", "无 HTML 原件")}
+
+    src = DATA / local["html"]
+    raw_html = src.read_text(encoding="utf-8", errors="replace")
+    parser = SecHtmlToMarkdown()
+    parser.feed(raw_html)
+    parser.flush_buf()
+    body, total_pages = paginate_blocks(parser.blocks)
+
+    title = row["title_en"] or row["title_zh"]
+    stem = src.stem
+    out = MD / row["date"][:4] / f"{stem}.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    fm = "\n".join([
+        "---",
+        f"id: {q(row['id'])}",
+        f"date: {row['date']}",
+        f"time: {q(row['time'])}",
+        f"title: {q(title)}",
+        f"title_hans: {q(title)}",
+        f"title_en: {q(title)}",
+        f"category: {q(row['category'])}",
+        f"tags: {json.dumps(row.get('tags') or [], ensure_ascii=False)}",
+        f"pages: {total_pages}",
+        f"source: {q(local.get('source_url') or row.get('url_en') or '')}",
+        'converter: "sec-html-stdlib"',
+        "---",
+    ])
+    tags = f" - [{'; '.join(row['tags'])}]" if row.get("tags") else ""
+    md = (
+        fm
+        + f"\n\n# {title}\n\n"
+        + f"> SEC EDGAR · {COMPANY['code']}.US · {row['date']} · {row['category']}{tags} · {total_pages} sections\n"
+        + f">\n> Source: <{local.get('source_url') or row.get('url_en')}>\n\n"
+        + body
+        + "\n"
+    )
+    tmp = out.with_suffix(".md.part")
+    tmp.write_text(md, encoding="utf-8")
+    tmp.replace(out)
+    return {
+        "path": str(out.relative_to(DATA)),
+        "chars": len(md),
+        "pages": total_pages,
+        "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(),
+        "converter": "sec-html-stdlib",
+    }
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--workers", type=int, default=1, help="兼容参数")
+    args = ap.parse_args()
+
+    rows = [json.loads(l) for l in MANIFEST.read_text(encoding="utf-8").splitlines() if l.strip()]
+    todo = [r for r in rows if not args.only or r["id"].startswith(args.only)]
+    print(f"待转换 {len(todo)} / {len(rows)} 条（SEC HTML -> Markdown 原文）")
+
+    ok = skip = fail = 0
+    for n, row in enumerate(todo, 1):
+        try:
+            info = convert_row(row)
+        except Exception as e:
+            print(f"[{n}/{len(todo)}] {row['id']} 失败：{e}", file=sys.stderr)
+            fail += 1
+            continue
+        if "skipped" in info:
+            row["markdown"] = info
+            skip += 1
+            continue
+        row["markdown"] = info
+        ok += 1
+        print(f"[{n}/{len(todo)}] {row['date']} {row['category']:<7} {info['pages']:>4}p "
+              f"{info['chars']:>8}c {row['title_en'][:42]}", flush=True)
+
+    tmp = MANIFEST.with_suffix(".jsonl.tmp")
+    with tmp.open("w", encoding="utf-8") as f:
+        for row in rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    tmp.replace(MANIFEST)
+    print(f"\n完成：新转 {ok}，跳过 {skip}，失败 {fail}")
+    return 1 if fail else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

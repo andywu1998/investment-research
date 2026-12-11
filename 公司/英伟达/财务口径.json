@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2024": 609.22,
+    "FY2025": 1304.97,
+    "FY2026": 2159.38,
+    "9M FY2026": 1478.11,
+    "9M FY2027": 2936.81
+  },
+  "ttm": {
+    "formula": "FY2026(10-K) − 9M FY2026(10-Q) + 9M FY2027(10-Q)",
+    "fy": "FY2026",
+    "current": "9M FY2027",
+    "prior": "9M FY2026"
+  },
+  "sources": {
+    "FY2026": {
+      "value_million_usd": 215938,
+      "accession_number": "0001045810-26-000021",
+      "where": "FY2026 Form 10-K (Ended Jan 25, 2026) · section 51 Consolidated Statements of Income"
+    },
+    "FY2025": {
+      "value_million_usd": 130497,
+      "accession_number": "0001045810-26-000021",
+      "where": "FY2026 Form 10-K · section 51 comparative"
+    },
+    "FY2024": {
+      "value_million_usd": 60922,
+      "accession_number": "0001045810-26-000021",
+      "where": "FY2026 Form 10-K · section 51 comparative"
+    },
+    "9M FY2027": {
+      "value_million_usd": 293681,
+      "accession_number": "0001045810-26-000101",
+      "where": "Q3 FY2027 Form 10-Q (Ended Oct 25, 2026) · section 4 Condensed Consolidated Statements of Income"
+    },
+    "9M FY2026": {
+      "value_million_usd": 147811,
+      "accession_number": "0001045810-26-000101",
+      "where": "Q3 FY2027 Form 10-Q · section 4 comparative"
+    }
+  },
+  "comparability": "英伟达财年截止于每年 1 月底（FY2026 截止 2026-01-25），美元报告、美元计价，无需汇率换算。"
+}

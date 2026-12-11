@@ -41,6 +41,10 @@ function formatStockCode(c: CompanyMeta): string {
     SZ: 'SZ',
     BSE: 'BJ',
     BJ: 'BJ',
+    NASDAQ: 'US',
+    NYSE: 'US',
+    AMEX: 'US',
+    US: 'US',
     HKEX: 'HK',
     HK: 'HK',
   }
@@ -51,6 +55,11 @@ function formatStockCode(c: CompanyMeta): string {
 function isAShare(c: CompanyMeta): boolean {
   const ex = (c.exchange || 'HKEX').toUpperCase()
   return ['SSE', 'SH', 'SZSE', 'SZ', 'BSE', 'BJ'].includes(ex)
+}
+
+function isUSStock(c: CompanyMeta): boolean {
+  const ex = (c.exchange || 'HKEX').toUpperCase()
+  return ['NASDAQ', 'NYSE', 'AMEX', 'US'].includes(ex)
 }
 
 function listCompanies(): CompanyMeta[] {
@@ -161,7 +170,7 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
 
     if (fs.existsSync(path.join(companyAbs, 'index.md'))) {
       items.push({
-        text: isAShare(c) ? '巨潮公告索引' : '港交所公告索引',
+        text: isAShare(c) ? '巨潮公告索引' : (isUSStock(c) ? 'SEC 公告索引' : '港交所公告索引'),
         link: toWebLink(path.join(companyRel, 'index.md')),
       })
     }
@@ -206,6 +215,9 @@ function buildHkexMaps(companies: CompanyMeta[]): {
         if (!remoteUrl) continue
         if (rec.local?.pdf) {
           rawUrlMap.set(`${c.dirName}/公告/${rec.local.pdf}`, remoteUrl)
+        }
+        if (rec.local?.html) {
+          rawUrlMap.set(`${c.dirName}/公告/${rec.local.html}`, remoteUrl)
         }
         if (rec.local?.index) {
           rawUrlMap.set(`${c.dirName}/公告/${rec.local.index}`, remoteUrl)

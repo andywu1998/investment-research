@@ -1,0 +1,18 @@
+{
+  "name_zh": "谷歌",
+  "name_hans": "谷歌",
+  "name_en": "Alphabet Inc.",
+  "code": "GOOGL",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001652044",
+  "industry": "搜索与数字广告 / 云计算 / AI 大模型（Gemini）",
+  "website": "https://abc.xyz",
+  "ir_page": "https://abc.xyz",
+  "notes": "美股（GOOGL.US / NASDAQ）。SEC EDGAR CIK=0001652044。默认收录 2025-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "谷歌",
+    "GOOGL",
+    "GOOGL.US",
+    "Alphabet Inc."
+  ]
+}
