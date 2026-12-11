@@ -8,67 +8,67 @@
       "name": "09660_ttm_steps.json",
       "size_bytes": 895,
       "sha256": "33277bba0f0639b6dddad111da9eafc4e0aa3fd686f6f7913d1637f73f459b02",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2024年报_20250421.pdf",
       "size_bytes": 8841610,
       "sha256": "bf7ae5c187555a7f07ada9a416c74c631cdf76034d3eb3b4a611e0f754b2a69d",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2024年报_20250421_全文.md",
       "size_bytes": 767315,
       "sha256": "1f27803c14ad01402ec859d2e13384e83d1f239ddd365719802a7c9fb5604b9e",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2025半年报_original_README.md",
       "size_bytes": 395,
       "sha256": "75991be5b75d1b9dc4568a3c127eb10217ee8e10f654c7685d89e21c7cac7346",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2025年报_20260430.pdf",
       "size_bytes": 11916431,
       "sha256": "0667e8c87a9c468ee661ddf9c42df733f860ac27c598894a7e17076e54dbaba2",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2025年报_20260430_全文.md",
       "size_bytes": 852841,
       "sha256": "c052cca04b237bd777ca4db78259ab1f907aaaa908697f0f6ecb6b29dc19bf12",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2026中期业绩公告_20260831.pdf",
       "size_bytes": 140166,
       "sha256": "91af3f1d0b60a31fe001b4493889e1a7efd334ee78f6a1f0e34257ea301c56a3",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "2026中期业绩公告_20260831_全文.md",
       "size_bytes": 84712,
       "sha256": "54e6005281094afc3f990f91c466fb574224d2dbf16a5a3c1b07c5b500753aae",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "hk_ps_09660_daily.csv",
       "size_bytes": 60318,
       "sha256": "399d4dd86e4b71d4db79e50ddca94b8cea54da879318aa8e37052b5d903a408d",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "招股书_20241016.pdf",
       "size_bytes": 11584829,
       "sha256": "f26ce03c8a1946a887e1d92983faacccbec71e23d78e39e55820bc781629ed7d",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "招股书_20241016_全文.md",
       "size_bytes": 2366402,
       "sha256": "02679499bbc2ffbb9efc4465bd6de530e5c7ce365512f50bc55a74b351611cd8",
-      "git_tracked": true
+      "git_tracked": false
     }
   ]
 }

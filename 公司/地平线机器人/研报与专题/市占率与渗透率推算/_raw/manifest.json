@@ -8,25 +8,25 @@
       "name": "oica/OICA_世界产量_2025版_prod-total-2025.pdf",
       "size_bytes": 327960,
       "sha256": "0995d0d2f1dca412a9951eb4fd0ee056dfa6386298116b90370afea76a6fd734",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "oica/OICA_乘用车_2023版_Passenger-Cars-2023.pdf",
       "size_bytes": 76347,
       "sha256": "89014eebeb73b7a69fe035b4e8d352e8a604490a9fbe0a67aec2cd51b41ea84b",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "oica/OICA_乘用车_2024版_Passenger-Cars-2024.pdf",
       "size_bytes": 75476,
       "sha256": "61c54895a256a6a8dff395559e905ef1b5e3bd3653e246c82c183c20f629e9a0",
-      "git_tracked": true
+      "git_tracked": false
     },
     {
       "name": "oica/OICA_新闻稿_2025年产销_2026-04-23.txt",
       "size_bytes": 13815,
       "sha256": "409b77c118f1ea238a8a8511d99327dae5cc660c2e079ed27ad25635848b8b67",
-      "git_tracked": true
+      "git_tracked": false
     }
   ]
 }
