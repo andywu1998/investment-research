@@ -61,7 +61,13 @@ def update_root_readme() -> None:
     if start_tag not in text or end_tag not in text:
         return
 
-    suffix_map = {"SSE": "SH", "SH": "SH", "SZSE": "SZ", "SZ": "SZ", "BSE": "BJ", "BJ": "BJ", "HKEX": "HK", "HK": "HK"}
+    suffix_map = {
+        "SSE": "SH", "SH": "SH",
+        "SZSE": "SZ", "SZ": "SZ",
+        "BSE": "BJ", "BJ": "BJ",
+        "HKEX": "HK", "HK": "HK",
+        "NASDAQ": "US", "NYSE": "US", "AMEX": "US", "US": "US",
+    }
     rows = []
     for d in sorted(COMPANIES_DIR.iterdir(), key=lambda p: p.name):
         if not d.is_dir() or d.name.startswith("."):

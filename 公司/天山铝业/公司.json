@@ -1,0 +1,20 @@
+{
+  "name_zh": "天山铝业",
+  "name_hans": "天山铝业",
+  "name_en": "Tianshan Aluminum Group Co., Ltd.",
+  "code": "002532",
+  "exchange": "SZSE",
+  "cninfo_org_id": "9900016749",
+  "cninfo_column": "szse",
+  "listing_date": "2010-12-31",
+  "industry": "有色金属 / 铝",
+  "website": "http://www.tslyjt.com",
+  "ir_page": "http://www.tslyjt.com",
+  "notes": "A 股（002532.SZ）。巨潮资讯网内部 orgId=9900016749，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "天山铝业",
+    "002532",
+    "002532.SZ",
+    "Tianshan Aluminum Group Co., Ltd."
+  ]
+}
