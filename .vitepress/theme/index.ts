@@ -2,6 +2,49 @@ import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import { useData } from 'vitepress'
 
+const HomeStatsBanner = {
+  setup() {
+    const { page, theme } = useData()
+    return () => {
+      const rel = page.value?.relativePath || ''
+      if (rel !== 'index.md' && rel !== 'README.md') {
+        return null
+      }
+      const stats = (theme.value as any)?.companyStats || { total: 0, hk: 0, us: 0, ashare: 0 }
+      const parts: string[] = []
+      if (stats.hk) parts.push(`港股 ${stats.hk}`)
+      if (stats.us) parts.push(`美股 ${stats.us}`)
+      if (stats.ashare) parts.push(`A 股 ${stats.ashare}`)
+      const breakdown = parts.length ? `（${parts.join(' · ')}）` : ''
+      return h(
+        'div',
+        {
+          style: {
+            marginBottom: '24px',
+            padding: '16px 20px',
+            borderRadius: '10px',
+            borderLeft: '4px solid var(--vp-c-brand-1)',
+            background: 'var(--vp-c-bg-soft)',
+            lineHeight: '1.75',
+          },
+        },
+        [
+          h(
+            'div',
+            { style: { fontWeight: '700', fontSize: '16px', color: 'var(--vp-c-text-1)' } },
+            'AI 投研，涵盖港股、美股、A 股，开箱即用。',
+          ),
+          h(
+            'div',
+            { style: { marginTop: '4px', fontSize: '14px', color: 'var(--vp-c-text-2)' } },
+            `已自动收录 ${stats.total} 家跟踪公司${breakdown} · 官方公告全量 Markdown 归档 · 零代码用 WorkBuddy 提问并带页码出处`,
+          ),
+        ],
+      )
+    }
+  },
+}
+
 const DocFooterHook = {
   setup() {
     const { page } = useData()
@@ -45,6 +88,7 @@ export default {
   extends: DefaultTheme,
   Layout() {
     return h(DefaultTheme.Layout, null, {
+      'doc-before': () => h(HomeStatsBanner),
       'doc-after': () => h(DocFooterHook),
     })
   },

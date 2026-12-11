@@ -255,6 +255,12 @@ function copyDirRecursive(src: string, dest: string) {
 }
 
 const companies = listCompanies()
+const companyStats = {
+  total: companies.length,
+  hk: companies.filter((c) => !isAShare(c) && !isUSStock(c)).length,
+  us: companies.filter((c) => isUSStock(c)).length,
+  ashare: companies.filter((c) => isAShare(c)).length,
+}
 const { rawUrlMap: hkexRawUrlMap, mdToPdfUrlMap } = buildHkexMaps(companies)
 
 export default defineConfig({
@@ -352,6 +358,8 @@ export default defineConfig({
   },
 
   themeConfig: {
+    // @ts-expect-error custom build-time stats for HomeHeroBanner
+    companyStats,
     nav: [
       { text: '首页', link: '/' },
       {
