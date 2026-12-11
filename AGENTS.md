@@ -1,72 +1,135 @@
 ---
 doc_id: doc_inv_8c28ad3f23a0
 title: 投资档案检索与落点规范（AGENTS）
-summary: 面向 WorkBuddy 与各类 AI Agent 的公司档案目录规范、冷启动命令、港股/A 股公告增量更新与新增公司流程。
+summary: 面向 WorkBuddy 与各类 AI Agent 的自然语言指令执行手册：用户只说自然语言，Agent 按本文档自动完成环境配置、公告更新、新增 A 股/港股公司、数据查证与估值查询。
 wiki:
   sync: true
   order: 10
 ---
 
-# 投资档案 · Agent 规范（WorkBuddy / Codex / Claude Code）
+# 投资档案 · Agent 执行手册（WorkBuddy / Codex / Claude Code）
+
+> **核心原则**：本仓库面向非技术用户设计。用户只会用**自然语言**下达指令，**不要要求用户手动敲命令或改代码**。收到用户请求后，请直接按下方对应的标准执行步骤自动完成，最后用通俗中文汇报结果。
+
+## 目录结构与落点边界
 
 每家跟踪公司对应 `公司/<公司名>/`，严格区分三类落点：
 
 1. **自研结论与快照** → `公司/<公司>/笔记/`（如 `YYYY-MM-DD-快照.md`）。
 2. **外部券商研报、业绩摘录与行业数据推算** → `公司/<公司>/研报与专题/<日期_机构_主题>/`（可读 `.md` 与核心 `.pdf` 放主题顶层，原始抓包与重复底稿放 `_raw/`）。
-3. **官方披露原件与转换稿** → `公司/<公司>/公告/`（港股来自港交所披露易，A 股来自巨潮资讯网；仅由 `scripts/*.py` 自动维护，严禁手改 `index.md`、`announcements.csv`、`summary.json`）。
+3. **官方披露原件与转换稿** → `公司/<公司>/公告/`（港股来自港交所披露易，A 股来自巨潮资讯网；仅由 `scripts/*.py` 自动维护，**严禁手改** `index.md`、`announcements.csv`、`summary.json`）。
 
-## 首次 Clone 环境初始化（只需执行一次）
+---
 
-新克隆本仓库后，在仓库根目录创建 Python 虚拟环境并安装 PDF 转换依赖：
+## 自然语言指令 → 标准执行步骤
 
-```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-```
+### 指令 1：首次下载项目 / 配置运行环境
 
-> Windows 下使用 `.venv\Scripts\pip install -r requirements.txt`。`convert.py` 会自动查找公司目录或仓库根目录下的 `.venv`。
+**用户可能会说**：「帮我把这个仓库下载到本地并配好环境」「初始化一下环境」
 
-## 冷启动三步（查已有公司）
+**Agent 执行步骤**：
+1. 若尚未克隆，执行：`git clone https://github.com/andywu1998/investment-research.git` 并进入目录。
+2. 检查本机是否已安装 `python3`（Windows 为 `python`）。
+3. 在仓库根目录创建虚拟环境并安装 PDF 转换依赖：
+   - macOS / Linux：
+     ```bash
+     python3 -m venv .venv
+     .venv/bin/pip install -r requirements.txt
+     ```
+   - Windows：
+     ```powershell
+     python -m venv .venv
+     .venv\Scripts\pip install -r requirements.txt
+     ```
+4. 验证 `.venv` 可正常导入 `pymupdf4llm`（`convert.py` 会自动探测公司目录或仓库根目录下的 `.venv`）。
+5. 向用户汇报：环境已就绪，并列出当前 `公司/` 目录下已有的公司名单。
 
-```bash
-ls 公司/
-cat 公司/<公司>/公司.json
-cd 公司/<公司> && python3 scripts/brief.py --days 365
-```
+---
 
-进入具体公司后先读其 `AGENTS.md`；查公告原文一律用 `python3 scripts/query.py` 收窄后再读取命中文件，不要全目录通读 `公告/markdown/`。查看当前市值与 PS(TTM) 运行 `python3 scripts/valuation.py`。
+### 指令 2：更新某家已有公司的最新公告
 
-## 引用硬约束
+**用户可能会说**：「帮我更新一下中微公司/地平线机器人的最新公告」「同步一下最新财报和公告」
 
-- 引用官方披露数字必须标注 `股票代码 · 公告日期与标题 · 第 N 页 · id <公告ID>`，超宽财务表格数字须回核 `公告/raw/` PDF 原件。
-- 财务指标口径唯一真源为各公司目录下的 `财务口径.json`。
+**Agent 执行步骤**：
+1. 确认目标公司目录 `公司/<公司名>/`，先读取其 `公司.json` 了解起始日期与交易所（港股或 A 股）。
+2. 进入目标公司目录 `cd 公司/<公司名>`，按顺序执行以下 5 步（港股与 A 股命令完全一致，且均幂等）：
+   ```bash
+   python3 scripts/fetch_manifest.py --from 2025-01-01
+   python3 scripts/download.py --workers 8
+   python3 scripts/convert.py --workers 6
+   python3 scripts/check.py
+   python3 scripts/build_index.py
+   ```
+   > 若该公司原有公告起始早于 2025 年，请保留其 `公告/summary.json` 里的 `date_range[0]` 作为 `--from` 参数，避免截断历史记录。
+3. 若本次更新包含新的定期报告（年报 / 半年报 / 季报），读取新报告的营收数字并同步更新 `公司/<公司名>/财务口径.json`。
+4. 向用户汇报：本次新增了多少条公告、最新公告日期是什么、重点新公告标题有哪些。
 
-## 更新已有公司最新公告
+---
 
-进入目标公司目录 `cd 公司/<公司>`，依次执行（港股与 A 股命令完全一致）：
+### 指令 3：新增一家 A 股公司（沪市 / 深市 / 北交所）
 
-```bash
-python3 scripts/fetch_manifest.py --from 2025-01-01
-python3 scripts/download.py --workers 8
-python3 scripts/convert.py --workers 6
-python3 scripts/check.py
-python3 scripts/build_index.py
-```
+**用户可能会说**：「帮我新增一家 A 股公司：宁德时代（300750）」「把比亚迪加进研究库，抓 2025 年至今的公告」
 
-## 新增跟踪公司
+**Agent 执行步骤**：
+1. 确认 6 位 A 股代码（如用户只说了简称，先查清准确的 6 位代码与公司简称）。
+2. 在**仓库根目录**运行一键建库脚本（自动向巨潮资讯网反查 `orgId`、判断沪深北交易所、生成目录与全套脚本、更新首页 `README.md` 公司表格，并自动执行抓取/下载/转换/自检/建索引）：
+   ```bash
+   python3 scripts/add_ashare_company.py --code <6位代码> --name <公司简称> --from 2025-01-01 --run
+   ```
+   > 如有已知信息，可一并传入 `--name-en`、`--listing-date`、`--industry`、`--website`。
+3. 建库完成后，进入 `公司/<公司简称>`，用 `python3 scripts/query.py --theme 业绩与财报` 找到最新年报（或年报摘要）和最新季报/半年报，读取官方营业收入数字，回填 `财务口径.json`（保留精确到元的 `value_cny` 和巨潮 `announcement_id`）。
+4. 运行 `python3 scripts/valuation.py` 和 `python3 scripts/brief.py --company <6位代码> --days 90` 验收。
+5. 向用户汇报：共抓取转换了多少条公告、时间跨度、最新营收与当前估值（市值 / PS）。
 
-### 新增 A 股公司（沪市 / 深市 / 北交所）
+---
 
-在仓库根目录直接运行一键脚本（自动查询巨潮 `orgId`、生成目录与脚本、更新首页索引，加 `--run` 会自动执行全量抓包建库）：
+### 指令 4：新增一家港股公司（HKEX）
 
-```bash
-python3 scripts/add_ashare_company.py --code 688012 --from 2025-01-01 --run
-```
+**用户可能会说**：「帮我新增一家港股公司：小米集团（01810.HK）」「把某港股公司加进来」
 
-建库完成后，根据该公司的最新年报与季报回填 `公司/<公司>/财务口径.json` 即可使用 `valuation.py`。
+**Agent 执行步骤**：
+1. 确认 5 位港股代码（前补 0，如 `01810`）。
+2. 复制 `公司/爱芯元智` 的目录骨架到 `公司/<公司简称>/`（仅复制 `scripts/`、`README.md`、`AGENTS.md`、`requirements.txt`、`公司.json`、`财务口径.json`、`docs/`、`笔记/README.md`、`研报与专题/README.md`，**不要**复制对方的 `公告/`、`index.md` 和已有笔记/研报）。
+3. 修改 `公司/<公司简称>/公司.json`（填写 `code`、`name_zh`、`name_hans`、`name_en`、`listing_date`、`industry`、`aliases`，将 `hkex_stock_id` 置空以便首次自动从披露易 `prefix.do` 解析），并同步更新该公司的 `README.md` 与 `AGENTS.md`。
+4. 进入 `公司/<公司简称>` 依次执行：
+   ```bash
+   python3 scripts/fetch_manifest.py --from 2025-01-01
+   python3 scripts/download.py --workers 8
+   python3 scripts/convert.py --workers 6
+   python3 scripts/check.py
+   python3 scripts/build_index.py
+   ```
+5. 从刚转换好的最新业绩公告中提取收入数字，回填 `财务口径.json`，运行 `python3 scripts/valuation.py` 验收。
+6. 更新仓库根目录 `README.md` 中 `<!-- AUTO-INDEX:START -->` 表格（加入新公司一行）。
+7. 向用户汇报建库条数、时间跨度与最新估值。
 
-### 新增港股公司（HKEX）
+---
 
-1. 复制 `公司/爱芯元智` 目录骨架（不含 `公告/raw`、`公告/markdown`、`笔记/*`、`研报与专题/*`、`index.md`）；
-2. 填写新公司的 `公司.json` 与 `财务口径.json`；
-3. 依次运行 `fetch_manifest.py` → `download.py` → `convert.py` → `check.py` → `build_index.py`。
+### 指令 5：在公告里查数据 / 考古某个说法
+
+**用户可能会说**：「查一下地平线某年的出货量」「中微公司最新三季报研发费用是多少」「某产品在哪份公告里提过」
+
+**Agent 执行步骤**：
+1. 进入 `公司/<公司名>`，**禁止**全目录通读 `公告/markdown/`。
+2. 先用 `query.py` 精准定位：
+   ```bash
+   python3 scripts/query.py --stats
+   python3 scripts/query.py --theme 业绩与财报
+   python3 scripts/query.py --grep <关键词> --context 2
+   ```
+3. 对命中的公告，用 `python3 scripts/query.py --id <公告ID> --path` 获取路径后局部读取相关页码内容。
+4. **引用硬约束**：回复给用户的每一个财务或业务数字，必须标注 `股票代码 · 公告日期与标题 · 第 N 页 · id <公告ID>`；遇到超宽财务表格时须回核 `公告/raw/` PDF 原件。
+
+---
+
+### 指令 6：查看公司最新估值与近期动态
+
+**用户可能会说**：「看看中微公司现在估值怎么样」「地平线最近三个月有什么重要公告」
+
+**Agent 执行步骤**：
+1. 进入 `公司/<公司名>`，依次运行：
+   ```bash
+   python3 scripts/valuation.py
+   python3 scripts/brief.py --company <股票代码> --days 90
+   ```
+2. 结合输出，向用户清晰汇总：当前股价、总市值、总股本、PS(TTM) 及营收口径、近 90 天内影响投资逻辑的重要公告。
