@@ -1,0 +1,20 @@
+{
+  "name_zh": "中微公司",
+  "name_hans": "中微公司",
+  "name_en": "Advanced Micro-Fabrication Equipment Inc. China",
+  "code": "688012",
+  "exchange": "SSE",
+  "cninfo_org_id": "9900038991",
+  "cninfo_column": "sse",
+  "listing_date": "2019-07-22",
+  "industry": "半导体设备 / 刻蚀设备（CCP/ICP）/ 薄膜沉积与 MOCVD 设备",
+  "website": "https://www.amec-inc.com",
+  "ir_page": "https://www.amec-inc.com",
+  "notes": "A 股（688012.SH）。巨潮资讯网内部 orgId=9900038991，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "中微公司",
+    "688012",
+    "688012.SH",
+    "Advanced Micro-Fabrication Equipment Inc. China"
+  ]
+}

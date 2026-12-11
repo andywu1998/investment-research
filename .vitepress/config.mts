@@ -31,6 +31,28 @@ function readCompanyMeta(dirName: string): CompanyMeta {
   return { dirName }
 }
 
+function formatStockCode(c: CompanyMeta): string {
+  if (!c.code) return ''
+  const ex = (c.exchange || 'HKEX').toUpperCase()
+  const suffixMap: Record<string, string> = {
+    SSE: 'SH',
+    SH: 'SH',
+    SZSE: 'SZ',
+    SZ: 'SZ',
+    BSE: 'BJ',
+    BJ: 'BJ',
+    HKEX: 'HK',
+    HK: 'HK',
+  }
+  const suffix = suffixMap[ex] || 'HK'
+  return `${c.code}.${suffix}`
+}
+
+function isAShare(c: CompanyMeta): boolean {
+  const ex = (c.exchange || 'HKEX').toUpperCase()
+  return ['SSE', 'SH', 'SZSE', 'SZ', 'BSE', 'BJ'].includes(ex)
+}
+
 function listCompanies(): CompanyMeta[] {
   if (!fs.existsSync(COMPANIES_DIR)) return []
   return fs
@@ -114,7 +136,8 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
   ]
 
   for (const c of companies) {
-    const label = c.code ? `${c.dirName} (${c.code}.HK)` : c.dirName
+    const fullCode = formatStockCode(c)
+    const label = fullCode ? `${c.dirName} (${fullCode})` : c.dirName
     const companyRel = path.join('公司', c.dirName)
     const companyAbs = path.join(ROOT_DIR, companyRel)
     const items: DefaultTheme.SidebarItem[] = []
@@ -138,7 +161,10 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
     }
 
     if (fs.existsSync(path.join(companyAbs, 'index.md'))) {
-      items.push({ text: '港交所公告索引', link: toWebLink(path.join(companyRel, 'index.md')) })
+      items.push({
+        text: isAShare(c) ? '巨潮公告索引' : '港交所公告索引',
+        link: toWebLink(path.join(companyRel, 'index.md')),
+      })
     }
 
     const docItems: DefaultTheme.SidebarItem[] = []
@@ -224,7 +250,7 @@ export default defineConfig({
   base: '/investment-research/',
   lang: 'zh-CN',
   title: '投资研究档案',
-  description: '港股重点跟踪公司自研笔记、专题推算与港交所披露索引',
+  description: '港股与 A 股重点跟踪公司自研笔记、专题推算与官方公告索引',
   lastUpdated: true,
   cleanUrls: true,
   ignoreDeadLinks: true,
@@ -311,10 +337,13 @@ export default defineConfig({
       { text: '关于', link: '/about' },
       {
         text: '跟踪公司',
-        items: companies.map((c) => ({
-          text: c.code ? `${c.dirName} (${c.code}.HK)` : c.dirName,
-          link: toWebLink(path.join('公司', c.dirName, 'README.md')),
-        })),
+        items: companies.map((c) => {
+          const fullCode = formatStockCode(c)
+          return {
+            text: fullCode ? `${c.dirName} (${fullCode})` : c.dirName,
+            link: toWebLink(path.join('公司', c.dirName, 'README.md')),
+          }
+        }),
       },
       { text: '规范', link: '/AGENTS' },
     ],
