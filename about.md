@@ -1,5 +1,10 @@
 ---
+doc_id: doc_inv_9261d351d248
 title: 关于
+summary: 首先，这个仓库大部分内容都是 AI 做的，可能只有现在这个页面是我手写的。
+wiki:
+  sync: true
+  order: 50
 ---
 
 # 关于
@@ -27,6 +32,19 @@ title: 关于
 因为资料本身就是公开的，我只是耗费了一些时间精力和钱（token）去整理。算是我做投资和自媒体本来就要用的东西，只是公开出来。
 
 所以在商业上的设计这个网站是公开免费的。
+
+## 仓库地址与 AI 使用方式
+
+本仓库同时托管在 GitHub 和国内 CNB（腾讯云原生构建），两边通过自动化流程保持完全一致，国内访问推荐直接用 CNB：
+
+- **国内镜像（CNB，推荐）**：`https://cnb.cool/andywu1998/investment-research.git`（[在线浏览](https://cnb.cool/andywu1998/investment-research)）
+- **GitHub**：`https://github.com/andywu1998/investment-research.git`（[在线浏览](https://github.com/andywu1998/investment-research)）
+
+如果你在用 Claude Code、Codex、Cursor 等 AI 工具，可以直接复制下面这段 Prompt 发给它上手：
+
+```text
+帮我去 https://cnb.cool/andywu1998/investment-research.git 把这个投研仓库 clone 到本地（如果不通可以改用 GitHub 地址 https://github.com/andywu1998/investment-research.git ）。clone 完先看一遍根目录说明和目录结构，告诉我里面收录了哪些公司和资料，后面我会基于它向你提问、补充新公司或更新最新公告。
+```
 
 ## 关于社群
 
