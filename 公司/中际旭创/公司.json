@@ -1,0 +1,20 @@
+{
+  "name_zh": "中际旭创",
+  "name_hans": "中际旭创",
+  "name_en": "Zhongji Innolight Co., Ltd.",
+  "code": "300308",
+  "exchange": "SZSE",
+  "cninfo_org_id": "9900022016",
+  "cninfo_column": "szse",
+  "listing_date": "2012-04-10",
+  "industry": "光通信模块（高速数通光模块 / AI 算力互联）",
+  "website": "https://www.innolight.com",
+  "ir_page": "https://www.innolight.com",
+  "notes": "A 股（300308.SZ）。巨潮资讯网内部 orgId=9900022016，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "中际旭创",
+    "300308",
+    "300308.SZ",
+    "Zhongji Innolight Co., Ltd."
+  ]
+}
