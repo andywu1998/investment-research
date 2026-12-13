@@ -1,0 +1,2362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>建发国际 (01908.HK) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "建发国际",
+    "code": "01908.HK",
+    "exchange": "HKEX",
+    "industry": "房地产开发与运营 / 地方国企房企"
+  },
+  "updated_at": "2026-12-13",
+  "events": [
+    {
+      "id": "cdi-2026-hz-circular-ddl",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-20",
+      "ddl": "2026-12-31",
+      "title": "杭州未来科技城地块合作开发关连交易通函寄发（须独立股东批准）",
+      "summary": "2026-10-20 益悦与联发集团签署杭州余杭未来科技城两宗地块 50%/50% 合作协议，益悦资本承担约 27.91 亿元（总地价 28.86 亿元）。因须与 7 月厦门地块合作（11.95 亿元）合并计算，构成须予披露及关连交易，公司承诺于 2026-12-31 或之前寄发通函以召开股东特别大会审议。",
+      "quote": "由於本公司需要更多時間編製將載入通函的資料，本公司將於二零二六年十二月三十一日或之前（即本公告刊發後超過15個營業日）向股東寄發通函。",
+      "impact": "距离 2026-12-31 寄发通函 DDL 仅剩约两周，需关注是否按期发出通函或再度延期，以及独立财务顾问对合作开发条款及出表安排的意见。",
+      "source": {
+        "doc": "須予披露及關連交易就杭州土地簽署合作協議（2026-10-20）",
+        "ref": "id 12377215 · p1, p7"
+      },
+      "citations": [
+        {
+          "label": "杭州土地合作协议公告（2026-10-20，通函寄发 DDL）",
+          "short_label": "杭州地块通函DDL",
+          "announcement_id": "12377215",
+          "start": "本公司將於二零二六年十二月三十一日或之前",
+          "end": "向股東寄發通函。",
+          "distance": 17,
+          "file": "公司/建发国际/公告/markdown/2026/1020_12377215_須予披露及關連交易就杭州土地簽署合作協議.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001074_c.pdf"
+        },
+        {
+          "label": "杭州土地合作协议公告（2026-10-20，资本承担 27.91 亿元）",
+          "short_label": "27.91亿资本承担",
+          "announcement_id": "12377215",
+          "start": "益悅及聯發集團分別於項目公司擁有50%及50%的權益。",
+          "end": "預計約為人民幣279,060萬元。",
+          "distance": 16,
+          "file": "公司/建发国际/公告/markdown/2026/1020_12377215_須予披露及關連交易就杭州土地簽署合作協議.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001074_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2027-lianfa-2nd-payment",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-11",
+      "ddl": "2027-06-30",
+      "title": "收购联发物业 100% 股权第二期尾款人民币 5,000 万元支付节点",
+      "summary": "旗下建发物业（2156.HK）以总现金代价人民币 3.0441 亿元向关联方厦门联发收购联发物业 100% 股权；完成股权转让后 10 个工作日内支付首期 2.5441 亿元，剩余第二期 5,000 万元须于 2027-06-30 起 10 个工作日内支付。",
+      "quote": "在完成聯發物業股權轉讓的前提下，廈門利融於二零二七年六月三十日起10個工作日內向廈門聯發支付第二期代價人民幣5,000萬元。",
+      "impact": "分期付款安排有助于缓释现金流出并在并表磨合期对联发物业债权债务清理与整合形成约束。",
+      "source": {
+        "doc": "收購聯發物業100%股權及委託管理協議公告（2026-09-11）",
+        "ref": "id 12329894 · p3"
+      },
+      "citations": [
+        {
+          "label": "收购联发物业公告（2026-09-11，二期尾款 5,000 万元）",
+          "short_label": "联发物业二期款",
+          "announcement_id": "12329894",
+          "start": "在完成聯發物業股權轉讓的前提下，廈門利融於二零二七年六月三十日",
+          "end": "支付第二期代價人民幣5,000萬元。",
+          "distance": 13,
+          "file": "公司/建发国际/公告/markdown/2026/0911_12329894_(1)關連交易收購聯發物業100%股權(2)持續關連交易委託管理協議(3)內幕消.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101300_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2028-cityservice-entrust",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-11",
+      "ddl": "2028-12-31",
+      "title": "建发物业受托独家管理建发城服协议期满节点",
+      "summary": "在终止直接收购建发城服 100% 股权后，建发物业服务与厦门建发、厦门华益及建发城服订立委托管理协议，独家向建发城服提供管理服务，协议期限自 2026-09-11 至 2028-12-31。",
+      "quote": "建發物業服務（建發物業的全資附屬公司）與廈門建發、廈門華益（廈門建發的附屬公司）及建發城服訂立委託管理協議，年期自二零二六年九月十一日起至二零二八年十二月三十一日止。",
+      "impact": "先托管后择机注入属于典型的国企物管整合路径，2028 年底协议到期前需观察建发城服盈利改善及重启收购的可能性。",
+      "source": {
+        "doc": "委託管理協議公告（2026-09-11）",
+        "ref": "id 12329894 · p1"
+      },
+      "citations": [
+        {
+          "label": "委托管理协议公告（2026-09-11，期限至 2028-12-31）",
+          "short_label": "城服托管期限",
+          "announcement_id": "12329894",
+          "start": "訂立委託管理協議，年期自二零二六年九月十一日起至二零二八年十二月三十一日止。",
+          "end": "",
+          "distance": 0,
+          "file": "公司/建发国际/公告/markdown/2026/0911_12329894_(1)關連交易收購聯發物業100%股權(2)持續關連交易委託管理協議(3)內幕消.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101300_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2028-cct-frameworks",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-12-16",
+      "ddl": "2028-12-31",
+      "title": "与建发房产《业务框架协议》及厦门建发《采购框架协议》三年期满",
+      "summary": "公司于 2025 年底先后重续与控股股东建发房产的业务框架协议，以及与厦门建发的建材及工程服务采购框架协议，两份核心持续关连交易框架协议均自 2026-01-01 起生效至 2028-12-31 期满。",
+      "impact": "锁定未来三年集团内代建、营销、供应链采购等核心关联交易边界与年度上限，2028 年底前须再次重续或提交审议。",
+      "source": {
+        "doc": "持續關連交易重續業務框架協議 / 重續採購框架協議",
+        "ref": "id 11895502 · p1；id 11956847 · p1"
+      },
+      "citations": [
+        {
+          "label": "重续业务框架协议公告（2025-10-30，有效期至 2028-12-31）",
+          "short_label": "业务框架协议",
+          "announcement_id": "11895502",
+          "start": "自二零二六年一月一日起至二零二八年十二月三十一日止，為期三年。",
+          "end": "",
+          "distance": 0,
+          "file": "公司/建发国际/公告/markdown/2025/1030_11895502_持續關連交易重續業務框架協議.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1030/2025103001628_c.pdf"
+        },
+        {
+          "label": "重续采购框架协议公告（2025-12-16，有效期至 2028-12-31）",
+          "short_label": "采购框架协议",
+          "announcement_id": "11956847",
+          "start": "簽訂重續採購框架協議，有效期為二零二六年一月一日至二零二八年十二月三十一日",
+          "end": "採購建築施工原材料及工程服務。",
+          "distance": 27,
+          "file": "公司/建发国际/公告/markdown/2025/1216_11956847_持續關連交易重續採購框架協議.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1216/2025121600518_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-cityservice-mou-terminated",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2026-04-10",
+      "ddl": "2026-09-11",
+      "actual_date": "2026-09-11",
+      "title": "拟现金收购建发城服 100% 股权谅解备忘录终止（改为托管）",
+      "summary": "2026-04-10 建发国际与建发物业联合公告签署谅解备忘录，拟现金收购控股股东旗下建发城服 100% 股权；历时五个月磋商后，因未能就交易条款达成一致，于 2026-09-11 正式公告终止收购建发城服，改以委托管理协议替代。",
+      "quote": "由於訂約方未能就建發城服收購事項的條款達成一致並訂立最終協議，故此，建發城服收購事項將不會進行。",
+      "impact": "避免在估值或盈利质量未达预期时强行现金收购关联资产，保护了建发物业及建发国际的现金流与少数股东利益。",
+      "revisions": [
+        {
+          "date": "2026-04-10",
+          "note": "厦门益睿与厦门建发、厦门华益签署《建发城服谅解备忘录》，拟现金收购建发城服 100% 股权"
+        },
+        {
+          "date": "2026-09-11",
+          "note": "公告因未能就条款达成一致，正式终止建发城服收购事项，改为签署三年期委托管理协议"
+        }
+      ],
+      "source": {
+        "doc": "有關可能收購事項之諒解備忘錄 / 終止收購建發城服公告",
+        "ref": "id 12101672 · p2；id 12329894 · p2"
+      },
+      "citations": [
+        {
+          "label": "收购谅解备忘录公告（2026-04-10，拟收购建发城服）",
+          "short_label": "04-10 MOU",
+          "announcement_id": "12101672",
+          "start": "廈門建發及廈門華益擬出售而廈門益睿擬通過現金方式收購建發城服100%股權。",
+          "end": "",
+          "distance": 0,
+          "file": "公司/建发国际/公告/markdown/2026/0410_12101672_有關可能收購事項之諒解備忘錄.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0410/2026041000591_c.pdf"
+        },
+        {
+          "label": "终止收购建发城服公告（2026-09-11）",
+          "short_label": "09-11终止收购",
+          "announcement_id": "12329894",
+          "start": "由於訂約方未能就建發城服收購事項的條款達成一致並訂立最終協議",
+          "end": "建發城服收購事項將不會進行。",
+          "distance": 4,
+          "file": "公司/建发国际/公告/markdown/2026/0911_12329894_(1)關連交易收購聯發物業100%股權(2)持續關連交易委託管理協議(3)內幕消.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101300_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-lianfa-mou-met",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-04-10",
+      "ddl": "2026-09-11",
+      "actual_date": "2026-09-11",
+      "title": "收购联发物业 100% 股权落地（现金代价 3.0441 亿元并表）",
+      "summary": "2026-04-10 与建发城服同步签署联发物业收购谅解备忘录；2026-09-11 正式由建发物业全资附属厦门利融签署股权转让协议，以现金代价人民币 3.0441 亿元收购联发物业 100% 股权，完成后并入建发物业及建发国际财务报表。",
+      "quote": "廈門聯發同意出售，而廈門利融同意收購聯發物業的100%股權。股權轉讓協議項下的現金代價總額為人民幣30,441萬元。",
+      "impact": "物管板块通过内部整合扩大在管规模并消除同业竞争，强化建发国际旗下轻资产物业平台（2156.HK）的现金流贡献。",
+      "revisions": [
+        {
+          "date": "2026-04-10",
+          "note": "签署《联发物业谅解备忘录》，启动尽职调查与国资评估"
+        },
+        {
+          "date": "2026-09-11",
+          "note": "正式签署股权转让协议，作价 3.0441 亿元收购 100% 股权（免建发国际独立股东批准，须建发物业独立股东批准）"
+        }
+      ],
+      "source": {
+        "doc": "收購聯發物業100%股權公告（2026-09-11）",
+        "ref": "id 12329894 · p1"
+      },
+      "citations": [
+        {
+          "label": "收购联发物业 100% 股权公告（2026-09-11）",
+          "short_label": "联发物业落地",
+          "announcement_id": "12329894",
+          "start": "廈門聯發同意出售，而廈門利融同意收購聯發物業的100%股權。",
+          "end": "現金代價總額為人民幣30,441萬元",
+          "distance": 9,
+          "file": "公司/建发国际/公告/markdown/2026/0911_12329894_(1)關連交易收購聯發物業100%股權(2)持續關連交易委託管理協議(3)內幕消.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101300_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-9m-sales",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-12",
+      "title": "2026 年前 9 个月权益合同销售 655.8 亿元（同比 -7.7%，降幅收窄）",
+      "summary": "截至 2026-09-30 止九个月，集团连同合营及联营公司实现归属股东权益累计合同销售金额约 655.8 亿元（同比 -7.7%），面积约 245.0 万平米（同比 -10.9%）；金额降幅较 2026H1（-8.4%）及 2025 全年（-12.0%）进一步收窄，销售均价维持韧性。",
+      "quote": "截至二零二六年九月三十日止九個月，本集團連同其合營公司及聯營公司實現歸屬本公司股東權益的累計合同銷售金額約人民幣655.8億元，歸屬本公司股東權益的累計合同銷售建築面積約245.0萬平方米，同比分別減少約7.7%和減少約10.9%。",
+      "impact": "在行业整体承压背景下，建发国际凭借一二线核心城市改善型货值，权益销售跑赢百强房企平均水平，为 2027 年结转提供支撑。",
+      "source": {
+        "doc": "截至二零二六年九月三十日止九個月未經審核營運數據",
+        "ref": "id 12369552 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026 前 9 个月未经审核营运数据（2026-10-12）",
+          "short_label": "26年前9月销售",
+          "announcement_id": "12369552",
+          "start": "累計合同銷售金額約人民幣655.8億元",
+          "end": "同比分別減少約7.7%和減少約10.9%。",
+          "distance": 32,
+          "file": "公司/建发国际/公告/markdown/2026/1012_12369552_截至二零二六年九月三十日止九個月未經審核營運數據.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1012/2026101200303_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-h1-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-08-27",
+      "title": "2026H1 营收 178.0 亿元（-47.9%）、归母净利 8.25 亿元（-9.7%），毛利率升至 14.3%",
+      "summary": "2026H1 受交付结转季节性影响，收入同比降 47.9% 至 177.97 亿元，但受益于已交付高毛利项目占比提升（毛利率由 12.89% 升至 14.31%）及分占联营公司收益大增至 8.98 亿元，归母净利润仅降 9.7% 至 8.25 亿元；期末银行及手头现金增至 617.5 亿元（2025 年底 506.3 亿元），不派中期息。",
+      "quote": "截至二零二六年六月三十日止六個月，本集團實現收入約為人民幣178.0億元，與上年同期比較減少約人民幣163.6億元或約47.9%……本公司權益持有人應佔利潤約為人民幣8.3億元，與上年同期比較減少約人民幣0.8億元，減少約9.7%。",
+      "impact": "营收大幅波动主要反映结转节奏，核心观察指标应落在毛利率企稳回升（14.3%）与现金余额走厚（617.5 亿元）。",
+      "source": {
+        "doc": "截至二零二六年六月三十日止六個月的中期業績公告",
+        "ref": "id 12301675 · p1-p2, p32, p34"
+      },
+      "citations": [
+        {
+          "label": "2026 中期业绩公告（财务摘要：收入与归母净利）",
+          "short_label": "26H1业绩摘要",
+          "announcement_id": "12301675",
+          "start": "本集團實現收入約為人民幣178.0億元",
+          "end": "本公司權益持有人應佔利潤約為人民幣8.3億元",
+          "distance": 98,
+          "file": "公司/建发国际/公告/markdown/2026/0827_12301675_截至二零二六年六月三十日止六個月的中期業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700233_c.pdf"
+        },
+        {
+          "label": "2026 中期业绩公告（毛利率 14.31% 改善）",
+          "short_label": "毛利率改善",
+          "announcement_id": "12301675",
+          "start": "即毛利率分別為約12.89%及14.31%。",
+          "end": "主要由於本期內部分已交付項目毛利率水平較上年同期高所致。",
+          "distance": 6,
+          "file": "公司/建发国际/公告/markdown/2026/0827_12301675_截至二零二六年六月三十日止六個月的中期業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700233_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-08-zhao-retire",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-08-07",
+      "title": "前主席赵呈闽退休辞任执行董事，叶衍榴补入提名委员会",
+      "summary": "前董事会主席赵呈闽因退休辞任执行董事及提名委员会成员，自 2026-08-07 生效；非执行董事叶衍榴同日获委任为提名委员会成员。标志着 2025 年 3 月启动的核心领导层代际交接彻底完成。",
+      "quote": "趙女士因退休而辭任執行董事及提名委員會成員，自二零二六年八月七日起生效。",
+      "impact": "林伟国（主席）+ 田美坦（CEO）新班子全面掌舵，治理过渡平稳。",
+      "source": {
+        "doc": "執行董事辭任及提名委員會組成變動公告（2026-08-07）",
+        "ref": "id 12277647 · p1"
+      },
+      "citations": [
+        {
+          "label": "执行董事辞任公告（2026-08-07）",
+          "short_label": "赵呈闽退休",
+          "announcement_id": "12277647",
+          "start": "趙女士因退休而辭任執行董事及提名委員會成員",
+          "end": "自二零二六年八月七日起生效。",
+          "distance": 1,
+          "file": "公司/建发国际/公告/markdown/2026/0807_12277647_公告(1)執行董事辭任；及(2)提名委員會組成變動.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0807/2026080701238_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-07-xiamen-land",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-07-17",
+      "title": "与联发集团签署厦门集美两宗地块合作协议（持股 49%，资本承担 11.95 亿）",
+      "summary": "益悦与控股股东建发股份旗下联发集团订立合作协议，共同开发厦门集美两宗住宅/商业地块，益悦持股 49%、联发持股 51%，益悦资本承担预计 11.95 亿元（项目公司不并表）。该交易后与 10 月杭州地块合作合并触发须予披露及关连交易。",
+      "quote": "益悅（本公司的附屬公司）及聯發集團分別於項目公司擁有49%及51%的權益。益悅於項目公司應付的資本承擔金額預計為人民幣11.95億元。",
+      "impact": "与兄弟公司联发集团联合拿地分摊资金压力，但也需跟踪合作项目出表后对联营投资收益及少数股东损益的影响。",
+      "source": {
+        "doc": "關連交易就廈門土地簽署合作協議（2026-07-17）",
+        "ref": "id 12248777 · p1"
+      },
+      "citations": [
+        {
+          "label": "厦门土地合作协议公告（2026-07-17）",
+          "short_label": "厦门地块合作",
+          "announcement_id": "12248777",
+          "start": "益悅（本公司的附屬公司）及聯發集團分別於項目公司擁有49%及51%的權益。",
+          "end": "預計為人民幣11.95億元。",
+          "distance": 16,
+          "file": "公司/建发国际/公告/markdown/2026/0717_12248777_關連交易就廈門土地簽署合作協議.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0717/2026071701466_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-07-scrip-div-2025",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-07-16",
+      "title": "2025 末期息以股代息发行 7,578 万股新股（发行价 15.16 港元，总股本增至 23.16 亿股）",
+      "summary": "2025 财年末期股息每股 0.9 港元提供以股代息选项（按 5 日均价 15.95 港元折让 5%，发行价 15.16 港元）；最终于 2026-07-16 配发 75,778,514 股新股（占原股本 3.38%），总股本由 22.40 亿股增至 23.16 亿股。",
+      "impact": "连续多年以股代息（大股东通常选股）在维持高名义股息率的同时大幅保留现金，但也带来每年约 3%–8% 的股本温和摊薄。",
+      "source": {
+        "doc": "2025 末期股息以股代息計劃通函 / 翌日披露報表",
+        "ref": "id 12197729 · p4；id 12246711 · p1"
+      },
+      "citations": [
+        {
+          "label": "翌日披露报表（2026-07-16，以股代息发行 7,578 万股）",
+          "short_label": "25年以股代息",
+          "announcement_id": "12246711",
+          "start": "以股代息-涉及新股75,778,5143.38%HKD15.16",
+          "end": "2,315,932,646",
+          "distance": 56,
+          "file": "公司/建发国际/公告/markdown/2026/0716_12246711_翌日披露報表.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0716/2026071600578_c.pdf"
+        },
+        {
+          "label": "2025 末期股息以股代息通函（2026-06-10，折让 5%）",
+          "short_label": "以股代息通函",
+          "announcement_id": "12197729",
+          "start": "減5%折讓（二零二四年末期股息之以股代息計劃的折讓百分比：5%）",
+          "end": "",
+          "distance": 0,
+          "file": "公司/建发国际/公告/markdown/2026/0610_12197729_有關二零二五年末期股息的以股代息計劃.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0610/2026061000751_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-03-fy2025-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-25",
+      "title": "FY2025 营收 1,367.9 亿元（-4.3%）、归母净利 36.5 亿元（-24.0%），派息降至 0.9 港元",
+      "summary": "FY2025 实现总收益 1,367.89 亿元（-4.3%）、毛利率由 13.3% 改善至 13.9%、总借贷成本由 30.0 亿元降至 22.6 亿元；但因非控股权益占比提升及合联营利润下滑，归母净利润同比降 24.0% 至 36.51 亿元，末期股息由 1.2 港元下调至 0.9 港元（仍支持以股代息）。",
+      "quote": "截至二零二五年十二月三十一日止年度，本集團實現總收益約人民幣1,367.9億元，與上一財政年度比較減少約人民幣62.0億元或4.3%……本公司權益持有人應佔利潤約人民幣36.5億元，與上一財政年度比較減少約人民幣11.5億元或24.0%。",
+      "impact": "毛利率与融资成本双双改善，但少数股东损益分流（18.9 亿元）压缩归母利润并传导至每股派息下调 25%。",
+      "source": {
+        "doc": "截至二零二五年十二月三十一日止年度的年度業績公告",
+        "ref": "id 12066945 · p1, p27"
+      },
+      "citations": [
+        {
+          "label": "2025 年度业绩公告（财务摘要：收入、归母净利与派息）",
+          "short_label": "25年报业绩",
+          "announcement_id": "12066945",
+          "start": "本集團實現總收益約人民幣1,367.9億元",
+          "end": "董事會建議派付本年度末期股息每股0.9港元",
+          "distance": 188,
+          "file": "公司/建发国际/公告/markdown/2026/0325_12066945_截至二零二五年十二月三十一日止年度的年度業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032501141_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-03-repay-perpetual",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-03-23",
+      "title": "修订控股股东可续期借款条款并提前偿还 20 亿元本金",
+      "summary": "2026-03-10 签署补充协议将控股股东建发房产两期可续期借款（原余额 70 亿 + 50 亿 = 120 亿元）的提前赎回机制修改为每季度均可赎回；2026-03-23 立即提前偿还第一期本金人民币 20 亿元，余额降至两期合计 100 亿元。",
+      "quote": "根據經修訂的贖回機制，益悅於二零二六年三月二十三日完成向建發房產償還第一期可續期借款合同項下的部分本金人民幣20億元及應付利息。",
+      "impact": "主动提前偿还较高息的控股股东永续类借款，并打开按季灵活赎回窗口，有助于持续压降财务费用、增厚普通股股东归母利润。",
+      "source": {
+        "doc": "自願公告：可續期借款協議條款的變動及償還部分可續期借款",
+        "ref": "id 12063323 · p1-p2"
+      },
+      "citations": [
+        {
+          "label": "可续期借款修订及部分偿还公告（2026-03-23）",
+          "short_label": "偿还20亿可续期贷",
+          "announcement_id": "12063323",
+          "start": "益悅於二零二六年三月二十三日完成向建發房產償還第一期可續期借款合同項下的部分本金人民幣20億元",
+          "end": "第一期可續期借款本金餘額為人民幣50億元",
+          "distance": 36,
+          "file": "公司/建发国际/公告/markdown/2026/0323_12063323_自願公告可續期借款協議條款的變動；及償還部分可續期借款.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0323/2026032301103_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2026-01-fy2025-sales",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-01-07",
+      "title": "2025 全年权益合同销售 909.3 亿元（-12.0%），现金回款 1,275.3 亿元",
+      "summary": "2025 全年实现归属股东权益累计合同销售金额 909.3 亿元（同比 -12.0%，2024 年为 1,033.6 亿元），权益销售面积 365.3 万平米（同比 -27.6%），隐含销售均价同比显著提升约 21.5%，反映拿地与推盘进一步聚焦高能级核心城市；全年现金回款 1,275.3 亿元。",
+      "quote": "本集團連同其合營公司及聯營公司實現歸屬本公司股東權益的累計合同銷售金額約人民幣909.3億元，歸屬本公司股東權益的累計合同銷售總建築面積約365.3萬平方米，同比分別減少約12.0%和約27.6%。",
+      "impact": "千亿规模虽小幅回落至 909 亿元，但高能级城市均价结构升级与高回款率保持了行业头部竞争力。",
+      "source": {
+        "doc": "截至二零二五年十二月三十一日止年度未經審核營運數據",
+        "ref": "id 11982864 · p1"
+      },
+      "citations": [
+        {
+          "label": "2025 全年未经审核营运数据（2026-01-07）",
+          "short_label": "25全年销售",
+          "announcement_id": "11982864",
+          "start": "累計合同銷售金額約人民幣909.3億元",
+          "end": "同比分別減少約12.0%和約27.6%。",
+          "distance": 33,
+          "file": "公司/建发国际/公告/markdown/2026/0107_11982864_截至二零二五年十二月三十一日止年度未經審核營運數據.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0107/2026010700481_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2025-08-topup-placing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-08-05",
+      "title": "完成先旧后新配售 6,460 万股，募资净额 10.105 亿港元",
+      "summary": "2025-07-23 宣布以每股 15.80 港元（较前日收市价 17.34 港元折让 8.88%）先旧后新配售 6,460 万股新股（占扩大后股本 2.88%），于 2025-08-05 完成交割，募资净额约 10.105 亿港元（80% 约 8.084 亿港元用于偿还贷款，20% 用于一般营运资金）。",
+      "quote": "本公司自認購事項收取所得款項淨額合共約1,010.5百萬港元。本公司擬將所得款項淨額用作以下用途：(i)約80%或808.4百萬港元將用作償還貸款；及(ii)約20%或202.1百萬港元將用作一般營運資金。",
+      "impact": "在港股内房估值阶段性修复窗口完成约 10 亿港元股权融资，是少数仍具备公开市场股权再融资能力的国企房企，同时优化了债务结构。",
+      "source": {
+        "doc": "配售現有股份及先舊後新認購新股份公告 / 完成公告",
+        "ref": "id 11764360 · p1-p2；id 11784256 · p1-p2"
+      },
+      "citations": [
+        {
+          "label": "先旧后新配售公告（2025-07-23，配售价 15.80 港元）",
+          "short_label": "07-23配售公告",
+          "announcement_id": "11764360",
+          "start": "按配售價（即每股15.80港元）促使買方購買銷售股份（即64,600,000股股份）",
+          "end": "折讓約8.88%；",
+          "distance": 263,
+          "file": "公司/建发国际/公告/markdown/2025/0723_11764360_配售現有股份及根據一般授權先舊後新認購新股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0723/2025072300014_c.pdf"
+        },
+        {
+          "label": "配售完成公告（2025-08-05，募资净额 10.105 亿港元）",
+          "short_label": "08-05完成配售",
+          "announcement_id": "11784256",
+          "start": "本公司自認購事項收取所得款項淨額合共約1,010.5百萬港元。",
+          "end": "約20%或202.1百萬港元將用作一般營運資金。",
+          "distance": 48,
+          "file": "公司/建发国际/公告/markdown/2025/0805_11784256_完成配售現有股份及根據一般授權先舊後新認購新股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0805/2025080501385_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2025-07-scrip-div-2024",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-07-08",
+      "title": "2024 末期息（1.2 港元）以股代息发行 1.58 亿股新股，总股本升至 21.76 亿股",
+      "summary": "2024 财年末期股息每股 1.2 港元提供以股代息选项（发行价 13.08 港元），于 2025-07-08 配发 158,376,501 股新股（占原股本 7.85%），总股本由 20.17 亿股扩至 21.76 亿股。",
+      "impact": "大股东选择以股代息为公司保留了绝大部分派息现金，叠加 8 月先旧后新配售，2025 年全年股本扩张约 11%。",
+      "source": {
+        "doc": "2024 年度業績公告 / 翌日披露報表（2025-07-08）",
+        "ref": "id 11586864 · p1；id 11750557 · p1"
+      },
+      "citations": [
+        {
+          "label": "翌日披露报表（2025-07-08，以股代息发行 1.58 亿股）",
+          "short_label": "24年以股代息",
+          "announcement_id": "11750557",
+          "start": "以股代息-涉及新股158,376,5017.85%HKD13.08",
+          "end": "2,175,554,132",
+          "distance": 54,
+          "file": "公司/建发国际/公告/markdown/2025/0708_11750557_翌日披露報表.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0708/2025070800344_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cdi-2025-03-ceo-chairman-change",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-03-26",
+      "title": "核心管理层换届：林伟国任董事会主席，田美坦接任行政总裁",
+      "summary": "自 2025-03-26 起，原行政总裁林伟国获委任为董事会主席及提名委员会主席，执行董事田美坦获委任为行政总裁；原主席赵呈闽不再担任主席但暂留任执行董事（后于 2026-08-07 退休）。",
+      "quote": "林偉國先生已獲委任為董事會主席及本公司提名委員會主席……田美坦先生已獲委任為行政總裁；及趙呈閩女士不再擔任董事會主席及提名委員會主席，但留任為執行董事。",
+      "impact": "核心高管均为内部晋升的老将，保证拿地纪律、产品力打磨与财务稳健策略的高度延续性。",
+      "source": {
+        "doc": "主席、行政總裁及提名委員會主席變更公告（2025-03-26）",
+        "ref": "id 11586836 · p1"
+      },
+      "citations": [
+        {
+          "label": "主席及行政总裁变更公告（2025-03-26）",
+          "short_label": "主席/CEO变更",
+          "announcement_id": "11586836",
+          "start": "林偉國先生（「林先生」）已獲委任為董事會主席",
+          "end": "但留任為執行董事。",
+          "distance": 118,
+          "file": "公司/建发国际/公告/markdown/2025/0326_11586836_主席、行政總裁及提名委員會主席變更.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0326/2025032601641_c.pdf"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

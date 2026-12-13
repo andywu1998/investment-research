@@ -1,0 +1,25 @@
+{
+  "name_zh": "建發國際集團",
+  "name_hans": "建发国际",
+  "name_en": "C&D International Investment Group Limited",
+  "code": "01908",
+  "exchange": "HKEX",
+  "hkex_stock_id": 107134,
+  "listing_date": "2012-12-14",
+  "industry": "房地产开发与运营 / 地方国企房企",
+  "website": "https://www.cndintl.com",
+  "ir_page": "https://www.cndintl.com",
+  "notes": "港股主板上市（01908.HK），厦门建发集团旗下核心港股房地产开发平台。港交所披露易内部 stockId 由 scripts/fetch_manifest.py 自动从 prefix.do 解析。默认收录 2025-01-01 至今的全部港交所披露。",
+  "aliases": [
+    "建发国际",
+    "建發國際集團",
+    "建发国际集团",
+    "建发国际投资",
+    "建發國際投資集團",
+    "C&D International",
+    "C&D Intl",
+    "CND",
+    "1908",
+    "01908"
+  ]
+}
