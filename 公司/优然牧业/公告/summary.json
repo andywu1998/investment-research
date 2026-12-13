@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-13T22:15:57+08:00",
+  "stock": {
+    "code": "09858.HK",
+    "name": "優然牧業",
+    "name_hans": "优然牧业",
+    "name_en": "China Youran Dairy Group Limited"
+  },
+  "records": 97,
+  "date_range": [
+    "2025-01-02",
+    "2026-12-01"
+  ],
+  "by_year": {
+    "2025": 43,
+    "2026": 54
+  },
+  "by_theme": {
+    "业绩与财报": 11,
+    "融资与股本运作": 4,
+    "股本结构月报": 24,
+    "股权激励": 0,
+    "股东会与通函": 26,
+    "治理与合规": 9,
+    "关联交易": 14,
+    "上市与招股文件": 3,
+    "其他公告": 6
+  },
+  "by_category": {
+    "公告及通告": 40,
+    "月報表": 24,
+    "通函": 14,
+    "財務報表/環境、社會及管治資料": 6,
+    "委任代表表格": 4,
+    "展示文件": 3,
+    "翌日披露報表": 2,
+    "(Cancelled since Headlines Superseded and Replaced) Announcements and Notices": 1,
+    "(取消 - 標題已被取代及更換) 公告及通告": 1,
+    "(Headlines Revised) Announcements and Notices": 1,
+    "(修改後標題) 公告及通告": 1
+  },
+  "bytes": 173128258,
+  "pages": 1865,
+  "markdown_converted": 93
+}

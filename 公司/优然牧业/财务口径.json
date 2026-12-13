@@ -1,0 +1,49 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 200.96,
+    "FY2025": 206.54,
+    "H1 2025": 102.84,
+    "H1 2026": 106.27
+  },
+  "ttm": {
+    "formula": "最新年报 − 上年同期半年报 + 本期半年报",
+    "fy": "FY2025",
+    "h1_current": "H1 2026",
+    "h1_prior": "H1 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 20653706,
+      "announcement_id": "12073650",
+      "where": "截至2025年12月31日止年度之年度業績公告 · 第 1 页「收入」",
+      "markdown": "公告/markdown/2026/0327_12073650_截至2025年12月31日止年度之年度業績公告.md"
+    },
+    "FY2024": {
+      "value_thousand_cny": 20096160,
+      "announcement_id": "12073650",
+      "where": "截至2025年12月31日止年度之年度業績公告 · 第 1 页 2024 年比较数字"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 10626704,
+      "announcement_id": "12297986",
+      "where": "截至2026年6月30日止六個月之中期業績公告 · 第 1 页「收入」",
+      "markdown": "公告/markdown/2026/0825_12297986_截至2026年6月30日止六個月之中期業績公告.md"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 10284217,
+      "announcement_id": "12297986",
+      "where": "截至2026年6月30日止六個月之中期業績公告 · 第 1 页 2025 年同期比较数字"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "优然牧业按人民币报告、港股市值按港元计价，PS 对汇率敏感。上游原奶属强周期重资产行业，净利润受生物资产公平值变动影响显著（2026H1 归母净利润 8.06 亿元扭亏为盈，生物资产公平值调整前溢利 21.62 亿元，现金 EBITDA 28.94 亿元），建议结合 EV/EBITDA、PB 及奶价/饲料成本周期综合评估。"
+}

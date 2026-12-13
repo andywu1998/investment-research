@@ -1,0 +1,25 @@
+{
+  "name_zh": "優然牧業",
+  "name_hans": "优然牧业",
+  "name_en": "China Youran Dairy Group Limited",
+  "code": "09858",
+  "exchange": "HKEX",
+  "hkex_stock_id": 1000099083,
+  "listing_date": "2021-06-18",
+  "industry": "上游乳业 / 原料奶与反刍动物养殖系统化解决方案",
+  "website": "https://www.yourandairy.com",
+  "ir_page": "https://www.yourandairy.com",
+  "notes": "港股主板上市（09858.HK，2021-06-18 挂牌）。港交所披露易内部 stockId 由 scripts/fetch_manifest.py 首次运行时通过 prefix.do 自动解析。默认收录 2025-01-01 至今的全部港交所披露。",
+  "aliases": [
+    "优然牧业",
+    "優然牧業",
+    "中国优然牧业",
+    "中國優然牧業",
+    "优然",
+    "Youran",
+    "Youran Dairy",
+    "China Youran Dairy",
+    "9858",
+    "09858"
+  ]
+}
