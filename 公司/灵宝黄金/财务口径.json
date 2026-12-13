@@ -1,0 +1,49 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 118.67,
+    "FY2025": 131.43,
+    "H1 2025": 77.93,
+    "H1 2026": 79.88
+  },
+  "ttm": {
+    "formula": "最新年报 − 上年同期半年报 + 本期半年报",
+    "fy": "FY2025",
+    "h1_current": "H1 2026",
+    "h1_prior": "H1 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 13143397,
+      "announcement_id": "12070937",
+      "where": "截至二零二五年十二月三十一日止年度之全年業績公佈及建議修改公司章程細則 · 第 2 页「收入」",
+      "markdown": "公告/markdown/2026/0326_12070937_截至二零二五年十二月三十一日止年度之全年業績公佈及建議修改公司章程細則.md"
+    },
+    "FY2024": {
+      "value_thousand_cny": 11866628,
+      "announcement_id": "12070937",
+      "where": "截至二零二五年十二月三十一日止年度之全年業績公佈及建議修改公司章程細則 · 第 2 页 2024 年比较数字"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 7988239,
+      "announcement_id": "12301392",
+      "where": "截至二零二六年六月三十日止六個月中期業績公告 · 第 2 页「收入」",
+      "markdown": "公告/markdown/2026/0826_12301392_截至二零二六年六月三十日止六個月中期業績公告.md"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 7792736,
+      "announcement_id": "12301392",
+      "where": "截至二零二六年六月三十日止六個月中期業績公告 · 第 2 页 2025 年同期比较数字"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "灵宝黄金按人民币报告、港股市值按港元计价，PS 对汇率敏感。由于公司同时经营高毛利自产矿金开采与低毛利外购合质金冶炼业务，总营收受冶炼贸易量波动影响大，估值时建议结合自产矿金产量、毛利额（FY2025 28.21 亿元 / H1 2026 18.80 亿元）与归母净利润（FY2025 15.43 亿元 / H1 2026 9.72 亿元）综合评估，而非仅看 PS。"
+}

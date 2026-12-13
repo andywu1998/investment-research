@@ -1,0 +1,25 @@
+{
+  "name_zh": "靈寶黃金",
+  "name_hans": "灵宝黄金",
+  "name_en": "Lingbao Gold Group Company Ltd.",
+  "code": "03330",
+  "exchange": "HKEX",
+  "hkex_stock_id": 10418,
+  "listing_date": "2006-01-12",
+  "industry": "黄金开采、冶炼及精炼",
+  "website": "https://www.lbgold.com",
+  "ir_page": "https://www.lbgold.com",
+  "notes": "港股主板上市（03330.HK，2006-01-12 挂牌）。港交所披露易内部 stockId 首次运行 scripts/fetch_manifest.py 时自动通过 prefix.do 解析。默认收录 2025-01-01 至今的全部港交所披露。",
+  "aliases": [
+    "灵宝黄金",
+    "靈寶黃金",
+    "灵宝",
+    "靈寶",
+    "灵宝黄金集团",
+    "靈寶黃金集團",
+    "Lingbao Gold",
+    "Lingbao Gold Group",
+    "3330",
+    "03330"
+  ]
+}

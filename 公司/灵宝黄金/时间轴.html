@@ -1,0 +1,2464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>灵宝黄金 (03330.HK) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "灵宝黄金",
+    "code": "03330.HK",
+    "exchange": "HKEX",
+    "industry": "黄金开采、冶炼及精炼"
+  },
+  "updated_at": "2026-12-13",
+  "events": [
+    {
+      "id": "lb-2028-simberi-sulfide",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-12-10",
+      "ddl": "2028",
+      "title": "巴布亚新几内亚 Simberi 金矿硫化矿自 2028 年起投产，达产年产金超 7 吨",
+      "summary": "Simberi 现有氧化矿生产持续至 2027 年，随后接续开发硫化矿扩建项目；按 2026 年 9 月收购公告，目标公司到 2028 年进入稳定营运投产阶段（硫化矿自 2028 年起开始开采），全面达产后预计年产金超 7 吨。",
+      "quote": "考慮到目標公司到2028年將進入穩定營運投產階段（硫化礦將自2028年起開始開採）……硫化礦資源開發潛力大，保障未來十年穩定產出，達產年產金量超過7噸╱年。",
+      "impact": "集团 2025 年全年矿产金销量刚超 6 吨；若 Simberi 硫化矿 2028 年如期放量至 7 吨/年以上，将把公司自产矿金体量推上翻倍台阶，是未来三年最核心的成长兑现锚。",
+      "revisions": [
+        {
+          "date": "2025-12-10",
+          "note": "首次认购 50%+1 股公告披露氧化矿持续至 2027 年、硫化矿达产年产金超 7 吨"
+        },
+        {
+          "date": "2026-09-10",
+          "note": "收购余下 50%-1 股公告进一步明确目标公司到 2028 年进入稳定营运投产阶段（硫化矿自 2028 年起开采）"
+        }
+      ],
+      "source": {
+        "doc": "认购目标公司 50%+1 股公告 / 收购余下 50%-1 股公告",
+        "ref": "id 11950745 · p4；id 12326763 · p10"
+      },
+      "citations": [
+        {
+          "label": "认购目标公司 50%+1 股股权公告（硫化矿达产年产金超 7 吨）",
+          "short_label": "2025-12认购公告",
+          "announcement_id": "11950745",
+          "start": "硫化礦資源開發潛力大，保障未來十年穩定產出",
+          "end": "達產年產金量超過7噸╱年；",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2025/1210_11950745_須予披露交易認購目標公司的50%+1股股權.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1210/2025121000332_c.pdf"
+        },
+        {
+          "label": "收购附属公司余下 50%-1 股股权公告（2028 年进入稳定营运投产阶段）",
+          "short_label": "2026-09全资收购公告",
+          "announcement_id": "12326763",
+          "start": "考慮到目標公司到2028年將進入穩定營運投產階段",
+          "end": "硫化礦將自2028年起開始開採）",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0910_12326763_有關收購附屬公司的50%-1股股權之須予披露及關連交易.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091000004_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2027-share-award-vest1",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-11-05",
+      "ddl": "2027-11-05",
+      "title": "首期股份奖励计划（660.8 万股）首批 33% 归属窗口截止（挂钩产量与克金成本）",
+      "summary": "2025 年 11 月 5 日向 89 名核心员工（含执行董事及管理层）授出 660.8 万股 H 股奖励（占已发行 H 股约 0.60%），禁售期 12 个月，分三批（33%/33%/34%）在 24/36/48 个月内归属；绩效考核挂钩年度黄金产量（50%）及每克黄金成本（50%）。首批 33% 归属窗口于 2027 年 11 月 5 日截止。",
+      "quote": "各歸屬期內的歸屬須以本公司的年度績效評估為準，該評估包含兩項關鍵指標：年度黃金產量及每克黃金成本，兩者各佔50%權重。",
+      "impact": "管理层激励直接锚定「产量 + 克金成本」双核心 KPI，有助于抑制高金价周期下的成本失控与盲目扩张。",
+      "source": {
+        "doc": "根据股份奖励计划授出奖励公告",
+        "ref": "id 11906411 · p1–p2"
+      },
+      "citations": [
+        {
+          "label": "根据股份奖励计划授出奖励公告（授出 660.8 万股及产量/成本考核口径）",
+          "short_label": "股份奖励授出",
+          "announcement_id": "11906411",
+          "start": "該評估包含兩項關鍵指標：年度黃金產量及每克黃金成本",
+          "end": "兩者各佔50%權重。",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2025/1105_11906411_根據股份獎勵計劃授出獎勵.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1105/2025110501509_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2027-controller-buy",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-06-24",
+      "ddl": "2027-06-24",
+      "title": "控股股东王冠然 12 个月内增持不超过 1,600 万股 H 股计划到期",
+      "summary": "非执行董事兼控股股东王冠然（公告日间接持有 4.89 亿股、占总股本 35.50%）宣布自 2026-06-24 起约 12 个月内，以自有资金在公开市场增持不超过 1,600 万股 H 股（约占总股本 1.16%）。",
+      "quote": "王先生計劃自本公告日起計約12個月內，在公開市場以其自有資金收購增持本公司不超過16,000,000股H股股份。",
+      "impact": "股价自 2026 年 4 月 26.16 港元配售价回调后，控股股东推出真金白银增持计划托底信心；后续需在港交所权益披露中跟踪实际增持落地比例。",
+      "source": {
+        "doc": "非执行董事兼控股股东增持计划公告",
+        "ref": "id 12213894 · p1"
+      },
+      "citations": [
+        {
+          "label": "控股股东增持计划公告（12 个月内增持不超过 1,600 万股 H 股）",
+          "short_label": "控股股东增持计划",
+          "announcement_id": "12213894",
+          "start": "王先生計劃自本公告日起計約12個月內",
+          "end": "不超過16,000,000股H股股份（「增持計劃」）。",
+          "distance": 18,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0624_12213894_自願性公告非執行董事兼控股股東增持計劃.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0624/2026062401725_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2027-buyback-30m",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-29",
+      "ddl": "2027-05",
+      "title": "场内 H 股回购计划（上限上调至 3,000 万股，占总股本 2.17%）授权到期",
+      "summary": "2026-04-29 公布拟于 2027 年股东年会结束前回购最多 691.09 万股 H 股；2026-06-08 将回购上限大幅上调至 3,000 万股（占总股本 2.17%）。截至 2026-06-30 已回购 454.26 万股（耗资 7,640 万港元），11–12 月持续在 14 港元附近小额回购（至 12 月 4 日库存股增至 228.21 万股），距离 3,000 万股上限仍有较大空间。",
+      "quote": "本公司不時在公開市場購回之H股數量，將由最多6,910,937股H股調整為最多30,000,000股H股。",
+      "impact": "2026-04 高位配售（26.16 港元）后，公司于 13–19 港元区间低位回购做市值管理与激励储备；需跟踪 2027 年股东年会前的实际执行率。",
+      "revisions": [
+        {
+          "date": "2026-04-29",
+          "note": "首次公布场内股份回购计划，最高购回 6,910,937 股 H 股，期限至 2027 年股东年会结束"
+        },
+        {
+          "date": "2026-06-08",
+          "note": "董事会决议将最高购回数量上调至 30,000,000 股 H 股（增加 2,308.9 万股）"
+        }
+      ],
+      "source": {
+        "doc": "拟进行场内股份购回公告 / 调整最高数量公告 / 翌日披露报表",
+        "ref": "id 12137300 · p1；id 12193936 · p2；id 12443266 · p1"
+      },
+      "citations": [
+        {
+          "label": "拟进行场内股份购回公告（期限至 2027 年股东年会结束）",
+          "short_label": "04-29回购启动",
+          "announcement_id": "12137300",
+          "start": "其可於本公告日期起至本公司將於二零二七年舉行之股東年會結束為止期間",
+          "end": "購回最多6,910,937股H股",
+          "distance": 8,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0429_12137300_內幕消息擬進行場內股份購回.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042906235_c.pdf"
+        },
+        {
+          "label": "调整回购最高数量公告（上调至最多 3,000 万股 H 股）",
+          "short_label": "06-08上调至3000万股",
+          "announcement_id": "12193936",
+          "start": "將由最多6,910,937股H股調整為最多30,000,000股H股",
+          "end": "約佔本公告日期本公司已發行股份總數之2.17%",
+          "distance": 26,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0608_12193936_內幕消息調整擬進行場內股份購回之最高數量.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0608/2026060800172_c.pdf"
+        },
+        {
+          "label": "2026-12-04 翌日披露报表（14.18 港元回购，库存股达 228.21 万股）",
+          "short_label": "12-04最新回购",
+          "announcement_id": "12443266",
+          "start": "於下列日期結束時的結存(註5及6)2026年12月4日",
+          "end": "2,282,100",
+          "distance": 13,
+          "file": "公司/灵宝黄金/公告/markdown/2026/1204_12443266_翌日披露報表.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401683_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2027-simberi-100pct-closing",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-10",
+      "ddl": "2027-03-10",
+      "title": "收购 Simberi 余下 50%-1 股股权至 100% 控股（4.10 亿澳元+NSR）先决条件最终日",
+      "summary": "2026-09-10 签约以 4.10 亿澳元（约 19.93 亿元）初始现金对价 + 2.75% Simberi NSR / 1.5% Tabar NSR 权利金（2027-07-01 起算；11-13 补充公告明确极端压力测试下最高 NSR 上限 2.44 亿澳元）收购目标公司余下 50%-1 股股权至 100% 全资控股，以消除双方营运及管理分歧。交割须获发改委/商务部/外管局及巴新 ICCC 审批，先决条件最终日为签约后 6 个月（2027-03-10，双方诚信可延至 9 个月即 2027-06-10）。",
+      "quote": "股份出售協議訂明，先決條件最終日為股份出售協議日期後六個月（經雙方本於誠信可延長至最多九個月）。",
+      "impact": "全资控股后将 100% 独享 Simberi 硫化矿扩建产金增量与决策权，但 4.10 亿澳元现金支出叠加硫化矿 Capex 将对 2027 年现金流与再融资能力构成考验。",
+      "revisions": [
+        {
+          "date": "2026-09-10",
+          "note": "签署股份出售协议，4.10 亿澳元现金 + 2.75%/1.5% NSR 收购余下 50%-1 股，先决条件最终日为 6 个月（2027-03-10）"
+        },
+        {
+          "date": "2026-11-13",
+          "note": "刊发补充公告披露双方存在营运管理分歧，并明确权利金契据下最高 NSR 上限为 2.44 亿澳元"
+        }
+      ],
+      "source": {
+        "doc": "收购附属公司 50%-1 股股权公告及补充公告",
+        "ref": "id 12326763 · p3–p4；id 12412819 · p1–p2"
+      },
+      "citations": [
+        {
+          "label": "收购 50%-1 股股权公告（4.10 亿澳元现金 + 先决条件最终日 6 个月）",
+          "short_label": "09-10收购协议",
+          "announcement_id": "12326763",
+          "start": "股份出售協議訂明，先決條件最終日為股份出售協議日期後六個月",
+          "end": "賣方或買方可終止股份出售協議。",
+          "distance": 36,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0910_12326763_有關收購附屬公司的50%-1股股權之須予披露及關連交易.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091000004_c.pdf"
+        },
+        {
+          "label": "11-13 补充公告（说明营运分歧及最高 NSR 上限 2.44 亿澳元）",
+          "short_label": "11-13补充公告",
+          "announcement_id": "12412819",
+          "start": "在雙方持續進行業務合作的過程中，買方與賣方識別出若干營運及管理上的分歧。",
+          "end": "並消除營運上的摩擦。",
+          "distance": 86,
+          "file": "公司/灵宝黄金/公告/markdown/2026/1113_12412819_有關收購附屬公司的50%-1股股權之須予披露及關連交易之補充公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1113/2026111301297_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-reserve-100t",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-04-08",
+      "ddl": "2026-12-31",
+      "title": "各矿山基地阶段性勘探目标：2026 年底提交备案黄金金属储量近百吨",
+      "summary": "2025-04-08《2024 年管理层工作报告及 2025 年展望》提出力争在 2026 年底完成各矿山基地阶段性勘探成果、目标提交备案黄金金属储量近百吨；2025 全年业绩公告重申该目标并将 2026 年全集团勘探预算大幅增至 3.39 亿元。截至 2026 年 8 月，桐柏老湾（+22.94 吨）与新疆华泰（+40.74 吨）已合计新增约 63.7 吨 JORC 矿产资源量，最终「备案储量近百吨」能否达标待 2026 年报验收。",
+      "quote": "力爭在2026年底完成各礦山基地階段性勘探成果，目標提交備案黃金金屬儲量近百噸。",
+      "impact": "距 2026 年底 DDL 仅剩不到 3 周；需注意「矿产资源量」与「提交备案储量」口径差异，重点关注 2026 年报对南山、富金、金蟾等其余基地的汇总备案成果。",
+      "revisions": [
+        {
+          "date": "2025-04-08",
+          "note": "首次在 2025 年展望中提出 2026 年底提交备案黄金金属储量近百吨目标"
+        },
+        {
+          "date": "2026-03-26",
+          "note": "2025 全年业绩公告重申目标正常推进，并将 2026 年勘探预算增至 3.39 亿元"
+        }
+      ],
+      "source": {
+        "doc": "2024 年管理层工作报告及 2025 年展望 / 2025 全年业绩公告",
+        "ref": "id 11619066 · p7；id 12070937 · p33"
+      },
+      "citations": [
+        {
+          "label": "2024 年管理层工作报告及 2025 年展望（首次提出 2026 年底近百吨目标）",
+          "short_label": "2025展望",
+          "announcement_id": "11619066",
+          "start": "力爭在2026年底完成各礦山基地階段性勘探成果",
+          "end": "目標提交備案黃金金屬儲量近百噸。",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2025/0408_11619066_自願性公告2024年管理層工作報告及2025年展望.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040801306_c.pdf"
+        },
+        {
+          "label": "2025 全年业绩公告（2026 勘探预算 3.39 亿元并重申近百吨目标）",
+          "short_label": "2025全年业绩",
+          "announcement_id": "12070937",
+          "start": "2026年全集團勘探預算將增至人民幣3.39億元",
+          "end": "目標提交備案黃金金屬儲量近百噸」的目標正常推進及力爭落地實現",
+          "distance": 46,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0326_12070937_截至二零二五年十二月三十一日止年度之全年業績公佈及建議修改公司章程細則.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032603007_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-proceeds-use",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-26",
+      "ddl": "2026-12-31",
+      "title": "三笔募资合计约 11.47 亿港元余额预期于 2026 年 12 月前悉数动用",
+      "summary": "2026 中期业绩公告披露：2025-03 配售余额 1.51 亿港元、2025-12 可转债余额 2.248 亿港元及 2026-04 先旧后新配售净额 7.707 亿港元（截至 2026-06-30 尚未使用），合计约 11.465 亿港元均预期于 2026 年 12 月或之前按拟定用途（海外金矿并购与 Simberi 兴建、国内资源勘探及一般营运资金）悉数动用。",
+      "quote": "約770.7百萬港元預期於二零二六年十二月或之前按擬定用途悉數動用。",
+      "impact": "三笔募资余额高度集中于 2026 年底前到期动用；若 2026 年报披露大量未动用展期或变更用途，需警惕 Simberi 建设进度不及预期或资金统筹变化。",
+      "source": {
+        "doc": "2026 年中期业绩公告",
+        "ref": "id 12301392 · p40"
+      },
+      "citations": [
+        {
+          "label": "2026 年中期业绩公告（三笔募资余额预期 2026 年 12 月前悉数动用）",
+          "short_label": "2026中报募资用途",
+          "announcement_id": "12301392",
+          "start": "發行股本證券以換取現金",
+          "end": "零二六年十二月或之前悉數動用。",
+          "distance": 360,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0826_12301392_截至二零二六年六月三十日止六個月中期業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082602056_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-domestic-mines-permits",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-26",
+      "ddl": "2026-12-31",
+      "title": "国内主力矿山 2026 年底前重点验收与取证节点（龙头沟尾矿库 / 兴源 100 万吨采矿证）",
+      "summary": "2026 中期业绩公告明确 2026H2 国内矿山攻坚节点：南山分公司龙头沟尾矿库年内完成安全验收、水保验收并投入运行；桐柏兴源力争在年底前完成安全生产许可证延续、取得 100 万吨新采矿许可证（-350 米以上）及扩深生产勘探野外验收评审；金蟾公司 6 万吨/年技改计划 2026 年整体工程过半。",
+      "quote": "同時加快龍頭溝尾礦庫年內完成安全驗收、水保驗收並投入運行。興源公司將力爭在年底前完成安全生產許可證延續、取得100萬噸新採礦許可證（–350米以上）",
+      "impact": "国内主力矿山取证与尾矿库投运直接决定 2027 年国内自产矿金的稳产与扩产斜率，需在 2026 年报中逐项核对兑现情况。",
+      "source": {
+        "doc": "2026 年中期业绩公告",
+        "ref": "id 12301392 · p30"
+      },
+      "citations": [
+        {
+          "label": "2026 年中期业绩公告（龙头沟尾矿库及兴源 100 万吨新采矿证年底节点）",
+          "short_label": "2026H2重点工程",
+          "announcement_id": "12301392",
+          "start": "加快龍頭溝尾礦庫年內完成安全驗收、水保驗收並投入運行。",
+          "end": "取得100萬噸新採礦許可證（–350米以上）",
+          "distance": 21,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0826_12301392_截至二零二六年六月三十日止六個月中期業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082602056_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-08-h1-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-08-26",
+      "title": "2026 年中期业绩：归母净利润 9.72 亿元（+46.5%），暂停派发中期股息",
+      "summary": "H1 2026 收入 79.88 亿元（+2.51%），毛利 18.80 亿元（+65.2%，毛利率由 14.61% 跃升至 23.54%），归母净利润 9.72 亿元（+46.5%，已消化 2.25 亿元其他亏损净额，主因可转债一次性非现金公允价值损失）；Simberi 项目自 4 月并表后 Q2 产量与经营溢利环比增长。董事会决定不派发中期股息（H1 2025 为 0.164 元/股）。",
+      "quote": "董事會不建議就截至二零二六年六月三十日止六個月派發中期股息（截至二零二五年六月三十日止六個月：人民幣0.164元）。",
+      "impact": "剔除可转债一次性非现金损益后，H1 2026 核心经营盈利能力进一步增强；暂停中期派息显示资本配置已全面向 Simberi 并购及扩建倾斜。",
+      "source": {
+        "doc": "2026 年中期业绩公告",
+        "ref": "id 12301392 · p2, p27, p40"
+      },
+      "citations": [
+        {
+          "label": "2026 年中期业绩公告（毛利 18.80 亿元、毛利率 23.54%）",
+          "short_label": "2026中报毛利",
+          "announcement_id": "12301392",
+          "start": "本集團本期間的毛利及毛利率分別為人民幣1,880,255千元及23.54%",
+          "end": "上年同期毛利及毛利率分別為人民幣1,138,179千元及14.61%。",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0826_12301392_截至二零二六年六月三十日止六個月中期業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082602056_c.pdf"
+        },
+        {
+          "label": "2026 年中期业绩公告（不派发中期股息）",
+          "short_label": "暂停中期派息",
+          "announcement_id": "12301392",
+          "start": "董事會不建議就截至二零二六年六月三十日止六個月派發中期股息",
+          "end": "人民幣0.164元）。",
+          "distance": 19,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0826_12301392_截至二零二六年六月三十日止六個月中期業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082602056_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-08-huatai-54t",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2026-08-07",
+      "title": "新疆哈巴河华泰金矿勘查重大突破：JORC 矿产资源量由 13.20 吨跃升至 53.94 吨",
+      "summary": "全资附属哈巴河华泰及控股 60% 华源公司在 4 个相邻探采矿权（22 平方公里）完成三年勘查，SRK 依据 JORC 2012 规范估算截至 2026-06-30 保有金金属量由 2025 年底的 13.20 吨跃升至 53.94 吨（平均品位 1.27 克/吨），净增 40.74 吨（+308.6%）。",
+      "quote": "截止到2026年6月30日，保有資源量由2025年底的13.20噸（如本公司2025年年報所披露）躍升至53.94噸。",
+      "impact": "继桐柏老湾之后又一座国内主力矿山实现超 50 吨级 JORC 资源量突破，显著拉长新疆板块矿山服务年限并支撑 80 万吨/年改扩建。",
+      "source": {
+        "doc": "新疆哈巴河华泰公司勘查工作重大进展公告",
+        "ref": "id 12277595 · p1–p2"
+      },
+      "citations": [
+        {
+          "label": "新疆哈巴河华泰勘查进展公告（保有资源量跃升至 53.94 吨）",
+          "short_label": "华泰增储至53.94吨",
+          "announcement_id": "12277595",
+          "start": "截止到2026年6月30日，保有資源量由2025年底的13.20噸",
+          "end": "躍升至53.94噸。",
+          "distance": 15,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0807_12277595_內幕消息新疆哈巴河華泰公司勘查工作取得重大進展保有金金屬量（礦產資源量）躍升至5.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0807/2026080701186_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-04-topup-placing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-04-22",
+      "title": "完成先旧后新配售 2,981.6 万股新 H 股（26.16 港元/股），净募资 7.71 亿港元",
+      "summary": "以每股 26.16 港元完成先旧后新配售及认购 2,981.6 万股新 H 股（占扩大后总股本 2.16%），净募资约 7.706 亿港元，其中 65%（约 5.009 亿港元）专款用于 Simberi（St Barbara）金矿项目兴建，15% 用于国内矿产勘探，15% 补充营运资金，5% 用于海外并购。",
+      "quote": "本公司自認購事項收取的所得款項淨額（經扣除所有成本及開支後）為約770.6百萬港元，其中(i) 5%（即約38.5百萬港元）將用於收購海外優質金礦資產；(ii) 65%（即約500.9百萬港元）將用於St Barbara金礦項目的興建",
+      "impact": "在 26.16 港元高位精准完成小比例（2.16%）股权融资，大幅厚增资本金并提前为 Simberi 硫化矿扩建储备资金。",
+      "source": {
+        "doc": "完成配售现有股份及先旧后新认购新股份公告",
+        "ref": "id 12116599 · p2"
+      },
+      "citations": [
+        {
+          "label": "完成先旧后新配售公告（26.16 港元配售 2,981.6 万股，净募资 7.706 亿港元）",
+          "short_label": "04-22配售完成",
+          "announcement_id": "12116599",
+          "start": "本公司自認購事項收取的所得款項淨額（經扣除所有成本及開支後）為約770.6百萬港元",
+          "end": "將用於St Barbara金礦項目的興建；",
+          "distance": 46,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0422_12116599_完成配售現有股份及根據一般授權先舊後新認購新股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201893_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-04-cb-converted-q1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-04-21",
+      "title": "11.66 亿港元可转债悉数转股 6,540 万股，计提一次性非现金公允价值损失约 2.6 亿元",
+      "summary": "2025 年 12 月发行的 11.66 亿港元零息可转债因股价大涨触发 130% 强制赎回条款（03-03 发出赎回通知），持有人于 2026-02-03 至 2026-03-19 间按 17.83 港元/股悉数转换为 6,539.54 万股 H 股。受此会计处理影响，2026Q1 录得约 2.6 亿元非现金公允价值变动损失及约 2,210 万元财务费用，致 Q1 账面纯利不低于 2.5 亿元，后续期间不再产生相关损失。",
+      "quote": "該等可換股債券已於轉換期間（由二零二六年二月三日至二零二六年三月十九日）按每股H股17.83港元的換股價悉數轉換為65,395,378股H股。",
+      "impact": "仅发行三个多月即完成全部转股，成功将 11.66 亿港元债务转为永久权益资本、显著降杠杆；Q1 账面利润承压纯属非现金会计扰动。",
+      "source": {
+        "doc": "提前赎回可换股债券通知 / 2026Q1 业绩及可转债会计处理说明",
+        "ref": "id 12038839 · p1–p2；id 12114389 · p2"
+      },
+      "citations": [
+        {
+          "label": "2026-03-03 提前赎回可换股债券通知（触发强制赎回）",
+          "short_label": "03-03强赎通知",
+          "announcement_id": "12038839",
+          "start": "本公司已於2026年3月3日就債券發出贖回通知",
+          "end": "轉換價格為每股17.83港元。",
+          "distance": 128,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0303_12038839_自願性公告提前贖回於二零二六年到期之零息可換股債券之通知.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0303/2026030301913_c.pdf"
+        },
+        {
+          "label": "2026-04-21 Q1 业绩及可转债会计处理说明（悉数转股及 2.6 亿元非现金损失）",
+          "short_label": "04-21转股与会计说明",
+          "announcement_id": "12114389",
+          "start": "按每股H股17.83港元的換股價悉數轉換為65,395,378股H股。",
+          "end": "公允價值變動損失：約人民幣2.6億元；",
+          "distance": 195,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0421_12114389_內幕消息2026年第一季度業績最新情況及關於可轉換債券會計處理對2026財年財務.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0421/2026042101453_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-04-simberi-50pct-done",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-04-02",
+      "title": "完成认购巴布亚新几内亚 Simberi 金矿 50%+1 股股权并表（采矿租约已延至 2038 年）",
+      "summary": "继 2025-12-10 签约（协议总代价 3.7 亿澳元，含调整最终支付 3.89 亿澳元）及 2026-01-28 获批采矿租约延期至 2038 年后，认购目标公司 50%+1 股股权全部先决条件达成并于 2026-04-02 交割并表。Simberi 在产金矿拥有 JORC 黄金资源量 153 吨（品位 1.4 克/吨）、储量 81.2 吨（品位 1.8 克/吨）及年处理 350 万吨选厂。",
+      "quote": "股權配售協議項下所有先決條件均已獲達成或豁免，而根據股權配售協議的條款及條件，認購事項之完成已於二零二六年四月二日落實。",
+      "impact": "灵宝黄金国际化战略的标志性落地，从签约到并表仅耗时不到 4 个月，且在交割前即锁定采矿租约延期至 2038 年，扫清最大合规不确定性。",
+      "source": {
+        "doc": "认购 50%+1 股公告 / 采矿租约延期公告 / 交割完成公告",
+        "ref": "id 11950745 · p2；id 12003041 · p1；id 12092956 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026-01-28 采矿租约延期公告（Simberi 租约延至 2038 年）",
+          "short_label": "租约延至2038",
+          "announcement_id": "12003041",
+          "start": "Simberi已獲批採礦租約延期至2038年",
+          "end": "達成了認購事項先決條件之一。",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0128_12003041_自願性公告採礦租約延期.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0128/2026012800126_c.pdf"
+        },
+        {
+          "label": "2026-04-02 交割完成公告（50%+1 股落实现金交割并表）",
+          "short_label": "04-02交割并表",
+          "announcement_id": "12092956",
+          "start": "認購事項之完成已於二零二六年四月二日落實。",
+          "end": "將於本集團的綜合財務報表內進行併表及記錄。",
+          "distance": 59,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0402_12092956_完成須予披露交易認購目標公司的50%+1股股權.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0402/2026040200046_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-03-fy25-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-26",
+      "title": "2025 年全年业绩创历史新高：归母净利润 15.43 亿元（+121.1%），宣派末期股息 0.05 元",
+      "summary": "FY2025 实现收入 131.43 亿元（+10.76%）、毛利 28.21 亿元（+93.0%）、归母净利润 15.43 亿元（+121.1%），全年矿产金销量首超 6 吨（+16%）；总市值年内由约 40 亿港元飙升至年末约 230 亿港元。宣派末期股息每股 0.05 元（叠加 H1 2025 中期股息 0.164 元，全年合计 0.214 元/股）。",
+      "quote": "本集團全年礦產金銷量超6噸，同比增長約16%；實現淨利潤人民幣約15.55億元，同比增長約122.43%；實現銷售收入人民幣約131.43億元，同比增長約10.76%。",
+      "impact": "金价上行叠加降本增效与产量增长形成戴维斯双击；2025 年底公司现金及受限存款增至 19.60 亿元，为 2026 年海外扩张奠定资产负债表基础。",
+      "source": {
+        "doc": "2025 全年业绩公告 / 2025 末期股息公告",
+        "ref": "id 12070937 · p2, p27；id 12164283 · p1"
+      },
+      "citations": [
+        {
+          "label": "2025 全年业绩公告（矿产金销量超 6 吨、净利润 15.55 亿元创历史新高）",
+          "short_label": "2025全年业绩",
+          "announcement_id": "12070937",
+          "start": "本集團全年礦產金銷量超6噸，同比增長約16%",
+          "end": "實現銷售收入人民幣約131.43億元，同比增長約10.76%。",
+          "distance": 24,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0326_12070937_截至二零二五年十二月三十一日止年度之全年業績公佈及建議修改公司章程細則.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032603007_c.pdf"
+        },
+        {
+          "label": "2025 末期股息更新公告（每股 0.05 人民币 / 0.057237 港元）",
+          "short_label": "2025末期股息",
+          "announcement_id": "12164283",
+          "start": "宣派股息每股0.05RMB",
+          "end": "每股0.057237HKD",
+          "distance": 30,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0519_12164283_截至2025年12月31日止年度末期股息.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0519/2026051901204_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2026-03-stock-connect",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-03-09",
+      "title": "纳入恒生综合指数成份股并正式调入沪港通及深港通（港股通）名单",
+      "summary": "2026 年 3 月 9 日起，灵宝黄金 H 股同步纳入恒生综合指数成份股，并获调入上海及深圳交易所港股通标的证券名单，南向资金投资通道正式开启。",
+      "quote": "本公司H股（「H股」）獲調入滬港通及深港通（統稱「港股通」）標的證券名單，自2026年3月9日起生效。",
+      "impact": "入通后流动性与定价深度显著提升，也是 2026 年 3–4 月可转债顺利触发强赎转股、高位完成先旧后新配售的重要资本市场催化剂。",
+      "source": {
+        "doc": "获调入沪港通及深港通证券名单公告",
+        "ref": "id 12045685 · p1"
+      },
+      "citations": [
+        {
+          "label": "获调入沪港通及深港通证券名单公告（2026-03-09 生效）",
+          "short_label": "调入港股通",
+          "announcement_id": "12045685",
+          "start": "獲調入滬港通及深港通（統稱「港股通」）標的證券名單",
+          "end": "自2026年3月9日起生效。",
+          "distance": 1,
+          "file": "公司/灵宝黄金/公告/markdown/2026/0309_12045685_自願性公告-獲調入滬港通及深港通證券名單.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0309/2026030900698_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2025-12-cb-and-fullcirc2",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-12-01",
+      "title": "发行 11.66 亿港元零息可转债；同期申报第二批 1,836 万股 H 股全流通（至今未落地）",
+      "summary": "2025-12-01 完成发行于 2026 年到期、初始换股价 17.83 港元的 11.66 亿港元零息可转债（净募资 11.52 亿港元），成为出海并购核心弹药。两日后（12-03）公司公告就 1,835.98 万股未上市内资股（占总股本 1.43%）向中国证监会提交第二批 H 股全流通备案，但截至 2026 年 12 月尚未公告完成转换上市。",
+      "quote": "本金總額1,166百萬港元的債券已於2025年12月1日完成發行……已審議及批准本公司若干股東持有的本公司18,359,751股未上市內資股建議實施全流通。",
+      "impact": "零息可转债实现低成本大规模跨境融资；第二批 H 股全流通体量仅占总股本 1.43%，即便后续落地对二级市场供给冲击亦有限。",
+      "source": {
+        "doc": "完成发行 1,166 百万港元零息可转债公告 / 建议实行 H 股全流通公告",
+        "ref": "id 11937760 · p2；id 11940603 · p1"
+      },
+      "citations": [
+        {
+          "label": "完成发行 1,166 百万港元零息可转债公告（2025-12-01）",
+          "short_label": "11.66亿可转债发行",
+          "announcement_id": "11937760",
+          "start": "本金總額1,166百萬港元的債券已於2025年12月1日完成發行。",
+          "end": "",
+          "distance": 0,
+          "file": "公司/灵宝黄金/公告/markdown/2025/1201_11937760_根據一般性授權完成發行1,166百萬港元於2026年到期之零息可轉換債券.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1201/2025120103852_c.pdf"
+        },
+        {
+          "label": "建议实行 H 股全流通公告（1,835.98 万股内资股提交证监会备案）",
+          "short_label": "第二批全流通申报",
+          "announcement_id": "11940603",
+          "start": "持有的本公司18,359,751股未上市內資股",
+          "end": "本公司已就H股全流通向中國證監會提交備案。",
+          "distance": 39,
+          "file": "公司/灵宝黄金/公告/markdown/2025/1203_11940603_內幕消息本公司建議實行H股全流通.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1203/2025120300115_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2025-11-laowan-54t",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-11-23",
+      "title": "桐柏老湾金矿区完成全区勘探：JORC 金金属量增长 73% 至 54.51 吨",
+      "summary": "全资附属桐柏兴源在老湾金矿区 -350 米以上完成历时 3 年的全区勘探，首次发布 SRK 编制的 JORC 2012 矿产资源量报告：截至 2025-09-30 保有金金属量 54.51 吨（平均品位 4.28 克/吨），较 2024 年底 31.57 吨大增 22.94 吨（+73%），且 -350 米以下深部矿化仍未封闭（最深见矿标高 -1,284 米）。",
+      "quote": "截至2025年9月30日的桐柏老灣金礦區的金金屬量（礦產資源量）為175.3萬盎司（54.51噸）……增幅達73%。",
+      "impact": "高品位（4.28 克/吨）国内主力矿山首次按国际 JORC 规范披露资源量并大幅增储，为兴源公司申请 100 万吨新采矿证与产能扩张奠定基础。",
+      "source": {
+        "doc": "桐柏老湾金矿区勘探进展公告",
+        "ref": "id 11925370 · p1–p2"
+      },
+      "citations": [
+        {
+          "label": "桐柏老湾金矿区勘探进展公告（金金属量增长 73% 至 54.51 吨）",
+          "short_label": "老湾增储至54.51吨",
+          "announcement_id": "11925370",
+          "start": "截至2025年9月30日的桐柏老灣金礦區的金金屬量（礦產資源量）為175.3萬盎司（54.51噸）",
+          "end": "增幅達73%。",
+          "distance": 66,
+          "file": "公司/灵宝黄金/公告/markdown/2025/1123_11925370_內幕消息&mdash;桐柏老灣金礦區完成全區勘探工作，金金屬量（礦產資源量）增長.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1123/2025112300176_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lb-2025-01-fullcirc-placing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-01-23",
+      "title": "完成首轮 3.86 亿股 H 股全流通，3 月配售 4,350 万股净募资 2.29 亿港元启动出海并购",
+      "summary": "2025-01-23 完成 3.8558 亿股内资股转换 H 股全流通，H 股占比由 54.40% 跃升至 85.41%；随后于 2025-03-18 以每股 5.38 港元完成配售 4,350 万股新 H 股，净募资约 2.2879 亿港元专项用于黄金行业并购（其中 7,780 万港元随后投入厄瓜多尔王朝金矿母公司泰坦矿业战略投资）。",
+      "quote": "將合共385,578,033股內資股轉換為H股已於2025年1月23日完成……配售事項所得款項淨額約為228.79百萬港元。本公司擬將該等所得款項淨額用於可能的併購機會。",
+      "impact": "H 股全流通理顺股权结构并打开流通盘市值上限（为 2026 年纳入恒生综指与港股通铺平道路），3 月配售则正式吹响海外并购号角。",
+      "source": {
+        "doc": "完成 H 股全流通公告 / 完成根据一般授权配售新 H 股公告",
+        "ref": "id 11518650 · p1；id 11573992 · p2"
+      },
+      "citations": [
+        {
+          "label": "完成 H 股全流通公告（3.86 亿股内资股转 H 股）",
+          "short_label": "首轮H股全流通",
+          "announcement_id": "11518650",
+          "start": "將合共385,578,033股內資股轉換為H股已於2025年1月23日完成",
+          "end": "於2025年1月24日上午九時正開始於聯交所上市。",
+          "distance": 8,
+          "file": "公司/灵宝黄金/公告/markdown/2025/0123_11518650_內幕消息完成H股全流通.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0123/2025012300342_c.pdf"
+        },
+        {
+          "label": "完成配售新 H 股公告（5.38 港元配售 4,350 万股，净募资 2.29 亿港元）",
+          "short_label": "2025-03配售",
+          "announcement_id": "11573992",
+          "start": "配售事項所得款項淨額約為228.79百萬港元。",
+          "end": "本公司擬將該等所得款項淨額用於可能的併購機會。",
+          "distance": 0,
+          "file": "公司/灵宝黄金/公告/markdown/2025/0318_11573992_完成根據一般授權配售新H股.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0318/2025031800522_c.pdf"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
