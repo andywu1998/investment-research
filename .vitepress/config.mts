@@ -165,6 +165,14 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
       items.push({ text: '公司总览', link: toWebLink(path.join(companyRel, 'README.md')) })
     }
 
+    if (fs.existsSync(path.join(companyAbs, '时间轴.html'))) {
+      items.push({
+        text: '时间轴与承诺对账',
+        link: `/公司/${c.dirName}/时间轴.html`,
+        target: '_self',
+      })
+    }
+
     const noteItems = listMdFilesInDir(
       path.join(companyAbs, '笔记'),
       path.join(companyRel, '笔记'),
@@ -366,6 +374,13 @@ export default defineConfig({
       const srcMd = path.join(COMPANIES_DIR, c.dirName, '公告', 'markdown')
       const dstMd = path.join(siteConfig.outDir, 'raw-md', '公司', c.dirName, '公告', 'markdown')
       copyDirRecursive(srcMd, dstMd)
+
+      const srcTimeline = path.join(COMPANIES_DIR, c.dirName, '时间轴.html')
+      if (fs.existsSync(srcTimeline)) {
+        const dstTimelineDir = path.join(siteConfig.outDir, '公司', c.dirName)
+        fs.mkdirSync(dstTimelineDir, { recursive: true })
+        fs.copyFileSync(srcTimeline, path.join(dstTimelineDir, '时间轴.html'))
+      }
     }
   },
 
