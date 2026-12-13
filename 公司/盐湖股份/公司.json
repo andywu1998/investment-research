@@ -1,0 +1,20 @@
+{
+  "name_zh": "盐湖股份",
+  "name_hans": "盐湖股份",
+  "name_en": "Qinghai Salt Lake Industry Co., Ltd.",
+  "code": "000792",
+  "exchange": "SZSE",
+  "cninfo_org_id": "gssz0000792",
+  "cninfo_column": "szse",
+  "listing_date": "1997-09-04",
+  "industry": "钾肥与盐湖提锂（基础化工 / 新能源锂盐）",
+  "website": "https://www.qhyhgf.com",
+  "ir_page": "https://www.qhyhgf.com",
+  "notes": "A 股（000792.SZ）。巨潮资讯网内部 orgId=gssz0000792，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "盐湖股份",
+    "000792",
+    "000792.SZ",
+    "Qinghai Salt Lake Industry Co., Ltd."
+  ]
+}
