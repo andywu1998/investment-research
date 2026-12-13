@@ -1,0 +1,20 @@
+{
+  "name_zh": "中广核技",
+  "name_hans": "中广核技",
+  "name_en": "CGN Nuclear Technology Development Co., Ltd.",
+  "code": "000881",
+  "exchange": "SZSE",
+  "cninfo_org_id": "gssz0000881",
+  "cninfo_column": "szse",
+  "listing_date": "1998-06-26",
+  "industry": "核技术应用（电子加速器 / 改性高分子材料 / 辐照加工 / 核医学）",
+  "website": "https://www.cgnnt.com.cn",
+  "ir_page": "https://www.cgnnt.com.cn",
+  "notes": "A 股（000881.SZ）。巨潮资讯网内部 orgId=gssz0000881，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "中广核技",
+    "000881",
+    "000881.SZ",
+    "CGN Nuclear Technology Development Co., Ltd."
+  ]
+}
