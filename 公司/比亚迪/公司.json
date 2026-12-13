@@ -1,0 +1,20 @@
+{
+  "name_zh": "比亚迪",
+  "name_hans": "比亚迪",
+  "name_en": "BYD Company Limited",
+  "code": "002594",
+  "exchange": "SZSE",
+  "cninfo_org_id": "gshk0001211",
+  "cninfo_column": "szse",
+  "listing_date": "2011-06-30",
+  "industry": "新能源汽车、动力电池与电子代工",
+  "website": "https://www.byd.com",
+  "ir_page": "https://www.byd.com",
+  "notes": "A 股（002594.SZ）。巨潮资讯网内部 orgId=gshk0001211，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "比亚迪",
+    "002594",
+    "002594.SZ",
+    "BYD Company Limited"
+  ]
+}
