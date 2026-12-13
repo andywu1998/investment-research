@@ -1,0 +1,23 @@
+{
+  "name_zh": "中國金茂",
+  "name_hans": "中国金茂",
+  "name_en": "China Jinmao Holdings Group Limited",
+  "code": "00817",
+  "exchange": "HKEX",
+  "hkex_stock_id": 17178,
+  "listing_date": "2007-08-17",
+  "industry": "城市运营与高端房地产开发 / 央企房企",
+  "website": "https://www.chinajinmao.cn",
+  "ir_page": "https://www.chinajinmao.cn",
+  "notes": "港股主板上市（00817.HK，2007-08-17 挂牌），中国中化控股旗下城市运营平台与高端房地产开发商。港交所披露易内部 stockId 由 scripts/fetch_manifest.py 首次运行时自动通过 prefix.do 解析。默认收录 2025-01-01 至今的全部港交所披露。",
+  "aliases": [
+    "中国金茂",
+    "中國金茂",
+    "金茂",
+    "中国金茂控股",
+    "China Jinmao",
+    "Jinmao",
+    "817",
+    "00817"
+  ]
+}

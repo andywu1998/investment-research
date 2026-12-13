@@ -1,0 +1,49 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 590.53,
+    "FY2025": 593.71,
+    "H1 2025": 251.13,
+    "H1 2026": 214.18
+  },
+  "ttm": {
+    "formula": "最新年报 − 上年同期半年报 + 本期半年报",
+    "fy": "FY2025",
+    "h1_current": "H1 2026",
+    "h1_prior": "H1 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 59371324,
+      "announcement_id": "12064213",
+      "where": "截至二零二五年十二月三十一日止年度業績公告 · 第 152 页（年报第 151 页）合併損益表「收入」",
+      "markdown": "公告/markdown/2026/0324_12064213_截至二零二五年十二月三十一日止年度業績公告.md"
+    },
+    "FY2024": {
+      "value_thousand_cny": 59052954,
+      "announcement_id": "12064213",
+      "where": "截至二零二五年十二月三十一日止年度業績公告 · 第 152 页（年报第 151 页）2024 年比较数字"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 21418171,
+      "announcement_id": "12297554",
+      "where": "截至2026年6月30日止六個月中期業績公告 · 第 62 页（中报第 60 页）中期簡明綜合損益表「收入」",
+      "markdown": "公告/markdown/2026/0825_12297554_截至2026年6月30日止六個月中期業績公告.md"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 25112612,
+      "announcement_id": "12297554",
+      "where": "截至2026年6月30日止六個月中期業績公告 · 第 62 页（中报第 60 页）2025 年同期比较数字"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "中国金茂按人民币报告、港股市值按港元计价，PS 对汇率敏感。作为房地产开发与城市运营央企，结转收入滞后于签约销售且毛利率受前期高地价存货与减值计提影响（2026H1 毛利率 11.6% vs 2025FY 15.5%），除 PS(TTM) 外建议结合 PB（母公司所有者应占权益 546.32 亿元，含永续证券口径需剔除普通股净资产折算）、签约销售额（2025 年 1,135 亿元）及有息负债/永续债结构综合评估。"
+}
