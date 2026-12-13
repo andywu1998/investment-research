@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -1472,6 +1473,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
   }
 
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
   function renderTimelineCard(item) {
     const st = STATUS_META[item.computedStatus];
     const trust = TRUST_META[item.source_trust] || TRUST_META.official;
@@ -1516,7 +1538,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           ${renderTrackStrip(item)}
           <div class="card-foot">
             <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
-            <span style="color:var(--accent);font-weight:600;">查看详情 →</span>
+            <span style="display:inline-flex;align-items:center;gap:10px;">
+              ${Array.isArray(item.citations) && item.citations.length && item.citations[0].file
+                ? `<a class="cite-jump-link" href="${esc(buildViewerUrl(item.citations[0], item, 0))}" onclick="event.stopPropagation()" style="color:#ea580c;font-weight:700;text-decoration:none;">📌 原文划线 ↗</a>`
+                : ""}
+              <span style="color:var(--accent);font-weight:600;">查看详情 →</span>
+            </span>
           </div>
         </div>
       </article>
@@ -1682,9 +1709,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       `
       : "";
 
-    const sourceLink = item.source?.url
-      ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>`
-      : "";
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
 
     document.getElementById("drawerContent").innerHTML = `
       <div class="drawer-handle"></div>
@@ -1718,11 +1763,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       ` : ""}
       ${revHtml}
       <div>
-        <h4 class="drawer-section-title">出处核验</h4>
-        <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-secondary);">
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
           ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
         </p>
-        ${sourceLink}
+        ${citeLinksHtml}
       </div>
     `;
 
@@ -1763,12 +1808,133 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 """
 
 
-def build_company_timeline(company_dir: Path) -> Path:
+def _load_manifest_map(company_dir: Path) -> dict[str, dict[str, str]]:
+    manifest = company_dir / "公告" / "manifest.jsonl"
+    result: dict[str, dict[str, str]] = {}
+    if not manifest.exists():
+        return result
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            rec = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        ann_id = str(rec.get("id", "")).strip()
+        if not ann_id:
+            continue
+        md_rel = (rec.get("markdown") or {}).get("path", "")
+        pdf_url = rec.get("url_zh") or rec.get("url_en") or (rec.get("local") or {}).get("source_url", "")
+        result[ann_id] = {
+            "file": f"公司/{company_dir.name}/公告/{md_rel}" if md_rel else "",
+            "pdf": pdf_url or "",
+        }
+    return result
+
+
+def _strip_md_for_match(text: str) -> str:
+    # Strip YAML frontmatter
+    if text.startswith("---\n"):
+        end_fm = text.find("\n---\n", 4)
+        if end_fm != -1:
+            text = text[end_fm + 5 :]
+    # Strip HTML comments & simple inline tags/markdown markers so matching mirrors viewer.html DOM text
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"\*\*([^*]+)\*\*", r"\1", text)
+    text = re.sub(r"^\s*#{1,6}\s+", "", text, flags=re.M)
+    text = re.sub(r"^\s*\|?[\s:-]+\|[\s|:-]*$", "", text, flags=re.M)
+    text = text.replace("|", "").replace("`", "")
+    return text
+
+
+def _norm_text(s: str) -> str:
+    return "".join(s.split()).lower()
+
+
+def _verify_anchor(md_path: Path, start: str, end: str, distance: int | None) -> tuple[int, int | None]:
+    if not md_path.exists() or not start:
+        return (0, None)
+    raw = md_path.read_text(encoding="utf-8", errors="ignore")
+    norm = _norm_text(_strip_md_for_match(raw))
+    n_start = _norm_text(start)
+    n_end = _norm_text(end)
+    if not n_start:
+        return (0, None)
+
+    starts: list[int] = []
+    pos = 0
+    while True:
+        idx = norm.find(n_start, pos)
+        if idx == -1:
+            break
+        starts.append(idx)
+        pos = idx + 1
+    if not starts:
+        return (0, None)
+    if not n_end:
+        return (len(starts), 0)
+
+    tol = max(40, round(distance * 0.45)) if distance is not None else 800
+    best_gap: int | None = None
+    best_err: int | None = None
+    matches = 0
+    for sp in starts:
+        after = sp + len(n_start)
+        min_e = max(after, after + distance - tol) if distance is not None else after
+        max_e = after + distance + tol if distance is not None else after + 800
+        ep = norm.find(n_end, min_e)
+        while ep != -1 and ep <= max_e:
+            matches += 1
+            gap = ep - after
+            err = abs(gap - distance) if distance is not None else gap
+            if best_err is None or err < best_err:
+                best_err = err
+                best_gap = gap
+            ep = norm.find(n_end, ep + 1)
+    return (matches, best_gap)
+
+
+def build_company_timeline(company_dir: Path, verify: bool = True) -> Path:
     json_path = company_dir / "时间轴.json"
     if not json_path.exists():
         raise FileNotFoundError(f"未找到数据文件: {json_path}")
 
     data = json.loads(json_path.read_text(encoding="utf-8"))
+    manifest_map = _load_manifest_map(company_dir)
+
+    # Resolve announcement_id -> file/pdf and optionally verify anchor uniqueness
+    warn_count = 0
+    ok_count = 0
+    for ev in data.get("events", []):
+        for ci, cite in enumerate(ev.get("citations") or []):
+            ann_id = str(cite.get("announcement_id", "")).strip()
+            if ann_id and ann_id in manifest_map:
+                if not cite.get("file"):
+                    cite["file"] = manifest_map[ann_id]["file"]
+                if not cite.get("pdf"):
+                    cite["pdf"] = manifest_map[ann_id]["pdf"]
+            if verify and cite.get("file") and cite.get("start"):
+                md_abs = ROOT_DIR / cite["file"]
+                matches, gap = _verify_anchor(
+                    md_abs,
+                    cite.get("start", ""),
+                    cite.get("end", ""),
+                    cite.get("distance"),
+                )
+                if matches == 1:
+                    ok_count += 1
+                elif matches > 1:
+                    ok_count += 1
+                    print(f"  [WARN] {ev['id']}[{ci}] 命中 {matches} 处（取最近 gap={gap}）: {cite.get('label')}")
+                else:
+                    warn_count += 1
+                    print(f"  [MISS] {ev['id']}[{ci}] 未命中: {cite.get('label')} -> {cite.get('file')}")
+
+    if verify and (ok_count or warn_count):
+        print(f"  锚点校验: 命中 {ok_count} 条，未命中 {warn_count} 条")
+
     company = data.get("company", {})
     title = f"{company.get('name', company_dir.name)} ({company.get('code', '')}) · 公司时间轴与承诺对账"
     safe_json = json.dumps(data, ensure_ascii=False, indent=2).replace("</script>", "<\\/script>")

@@ -381,6 +381,28 @@ export default defineConfig({
         fs.mkdirSync(dstTimelineDir, { recursive: true })
         fs.copyFileSync(srcTimeline, path.join(dstTimelineDir, '时间轴.html'))
       }
+
+      // Sync any non-announcement markdown files referenced by 时间轴.json so viewer.html can highlight them
+      const srcTimelineJson = path.join(COMPANIES_DIR, c.dirName, '时间轴.json')
+      if (fs.existsSync(srcTimelineJson)) {
+        try {
+          const tlData = JSON.parse(fs.readFileSync(srcTimelineJson, 'utf-8'))
+          for (const ev of tlData.events || []) {
+            for (const cite of ev.citations || []) {
+              const relFile: string = cite?.file || ''
+              if (!relFile || relFile.includes('..') || relFile.includes('/公告/markdown/')) continue
+              const absSrc = path.join(ROOT_DIR, relFile)
+              if (fs.existsSync(absSrc) && fs.statSync(absSrc).isFile()) {
+                const absDst = path.join(siteConfig.outDir, 'raw-md', relFile)
+                fs.mkdirSync(path.dirname(absDst), { recursive: true })
+                fs.copyFileSync(absSrc, absDst)
+              }
+            }
+          }
+        } catch {
+          // ignore malformed timeline json
+        }
+      }
     }
   },
 

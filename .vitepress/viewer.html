@@ -180,6 +180,114 @@
     }
     mark.hit { background: var(--mark-bg); color: inherit; padding: 0 2px; border-radius: 2px; }
     mark.hit.active { background: var(--mark-active); color: #fff; }
+    mark.citation-hl {
+      background: rgba(250, 204, 21, 0.42);
+      border-bottom: 2.5px solid #ea580c;
+      color: inherit;
+      padding: 1px 1px;
+      border-radius: 2px;
+      scroll-margin-top: 130px;
+    }
+    @media (prefers-color-scheme: dark) {
+      mark.citation-hl {
+        background: rgba(234, 179, 8, 0.30);
+        border-bottom-color: #fb923c;
+      }
+    }
+    .cite-tag-inline {
+      display: inline-block;
+      margin-right: 4px;
+      padding: 0 5px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.5;
+      border-radius: 4px;
+      background: #ea580c;
+      color: #fff;
+      vertical-align: middle;
+      user-select: none;
+    }
+    .cite-bar {
+      position: sticky;
+      top: 52px;
+      z-index: 19;
+      background: #fffbeb;
+      border-bottom: 1px solid #fde68a;
+      color: #78350f;
+      padding: 8px 16px;
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .cite-bar.visible { display: flex; }
+    .cite-bar.editing {
+      background: #eff6ff;
+      border-bottom-color: #bfdbfe;
+      color: #1e3a8a;
+    }
+    @media (prefers-color-scheme: dark) {
+      .cite-bar { background: #2c2210; border-bottom-color: #78350f; color: #fde68a; }
+      .cite-bar.editing { background: #172554; border-bottom-color: #1d4ed8; color: #bfdbfe; }
+    }
+    .cite-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .cite-bar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .cite-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #ea580c;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .cite-badge.ok { background: #059669; }
+    .cite-badge.warn { background: #dc2626; }
+    .cite-preview-meta {
+      width: 100%;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      opacity: 0.9;
+      word-break: break-all;
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      z-index: 99;
+      display: none;
+    }
+    .toast.show { display: block; }
+    @media (max-width: 680px) {
+      .topbar { position: static; padding: 8px 10px; gap: 6px; }
+      .title-wrap { flex: 1 1 100%; order: -1; font-size: 13.5px; }
+      .search-box input { width: 118px; font-size: 14px; }
+      main { padding: 14px 12px 72px; }
+      .cite-bar { top: 0; padding: 8px 10px; font-size: 12.5px; }
+    }
   </style>
 </head>
 <body>
@@ -196,16 +304,333 @@
     <a id="pdfBtn" class="btn btn-primary" style="display:none" href="#">港交所 PDF</a>
     <a id="ghBtn" class="btn" style="display:none" href="#">GitHub</a>
   </header>
+  <div id="citeBar" class="cite-bar">
+    <div class="cite-bar-left">
+      <span id="citeStatusBadge" class="cite-badge">📌 引用划线</span>
+      <strong id="citeEventTitle"></strong>
+      <span id="citeHint"></span>
+    </div>
+    <div class="cite-bar-actions">
+      <button id="jumpCiteBtn" class="btn" type="button">📍 回到划线</button>
+      <button id="editCiteBtn" class="btn btn-primary" type="button">✏️ 调整划线</button>
+      <button id="applySelBtn" class="btn btn-primary" type="button" style="display:none;">✓ 预览选区</button>
+      <button id="saveCiteBtn" class="btn btn-primary" type="button" style="display:none;">💾 保存划线</button>
+      <button id="copyPatchBtn" class="btn" type="button" style="display:none;">📋 复制补丁</button>
+      <button id="cancelEditBtn" class="btn" type="button" style="display:none;">退出</button>
+    </div>
+    <div id="citePreviewMeta" class="cite-preview-meta" style="display:none;"></div>
+  </div>
   <main>
     <div id="content" class="status">正在加载公告全文...</div>
   </main>
+  <div id="toast" class="toast"></div>
 
   <script>
     const params = new URLSearchParams(location.search);
     const file = params.get('file') || '';
     const back = params.get('back') || './';
     const pdf = params.get('pdf') || '';
+    const company = params.get('company') || '';
+    const eventId = params.get('eventId') || '';
+    const eventTitle = params.get('eventTitle') || '';
+    const citeIdx = Number(params.get('citeIdx') || '0');
     const GITHUB_REPO = 'https://github.com/andywu1998/investment-research';
+
+    const overrideKey = eventId ? `timeline-cite-override:${company}:${eventId}:${citeIdx}` : '';
+    let activeAnchor = null;
+    if (params.get('hlStart')) {
+      activeAnchor = {
+        start: params.get('hlStart') || '',
+        end: params.get('hlEnd') || '',
+        distance: params.get('hlDist') !== null && params.get('hlDist') !== '' ? Number(params.get('hlDist')) : null,
+      };
+    }
+    if (overrideKey) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(overrideKey) || 'null');
+        if (saved && saved.start) activeAnchor = saved;
+      } catch {}
+    }
+
+    const citeBar = document.getElementById('citeBar');
+    const citeStatusBadge = document.getElementById('citeStatusBadge');
+    const citeEventTitleEl = document.getElementById('citeEventTitle');
+    const citeHintEl = document.getElementById('citeHint');
+    const citePreviewMeta = document.getElementById('citePreviewMeta');
+    const jumpCiteBtn = document.getElementById('jumpCiteBtn');
+    const editCiteBtn = document.getElementById('editCiteBtn');
+    const applySelBtn = document.getElementById('applySelBtn');
+    const saveCiteBtn = document.getElementById('saveCiteBtn');
+    const copyPatchBtn = document.getElementById('copyPatchBtn');
+    const cancelEditBtn = document.getElementById('cancelEditBtn');
+    const toastEl = document.getElementById('toast');
+
+    let isEditCiteMode = false;
+    let draftAnchor = null;
+    let firstCiteMark = null;
+    let studioAvailable = false;
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toastEl.classList.remove('show'), 2600);
+    }
+
+    function normalizeText(s) {
+      return String(s || '').replace(/\s+/g, '').toLowerCase();
+    }
+
+    function buildDomTextIndex(root) {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      const map = [];
+      let norm = '';
+      let node;
+      while ((node = walker.nextNode())) {
+        if (node.parentElement && node.parentElement.classList.contains('cite-tag-inline')) continue;
+        const val = node.nodeValue || '';
+        for (let i = 0; i < val.length; i++) {
+          const ch = val[i];
+          if (/\s/.test(ch)) continue;
+          norm += ch.toLowerCase();
+          map.push({ node, offset: i });
+        }
+      }
+      return { norm, map };
+    }
+
+    function findAnchorSpan(norm, anchor) {
+      if (!anchor || !anchor.start) return null;
+      const nStart = normalizeText(anchor.start);
+      const nEnd = normalizeText(anchor.end || '');
+      if (!nStart) return null;
+
+      const startPositions = [];
+      let pos = 0;
+      while ((pos = norm.indexOf(nStart, pos)) !== -1) {
+        startPositions.push(pos);
+        pos += 1;
+      }
+      if (!startPositions.length) return null;
+
+      if (!nEnd) {
+        return { s: startPositions[0], e: startPositions[0] + nStart.length, matches: startPositions.length };
+      }
+
+      const targetDist = typeof anchor.distance === 'number' && !Number.isNaN(anchor.distance) ? anchor.distance : null;
+      const tol = targetDist !== null ? Math.max(40, Math.round(targetDist * 0.45)) : 800;
+      let best = null;
+      let matchCount = 0;
+
+      for (const sp of startPositions) {
+        const afterStart = sp + nStart.length;
+        const minEnd = targetDist !== null ? Math.max(afterStart, afterStart + targetDist - tol) : afterStart;
+        const maxEnd = targetDist !== null ? afterStart + targetDist + tol : afterStart + 800;
+        let ep = norm.indexOf(nEnd, minEnd);
+        while (ep !== -1 && ep <= maxEnd) {
+          matchCount++;
+          const gap = ep - afterStart;
+          const err = targetDist !== null ? Math.abs(gap - targetDist) : gap;
+          if (!best || err < best.err) {
+            best = { s: sp, e: ep + nEnd.length, err, gap };
+          }
+          ep = norm.indexOf(nEnd, ep + 1);
+        }
+      }
+      if (!best) return null;
+      return { s: best.s, e: best.e, matches: matchCount, gap: best.gap };
+    }
+
+    function applyCitationHighlight(anchor, shouldScroll = true) {
+      firstCiteMark = null;
+      if (!anchor || !anchor.start) {
+        if (eventId || eventTitle) {
+          citeBar.classList.add('visible');
+          citeEventTitleEl.textContent = eventTitle || eventId;
+          citeStatusBadge.textContent = '📌 待划线';
+          citeStatusBadge.className = 'cite-badge warn';
+          citeHintEl.textContent = '尚未设置锚点，点右侧「调整划线」直接拖选';
+        }
+        return false;
+      }
+
+      citeBar.classList.add('visible');
+      citeEventTitleEl.textContent = eventTitle || '时间轴引用原文';
+
+      const { norm, map } = buildDomTextIndex(contentEl);
+      const span = findAnchorSpan(norm, anchor);
+      if (!span) {
+        citeStatusBadge.textContent = '⚠️ 未命中';
+        citeStatusBadge.className = 'cite-badge warn';
+        citeHintEl.textContent = '未在当前文档找到锚点，请点「调整划线」重新框选';
+        return false;
+      }
+
+      // Group contiguous ranges per text node (apply in reverse order so offsets stay valid)
+      const segments = [];
+      let curNode = null, segStart = -1, segEnd = -1;
+      for (let k = span.s; k < span.e; k++) {
+        const { node, offset } = map[k];
+        if (node === curNode) {
+          segEnd = offset + 1;
+        } else {
+          if (curNode) segments.push({ node: curNode, start: segStart, end: segEnd });
+          curNode = node;
+          segStart = offset;
+          segEnd = offset + 1;
+        }
+      }
+      if (curNode) segments.push({ node: curNode, start: segStart, end: segEnd });
+
+      for (let idx = segments.length - 1; idx >= 0; idx--) {
+        const seg = segments[idx];
+        const text = seg.node.nodeValue;
+        const frag = document.createDocumentFragment();
+        if (seg.start > 0) frag.appendChild(document.createTextNode(text.slice(0, seg.start)));
+        const mark = document.createElement('mark');
+        mark.className = 'citation-hl';
+        if (idx === 0) {
+          const pill = document.createElement('span');
+          pill.className = 'cite-tag-inline';
+          pill.textContent = '📌 引用';
+          mark.appendChild(pill);
+          firstCiteMark = mark;
+        }
+        mark.appendChild(document.createTextNode(text.slice(seg.start, seg.end)));
+        frag.appendChild(mark);
+        if (seg.end < text.length) frag.appendChild(document.createTextNode(text.slice(seg.end)));
+        seg.node.parentNode.replaceChild(frag, seg.node);
+      }
+
+      citeStatusBadge.textContent = span.matches === 1 ? '✓ 已精准划线' : `✓ 已划线 (${span.matches}处取最近)`;
+      citeStatusBadge.className = 'cite-badge ok';
+      citeHintEl.textContent = anchor.end ? `头尾锚点 · 距离 ${span.gap ?? anchor.distance ?? 0} 字` : '关键字精准命中';
+
+      if (shouldScroll && firstCiteMark) {
+        setTimeout(() => firstCiteMark.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+      }
+      return true;
+    }
+
+    function extractAnchorFromSelection() {
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed) return null;
+      const raw = sel.toString().trim();
+      const cleaned = raw.replace(/\s+/g, '');
+      if (cleaned.length < 4) return null;
+
+      // Build clean anchor from raw text (keeping original casing/punctuation, stripping newlines)
+      const compact = raw.replace(/[\r\n]+/g, ' ').replace(/\s{2,}/g, ' ').trim();
+      const { norm } = buildDomTextIndex(contentEl);
+
+      if (cleaned.length <= 24) {
+        return { start: compact, end: '', distance: 0 };
+      }
+
+      // Auto-expand head/tail length until unique in document
+      for (const len of [12, 16, 20, 26]) {
+        const startStr = cleaned.slice(0, len);
+        const endStr = cleaned.slice(-len);
+        const dist = Math.max(0, cleaned.length - len * 2);
+        const candidate = { start: startStr, end: endStr, distance: dist };
+        const check = findAnchorSpan(norm, candidate);
+        if (check && check.matches === 1) return candidate;
+      }
+      const len = 14;
+      return {
+        start: cleaned.slice(0, len),
+        end: cleaned.slice(-len),
+        distance: Math.max(0, cleaned.length - len * 2),
+      };
+    }
+
+    function setEditMode(on) {
+      isEditCiteMode = on;
+      citeBar.classList.toggle('editing', on);
+      editCiteBtn.style.display = on ? 'none' : 'inline-flex';
+      applySelBtn.style.display = on ? 'inline-flex' : 'none';
+      saveCiteBtn.style.display = on && draftAnchor ? 'inline-flex' : 'none';
+      copyPatchBtn.style.display = on && draftAnchor ? 'inline-flex' : 'none';
+      cancelEditBtn.style.display = on ? 'inline-flex' : 'none';
+      if (on) {
+        citeHintEl.textContent = '在正文拖选/长按选中新段落，点「预览选区」确认';
+      } else {
+        draftAnchor = null;
+        citePreviewMeta.style.display = 'none';
+        paint(false);
+      }
+    }
+
+    jumpCiteBtn.addEventListener('click', () => {
+      if (firstCiteMark) firstCiteMark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+    editCiteBtn.addEventListener('click', () => setEditMode(true));
+    cancelEditBtn.addEventListener('click', () => setEditMode(false));
+
+    applySelBtn.addEventListener('click', () => {
+      const extracted = extractAnchorFromSelection();
+      if (!extracted) {
+        showToast('请先在正文选中至少 4 个字');
+        return;
+      }
+      draftAnchor = extracted;
+      window.getSelection().removeAllRanges();
+      paintBase();
+      applyCitationHighlight(draftAnchor, false);
+      saveCiteBtn.style.display = 'inline-flex';
+      copyPatchBtn.style.display = 'inline-flex';
+      citePreviewMeta.style.display = 'block';
+      citePreviewMeta.textContent = `预览锚点：start="${draftAnchor.start}" | end="${draftAnchor.end}" | distance=${draftAnchor.distance}`;
+      showToast('已预览新划线，满意请点「保存划线」');
+    });
+
+    function buildPatchObject() {
+      return {
+        company,
+        event_id: eventId,
+        citation_index: citeIdx,
+        file,
+        start: draftAnchor.start,
+        end: draftAnchor.end,
+        distance: draftAnchor.distance,
+      };
+    }
+
+    copyPatchBtn.addEventListener('click', async () => {
+      if (!draftAnchor) return;
+      const text = JSON.stringify(buildPatchObject(), null, 2);
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('已复制划线补丁 JSON，发给 Agent 即可永久写回');
+      } catch {
+        prompt('请手动复制以下划线补丁 JSON：', text);
+      }
+    });
+
+    saveCiteBtn.addEventListener('click', async () => {
+      if (!draftAnchor) return;
+      activeAnchor = { ...draftAnchor };
+      if (overrideKey) {
+        localStorage.setItem(overrideKey, JSON.stringify(activeAnchor));
+      }
+      if (studioAvailable && company && eventId) {
+        try {
+          const resp = await fetch('/api/update-citation', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(buildPatchObject()),
+          });
+          const res = await resp.json();
+          if (resp.ok && res.ok) {
+            showToast('✓ 已直接写回 时间轴.json 并重建页面！');
+            setEditMode(false);
+            return;
+          }
+        } catch {}
+      }
+      showToast('已保存到本机浏览器；线上模式可点「复制补丁」写回仓库');
+      setEditMode(false);
+    });
 
     const backBtn = document.getElementById('backBtn');
     const docTitle = document.getElementById('docTitle');
@@ -356,7 +781,7 @@
       return out.join('\n');
     }
 
-    function paint() {
+    function paint(shouldScrollCite = true) {
       if (isRawMode) {
         contentEl.className = 'raw-view';
         contentEl.textContent = rawText;
@@ -365,6 +790,9 @@
         contentEl.className = 'md-body';
         contentEl.innerHTML = renderedHtml;
         toggleBtn.textContent = '切换纯文本';
+      }
+      if (activeAnchor || eventId || eventTitle) {
+        applyCitationHighlight(draftAnchor || activeAnchor, shouldScrollCite);
       }
       if (searchInput.value.trim()) applySearch(searchInput.value.trim());
     }
@@ -455,12 +883,15 @@
       ghBtn.href = `${GITHUB_REPO}/blob/main/${encodedPath}`;
       ghBtn.style.display = 'inline-flex';
 
+      // Probe whether local timeline_studio.py writeback API is running
+      fetch('/api/health').then((r) => { if (r.ok) studioAvailable = true; }).catch(() => {});
+
       try {
         const resp = await fetch(`./raw-md/${encodedPath}`);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         rawText = await resp.text();
         renderedHtml = renderMarkdown(rawText);
-        paint();
+        paint(true);
       } catch (err) {
         contentEl.textContent = `加载失败（${err.message}），可尝试点击右上角 GitHub 或港交所 PDF 查看。`;
       }
