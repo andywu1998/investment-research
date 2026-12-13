@@ -1,0 +1,49 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿美元（公司财务报表以美元呈列）。新增报告期时只改这里。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2024": 10.3985,
+    "FY2025": 8.2340,
+    "H1 2025": 3.4665,
+    "H1 2026": 5.8623
+  },
+  "ttm": {
+    "formula": "最新年报 − 上年同期半年报 + 本期半年报",
+    "fy": "FY2025",
+    "h1_current": "H1 2026",
+    "h1_prior": "H1 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_usd": 823398,
+      "announcement_id": "12054977",
+      "where": "截至二零二五年十二月三十一日止年度的全年業績公告 · 第 2 页「收益」",
+      "markdown": "公告/markdown/2026/0317_12054977_截至二零二五年十二月三十一日止年度的全年業績公告.md"
+    },
+    "FY2024": {
+      "value_thousand_usd": 1039852,
+      "announcement_id": "12054977",
+      "where": "截至二零二五年十二月三十一日止年度的全年業績公告 · 第 2 页 2024 年比较数字"
+    },
+    "H1 2026": {
+      "value_thousand_usd": 586229,
+      "announcement_id": "12292047",
+      "where": "截至二零二六年六月三十日止六個月的中期業績公告 · 第 2 页「收益」",
+      "markdown": "公告/markdown/2026/0820_12292047_截至二零二六年六月三十日止六個月的中期業績公告.md"
+    },
+    "H1 2025": {
+      "value_thousand_usd": 346648,
+      "announcement_id": "12292047",
+      "where": "截至二零二六年六月三十日止六個月的中期業績公告 · 第 2 页 2025 年同期比较数字"
+    }
+  },
+  "fx": {
+    "pair": "USD/HKD",
+    "primary": "https://hq.sinajs.cn/list=fx_susdhkd（新浪美元兑港元直盘）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_shkdcny → USDCNY ÷ HKDCNY",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "蒙古焦煤按美元报告、港股市值按港元计价，scripts/valuation.py 以 USD/HKD 汇率折算 TTM 营收为港元后计算 PS(TTM)。公司为典型强周期资源股（焦煤 + 2025Q4 投产的 BKH 金矿），除 PS(TTM) 外建议结合洗选焦煤平均售价（ASP）、单吨洗煤成本、经調整 EBITDA、BKH 黄金产销量及 2030 年到期 3.5 亿美元 8.44% 优先票据净杠杆综合评估。"
+}

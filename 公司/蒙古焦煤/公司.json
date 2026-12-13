@@ -1,0 +1,22 @@
+{
+  "name_zh": "蒙古焦煤",
+  "name_hans": "蒙古焦煤",
+  "name_en": "Mongolian Mining Corporation",
+  "code": "00975",
+  "exchange": "HKEX",
+  "hkex_stock_id": 53070,
+  "listing_date": "2010-10-13",
+  "industry": "炼焦煤开采与洗选 / 黄金等有色矿产",
+  "website": "https://www.mmc.mn",
+  "ir_page": "https://www.mmc.mn/investors",
+  "notes": "港股主板上市（00975.HK，2010-10-13 挂牌），蒙古国最大的优质洗选焦煤生产商与出口商，并布局黄金及有色矿产（BKH 金矿等）。默认收录 2025-01-01 至今的全部港交所披露。",
+  "aliases": [
+    "蒙古焦煤",
+    "MMC",
+    "Mongolian Mining Corporation",
+    "Mongolian Mining",
+    "蒙煤",
+    "975",
+    "00975"
+  ]
+}
