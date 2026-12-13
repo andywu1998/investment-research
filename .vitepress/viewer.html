@@ -507,7 +507,11 @@
       citeHintEl.textContent = anchor.end ? `头尾锚点 · 距离 ${span.gap ?? anchor.distance ?? 0} 字` : '关键字精准命中';
 
       if (shouldScroll && firstCiteMark) {
-        setTimeout(() => firstCiteMark.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            firstCiteMark.scrollIntoView({ behavior: 'auto', block: 'center' });
+          });
+        });
       }
       return true;
     }
@@ -709,9 +713,9 @@
           continue;
         }
 
-        const hMatch = line.match(/^(#{1,4})\s+(.+)$/);
+        const hMatch = line.match(/^(#{1,6})\s+(.+)$/);
         if (hMatch) {
-          const lvl = hMatch[1].length;
+          const lvl = Math.min(4, hMatch[1].length);
           out.push(`<h${lvl}>${inlineMd(hMatch[2])}</h${lvl}>`);
           i++;
           continue;
@@ -883,8 +887,14 @@
       ghBtn.href = `${GITHUB_REPO}/blob/main/${encodedPath}`;
       ghBtn.style.display = 'inline-flex';
 
-      // Probe whether local timeline_studio.py writeback API is running
-      fetch('/api/health').then((r) => { if (r.ok) studioAvailable = true; }).catch(() => {});
+      // Probe local timeline_studio.py writeback API only on localhost
+      if (location.hostname === '127.0.0.1' || location.hostname === 'localhost') {
+        fetch('/api/health').then((r) => { if (r.ok) studioAvailable = true; }).catch(() => {});
+      }
+
+      if (activeAnchor && activeAnchor.start) {
+        contentEl.textContent = '正在加载公告全文并定位划线（年报文件较大，请稍候）...';
+      }
 
       try {
         const resp = await fetch(`./raw-md/${encodedPath}`);
