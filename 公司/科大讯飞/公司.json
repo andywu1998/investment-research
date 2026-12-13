@@ -1,0 +1,20 @@
+{
+  "name_zh": "科大讯飞",
+  "name_hans": "科大讯飞",
+  "name_en": "iFLYTEK Co., Ltd.",
+  "code": "002230",
+  "exchange": "SZSE",
+  "cninfo_org_id": "9900004565",
+  "cninfo_column": "szse",
+  "listing_date": "2008-05-12",
+  "industry": "人工智能与智能语音（大模型 / 教育 / 医疗 / 办公）",
+  "website": "https://www.iflytek.com",
+  "ir_page": "https://www.iflytek.com",
+  "notes": "A 股（002230.SZ）。巨潮资讯网内部 orgId=9900004565，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "科大讯飞",
+    "002230",
+    "002230.SZ",
+    "iFLYTEK Co., Ltd."
+  ]
+}
