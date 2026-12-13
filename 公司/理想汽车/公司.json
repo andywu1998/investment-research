@@ -1,0 +1,24 @@
+{
+  "name_zh": "理想汽車－Ｗ",
+  "name_hans": "理想汽车－Ｗ",
+  "name_en": "Li Auto Inc.",
+  "code": "02015",
+  "exchange": "HKEX",
+  "hkex_stock_id": 1000108505,
+  "listing_date": "2021-08-12",
+  "industry": "智能电动汽车 / 增程与纯电 SUV / 人工智能与具身智能",
+  "website": "https://www.lixiang.com",
+  "ir_page": "https://ir.lixiang.com",
+  "notes": "同股不同权（-W）公司：A 类普通股在港交所双重主要上市（02015.HK，2021-08-12 挂牌），B 类普通股不上市、由创始人李想通过 Amp Lee Ltd. 持有，享有超级投票权；美股 ADS 为 LI（纳斯达克，2020-07-30 上市）。港交所披露易内部 stockId 由 scripts/fetch_manifest.py 首次运行时自动解析。默认收录 2025-01-01 至今的全部港交所披露。",
+  "aliases": [
+    "理想",
+    "理想汽车",
+    "理想汽車",
+    "理想汽车-W",
+    "理想汽車－Ｗ",
+    "Li Auto",
+    "LI",
+    "2015",
+    "02015"
+  ]
+}

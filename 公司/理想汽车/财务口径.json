@@ -1,0 +1,92 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里，不解析行文。数字全部取自本公司港交所官方披露（sources 里的 id 是港交所 NEWS_ID，可在 公告/markdown/ 回查），单位亿元人民币。新增报告期时只改这里。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2024": 1444.6,
+    "FY2025": 1123.13,
+    "Q1 2025": 259.27,
+    "Q2 2025": 302.46,
+    "Q3 2025": 273.65,
+    "Q4 2025": 287.75,
+    "H1 2025": 561.72,
+    "Q1 2026": 229.83,
+    "Q2 2026": 256.67,
+    "Q3 2026": 288.34,
+    "H1 2026": 486.5
+  },
+  "ttm": {
+    "formula": "Q4 2025 + Q1 2026 + Q2 2026 + Q3 2026",
+    "components": [
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+    ]
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 112312511,
+      "announcement_id": "12049308",
+      "where": "2025 年第四季度及全年未經審計財務業績 · 第 15 页簡明合併綜合收益表「收入總額」"
+    },
+    "FY2024": {
+      "value_thousand_cny": 144459946,
+      "announcement_id": "12049308",
+      "where": "2025 年第四季度及全年未經審計財務業績 · 第 15 页 2024 年比较数字「收入總額」"
+    },
+    "Q1 2025": {
+      "value_thousand_cny": 25926814,
+      "announcement_id": "12174084",
+      "where": "2026 年第一季度未經審計財務業績 · 第 12 页 2025Q1 比较数字「收入總額」"
+    },
+    "Q2 2025": {
+      "value_thousand_cny": 30245613,
+      "announcement_id": "12299731",
+      "where": "2026 年第二季度未經審計財務業績 · 第 12 页 2025Q2 比较数字「收入總額」"
+    },
+    "Q3 2025": {
+      "value_thousand_cny": 27364662,
+      "announcement_id": "12424756",
+      "where": "2026 年第三季度未經審計財務業績 · 第 13 页 2025Q3 比较数字「收入總額」"
+    },
+    "Q4 2025": {
+      "value_thousand_cny": 28775422,
+      "announcement_id": "12049308",
+      "where": "2025 年第四季度及全年未經審計財務業績 · 第 15 页「收入總額」"
+    },
+    "H1 2025": {
+      "value_thousand_cny": 56172427,
+      "announcement_id": "12299921",
+      "where": "Q1 2025 + Q2 2025（2026 中期業績公告同步披露 2025H1 比较数字）"
+    },
+    "Q1 2026": {
+      "value_thousand_cny": 22982911,
+      "announcement_id": "12174084",
+      "where": "2026 年第一季度未經審計財務業績 · 第 12 页「收入總額」"
+    },
+    "Q2 2026": {
+      "value_thousand_cny": 25666890,
+      "announcement_id": "12299731",
+      "where": "2026 年第二季度未經審計財務業績 · 第 12 页「收入總額」"
+    },
+    "Q3 2026": {
+      "value_thousand_cny": 28834429,
+      "announcement_id": "12424756",
+      "where": "2026 年第三季度未經審計財務業績 · 第 13 页「收入總額」"
+    },
+    "H1 2026": {
+      "value_thousand_cny": 48649801,
+      "announcement_id": "12299921",
+      "where": "Q1 2026 + Q2 2026（2026 中期業績公告「收入總額」人民币 486 亿元）"
+    }
+  },
+  "fx": {
+    "pair": "HKD/CNY",
+    "primary": "https://hq.sinajs.cn/list=fx_shkdcny（新浪计算价）",
+    "cross": "https://hq.sinajs.cn/list=fx_susdcny,fx_susdhkd → USDCNY ÷ USDHKD",
+    "override": null,
+    "tolerance": 0.005
+  },
+  "comparability": "理想汽车按人民币报告（US GAAP）、港股市值按港元计价，PS 对汇率敏感；2025Q3–2026Q2 经历纯电换代与毛利率触底（2026Q1 车辆毛利率 6.1%），2026Q3 已回升至 15.3% 且自由现金流转正，TTM 口径更能反映当前营收体量。"
+}

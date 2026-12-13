@@ -1,0 +1,2886 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>理想汽车 (02015.HK) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "理想汽车",
+    "code": "02015.HK",
+    "exchange": "HKEX",
+    "industry": "智能电动汽车 / 增程与纯电 SUV / 人工智能与具身智能"
+  },
+  "updated_at": "2026-12-13",
+  "events": [
+    {
+      "id": "li-2036-exec-options",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-06-15",
+      "ddl": "2036-06-15",
+      "title": "核心高管 3,500 万份购股权绑定 2,000 亿至 1 万亿港元市值目标",
+      "summary": "向李铁（1,000 万份）、马东辉（1,500 万份）、谢炎（1,000 万份）授出共 3,500 万份购股权（占已发行股本约 1.62%，行权价 14.38 美元/ADS），取消部分时间归属 RSU，改按联交所连续 30 个交易日平均市值首次达到 2,000 亿 / 4,000 亿 / 6,000 亿 / 8,000 亿 / 1 万亿港元分 5 档各归属 20%，行使期 10 年至 2036-06-15。",
+      "quote": "本公司正調整核心管理成員的長期激勵安排，由固定按時間歸屬的獎勵，轉為更能使核心管理成員的利益與股東利益及本集團長期表現保持一致的激勵結構",
+      "impact": "第一档归属门槛（2,000 亿港元）即显著高于授出日市值，将 CFO、总裁及 CTO 的长期收益与港股市值修复强绑定。",
+      "source": {
+        "doc": "2026-06-16 授出購股權及受限制股份單位公告",
+        "ref": "id 12204146 · p1–p4"
+      },
+      "citations": [
+        {
+          "label": "2026-06-16 授出购股权公告（5 档市值绩效目标）",
+          "short_label": "高管购股权公告",
+          "announcement_id": "12204146",
+          "file": "公司/理想汽车/公告/markdown/2026/0616_12204146_根據2020年計劃授出購股權及根據2019年計劃授出受限制股份單位.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0616/2026061600114_c.pdf",
+          "start": "本公司在聯交所的市值首次達到2,000億港元。",
+          "end": "本公司在聯交所的市值首次達到1萬億港元。",
+          "distance": 85
+        }
+      ]
+    },
+    {
+      "id": "li-2028-cb-maturity",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-30",
+      "ddl": "2028",
+      "title": "2028 年到期 0.25% 可转债剩余 1.457 亿美元本金到期",
+      "summary": "2026 年 4 月 30 日完成认沽权要约回购 7.168 亿美元本金后，尚有 1.457 亿美元本金的 2028 年到期 0.25% 可转换优先票据存续至 2028 年到期。",
+      "impact": "大头已以现金出清，剩余 1.457 亿美元相对 882 亿元现金储备体量极小，后续股权摊薄与再融资风险基本解除。",
+      "source": {
+        "doc": "2026Q1 业绩公告",
+        "ref": "id 12174084 · p6"
+      },
+      "citations": [
+        {
+          "label": "2026Q1 业绩公告（2028 可转债剩余存续本金）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "此次回購完成後，尚有145,700,000美元本金金額的票據仍在存續中",
+          "end": "受現有契約及該票據條款的約束。",
+          "distance": 5
+        }
+      ]
+    },
+    {
+      "id": "li-2027-buyback-1b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-03-24",
+      "ddl": "2027-03-31",
+      "title": "10 亿美元股份购回计划到期（已完成约 69.4%）",
+      "summary": "董事会于 2026-03-24 批准截至 2027-03-31 不超过 10 亿美元的股份购回计划。截至 2026-11-25 已累计耗资约 6.944 亿美元购回约 1.023 亿股 A 类普通股（含约 2,370 万股 ADS），剩余约 3.056 亿美元额度。",
+      "quote": "本公司可於批准日起直至2027年3月31日止期間購回其價值不超過10億美元的發行在外之A類普通股及╱或美國存託股份。",
+      "impact": "8 个月内已执行近七成额度，在业绩低谷期提供了实质性的每股价值托底；关注 2027Q1 剩余额度是否打满及是否续期。",
+      "source": {
+        "doc": "2026-03-24 股份购回计划公告 / 2026Q3 业绩公告",
+        "ref": "id 12065544 · p1；id 12424756 · p6"
+      },
+      "citations": [
+        {
+          "label": "2026-03-24 股份购回计划公告（10 亿美元额度与截止日）",
+          "short_label": "回购计划公告",
+          "announcement_id": "12065544",
+          "file": "公司/理想汽车/公告/markdown/2026/0324_12065544_自願公告有關股份購回計劃.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032401609_c.pdf",
+          "start": "本公司可於批准日起直至2027年3月31日止期間購回",
+          "end": "發行在外之A類普通股及╱或美國存託股份。",
+          "distance": 12
+        },
+        {
+          "label": "2026Q3 业绩公告（截至 11 月底累计回购 6.944 亿美元）",
+          "short_label": "2026Q3业绩",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "截至本新聞稿發佈之日，本公司已累計以約694.4百萬美元",
+          "end": "包括約23.7百萬股美國存託股份）。",
+          "distance": 17
+        }
+      ]
+    },
+    {
+      "id": "li-2027q1-eu-li6",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-25",
+      "ddl": "2027Q1",
+      "title": "荷兰与挪威开启 Li 6（理想 i6 欧洲版）交付",
+      "summary": "继 2026 年 10 月巴黎车展欧洲首秀后，公司计划于 2027 年第一季度在荷兰和挪威正式开启 Li 6（理想 i6 欧洲版）交付。",
+      "impact": "标志理想正式切入西欧/北欧纯电核心市场，检验纯电产品在海外发达市场的定价权与品牌接受度。",
+      "source": {
+        "doc": "2026Q3 业绩公告",
+        "ref": "id 12424756 · p6"
+      },
+      "citations": [
+        {
+          "label": "2026Q3 业绩公告（2027Q1 荷兰与挪威交付 Li 6）",
+          "short_label": "2026Q3业绩",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "隨後於2027年第一季度在荷蘭和挪威開啟",
+          "end": "理想i6歐洲版）的交付。",
+          "distance": 4
+        }
+      ]
+    },
+    {
+      "id": "li-2026-q4-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-25",
+      "ddl": "2026-12-31",
+      "title": "2026Q4 交付量 11.0–11.5 万辆、收入 317–331 亿元指引",
+      "summary": "2026Q3 财报给出 Q4 交付指引 110,000–115,000 辆（同比 +0.7% 至 +5.3%）、收入 317–331 亿元（同比 +10.1% 至 +15.1%）。10 月交付 29,025 辆、11 月回升至 45,250 辆（前两月合计 74,275 辆），12 月需交付 35,725–40,725 辆即可达标。",
+      "impact": "若 12 月延续 11 月 4.5 万辆势头，Q4 交付有望显著超上限，并带动季度收入重回双位数同比正增长与盈利转正。",
+      "source": {
+        "doc": "2026Q3 业绩公告 / 2026 年 11 月交付公告",
+        "ref": "id 12424756 · p10；id 12433183 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026Q3 业绩公告（2026Q4 交付与收入指引）",
+          "short_label": "2026Q3业绩",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "於2026年第四季度，本公司預計：",
+          "end": "同比增長10.1%至15.1%。",
+          "distance": 76
+        },
+        {
+          "label": "2026 年 11 月交付更新公告（11 月交付 45,250 辆）",
+          "short_label": "2026年11月交付",
+          "announcement_id": "12433183",
+          "file": "公司/理想汽车/公告/markdown/2026/1201_12433183_自願公告2026年11月交付更新資料.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100584_c.pdf",
+          "start": "2026年11月，理想汽車交付新車45,250輛。",
+          "end": "歷史累計交付量為1,907,926輛。",
+          "distance": 18
+        }
+      ]
+    },
+    {
+      "id": "li-2026-mach-option",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-16",
+      "ddl": "2026-12-31",
+      "title": "杭州经韬 5 亿元马赫心科技额外认购权行权截止",
+      "summary": "马赫心科技融资协议授出杭州经韬额外认购权：杭州经韬及其关联基金可于 2026-12-31 前按同等估值（每单位注册资本 23.35 元，对应投前 150 亿元）一次性追加认购不超过 5 亿元，逾期未行权则自动失效。",
+      "impact": "检验外部产业/财务资本对马赫芯片独立融资的实际跟投意愿；若悉数行权，外部本轮融资总额将由 6.25 亿元增至 11.25 亿元。",
+      "source": {
+        "doc": "2026-10-16 马赫心科技须予披露交易公告",
+        "ref": "id 12374838 · p1, p3"
+      },
+      "citations": [
+        {
+          "label": "马赫心科技融资公告（杭州经韬 2026-12-31 认购权期限）",
+          "short_label": "马赫融资公告",
+          "announcement_id": "12374838",
+          "file": "公司/理想汽车/公告/markdown/2026/1016_12374838_有關認購事項及採納馬赫激勵計劃之須予披露交易.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101600271_c.pdf",
+          "start": "可於2026年12月31日前，按隱含購買價每單位人民幣23.35元",
+          "end": "總認購代價不超過人民幣500百萬元。",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "li-2026-12-mega-rhd",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-25",
+      "ddl": "2026-12",
+      "title": "右舵版理想 MEGA 亮相泰国国际车展并正式登陆香港市场",
+      "summary": "继 11 月与香港、泰国、新加坡、菲律宾、越南合作伙伴签约后，公司计划于 2026 年 12 月在泰国国际车展首发右舵版理想 MEGA，并在中国香港市场正式上市。",
+      "impact": "右舵车型落地打开香港及东南亚高端 MPV 增量空间，验证 MEGA 高端定价在海外右舵市场的接受度。",
+      "source": {
+        "doc": "2026Q3 业绩公告 / 2026 年 11 月交付公告",
+        "ref": "id 12424756 · p6；id 12433183 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026 年 11 月交付更新公告（12 月右舵 MEGA 泰国首发与香港上市）",
+          "short_label": "2026年11月交付",
+          "announcement_id": "12433183",
+          "file": "公司/理想汽车/公告/markdown/2026/1201_12433183_自願公告2026年11月交付更新資料.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100584_c.pdf",
+          "start": "12月，理想MEGA右舵版將於泰國國際車展首次亮相",
+          "end": "進一步拓展公司在亞太市場的佈局。",
+          "distance": 15
+        }
+      ]
+    },
+    {
+      "id": "li-2026h2-margin-recovery",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "management",
+      "status": "pending",
+      "announced_date": "2026-08-26",
+      "ddl": "2026H2",
+      "title": "管理层预计 2026 下半年毛利率进一步提升、利润端逐步改善",
+      "summary": "CFO 李铁在 2026Q2 业绩公告中预计，随更高 Livis 占比、焕新纯电与 i9 推出，2026H2 毛利率将进一步提升、利润端逐步改善。Q3 毛利率已由 Q2 的 11.0% 大幅回升至 16.7%，净亏损环比收窄 81.8% 至 3.10 亿元，自由现金流转正至 +19.62 亿元，待 Q4 财报最终验收是否实现单季扭亏。",
+      "quote": "隨著產品結構的持續優化，包括更高的Livis車型銷量佔比，以及煥新純電車型和理想i9的陸續推出，我們預計下半年毛利率將進一步提升。",
+      "impact": "毛利率从 2026Q1 的 7.9% 连续两个季度修复至 16.7%，但距离历史 20%+ 水平仍有差距；Q4 能否扭亏是盈利反转的最终验证点。",
+      "source": {
+        "doc": "2026Q2 业绩公告 / 2026Q3 业绩公告",
+        "ref": "id 12299731 · p6；id 12424756 · p7"
+      },
+      "citations": [
+        {
+          "label": "2026Q2 业绩公告（CFO 预计下半年毛利率与利润改善）",
+          "short_label": "2026Q2业绩",
+          "announcement_id": "12299731",
+          "file": "公司/理想汽车/公告/markdown/2026/0826_12299731_內幕消息截至2026年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600317_c.pdf",
+          "start": "我們預計下半年毛利率將進一步提升。",
+          "end": "我們預期利潤端也將逐步改善。",
+          "distance": 11
+        },
+        {
+          "label": "2026Q3 业绩公告（Q3 毛利率回升至 16.7%、自由现金流转正）",
+          "short_label": "2026Q3业绩",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "我們的毛利率依然取得環比改善，第三季度達到16.7%",
+          "end": "自由現金流也實現轉正。",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2026-q3-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2026-08-26",
+      "ddl": "2026-09-30",
+      "title": "2026Q3 交付与收入指引（收入超上限，交付贴近上限）",
+      "summary": "原指引交付 95,000–100,000 辆、收入 266–280 亿元；实际交付 99,964 辆（同比 +7.2%，贴近上限）、收入 288.34 亿元（同比 +5.4%，超上限 +3.0%），且自由现金流由负转正至 +19.62 亿元。",
+      "impact": "营收重回同比正增长、毛利率跳升至 16.7%、现金流转正，标志着自 2025Q3 起的经营下行周期初步见底。",
+      "source": {
+        "doc": "2026Q2 业绩公告 / 2026Q3 业绩公告",
+        "ref": "id 12299731 · p9；id 12424756 · p3"
+      },
+      "citations": [
+        {
+          "label": "2026Q2 业绩公告（2026Q3 业绩展望）",
+          "short_label": "2026Q2业绩",
+          "announcement_id": "12299731",
+          "file": "公司/理想汽车/公告/markdown/2026/0826_12299731_內幕消息截至2026年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600317_c.pdf",
+          "start": "於2026年第三季度，本公司預計：",
+          "end": "同比變動-2.8%至+2.3%。",
+          "distance": 75
+        },
+        {
+          "label": "2026Q3 业绩公告（实际交付 99,964 辆、收入 288 亿元）",
+          "short_label": "2026Q3业绩",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "季度收入總額達人民幣288億元（43億美元）",
+          "end": "季度交付量達到99,964輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2026-q2-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2026-05-28",
+      "ddl": "2026-06-30",
+      "title": "2026Q2 交付与收入指引（交付达标，收入小幅超上限）",
+      "summary": "原指引交付 95,000–100,000 辆、收入 241–254 亿元；实际交付 98,330 辆（区间中上沿）、收入 256.67 亿元（超上限 +1.1%），车辆毛利率由 Q1 的 6.1% 回升至 9.4%，但仍录得净亏损 17.05 亿元。",
+      "impact": "全新 L9 上市拉动单车均价与毛利率止跌回升，经营现金流微弱转正（+1,500 万元）。",
+      "source": {
+        "doc": "2026Q1 业绩公告 / 2026Q2 业绩公告",
+        "ref": "id 12174084 · p9；id 12299731 · p3"
+      },
+      "citations": [
+        {
+          "label": "2026Q1 业绩公告（2026Q2 业绩展望）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "於2026年第二季度，本公司預計：",
+          "end": "同比減少20.2%至16.0%。",
+          "distance": 81
+        },
+        {
+          "label": "2026Q2 业绩公告（实际交付 98,330 辆、收入 257 亿元）",
+          "short_label": "2026Q2业绩",
+          "announcement_id": "12299731",
+          "file": "公司/理想汽车/公告/markdown/2026/0826_12299731_內幕消息截至2026年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600317_c.pdf",
+          "start": "季度收入總額達人民幣257億元（38億美元）",
+          "end": "季度交付量達到98,330輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2026-06-new-l8",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-05-28",
+      "ddl": "2026-06",
+      "title": "全新理想 L8 于 2026 年 6 月底推出并开启交付",
+      "summary": "5 月底预告 6 月底推出全新理想 L8；6 月如期发布并交付 Ultra（36.98 万，单颗马赫 M100）与 Livis（42.98 万，双颗马赫 M100 + 800V 主动悬架 + EMB）两版本。",
+      "impact": "将自研马赫 M100 与全线控底盘从旗舰 L9 迅速下放至 37–43 万元走量主力价格带。",
+      "source": {
+        "doc": "2026Q1 业绩公告 / 2026Q2 业绩公告",
+        "ref": "id 12174084 · p6；id 12299731 · p6"
+      },
+      "citations": [
+        {
+          "label": "2026Q1 业绩公告（李想预告 6 月底推出全新 L8）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "我們期待在6月底推出全新理想L8",
+          "end": "以滿足更廣泛的市場需求。",
+          "distance": 1
+        },
+        {
+          "label": "2026Q2 业绩公告（2026 年 6 月全新 L8 发布并交付）",
+          "short_label": "2026Q2业绩",
+          "announcement_id": "12299731",
+          "file": "公司/理想汽车/公告/markdown/2026/0826_12299731_內幕消息截至2026年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600317_c.pdf",
+          "start": "2026年6月，本公司發佈全新理想L8，並正式開啟交付。",
+          "end": "售價分別為人民幣369,800元和人民幣429,800元。",
+          "distance": 182
+        }
+      ]
+    },
+    {
+      "id": "li-2026q2-new-l9",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-03-12",
+      "ddl": "2026Q2",
+      "title": "全新理想 L9 于 2026Q2 上市交付（首发马赫 M100）",
+      "summary": "2025 年报期预告 2026Q2 上市全新理想 L9；2026 年 5 月如期发布并开启交付，提供 Ultra（45.98 万，单颗马赫 M100）与 Livis（50.98 万，双颗马赫 M100 + 800V 主动悬架 + 全线控底盘），首次实现自研芯片与马赫 VLA 大模型一体化量产上车。",
+      "impact": "不仅是旗舰换代，更是理想自研智驾芯片马赫 M100 首次量产验证，也是 2026Q2 起毛利率拐点的核心推手。",
+      "source": {
+        "doc": "2025Q4 业绩公告 / 2026Q1 业绩公告",
+        "ref": "id 12049308 · p8；id 12174084 · p6"
+      },
+      "citations": [
+        {
+          "label": "2025Q4 业绩公告（预告 2026Q2 上市全新理想 L9）",
+          "short_label": "2025Q4业绩",
+          "announcement_id": "12049308",
+          "file": "公司/理想汽车/公告/markdown/2026/0312_12049308_內幕消息截至2025年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200311_c.pdf",
+          "start": "第二季度上市的全新理想L9將在動力系統",
+          "end": "為用戶帶來代際體驗提升。",
+          "distance": 19
+        },
+        {
+          "label": "2026Q1 业绩公告（2026 年 5 月全新 L9 发布交付与配置）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "於2026年5月，本公司發佈全新理想L9，並正式開啟交付。",
+          "end": "售價分別為人民幣45.98萬元和人民幣50.98萬元。",
+          "distance": 240
+        }
+      ]
+    },
+    {
+      "id": "li-2026-q1-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2026-03-12",
+      "ddl": "2026-03-31",
+      "title": "2026Q1 交付与收入指引（双双超上限，但毛利触底）",
+      "summary": "原指引交付 85,000–90,000 辆、收入 204–216 亿元；实际交付 95,142 辆（超上限 +5.7%）、收入 229.83 亿元（超上限 +6.4%）。尽管量收超预期，但单季车辆毛利率骤降至 6.1%、净亏损 22.76 亿元。",
+      "impact": "说明低基数下销量与营收指引趋于保守，但为清库/换代和 i6 交付举措付出了惨痛的短期毛利代价。",
+      "source": {
+        "doc": "2025Q4 业绩公告 / 2026Q1 业绩公告",
+        "ref": "id 12049308 · p12；id 12174084 · p3"
+      },
+      "citations": [
+        {
+          "label": "2025Q4 业绩公告（2026Q1 业绩展望）",
+          "short_label": "2025Q4业绩",
+          "announcement_id": "12049308",
+          "file": "公司/理想汽车/公告/markdown/2026/0312_12049308_內幕消息截至2025年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200311_c.pdf",
+          "start": "於2026年第一季度，本公司預計：",
+          "end": "同比減少21.3%至16.7%。",
+          "distance": 78
+        },
+        {
+          "label": "2026Q1 业绩公告（实际交付 95,142 辆、收入 230 亿元）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "季度收入總額達人民幣230億元（33億美元）",
+          "end": "季度交付量達到95,142輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2025-q4-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-11-26",
+      "ddl": "2025-12-31",
+      "title": "2025Q4 交付与收入指引（双双贴近上限达成）",
+      "summary": "原指引交付 100,000–110,000 辆、收入 265–292 亿元；实际交付 109,194 辆、收入 287.75 亿元，双双落于指引上限附近，净利润微盈 2,024 万元，勉强保住 2025 全年盈利。",
+      "impact": "四季度交付与自由现金流（+24.68 亿元）短暂企稳，但车辆毛利率 16.8% 已明显低于 2024 年 20% 水平。",
+      "source": {
+        "doc": "2025Q3 业绩公告 / 2025Q4 业绩公告",
+        "ref": "id 11928724 · p9；id 12049308 · p3"
+      },
+      "citations": [
+        {
+          "label": "2025Q3 业绩公告（2025Q4 业绩展望）",
+          "short_label": "2025Q3业绩",
+          "announcement_id": "11928724",
+          "file": "公司/理想汽车/公告/markdown/2025/1126_11928724_內幕消息截至2025年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1126/2025112600447_c.pdf",
+          "start": "於2025年第四季度，本公司預計：",
+          "end": "同比減少40.1%至34.2%。",
+          "distance": 82
+        },
+        {
+          "label": "2025Q4 业绩公告（实际交付 109,194 辆、收入 288 亿元）",
+          "short_label": "2025Q4业绩",
+          "announcement_id": "12049308",
+          "file": "公司/理想汽车/公告/markdown/2026/0312_12049308_內幕消息截至2025年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200311_c.pdf",
+          "start": "季度收入總額達人民幣288億元（41億美元）",
+          "end": "季度交付量達到109,194輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2025-09-i6-launch",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-08-28",
+      "ddl": "2025-09",
+      "title": "五座纯电 SUV 理想 i6 于 2025 年 9 月上市并开启交付",
+      "summary": "2025Q2 业绩会预告 9 月上市理想 i6；9 月如期发布（标配版售价 24.98 万元，720km CLTC 续航、标配 VLA 司机大模型），9 月 27 日开启交付。至 11 月底披露 i8 与 i6 累计订单超 10 万。",
+      "impact": "25 万元级纯电走量主力如期落地，但初期受供应链瓶颈影响交付爬坡，且较低单价拉低了 2025Q4–2026Q1 的综合 ASP 与毛利率。",
+      "source": {
+        "doc": "2025Q2 业绩公告 / 2025Q3 业绩公告",
+        "ref": "id 11813646 · p6；id 11928724 · p6"
+      },
+      "citations": [
+        {
+          "label": "2025Q2 业绩公告（李想预告 9 月理想 i6 上市）",
+          "short_label": "2025Q2业绩",
+          "announcement_id": "11813646",
+          "file": "公司/理想汽车/公告/markdown/2025/0828_11813646_內幕消息截至2025年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800494_c.pdf",
+          "start": "期待9月理想i6的上市進一步擴大我們的產品矩陣",
+          "end": "提升我們在中國高端純電車市場的地位。",
+          "distance": 1
+        },
+        {
+          "label": "2025Q3 业绩公告（理想 i6 售价 24.98 万并于 9 月 27 日交付）",
+          "short_label": "2025Q3业绩",
+          "announcement_id": "11928724",
+          "file": "公司/理想汽车/公告/markdown/2025/1126_11928724_內幕消息截至2025年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1126/2025112600447_c.pdf",
+          "start": "於2025年9月，本公司發佈新形態五座純電SUV—理想i6。",
+          "end": "已於2025年9月27日開啟交付。",
+          "distance": 177
+        }
+      ]
+    },
+    {
+      "id": "li-2025-q3-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-08-28",
+      "ddl": "2025-09-30",
+      "title": "2025Q3 交付与收入指引（交付达标、收入超上限，但受召回转亏）",
+      "summary": "原指引交付 90,000–95,000 辆、收入 248–262 亿元；实际交付 93,211 辆（同比 -39.0%，落于区间内）、收入 273.65 亿元（超上限 +4.4%），但受 MEGA 召回预估成本冲击转亏 6.24 亿元。",
+      "impact": "尽管跑赢大幅下修后的保守指引，但交付同比骤降 39% 且经营转亏，确认公司进入纯电转型阵痛期。",
+      "source": {
+        "doc": "2025Q2 业绩公告 / 2025Q3 业绩公告",
+        "ref": "id 11813646 · p9；id 11928724 · p3"
+      },
+      "citations": [
+        {
+          "label": "2025Q2 业绩公告（2025Q3 业绩展望）",
+          "short_label": "2025Q2业绩",
+          "announcement_id": "11813646",
+          "file": "公司/理想汽车/公告/markdown/2025/0828_11813646_內幕消息截至2025年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800494_c.pdf",
+          "start": "於2025年第三季度，本公司預計：",
+          "end": "同比減少42.1%至38.8%。",
+          "distance": 80
+        },
+        {
+          "label": "2025Q3 业绩公告（实际交付 93,211 辆、收入 274 亿元）",
+          "short_label": "2025Q3业绩",
+          "announcement_id": "11928724",
+          "file": "公司/理想汽车/公告/markdown/2025/1126_11928724_內幕消息截至2025年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1126/2025112600447_c.pdf",
+          "start": "季度收入總額達人民幣274億元（38億美元）",
+          "end": "季度交付量達到93,211輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2025-08-i8-delivery",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-07-29",
+      "ddl": "2025-08-20",
+      "title": "首款纯电 SUV 理想 i8 于 2025-08-20 开启交付（中途简化 SKU 至 33.98 万）",
+      "summary": "2025-07-29 正式发布家庭六座纯电 SUV 理想 i8（原 Pro/Max/Ultra 三版本 32.18–36.98 万，承诺 8 月 20 日交付并随车全量推送 VLA 司机大模型）。面对市场反馈，2025Q2 财报确认已统一调整为 33.98 万元单一配置（标配 97.8kWh 5C 电池、激光雷达与 AD Max/VLA），并于 8 月 20 日如期开启交付。",
+      "revisions": [
+        {
+          "date": "2025-07-29",
+          "note": "发布 Pro（32.18 万）/ Max（34.98 万）/ Ultra（36.98 万）三版本，约定 8 月 20 日交付"
+        },
+        {
+          "date": "2025-08-28",
+          "note": "2025Q2 财报确认统一为 33.98 万元单一高配版本，已于 2025-08-20 如期开启交付"
+        }
+      ],
+      "impact": "上市即快速纠偏 SKU 与定价（取消低配 J6M Pro 版、统一标配 97.8kWh 电池与 AD Max），体现了极快的市场响应，也暴露纯电定价承压。",
+      "source": {
+        "doc": "2025-07-30 业务更新公告 / 2025Q2 业绩公告",
+        "ref": "id 11772318 · p1, p9；id 11813646 · p6"
+      },
+      "citations": [
+        {
+          "label": "2025-07-30 理想 i8 发布公告（原三版本定价与 8 月 20 日交付承诺）",
+          "short_label": "i8发布公告",
+          "announcement_id": "11772318",
+          "file": "公司/理想汽车/公告/markdown/2025/0730_11772318_自願公告業務更新資料.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0730/2025073000066_c.pdf",
+          "start": "理想i8將提供Pro、Max、Ultra三個版本",
+          "end": "理想i8將在2025年8月20日開啟交付。",
+          "distance": 38
+        },
+        {
+          "label": "2025Q2 业绩公告（确认统一售价 33.98 万并于 8 月 20 日开启交付）",
+          "short_label": "2025Q2业绩",
+          "announcement_id": "11813646",
+          "file": "公司/理想汽车/公告/markdown/2025/0828_11813646_內幕消息截至2025年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800494_c.pdf",
+          "start": "理想i8的售價為人民幣33.98萬元",
+          "end": "已於2025年8月20日開啟交付。",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2025-q2-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2025-05-29",
+      "ddl": "2025-06-30",
+      "title": "2025Q2 交付与收入指引盘中下修，大幅失守原目标",
+      "summary": "2025-05-29 原指引预计交付 123,000–128,000 辆、收入 325–338 亿元；仅隔 4 周，公司于 2025-06-27 发自愿公告将交付展望大幅下调至约 108,000 辆（归因销售体系升级短暂影响）。最终实际交付 111,074 辆、收入 302.46 亿元，分别低于原指引下限 9.7% 和 6.9%。",
+      "quote": "本公司現預計將在2025年第二季度交付約108,000輛汽車，其此前發佈的交付量展望為123,000至128,000輛。",
+      "revisions": [
+        {
+          "date": "2025-05-29",
+          "note": "2025Q1 业绩公告首次给出 Q2 指引：交付 12.3–12.8 万辆、收入 325–338 亿元"
+        },
+        {
+          "date": "2025-06-27",
+          "note": "发布自愿公告下调 Q2 交付展望至约 10.8 万辆（-12% 至 -16%）"
+        },
+        {
+          "date": "2025-08-28",
+          "note": "2025Q2 财报落地：实绩 111,074 辆 / 302.46 亿元，高于下调后口径但大幅失守原指引"
+        }
+      ],
+      "impact": "2025 年首次公开下修季度指引，成为增程基本盘承压、竞争加剧（问界/小米/零跑分流）的标志性拐点。",
+      "source": {
+        "doc": "2025Q1 业绩 / 2025-06-27 展望更新 / 2025Q2 业绩",
+        "ref": "id 11690364 · p9；id 11728551 · p1；id 11813646 · p3"
+      },
+      "citations": [
+        {
+          "label": "2025Q1 业绩公告（原 Q2 交付 12.3–12.8 万辆指引）",
+          "short_label": "2025Q1业绩",
+          "announcement_id": "11690364",
+          "file": "公司/理想汽车/公告/markdown/2025/0529_11690364_內幕消息截至2025年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0529/2025052900375_c.pdf",
+          "start": "於2025年第二季度，本公司預計：",
+          "end": "同比增長2.5%至6.7%。",
+          "distance": 82
+        },
+        {
+          "label": "2025-06-27 自愿公告（下调 Q2 交付展望至 10.8 万辆）",
+          "short_label": "Q2展望下修",
+          "announcement_id": "11728551",
+          "file": "公司/理想汽车/公告/markdown/2025/0627_11728551_自願公告第二季度交付量展望更新.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0627/2025062700750_c.pdf",
+          "start": "本公司現預計將在2025年第二季度交付約108,000輛汽車",
+          "end": "其此前發佈的交付量展望為123,000至128,000輛。",
+          "distance": 1
+        },
+        {
+          "label": "2025Q2 业绩公告（实际交付 111,074 辆、收入 302 亿元）",
+          "short_label": "2025Q2业绩",
+          "announcement_id": "11813646",
+          "file": "公司/理想汽车/公告/markdown/2025/0828_11813646_內幕消息截至2025年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800494_c.pdf",
+          "start": "季度收入總額達人民幣302億元（42億美元）",
+          "end": "季度交付量達到111,074輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2025-q1-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-03-14",
+      "ddl": "2025-03-31",
+      "title": "2025Q1 交付与收入指引（收入超上限，交付贴近上限）",
+      "summary": "原指引交付 88,000–93,000 辆、收入 234–247 亿元；实际交付 92,864 辆（同比 +15.5%，接近上限）、收入 259.27 亿元（超上限 +5.0%），车辆毛利率保持 19.8% 健康水平。",
+      "impact": "2025 年开局仍稳健，毛利率与盈利保持韧性，为 Q2 突发的销量失速形成强烈反差。",
+      "source": {
+        "doc": "2024Q4 业绩公告 / 2025Q1 业绩公告",
+        "ref": "id 11568882 · p12；id 11690364 · p3"
+      },
+      "citations": [
+        {
+          "label": "2024Q4 业绩公告（2025Q1 业绩展望）",
+          "short_label": "2024Q4业绩",
+          "announcement_id": "11568882",
+          "file": "公司/理想汽车/公告/markdown/2025/0314_11568882_內幕消息截至2024年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0314/2025031400462_c.pdf",
+          "start": "於2025年第一季度，本公司預計：",
+          "end": "同比減少8.7%至3.5%。",
+          "distance": 79
+        },
+        {
+          "label": "2025Q1 业绩公告（实际交付 92,864 辆、收入 259 亿元）",
+          "short_label": "2025Q1业绩",
+          "announcement_id": "11690364",
+          "file": "公司/理想汽车/公告/markdown/2025/0529_11690364_內幕消息截至2025年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0529/2025052900375_c.pdf",
+          "start": "季度收入總額達人民幣259億元（36億美元）",
+          "end": "季度交付量達到92,864輛",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2026-11-delivery",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2026-12-01",
+      "title": "2026 年 11 月交付强势回升至 45,250 辆，2026 款 i6 首月破 2 万",
+      "summary": "2026 年 11 月交付新车 45,250 辆（较 10 月 29,025 辆环比大增 55.9%），其中 2026 款理想 i6 首个完整交付月突破 20,000 辆、新一代 MEGA 突破 3,000 辆；历史累计交付达 1,907,926 辆，全国自建超充站达 4,219 座（23,251 根充电桩）。",
+      "impact": "纯电走量车型 2026 款 i6 单月破 2 万验证了「马赫 M100 + 连山电池」换代后的产品竞争力，基本锁定 Q4 交付指引达标。",
+      "source": {
+        "doc": "2026 年 11 月交付更新资料公告",
+        "ref": "id 12433183 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026 年 11 月交付公告（i6 破 2 万、新一代 MEGA 破 3,000 辆）",
+          "short_label": "2026年11月交付",
+          "announcement_id": "12433183",
+          "file": "公司/理想汽车/公告/markdown/2026/1201_12433183_自願公告2026年11月交付更新資料.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100584_c.pdf",
+          "start": "11月，新一代理想MEGA交付量超過3,000輛",
+          "end": "首個完整交付月的交付量突破20,000輛。",
+          "distance": 11
+        }
+      ]
+    },
+    {
+      "id": "li-2026-10-mach-financing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-10-16",
+      "title": "芯片子公司「上海马赫心科技」独立融资，投前估值 150 亿元",
+      "summary": "理想通过全资子公司向专注芯片及域控业务的「上海马赫心科技」增资 10 亿元，同时引入杭州经韬（2 亿）、蓝驰创投（2 亿）、华业天成（2 亿）、奇绩创坛（2,500 万）共 6.25 亿元外部融资（投前估值 150 亿 / 投后 166.3 亿），并采纳 15%+5% 员工与高管激励计划。假设激励池与杭州经韬 5 亿额外认购权悉数行使，理想持股将由 100% 摊薄至约 74.01%，仍为并表附属公司。",
+      "quote": "相當於馬赫心科技的隱含投前估值人民幣150億元，以及馬赫心科技的協定投後估值約人民幣166.3億元",
+      "impact": "一方面为高烧钱的自研芯片引入外部资金与独立激励、缓解母公司研发压力，另一方面也引发部分股东对核心资产分拆摊薄母公司权益的争议。",
+      "source": {
+        "doc": "2026-10-16 须予披露交易公告",
+        "ref": "id 12374838 · p1–p3"
+      },
+      "citations": [
+        {
+          "label": "马赫心科技须予披露交易公告（投前 150 亿 / 投后 166.3 亿估值）",
+          "short_label": "马赫融资公告",
+          "announcement_id": "12374838",
+          "file": "公司/理想汽车/公告/markdown/2026/1016_12374838_有關認購事項及採納馬赫激勵計劃之須予披露交易.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101600271_c.pdf",
+          "start": "相當於馬赫心科技的隱含投前估值人民幣150億元",
+          "end": "協定投後估值約人民幣166.3億元",
+          "distance": 9
+        },
+        {
+          "label": "马赫心科技须予披露交易公告（完全摊薄后持股降至 74.01%）",
+          "short_label": "股权摊薄条款",
+          "announcement_id": "12374838",
+          "file": "公司/理想汽车/公告/markdown/2026/1016_12374838_有關認購事項及採納馬赫激勵計劃之須予披露交易.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101600271_c.pdf",
+          "start": "本公司於馬赫心科技的股權將由100.00%攤薄至約74.01%",
+          "end": "而馬赫心科技將仍為本公司的附屬公司。",
+          "distance": 34
+        }
+      ]
+    },
+    {
+      "id": "li-2026-10-power-day-bev-refresh",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2026-10",
+      "title": "新一代 MEGA、理想 i9、2026 款 i6 密集交付 + Power Day 发布连山电动体系",
+      "summary": "2026 年 9 月发布并交付新一代理想 MEGA（50.98 万）与旗舰纯电 SUV 理想 i9（36.98 万），10 月发布并交付 2026 款理想 i6（24.98 万），全系搭载自研马赫 M100 芯片与「连山电池」；10 月举办 Power Day 正式推出自研「连山电动技术体系」及连山电池保障计划。",
+      "impact": "继 2026H1 完成 L 系列增程换代后，Q3–Q4 完成纯电全系换代并打通「自研芯片 + 自研电池」双核心硬件闭环。",
+      "source": {
+        "doc": "2026Q3 业绩公告",
+        "ref": "id 12424756 · p6"
+      },
+      "citations": [
+        {
+          "label": "2026Q3 业绩公告（新一代 MEGA/i9/2026 款 i6 发布交付）",
+          "short_label": "2026Q3业绩",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "於2026年9月和10月，本公司發佈新一代理想MEGA、理想i9和2026款理想i6",
+          "end": "2026款理想i6已於10月開啟交付。",
+          "distance": 163
+        },
+        {
+          "label": "2026Q3 业绩公告（Power Day 发布连山电动技术体系）",
+          "short_label": "Power Day",
+          "announcement_id": "12424756",
+          "file": "公司/理想汽车/公告/markdown/2026/1125_12424756_內幕消息截至2026年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500273_c.pdf",
+          "start": "於2026年10月，本公司舉辦PowerDay電動技術發佈會",
+          "end": "推出自研「連山電動技術體系」",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "li-2026-06-livis-day-l6",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2026-06",
+      "title": "Livis Day 发布马赫 M100 芯片与 VLA，7 月新一代 L6 交付完成 L 系全焕新",
+      "summary": "2026 年 6 月举办 Livis Day 软件与具身智能发布会，系统发布马赫 Mind-Pro/Mind-Edge、马赫 VLA 及全球首款动态数据流 AI 芯片马赫 M100；次月（7 月）发布并交付新一代理想 L6（24.98 万元，搭载马赫 M100 与 51 度 5C 磷酸铁锂电池），完成 L9/L8/L6 增程矩阵全面焕新。",
+      "impact": "25 万元级走量基盘 L6 亦搭载自研 M100 芯片，加速自研芯片装机规模化以摊薄研发成本。",
+      "source": {
+        "doc": "2026Q2 业绩公告",
+        "ref": "id 12299731 · p6"
+      },
+      "citations": [
+        {
+          "label": "2026Q2 业绩公告（Livis Day 发布马赫 M100 与 VLA）",
+          "short_label": "Livis Day",
+          "announcement_id": "12299731",
+          "file": "公司/理想汽车/公告/markdown/2026/0826_12299731_內幕消息截至2026年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600317_c.pdf",
+          "start": "2026年6月，本公司舉辦LivisDay軟件與具身智能發佈會",
+          "end": "全球首款動態數據流AI芯片馬赫M100。",
+          "distance": 74
+        },
+        {
+          "label": "2026Q2 业绩公告（7 月新一代 L6 发布交付）",
+          "short_label": "新一代L6",
+          "announcement_id": "12299731",
+          "file": "公司/理想汽车/公告/markdown/2026/0826_12299731_內幕消息截至2026年6月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600317_c.pdf",
+          "start": "2026年7月，本公司發佈新一代理想L6，並正式開啟交付。",
+          "end": "新一代理想L6的售價為人民幣249,800元。",
+          "distance": 73
+        }
+      ]
+    },
+    {
+      "id": "li-2026-05-q1-trough",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-05-28",
+      "title": "2026Q1 业绩触底：车辆毛利率骤降至 6.1%，净亏损 22.76 亿元",
+      "summary": "受 i6 交付举措、原材料波动及 L 系列老款换代周期叠加影响，2026Q1 车辆毛利率由上季 16.8% 暴跌至 6.1%（整体毛利率 7.9%），单季经营亏损 29.99 亿元、净亏损 22.76 亿元、自由现金流 -73.88 亿元，现金储备降至 943 亿元。",
+      "impact": "上市实现盈利以来最深单季财务低谷，也是倒逼公司加速 L 系/纯电全系换代与 10 亿美元回购护盘的直接背景。",
+      "source": {
+        "doc": "2026Q1 业绩公告",
+        "ref": "id 12174084 · p3–p4"
+      },
+      "citations": [
+        {
+          "label": "2026Q1 业绩公告（车辆毛利率降至 6.1%）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "2026年第一季度的車輛毛利率2為6.1%",
+          "end": "2025年第四季度為16.8%。",
+          "distance": 18
+        },
+        {
+          "label": "2026Q1 业绩公告（净亏损 23 亿元、自由现金流 -74 亿元）",
+          "short_label": "Q1亏损与现金流",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "2026年第一季度的淨虧損為人民幣23億元",
+          "end": "2026年第一季度的自由現金流5為人民幣負74億元",
+          "distance": 510
+        }
+      ]
+    },
+    {
+      "id": "li-2026-04-cb-put",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-04-30",
+      "title": "2028 年可转债认沽权回售完成，现金兑付 7.168 亿美元本金",
+      "summary": "2028 年到期 0.25% 可转换优先票据（CUSIP: 50202M AB8）认沽权要约到期，合计 7.168 亿美元本金被持有人有效交回，公司以自有现金全额兑付，仅余 1.457 亿美元本金存续。",
+      "impact": "大额可转债以现金顺利出清（叠加近 7 亿美元股票回购），2026H1 现金储备由 1,012 亿降至 875 亿，但彻底消除了低价转股摊薄隐患。",
+      "source": {
+        "doc": "2026Q1 业绩公告 / 2026-04-30 海外监管公告",
+        "ref": "id 12174084 · p6；id 12140549 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026Q1 业绩公告（7.168 亿美元可转债认沽权回购完成）",
+          "short_label": "2026Q1业绩",
+          "announcement_id": "12174084",
+          "file": "公司/理想汽车/公告/markdown/2026/0528_12174084_內幕消息截至2026年3月31日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800510_c.pdf",
+          "start": "2026年4月30日，本公司宣佈完成2028年到期",
+          "end": "共計716,800,000美元本金金額的票據（「回購價格」）被有效交回且未被撤銷。",
+          "distance": 62
+        }
+      ]
+    },
+    {
+      "id": "li-2026-03-fy25-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-12",
+      "title": "2025 全年业绩出炉：交付 40.63 万辆（-18.8%），净利骤降 85.8% 至 11.39 亿元",
+      "summary": "2025 年全年交付 406,343 辆（较 2024 年 500,508 辆下滑 18.8%），总收入 1,123.13 亿元（-22.3%），毛利率 18.7%（-1.8pct），经营亏损 5.21 亿元，依靠利息及投资收益勉强录得净利润 11.39 亿元（-85.8%）；全年自由现金流 -128.17 亿元，年末现金储备 1,012 亿元。",
+      "impact": "对比 2024 年 80.45 亿净利的高峰，2025 年是理想从增程红利期切入纯电与 AI 投入期的剧烈调整年。",
+      "source": {
+        "doc": "2025Q4 及全年业绩公告",
+        "ref": "id 12049308 · p3, p6–p7"
+      },
+      "citations": [
+        {
+          "label": "2025 全年业绩公告（全年营收 1,123 亿、交付 406,343 辆）",
+          "short_label": "2025年报业绩",
+          "announcement_id": "12049308",
+          "file": "公司/理想汽车/公告/markdown/2026/0312_12049308_內幕消息截至2025年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200311_c.pdf",
+          "start": "全年收入總額達人民幣1,123億元（161億美元）",
+          "end": "全年交付量達到406,343輛",
+          "distance": 0
+        },
+        {
+          "label": "2025 全年业绩公告（经营亏损 5.21 亿、净利润 11 亿）",
+          "short_label": "2025盈利摘要",
+          "announcement_id": "12049308",
+          "file": "公司/理想汽车/公告/markdown/2026/0312_12049308_內幕消息截至2025年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200311_c.pdf",
+          "start": "2025年的經營虧損為人民幣521.1百萬元",
+          "end": "2025年的淨利潤為人民幣11億元",
+          "distance": 63
+        }
+      ]
+    },
+    {
+      "id": "li-2025-12-livis-glasses",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-12",
+      "title": "发布首款 AI 眼镜 Livis（1,999 元）并拓展埃及、哈萨克斯坦、阿塞拜疆",
+      "summary": "2025 年 12 月发布首款车外 AI 硬件产品——AI 眼镜 Livis（起售价 1,999 元，36 克蔡司镜片，搭载理想同学智能体与 Livis OS，可无缝联动车机）；同月宣布进入埃及、哈萨克斯坦和阿塞拜疆市场。",
+      "impact": "标志理想开始将「理想同学」AI 能力向车外穿戴硬件外溢，同时中亚/中东非出海网络提速。",
+      "source": {
+        "doc": "2025Q4 及全年业绩公告",
+        "ref": "id 12049308 · p8"
+      },
+      "citations": [
+        {
+          "label": "2025Q4 业绩公告（发布 AI 眼镜 Livis 与海外拓展）",
+          "short_label": "2025Q4业绩",
+          "announcement_id": "12049308",
+          "file": "公司/理想汽车/公告/markdown/2026/0312_12049308_內幕消息截至2025年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200311_c.pdf",
+          "start": "於2025年12月，本公司發佈AI眼鏡Livis",
+          "end": "本公司進入埃及、哈薩克斯坦和阿塞拜疆市場，進一步擴大全球業務版圖。",
+          "distance": 141
+        }
+      ]
+    },
+    {
+      "id": "li-2025-11-mega-recall-loss",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-11-26",
+      "title": "2025Q3 计提 MEGA 召回预估成本，车辆毛利率骤降至 15.5% 并单季转亏",
+      "summary": "2025Q3 财报披露因计提理想 MEGA 召回预估成本，当季车辆毛利率由剔除口径 19.8% 拉低 4.3 个百分点至 15.5%（整体毛利率 16.3% vs 剔除口径 20.4%），单季经营亏损 11.77 亿元、净亏损 6.24 亿元、自由现金流 -89.12 亿元，打破连续多季盈利纪录。",
+      "quote": "剔除理想MEGA召回預估成本的影響，2025年第三季度的車輛毛利率會是19.8%。",
+      "impact": "一次性召回计提约 11 亿元级毛利冲击叠加销量下滑，直接引发现金流大幅流出，也考验品牌质量口碑。",
+      "source": {
+        "doc": "2025Q3 业绩公告",
+        "ref": "id 11928724 · p3–p4"
+      },
+      "citations": [
+        {
+          "label": "2025Q3 业绩公告（MEGA 召回成本拖累车辆毛利率至 15.5%）",
+          "short_label": "2025Q3业绩",
+          "announcement_id": "11928724",
+          "file": "公司/理想汽车/公告/markdown/2025/1126_11928724_內幕消息截至2025年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1126/2025112600447_c.pdf",
+          "start": "車輛毛利率2為15.5%",
+          "end": "2025年第三季度的車輛毛利率會是19.8%。",
+          "distance": 63
+        }
+      ]
+    },
+    {
+      "id": "li-2025-10-overseas-first",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2025-10",
+      "title": "乌兹别克斯坦塔什干首家海外授权零售中心开业",
+      "summary": "2025 年 10 月，理想汽车位于乌兹别克斯坦塔什干的首家海外授权零售中心正式开业，销售理想 L9、L7、L6 增程车型，迈出官方全球化渠道落地第一步。",
+      "impact": "由早期平行出口转向官方授权经销体系，为后续阿联酋、欧洲及东南亚布局积累海外售后与合规经验。",
+      "source": {
+        "doc": "2025Q3 业绩公告",
+        "ref": "id 11928724 · p6"
+      },
+      "citations": [
+        {
+          "label": "2025Q3 业绩公告（乌兹别克斯坦首家海外授权零售中心开业）",
+          "short_label": "2025Q3业绩",
+          "announcement_id": "11928724",
+          "file": "公司/理想汽车/公告/markdown/2025/1126_11928724_內幕消息截至2025年9月30日止季度的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1126/2025112600447_c.pdf",
+          "start": "於2025年10月，本公司位於烏茲別克斯坦塔什幹的首家海外授權零售中心正式開業",
+          "end": "是本公司落地全球化戰略的關鍵里程碑。",
+          "distance": 46
+        }
+      ]
+    },
+    {
+      "id": "li-2025-06-us-class-action",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-06-12",
+      "title": "披露美国证券集体诉讼进展（Banurs 诉理想汽车案）",
+      "summary": "公告披露美国纽约东区联邦地区法院合并审理的证券集体诉讼（Banurs 诉理想汽车，案号 24-cv-03470，源于 2024 年 5 月关于业务前景陈述的指控）原告方于 2025-06-11 尝试向执行董事李想、马东辉、李铁送达起诉书。董事会认为诉讼无依据且不会对运营构成重大不利影响，但尚无法估计潜在损失。",
+      "impact": "中概美股常见集体诉讼风险，需在后续年报/20-F 中持续跟踪驳回动议或和解进展。",
+      "source": {
+        "doc": "2025-06-12 上市规则 13.51(2)(U) 公告",
+        "ref": "id 11711611 · p1–p2"
+      },
+      "citations": [
+        {
+          "label": "2025-06-12 集体诉讼进展公告（原告尝试送达起诉书）",
+          "short_label": "集体诉讼公告",
+          "announcement_id": "11711611",
+          "file": "公司/理想汽车/公告/markdown/2025/0612_11711611_根據《上市規則》第13.51(2)(U)條及第13.51B(2)條作出的公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0612/2025061200713_c.pdf",
+          "start": "在美國紐約東區聯邦地區法院（「法院」）提起的集體訴訟的",
+          "end": "嘗試向本公司執行董事李想先生、馬東輝先生及李鐵先生等人送達起訴書。",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "li-2025-03-fy24-peak",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-03-14",
+      "title": "2024 全年交付首破 50 万辆（500,508 辆），营收 1,445 亿、净利 80.45 亿",
+      "summary": "2024 年全年交付 500,508 辆（同比 +33.1%），收入总额 1,444.60 亿元，毛利率 20.5%，经营利润 70.19 亿元，净利润 80.45 亿元，经营现金流 159.33 亿元、自由现金流 82.03 亿元，成为中国新势力首家年销破 50 万辆车企。",
+      "impact": "增程周期盈利与规模的历史高点，也是随后 2025–2026 年转型阵痛与估值重估的参照基准。",
+      "source": {
+        "doc": "2024Q4 及全年业绩公告 / 2025Q4 及全年业绩公告",
+        "ref": "id 11568882 · p3；id 12049308 · p7"
+      },
+      "citations": [
+        {
+          "label": "2024 全年业绩公告（全年营收 1,445 亿、交付 500,508 辆）",
+          "short_label": "2024年报业绩",
+          "announcement_id": "11568882",
+          "file": "公司/理想汽车/公告/markdown/2025/0314_11568882_內幕消息截至2024年12月31日止季度及全年的未經審計財務業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0314/2025031400462_c.pdf",
+          "start": "全年收入總額達人民幣1,445億元（198億美元）",
+          "end": "全年交付量達到500,508輛",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
