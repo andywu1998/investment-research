@@ -1,0 +1,20 @@
+{
+  "name_zh": "宁德时代",
+  "name_hans": "宁德时代",
+  "name_en": "Contemporary Amperex Technology Co., Limited",
+  "code": "300750",
+  "exchange": "SZSE",
+  "cninfo_org_id": "GD165627",
+  "cninfo_column": "szse",
+  "listing_date": "2018-06-11",
+  "industry": "动力电池与储能电池系统",
+  "website": "https://www.catl.com",
+  "ir_page": "https://www.catl.com",
+  "notes": "A 股（300750.SZ）。巨潮资讯网内部 orgId=GD165627，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "宁德时代",
+    "300750",
+    "300750.SZ",
+    "Contemporary Amperex Technology Co., Limited"
+  ]
+}
