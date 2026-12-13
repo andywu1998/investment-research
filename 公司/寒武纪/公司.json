@@ -10,7 +10,7 @@
   "industry": "人工智能芯片 / 云端与边缘端智能芯片及加速卡",
   "website": "https://www.cambricon.com",
   "ir_page": "https://www.cambricon.com",
-  "notes": "A 股（688256.SH）。巨潮资讯网内部 orgId=nssc1000595，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "notes": "A 股（688256.SH）。巨潮资讯网内部 orgId=nssc1000595，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。已全量收录 2020-06-30（IPO 招股意向书）至今的全部官方公告。",
   "aliases": [
     "寒武纪",
     "688256",
