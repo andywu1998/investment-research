@@ -1494,6 +1494,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     return `${viewerBase}?${qs.toString()}`;
   }
 
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
   function renderTimelineCard(item) {
     const st = STATUS_META[item.computedStatus];
     const trust = TRUST_META[item.source_trust] || TRUST_META.official;
@@ -1538,11 +1553,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           ${renderTrackStrip(item)}
           <div class="card-foot">
             <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
-            <span style="display:inline-flex;align-items:center;gap:10px;">
-              ${Array.isArray(item.citations) && item.citations.length && item.citations[0].file
-                ? `<a class="cite-jump-link" href="${esc(buildViewerUrl(item.citations[0], item, 0))}" onclick="event.stopPropagation()" style="color:#ea580c;font-weight:700;text-decoration:none;">📌 原文划线 ↗</a>`
-                : ""}
-              <span style="color:var(--accent);font-weight:600;">查看详情 →</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
             </span>
           </div>
         </div>
@@ -1638,7 +1651,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                   <td style="white-space:nowrap;">${actualCol}</td>
                   <td>
                     <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
-                    <div style="font-size:12px;color:var(--text-muted);">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
                   </td>
                 </tr>
               `;
@@ -1674,7 +1688,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
               </div>
               <div class="card-foot">
-                <span>${esc(item.source?.doc || "")}</span>
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
                 <span style="color:var(--accent);font-weight:600;">详情 →</span>
               </div>
             </article>
