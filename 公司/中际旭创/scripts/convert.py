@@ -154,6 +154,12 @@ def poppler_pages(pdf: Path) -> list[str]:
     return pages
 
 
+def fitz_fast_pages(pdf: Path) -> list[str]:
+    import fitz
+    with fitz.open(str(pdf)) as doc:
+        return [page.get_text("text") for page in doc]
+
+
 def pymupdf_pages(pdf: Path) -> list[str]:
     import pymupdf4llm
     chunks = pymupdf4llm.to_markdown(str(pdf), page_chunks=True, show_progress=False,
@@ -168,7 +174,7 @@ def render_pages(pages: list[str], engine: str) -> str:
         if engine == "poppler":
             body = fence_tables(body)
         body = cleanup(body, tables=(engine == "pymupdf4llm"),
-                       squeeze_cjk=(engine == "pymupdf4llm"))
+                       squeeze_cjk=(engine in ("pymupdf4llm", "fitz_fast")))
         parts.append(f"<!-- page: {i} -->\n\n{body}" if body.strip() else f"<!-- page: {i} -->")
     return "\n\n".join(parts)
 
@@ -195,12 +201,31 @@ def front_matter(row: dict, converter: str, pages: int) -> str:
     ])
 
 
+CORE_CATEGORIES = {"定期报告", "財務報表/環境、社會及管治資料", "上市文件", "業績公告"}
+CORE_TITLE_KW = ("年度报告", "年度報告", "半年度报告", "中期報告", "中期業績", "年度業績", "季度报告", "招股", "上市文件", "重大资产重组", "重大資產重組")
+ROUTINE_TITLE_KW = ("更正", "提示性", "董事会", "董事會", "监事会", "監事會", "股东大会", "股東週年大會", "独立董事", "獨立董事", "核查意见", "法律意见书")
+
+
+def is_core_report(row: dict) -> bool:
+    title = (row.get("title_zh") or row.get("title_en") or "")
+    if any(k in title for k in ROUTINE_TITLE_KW):
+        return False
+    if row.get("category") in CORE_CATEGORIES:
+        return True
+    return any(k in title for k in CORE_TITLE_KW)
+
+
 def pick_engine(row: dict, forced: str) -> str:
     if forced != "auto":
         return forced
     if row["category"] in FORM_CATEGORIES:
-        return "poppler"
-    return "pymupdf4llm" if have_pymupdf() else "poppler"
+        return "poppler" if shutil.which("pdftotext") else "fitz_fast"
+    # 2025 年之前历史回填统一走 fitz_fast（C++ MuPDF 秒级提取）；2025+ 核心定期报告保留 pymupdf4llm
+    if str(row.get("date", ""))[:4] < "2025":
+        return "fitz_fast" if have_pymupdf() else "poppler"
+    if is_core_report(row):
+        return "pymupdf4llm" if have_pymupdf() else "fitz_fast"
+    return "fitz_fast" if have_pymupdf() else "poppler"
 
 
 def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
@@ -219,17 +244,17 @@ def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
     if local.get("parts"):
         sections, total = [], 0
         for i, part in enumerate(local["parts"], 1):
-            pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(DATA / part["pdf"])
+            pages = (poppler_pages if engine == "poppler" else (fitz_fast_pages if engine == "fitz_fast" else pymupdf_pages))(DATA / part["pdf"])
             total += len(pages)
             sections.append(f"## 第 {i} 部分：{part['label']}\n\n"
                             f"> 原件：`{part['pdf']}`\n\n" + render_pages(pages, engine))
         body = "\n\n".join(sections)
         converter = f"{engine}（多檔案按章节拼接）"
     else:
-        pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(DATA / local["pdf"])
+        pages = (poppler_pages if engine == "poppler" else (fitz_fast_pages if engine == "fitz_fast" else pymupdf_pages))(DATA / local["pdf"])
         total = len(pages)
         body = render_pages(pages, engine)
-        converter = "pymupdf4llm" if engine == "pymupdf4llm" else "poppler/pdftotext -layout"
+        converter = "pymupdf4llm" if engine == "pymupdf4llm" else ("fitz-fast" if engine == "fitz_fast" else "poppler/pdftotext -layout")
 
     tags = f" - [{'; '.join(row['tags'])}]" if row["tags"] else ""
     ex_map = {"SSE": "SH", "SH": "SH", "SZSE": "SZ", "SZ": "SZ", "BSE": "BJ", "BJ": "BJ", "HKEX": "HK", "HK": "HK"}
@@ -251,7 +276,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--engine", default="auto", choices=["auto", "poppler", "pymupdf4llm"])
+    ap.add_argument("--engine", default="auto", choices=["auto", "poppler", "pymupdf4llm", "fitz_fast"])
     # 分片：#页数区间，方便多个进程并行（pymupdf4llm 约 0.6s/页，单进程跑 5000 页要一小时）
     ap.add_argument("--min-pages", type=int, default=0)
     ap.add_argument("--max-pages", type=int, default=10 ** 9)
