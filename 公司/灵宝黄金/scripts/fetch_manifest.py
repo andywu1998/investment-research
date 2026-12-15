@@ -62,8 +62,7 @@ def resolve_stock_id(code: str) -> int:
     return int(info[0]["stockId"])
 
 
-def search(stock_id: int, lang: str, from_date: str, to_date: str) -> list[dict]:
-    """一次拿全量：rowRange=1000 时接口不分页，TOTAL_COUNT 即总条数。"""
+def _search_window(stock_id: int, lang: str, from_date: str, to_date: str) -> list[dict]:
     q = urllib.parse.urlencode({
         "sortDir": "0", "sortByOptions": "DateTime", "category": "0", "market": "SEHK",
         "stockId": stock_id, "documentType": "-1",
@@ -77,8 +76,27 @@ def search(stock_id: int, lang: str, from_date: str, to_date: str) -> list[dict]
     if rows:
         total = int(rows[0]["TOTAL_COUNT"])
         if total != len(rows):
-            print(f"  [warn] TOTAL_COUNT={total} 但只返回 {len(rows)} 条，可能被截断", file=sys.stderr)
+            print(f"  [warn] {from_date}..{to_date} TOTAL_COUNT={total} 但只返回 {len(rows)} 条", file=sys.stderr)
     return rows
+
+
+def search(stock_id: int, lang: str, from_date: str, to_date: str) -> list[dict]:
+    """按年分段查询并按 NEWS_ID 去重，避免单次 rowRange=1000 截断长历史公司。"""
+    y0, y1 = int(from_date[:4]), int(to_date[:4])
+    if y1 - y0 <= 1:
+        return _search_window(stock_id, lang, from_date, to_date)
+    all_rows: list[dict] = []
+    seen: set[str] = set()
+    for y in range(y0, y1 + 1):
+        wf = from_date if y == y0 else f"{y}-01-01"
+        wt = to_date if y == y1 else f"{y}-12-31"
+        for r in _search_window(stock_id, lang, wf, wt):
+            nid = str(r.get("NEWS_ID", ""))
+            if nid and nid not in seen:
+                seen.add(nid)
+                all_rows.append(r)
+        time.sleep(0.15)
+    return all_rows
 
 
 def parse_dt(s: str) -> str:
