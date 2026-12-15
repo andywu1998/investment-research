@@ -1,0 +1,2923 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>中远海控 (01919.HK) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "中远海控",
+    "code": "01919.HK",
+    "exchange": "HKEX",
+    "industry": "全球集装箱航运与码头运营龙头"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "cosco-2005-hk-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2005-06-30",
+      "title": "中国远洋（01919.HK）于香港联交所主板上市",
+      "summary": "本公司（原名「中国远洋控股股份有限公司」）以每股港币 4.25 元发行 H 股，并于 2005 年 6 月 30 日在香港联交所主板挂牌上市（上市交易 25.806 亿股 H 股）。因港交所披露易电子归档自 2007 年 7 月起收录，本节点据 2007 年报证券发行与上市情况原文补录。",
+      "quote": "2005年6月30日2,580,600,000股H股在香港聯交所主板上市交易",
+      "impact": "开启中远集团核心航运资产境外资本化之路，确立港股作为最早上市主市场的起点。",
+      "source": {
+        "doc": "2007 年年报（披露边界补录）",
+        "ref": "股本变动及股东情况·证券发行与上市情况"
+      },
+      "citations": [
+        {
+          "label": "2007 年年报（证券发行与上市情况：2005年6月30日H股上市）",
+          "short_label": "2007年报",
+          "announcement_id": "628152",
+          "start": "發行H股2005年6月29日港幣4.25元",
+          "end": "在香港聯交所主板上市交易",
+          "distance": 42,
+          "file": "公司/中远海控/公告/markdown/2008/0429_628152_二零零七年年報.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2008/0429/ltn20080429323_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2007-a-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2007-06-26",
+      "title": "A 股（601919.SH）于上海证券交易所上市，募资 151.27 亿元",
+      "summary": "公司完成 A 股首次公开发行，于 2007 年 6 月 26 日在上交所挂牌上市，股票简称「中国远洋」，募集资金总额人民币 151.27 亿元；发行后总股本增至 89.19 亿股，形成 A+H 两地上市架构。",
+      "quote": "A股將於二零零七年六月二十六日在上海證券交易所上市並開始進行交易……A股發行的募集資金總額為人民幣15,127,195,942.08元。",
+      "impact": "打通境内 A 股融资平台，为同年大规模注入控股股东干散货资产提供资本与股权支付基础。",
+      "source": {
+        "doc": "A 股发行完成公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2007-06-25 A股发行完成公告",
+          "short_label": "A股上市",
+          "announcement_id": "517384",
+          "start": "A股將於二零零七年六月二十六日在上海證券交易所上市並開始進行交易",
+          "end": "人民幣15,127,195,942.08元。",
+          "distance": 169,
+          "file": "公司/中远海控/公告/markdown/2007/0625_517384_A股發行完成.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2007/0625/ltn20070625003_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2007-drybulk-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2007-09-04",
+      "title": "斥资约 344.84 亿元向控股股东收购干散货航运资产",
+      "summary": "公司与中远总公司及中远香港集团订立非常重大收购协议，以发行 A 股及现金方式收购中远散运、青岛远洋、深圳远洋 41.52% 及 Golden View 全部股权，合计对价约人民币 344.84 亿元。干散货成为公司核心主业之一（该板块最终于 2015–2016 年重组中彻底剥离闭环）。",
+      "quote": "本公司同意購買而中遠總公司同意出售中遠散運及青島遠洋的所有股權以及深圳遠洋的41.52%股權……代價合共約人民幣15,980,370,000元……Golden View的所有股權……合共約人民幣18,504,020,000元",
+      "impact": "在 2007 年 BDI 超级牛市高点注入干散货资产，短期大幅推升盈利，但也为金融危机后的巨额亏损埋下伏笔。",
+      "source": {
+        "doc": "非常重大收购及关连交易公告",
+        "ref": "第 2 页"
+      },
+      "citations": [
+        {
+          "label": "2007-09-04 非常重大收购干散货资产公告",
+          "short_label": "收购干散货",
+          "announcement_id": "544803",
+          "start": "本公司同意購買而中遠總公司同意出售中遠散運及青島遠洋的所有股權",
+          "end": "總代價合共約人民幣18,504,020,000元",
+          "distance": 198,
+          "file": "公司/中远海控/公告/markdown/2007/0904_544803_非常重大收購及關連交易及持續關連交易及建議A股發行.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2007/0904/ltn20070904003_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2008-peak-and-crisis",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2008-04-22",
+      "title": "2007 年归母净利大增 135% 至 194.78 亿元，随后遭遇金融危机反转",
+      "summary": "受益于干散货与集装箱双景气，2007 年本集团收入达 1,079.99 亿元（+37.0%），归母净利润飙升至 194.78 亿元（+134.9%）；2008 年下半年全球金融危机爆发、BDI 暴跌，全年归母净利同比下滑 40.4% 至 116.17 亿元。",
+      "quote": "2007年度股權持有人應佔利潤為人民幣19,477,940,000元，較2006年增加人民幣11,185,493,000元（或134.9%）。",
+      "impact": "标示上一轮全球航运超级景气的顶点与拐点，暴露高租船成本与强周期干散货敞口的巨大盈利弹性。",
+      "source": {
+        "doc": "2007 及 2008 年度全年业绩公布",
+        "ref": "财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2007 年度全年业绩公布（财务摘要）",
+          "short_label": "2007业绩",
+          "announcement_id": "623466",
+          "start": "2007年度股權持有人應佔利潤為人民幣19,477,940,000元",
+          "end": "（或134.9%）。",
+          "distance": 27,
+          "file": "公司/中远海控/公告/markdown/2008/0422_623466_截至2007年12月31日止年度全年業績公佈.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2008/0422/ltn20080422507_c.pdf"
+        },
+        {
+          "label": "2008 年度全年业绩公布（财务摘要）",
+          "short_label": "2008业绩",
+          "announcement_id": "779389",
+          "start": "二零零八年度本公司權益持有人應佔利潤為人民幣11,617,012,000元",
+          "end": "（或40.4%）。",
+          "distance": 26,
+          "file": "公司/中远海控/公告/markdown/2009/0422_779389_截至二零零八年十二月三十一日止年度全年業績公佈.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0422/ltn20090422835_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2010-2009-loss",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2010-04-22",
+      "title": "受全球金融危机冲击，2009 年收入腰斩、归母净亏 74.68 亿元",
+      "summary": "全球金融危机导致国际贸易与航运需求断崖式下跌，2009 年本集团收入同比锐减 48.07% 至 684.63 亿元，归母净利润由盈转亏至 -74.68 亿元（2010 年一度短暂反弹盈利 67.85 亿元）。",
+      "quote": "二零零九年度本集團收入為人民幣68,462,514,000元，較二零零八年減少人民幣63,376,402,000元（或48.07%）。二零零九年度本公司權益持有人應佔利潤為人民幣-7,467,812,000元",
+      "impact": "首次直观体现集运与干散货叠加下行周期的杀伤力，现金流与资产负债表开始承压。",
+      "source": {
+        "doc": "2009 年度全年业绩公布",
+        "ref": "第 1 页财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2009 年度全年业绩公布（财务摘要）",
+          "short_label": "2009业绩",
+          "announcement_id": "979331",
+          "start": "二零零九年度本集團收入為人民幣68,462,514,000元",
+          "end": "應佔利潤為人民幣-7,467,812,000元",
+          "distance": 52,
+          "file": "公司/中远海控/公告/markdown/2010/0422_979331_截至二零零九年十二月三十一日止年度全年業績公佈.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2010/0422/ltn20100422942_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2012-2011-loss",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2012-03-29",
+      "title": "2011 年巨亏 104.95 亿元，开启连续两年百亿级亏损与十年不分红",
+      "summary": "运力严重过剩叠加高价租船合同拖累，2011 年公司归母净亏损高达 104.95 亿元（2010 年为盈利 67.85 亿元），且停止派发股息；随后 2012 年再亏 95.59 亿元，触发 A 股退市风险警示。",
+      "quote": "二零一一年度本公司權益持有人應佔虧損為人民幣10,495,295,000元，而二零一零年本公司權益持有人應佔利潤為人民幣6,785,497,000元。",
+      "impact": "彻底耗尽前期牛市利润缓冲，迫使公司走上出售优质资产保壳与后续集团战略重组的道路。",
+      "source": {
+        "doc": "2011 及 2012 年度全年业绩公告",
+        "ref": "第 1 页财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2011 年度全年业绩公告（财务摘要）",
+          "short_label": "2011业绩",
+          "announcement_id": "1388314",
+          "start": "二零一一年度本公司權益持有人應佔虧損為人民幣10,495,295,000元",
+          "end": "應佔利潤為人民幣6,785,497,000元。",
+          "distance": 15,
+          "file": "公司/中远海控/公告/markdown/2012/0329_1388314_截至二零一一年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0329/ltn201203293215_c.pdf"
+        },
+        {
+          "label": "2012 年度全年业绩公告（财务摘要）",
+          "short_label": "2012业绩",
+          "announcement_id": "1615786",
+          "start": "二零一二年度本公司權益持有人應佔虧損為人民幣9,559,164,000元",
+          "end": "應佔虧損為人民幣10,495,295,000元。",
+          "distance": 15,
+          "file": "公司/中远海控/公告/markdown/2013/0327_1615786_截至二零一二年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0327/ltn201303271343_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2013-st-warning",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2013-03-27",
+      "title": "连续两年巨亏，A 股被实施退市风险警示（*ST 远洋）",
+      "summary": "因 2011、2012 连续两个会计年度经审计净利润为负值，公司发布《关于被实施退市风险警示的公告》，A 股股票简称变更为「*ST 远洋」，面临退市保壳压力（该警示已于 2014 年 4 月撤销闭环）。",
+      "quote": "隨附之文件乃本公司於中華人民共和國上海證券交易所發佈的《關於被實施退市風險警示的公告》",
+      "impact": "成为公司上市历史上最严峻的财务与监管危机节点，直接倒逼 2013 年密集资产处置与管理层更迭。",
+      "source": {
+        "doc": "关于被实施退市风险警示的公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2013-03-27 关于被实施退市风险警示的公告",
+          "short_label": "实施*ST",
+          "announcement_id": "1616008",
+          "start": "隨附之文件乃本公司於中華人民共和國上海證券交易所發佈的",
+          "end": "退市風險警示的公告",
+          "distance": 6,
+          "file": "公司/中远海控/公告/markdown/2013/0327_1616008_關於被實施退市風險警示的公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0327/ltn201303271541_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2013-asset-sales",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2013-05-20",
+      "title": "保壳断臂求生：先后出售中远物流（67.4 亿元）及中集集团 21.8% 股权（12.2 亿美元）",
+      "summary": "为化解退市危机，公司于 2013 年 3 月 27 日向中远总公司出售中远物流 100% 股权（对价 67.4 亿元），并于 5 月 20 日通过中远太平洋出售中远集装箱工业（核心资产为中集集团 21.80% 股权，对价 12.20 亿美元），配合其他资产处置助力 2013 年实现归母净利 2.35 亿元扭亏为盈。",
+      "quote": "本公司同意出售而中遠總公司同意購買中遠物流的全部股權，代價為人民幣67.4億元……中遠太平洋同意出售而買方同意收購中遠集裝箱的全部已發行股本及銷售貸款，總代價為1,219,788,621美元",
+      "impact": "以出售优质非航运与物流股权换取当期投资收益，成功守住上市地位，但也进一步凸显主业结构性改革的迫切性。",
+      "source": {
+        "doc": "出售中远物流及出售中远集装箱工业公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2013-03-27 出售中远物流全部股权公告",
+          "short_label": "售中远物流",
+          "announcement_id": "1615882",
+          "start": "本公司同意出售而中遠總公司同意購買中遠物流的全部股權",
+          "end": "代價為人民幣67.4億元。",
+          "distance": 1,
+          "file": "公司/中远海控/公告/markdown/2013/0327_1615882_(A)須予披露及關連交易－出售中國遠洋物流有限公司的全部股權(B)修訂將於出售事.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0327/ltn201303271425_c.pdf"
+        },
+        {
+          "label": "2013-05-20 出售中远集装箱工业（中集股权）公告",
+          "short_label": "售中集股权",
+          "announcement_id": "1656425",
+          "start": "中遠太平洋同意出售而買方同意收購中遠集裝箱的全部已發行股本及銷售貸款",
+          "end": "1,219,788,621美元",
+          "distance": 5,
+          "file": "公司/中远海控/公告/markdown/2013/0520_1656425_主要及關連交易-中遠太平洋有限公司出售中遠集裝箱工業有限公司的全部已發行股本.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0520/ltn20130520806_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2013-chairman-ma",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2013-07-16",
+      "title": "董事长魏家福退休卸任，马泽华接任董事长",
+      "summary": "因年龄原因，自上市以来执掌公司的董事长兼 CEO 魏家福退任全部职务；原执行董事兼副董事长马泽华获委任为董事长（后于 2016 年 1 月辞任闭环），李云鹏任副董事长。",
+      "quote": "本公司非執行董事魏家福先生退任本公司董事長、非執行董事及CEO職務……本公司執行董事兼副董事長馬澤華先生獲委任為本公司董事長",
+      "impact": "标志「魏家福时代」落幕，新领导层全面推进扭亏摘帽与央企航运重组筹备。",
+      "source": {
+        "doc": "董事长之退任及委任公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2013-07-16 董事长之退任及委任公告",
+          "short_label": "魏家福退任",
+          "announcement_id": "1696356",
+          "start": "本公司非執行董事魏家福先生退任本公司董事長、非執行董事及CEO職務",
+          "end": "馬澤華先生獲委任為本公司董事長",
+          "distance": 31,
+          "file": "公司/中远海控/公告/markdown/2013/0716_1696356_董事長之退任及委任，董事任職及相關委員會之變更.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0716/ltn20130716499_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2014-st-removed",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2014-04-01",
+      "title": "2013 年扭亏为盈，A 股获准撤销退市风险警示（摘帽闭环）",
+      "summary": "2013 年公司实现归母净利润 2.35 亿元成功扭亏，随后向上海证券交易所申请并获准撤销退市风险警示，证券简称由「*ST 远洋」恢复为「中国远洋」，与 2013 年 3 月戴帽形成监管闭环。",
+      "quote": "二零一三年度本公司權益持有人應佔利潤為人民幣235,470,000元……關於公司股票撤銷退市風險警示的公告",
+      "impact": "解除退市警报、恢复正常资本市场融资与重组操作空间，为 2015 年两大航运央企合并铺平道路。",
+      "source": {
+        "doc": "2013 年度全年业绩及撤销退市风险警示公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2014-03-27 2013 年度全年业绩公告",
+          "short_label": "2013扭亏",
+          "announcement_id": "1871750",
+          "start": "二零一三年度本公司權益持有人應佔利潤為人民幣235,470,000元",
+          "end": "應佔虧損為人民幣9,559,138,000元。",
+          "distance": 15,
+          "file": "公司/中远海控/公告/markdown/2014/0327_1871750_截至二零一三年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0327/ltn201403271214_c.pdf"
+        },
+        {
+          "label": "2014-04-01 撤销退市风险警示公告",
+          "short_label": "摘帽闭环",
+          "announcement_id": "1878489",
+          "start": "關於公司股票撤銷退市風險警示的公告",
+          "end": "中国远洋控股股份有限公司",
+          "distance": 559,
+          "file": "公司/中远海控/公告/markdown/2014/0401_1878489_關於公司股票撤銷退市風險警示的公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0401/ltn201404011929_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2015-mega-restructuring",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-12-11",
+      "title": "中远中海世纪重组签约：剥离干散货与租箱，整合中海集运船队与中海港口",
+      "summary": "公司发布重大资产重组方案并复牌：向控股股东出售持续亏损的中远散货运输（集团）全部股权及佛罗伦货箱控股全部股份；同时收购中海港口发展全部股份及多家代理公司股权，并租入中海集运集装箱船舶及集装箱，确立聚焦「集装箱航运 + 码头运营」双主线的长期战略。",
+      "quote": "主要及關連交易－(1)出售於中遠散貨運輸（集團）有限公司的全部股權(2)收購於代理公司的股權(3)出售佛羅倫貨箱控股有限公司的全部已發行股份(4)收購中海港口發展有限公司的全部已發行股份持續關連交易－租賃交易",
+      "impact": "公司历史上最关键的脱胎换骨式分部重构：彻底甩掉干散货历史包袱，集运运力与全球码头网络跃上新台阶。",
+      "source": {
+        "doc": "主要及关连交易与持续关连交易公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2015-12-11 中远中海重大资产重组公告",
+          "short_label": "中远中海重组",
+          "announcement_id": "2386362",
+          "start": "出售於中遠散貨運輸（集團）有限公司的全部股權",
+          "end": "收購中海港口發展有限公司的全部已發行股份",
+          "distance": 40,
+          "file": "公司/中远海控/公告/markdown/2015/1211_2386362_主要及關連交易－(1)出售於中遠散貨運輸（集團）有限公司的全部股權(2)收購於代.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2015/1211/ltn201512111185_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2016-chairman-wanmin-1",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2016-01-20",
+      "title": "马泽华辞任董事长，万敏首任董事长；9 月许遵武任总经理",
+      "summary": "因工作岗位变动，马泽华辞任董事长及非执行董事，非执行董事万敏获委任为董事长（任期至 2018 年 1 月辞任，后于 2021 年 12 月再度回归）；同年 9 月 9 日，执行董事许遵武获委任为总经理（任期至 2018 年 3 月退休）。",
+      "quote": "馬澤華先生辭任董事長（「董事長」）及非執行董事職務……非執行董事萬敏先生獲委任為董事長……執行董事許遵武先生（「許先生」）獲委任為總經理",
+      "impact": "中远海运新集团组建后完成上市公司核心治理交接，主导 2016 年重组交割与 2017 年收购东方海外。",
+      "source": {
+        "doc": "董事长辞任及委任公告 / 委任总经理公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2016-01-20 董事长辞任及委任公告",
+          "short_label": "万敏首任董事长",
+          "announcement_id": "2415775",
+          "start": "馬澤華先生辭任董事長",
+          "end": "非執行董事萬敏先生獲委任為董事長",
+          "distance": 46,
+          "file": "公司/中远海控/公告/markdown/2016/0120_2415775_董事長的辭任及委任及執行委員會的變更.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0120/ltn20160120889_c.pdf"
+        },
+        {
+          "label": "2016-09-09 委任总经理公告",
+          "short_label": "许遵武任总经理",
+          "announcement_id": "2614928",
+          "start": "本公司執行董事許遵武先生",
+          "end": "獲委任為總經理，自本公告日起生效。",
+          "distance": 7,
+          "file": "公司/中远海控/公告/markdown/2016/0909_2614928_委任總經理.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0909/ltn201609091101_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2016-restructuring-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2016-03-18",
+      "title": "重组资产密集交割闭环：干散货出售收款 66.70 亿元、中海港口收购完成",
+      "summary": "2016 年 3 月 15 日完成出售中远散货全部股权并收讫最终对价 66.70 亿元（彻底剥离干散货业务，与 2007 收购及 2015 签约形成完整闭环）；3 月 18 日完成收购中海港口发展全部股份，码头板块整合为中远海运港口（01199.HK）。",
+      "quote": "乾散貨出售事項已於二零一六年三月十五日完成。於本公告日期，本公司已收到最終對價全款人民幣6,669,639,800元……碼頭收購事項已於2016年3月18日完成。",
+      "impact": "自 2016 年起干散货不再并表，公司成为纯正的「集装箱航运 + 全球码头」双核心平台。",
+      "source": {
+        "doc": "完成出售中远散货及完成收购中海港口公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2016-03-15 完成出售中远散货全部股权公告",
+          "short_label": "散货剥离交割",
+          "announcement_id": "2455033",
+          "start": "乾散貨出售事項已於二零一六年三月十五日完成",
+          "end": "人民幣6,669,639,800元。",
+          "distance": 20,
+          "file": "公司/中远海控/公告/markdown/2016/0315_2455033_完成出售於中遠散貨運輸（集團）有限公司的全部股權.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0315/ltn20160315960_c.pdf"
+        },
+        {
+          "label": "2016-03-18 完成收购中海港口全部股份公告",
+          "short_label": "中海港口交割",
+          "announcement_id": "2457887",
+          "start": "中海港口發展買賣協議",
+          "end": "碼頭收購事項已於2016年3月18日完成。",
+          "distance": 44,
+          "file": "公司/中远海控/公告/markdown/2016/0318_2457887_完成收購中海港口發展有限公司的全部已發行股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0318/ltn20160318615_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2016-rename",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2016-11-07",
+      "title": "正式更名「中远海运控股股份有限公司」，股份简称变更为「中远海控」",
+      "summary": "完成工商更名登记，中文名称由「中国远洋控股股份有限公司」更改为「中远海运控股股份有限公司」，英文名称变更为「COSCO SHIPPING Holdings Co., Ltd.」；自 2016 年 12 月 8 日起港股中文简称正式由「中国远洋」更名为「中远海控」。",
+      "quote": "本公司的中文名稱由「中國遠洋控股股份有限公司」改為「中遠海運控股股份有限公司」……中文股份簡稱將會由「中國遠洋」改為「中遠海控」。",
+      "impact": "以全新品牌与企业标识确立中远海运集团旗下集运与码头核心资本平台的定位。",
+      "source": {
+        "doc": "更改公司名称及更改股份简称公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2016-11-07 更改公司名称公告",
+          "short_label": "更名中远海控",
+          "announcement_id": "2658275",
+          "start": "本公司的中文名稱由「中國遠洋控股股份有限公司」改為",
+          "end": "「中遠海運控股股份有限公司」",
+          "distance": 0,
+          "file": "公司/中远海控/公告/markdown/2016/1107_2658275_更改公司名稱及修訂公司章程.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1107/ltn20161107601_c.pdf"
+        },
+        {
+          "label": "2016-12-02 更改股份简称公告",
+          "short_label": "简称中远海控",
+          "announcement_id": "2678035",
+          "start": "自二零一六年十二月八日上午九時正起",
+          "end": "中文股份簡稱將會由「中國遠洋」改為「中遠海控」。",
+          "distance": 44,
+          "file": "公司/中远海控/公告/markdown/2016/1202_2678035_更改股份簡稱及採納新公司標誌.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1202/ltn201612021648_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2017-ooil-offer",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2017-07-09",
+      "title": "拟以 492.31 亿港元全面要约收购东方海外国际（OOIL / 00316.HK）",
+      "summary": "中远海控联合上港集团（持股比例 90.1% / 9.9%）向东方海外国际提出附先决条件的自愿性全面现金要约，要约价每股 78.67 港元，假设全数接纳总对价约 492.31 亿港元，控股股东董氏家族已签署不可撤回接纳承诺。",
+      "quote": "78.67港元現金……假設要約獲全數接納，聯席要約人為了支付在要約下應支付之對價而需要取得的財務資源約為49,231,200,000港元。",
+      "impact": "中国航运史上规模最大的跨境并购案，旨在将运营效率与欧美线品牌口碑俱佳的 OOCL 纳入版图。",
+      "source": {
+        "doc": "联合公告：全面现金要约收购东方海外国际",
+        "ref": "对价及融资"
+      },
+      "citations": [
+        {
+          "label": "2017-07-09 联合公告：492亿港元要约收购东方海外",
+          "short_label": "要约收购OOIL",
+          "announcement_id": "2859628",
+          "start": "假設要約獲全數接納，聯席要約人為了支付在要約下應支付之對價",
+          "end": "約為49,231,200,000港元。",
+          "distance": 10,
+          "file": "公司/中远海控/公告/markdown/2017/0709_2859628_聯合公告(1)瑞銀代表聯席要約人提出附先決條件的自願性全面現金要約以收購東方海外.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0709/ltn20170709004_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2018-exec-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2018-08-30",
+      "title": "高管密集交接：万敏辞任后许立荣接任董事长，王海民接替许遵武任总经理",
+      "summary": "2018 年 1 月 8 日万敏因工作岗位变动辞任董事长；3 月 2 日许遵武到龄退休辞任执行董事兼总经理，由执行董事王海民接任总经理；8 月 30 日临时股东大会及董事会通过委任许立荣为董事长兼执行董事（许立荣任期至 2021 年 12 月）。",
+      "quote": "萬敏先生因工作崗位變動的原因已提交辭呈……執行董事王海民先生（「王先生」）已獲委任為總經理……許立榮先生獲委任為董事長",
+      "impact": "中远海运集团董事长许立荣亲自兼任中远海控董事长，统筹东方海外并购后的双品牌协同整合。",
+      "source": {
+        "doc": "2018 年董事长及总经理变更系列公告",
+        "ref": "第 1–2 页"
+      },
+      "citations": [
+        {
+          "label": "2018-01-08 董事长万敏辞职公告",
+          "short_label": "万敏辞任",
+          "announcement_id": "3019138",
+          "start": "萬敏先生因工作崗位變動的原因已提交辭呈",
+          "end": "自二零一八年一月八日起生效。",
+          "distance": 39,
+          "file": "公司/中远海控/公告/markdown/2018/0108_3019138_董事長兼非執行董事辭職.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0108/ltn20180108594_c.pdf"
+        },
+        {
+          "label": "2018-03-02 许遵武退休与王海民任总经理公告",
+          "short_label": "王海民任总经理",
+          "announcement_id": "3064845",
+          "start": "許遵武先生（「許先生」））因其達至退休年齡已提交辭呈",
+          "end": "執行董事王海民先生（「王先生」）已獲委任為總經理",
+          "distance": 312,
+          "file": "公司/中远海控/公告/markdown/2018/0302_3064845_執行董事辭任及更換總經理.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0302/ltn201803021603_c.pdf"
+        },
+        {
+          "label": "2018-08-30 委任许立荣为董事长公告",
+          "short_label": "许立荣任董事长",
+          "announcement_id": "3250326",
+          "start": "許立榮先生獲委任為執行董事",
+          "end": "許立榮先生獲委任為董事長",
+          "distance": 26,
+          "file": "公司/中远海控/公告/markdown/2018/0830_3250326_(1)臨時股東大會通過決議案公告及(2)委任董事長兼執行董事.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0830/ltn201808301564_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2018-ooil-antitrust-cfius",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2018-06-29",
+      "title": "收购东方海外获中国反垄断局不予禁止决定，并签署美国长滩码头剥离与信托协议",
+      "summary": "2018 年 6 月 29 日公司收到国家市场监管总局反垄断局不予禁止决定，至此欧美及中国反垄断等所有先决条件全部达成；7 月 8 日为满足美国外资投资委员会（CFIUS）国家安全审查要求，签署协议承诺将东方海外旗下长滩集装箱码头（LBCT）转入美国不可撤销信托并出售予独立第三方。",
+      "quote": "中遠海運控股收到中國國家市場監督管理總局反壟斷局……作出的對要約不予禁止的決定……東方海外國際同意將長堤碼頭實體的擁有權轉讓或促使轉讓給一個根據特拉華州法律成立……不可撤銷的美國信託",
+      "impact": "成功扫清跨国并购中最具不确定性的中美欧反垄断与 CFIUS 监管障碍，锁定交割确定性。",
+      "source": {
+        "doc": "达成所有先决条件公告 / 拟议出售美国码头业务及信托安排公告",
+        "ref": "第 2 页"
+      },
+      "citations": [
+        {
+          "label": "2018-06-29 收购东方海外达成所有先决条件公告",
+          "short_label": "反垄断获批",
+          "announcement_id": "3187506",
+          "start": "中遠海運控股收到中國國家市場監督管理總局反壟斷局",
+          "end": "要約的所有先決條件已獲達成。",
+          "distance": 96,
+          "file": "公司/中远海控/公告/markdown/2018/0629_3187506_聯合公告(1)瑞銀代表聯席要約人提出附先決條件的自願性全面現金要約以收購東方海外.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0629/ltn201806291084_c.pdf"
+        },
+        {
+          "label": "2018-07-08 拟议出售美国长滩码头及信托安排公告",
+          "short_label": "LBCT信托安排",
+          "announcement_id": "3197301",
+          "start": "將若干直接（就LBCTLLC而言）或間接",
+          "end": "不可撤銷的美國信託",
+          "distance": 271,
+          "file": "公司/中远海控/公告/markdown/2018/0708_3197301_聯合公告(1)瑞銀代表聯席要約人提出有條件自願性全面現金要約以收購東方海外國際的.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0708/ltn20180708010_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2018-ooil-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2018-07-27",
+      "title": "全面要约收购东方海外国际完成交割闭环，跻身全球集运第一梯队",
+      "summary": "全面现金要约于 2018 年 7 月 13 日成为无条件并于 7 月 27 日截止，联席要约人合计获 98.43% 股份有效接纳（其中中远海控持股约 88.53%，上港集团持股 9.9%，后续通过配售恢复公众持股量保留 00316.HK 上市地位）。与 2017 年 7 月签约形成并购闭环，正式开启「中远海运集运 + 东方海外」双品牌运营。",
+      "quote": "聯席要約人已就615,938,743股東方海外國際股份收到要約的有效接納……佔於本公告日期東方海外國際已發行股份約98.43%……中遠海運要約人持有的553,985,207股東方海外國際股份（佔東方海外國際已發行股份約88.53%）",
+      "impact": "并表后集装箱船队规模跃居全球前列、双品牌协同释放显著成本与航线网络红利，为 2021–2022 超级周期千亿利润奠定产能基石。",
+      "source": {
+        "doc": "要约截止及结果联合公告",
+        "ref": "第 2 页"
+      },
+      "citations": [
+        {
+          "label": "2018-07-27 收购东方海外要约截止及结果公告",
+          "short_label": "OOIL交割闭环",
+          "announcement_id": "3213770",
+          "start": "聯席要約人已就615,938,743股東方海外國際股份收到要約的有效接納",
+          "end": "佔東方海外國際已發行股份約88.53%",
+          "distance": 165,
+          "file": "公司/中远海控/公告/markdown/2018/0727_3213770_聯合公告(1)瑞銀代表聯席要約人提出自願性全面現金要約以收購東方海外（國際）有限.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0727/ltn20180727875_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2019-a-placement",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2019-01-25",
+      "title": "完成非公开发行 A 股 20.43 亿股，补充资本金优化负债表",
+      "summary": "公司完成向控股股东中远海运集团及特定对象非公开发行约 20.43 亿股新 A 股（登记日 2019 年 1 月 24 日），公司总股本由 102.16 亿股增至 122.60 亿股，有效缓解并购东方海外后的债务融资压力。",
+      "quote": "於二零一九年一月二十四日，本公司已完成向中國證券登記結算有限責任公司上海分公司辦理根據建議非公開發行A股發行的新A股的登記手續。建議非公開發行A股完成後，股份總數由10,216,274,357股股份增至12,259,529,227股股份",
+      "impact": "在行业底部及时注入股权资本并由大股东重仓认购，增强财务安全垫以迎接随后的全球航运大周期。",
+      "source": {
+        "doc": "完成建议非公开发行 A 股公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2019-01-25 完成非公开发行A股公告",
+          "short_label": "A股定增完成",
+          "announcement_id": "3385806",
+          "start": "本公司已完成向中國證券登記結算有限責任公司上海分公司",
+          "end": "增至12,259,529,227股股份",
+          "distance": 60,
+          "file": "公司/中远海控/公告/markdown/2019/0125_3385806_完成建議非公開發行A股.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0125/ltn20190125875_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2019-gm-yangzhijian",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-08-30",
+      "title": "王海民转任副董事长，杨志坚获聘为总经理",
+      "summary": "原副董事长黄小文因工作安排辞任，王海民辞任总经理并获选举为副董事长，杨志坚获聘任为公司总经理并获提名执行董事（后于 2024 年 5 月辞任闭环）。",
+      "quote": "王海民先生因工作安排變動的原因已提交辭呈，自願辭去本公司總經理職務……(1)王海民先生獲選舉為本公司副董事長；及(2)楊志堅先生獲聘任為本公司總經理。",
+      "impact": "深耕集运一线多年的杨志坚出任总经理，带领经营班子穿越 2020–2023 完整超级周期。",
+      "source": {
+        "doc": "副董事长选举及高级管理人员聘任公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2019-08-30 副董事长及总经理变更公告",
+          "short_label": "杨志坚任总经理",
+          "announcement_id": "3598365",
+          "start": "王海民先生獲選舉為本公司副董事長",
+          "end": "楊志堅先生獲聘任為本公司總經理。",
+          "distance": 5,
+          "file": "公司/中远海控/公告/markdown/2019/0830_3598365_(1)副董事長、董事及高級管理人員辭任(2)副董事長選舉及高級管理人員聘任及(3.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0830/ltn201908301121_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2021-2020-inflection",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2021-03-30",
+      "title": "疫情下半场运价大涨，2020 年归母净利大增至 99.27 亿元并推 10 转 3",
+      "summary": "2020 年下半年欧美消费需求激增与全球供应链拥堵推高运价，公司全年持续经营收入增至 1,712.59 亿元，归母净利润同比大幅增长至 99.27 亿元（持续经营归母净利同比增长超 6 倍）；同时推出每 10 股以资本公积金转增 3 股方案（2021 年 7 月实施）。",
+      "quote": "二零二零年度本集團持續經營業務收入為人民幣171,258,834,000元……本公司權益持有人應佔利潤為人民幣9,927,098,000元……向本公司全體股東以資本公積金每10股轉增3股。",
+      "impact": "正式拉开全球集运百年一遇超级周期序幕，公司盈利能力由十亿级跃升至百亿乃至千亿量级。",
+      "source": {
+        "doc": "2020 年度全年业绩公告",
+        "ref": "第 1 页财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2021-03-30 2020 年度全年业绩公告",
+          "short_label": "2020业绩拐点",
+          "announcement_id": "9683291",
+          "start": "二零二零年度本集團持續經營業務收入為人民幣171,258,834,000元",
+          "end": "以資本公積金每10股轉增3股。",
+          "distance": 255,
+          "file": "公司/中远海控/公告/markdown/2021/0330_9683291_截至二零二零年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033003193_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2021-chairman-wanmin-2",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2021-12-29",
+      "title": "许立荣辞任董事长，万敏回归再度出任董事长兼执行董事",
+      "summary": "2021 年 12 月 6 日许立荣因工作岗位变动辞任董事长兼执行董事；12 月 29 日临时股东大会及类别股东大会审议通过，万敏正式回归出任董事长兼执行董事（后于 2023 年第七届、2026 年第八届董事会连续连任）。",
+      "quote": "許立榮先生因工作崗位變動的原因已提交辭呈，自願辭去董事長兼執行董事職務……萬敏先生獲委任為董事長兼執行董事，自二零二一年十二月二十九日起生效。",
+      "impact": "万敏回归掌舵后，全面推动「高比例现金分红 + 常态化注销式回购 + 数字化供应链 + 绿色甲醇船队」四大战略升级。",
+      "source": {
+        "doc": "董事长变更及临时股东大会结果公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2021-12-06 董事长许立荣辞任公告",
+          "short_label": "许立荣辞任",
+          "announcement_id": "10042837",
+          "start": "許立榮先生因工作崗位變動的原因已提交辭呈",
+          "end": "自二零二一年十二月六日起生效。",
+          "distance": 16,
+          "file": "公司/中远海控/公告/markdown/2021/1206_10042837_董事長兼執行董事之變更.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1206/2021120601899_c.pdf"
+        },
+        {
+          "label": "2021-12-29 委任万敏为董事长兼执行董事公告",
+          "short_label": "万敏回归董事长",
+          "announcement_id": "10067145",
+          "start": "萬敏先生獲委任為董事長兼執行董事",
+          "end": "自二零二一年十二月二十九日起生效。",
+          "distance": 1,
+          "file": "公司/中远海控/公告/markdown/2021/1229_10067145_臨時股東大會、A股類別股東大會及H股類別股東大會通過決議案公告及委任董事長兼執行.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1229/2021122901252_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2022-2021-supercycle-div",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2022-03-31",
+      "title": "2021 年归母净利飙升至 892.96 亿元，每股派息 0.87 元打破十年不分红历史",
+      "summary": "超级海运周期全面爆发，2021 年公司收入翻倍至 3,336.94 亿元，归母净利润同比暴增近 8 倍至 892.96 亿元；董事会建议派发末期股息每股 0.87 元（含税），正式终结自 2011 年以来连续十个财年未现金分红的历史。",
+      "quote": "二零二一年度本公司權益持有人應佔持續經營業務利潤為人民幣89,296,138,000元……董事會建議派發二零二一年度末期股息每股普通股人民幣0.87元（含稅）。",
+      "impact": "资产负债表从历史包袱彻底转为巨额净现金，股东回报机制开启根本性转向。",
+      "source": {
+        "doc": "2021 年度全年业绩公告",
+        "ref": "第 1 页财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2022-03-31 2021 年度全年业绩公告",
+          "short_label": "2021业绩与复派息",
+          "announcement_id": "10184949",
+          "start": "二零二一年度本公司權益持有人應佔持續經營業務利潤為人民幣",
+          "end": "派發二零二一年度末期股息每股普通股人民幣0.87元（含稅）。",
+          "distance": 88,
+          "file": "公司/中远海控/公告/markdown/2022/0331_10184949_截至二零二一年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0331/2022033100022_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2022-dividend-plan-22-24",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-08-30",
+      "title": "制定《未来三年（2022–2024）股东分红回报规划》，确立 30%–50% 高分红机制",
+      "summary": "董事会审议通过《未来三年（2022 年-2024 年）股东分红回报规划》，将年度现金分红总额占归母净利润比例明确锚定在 30%–50%，并同步推出 2022 年中期分红（2022–2024 连续三年均按上限 50% 兑现，完整履约）。",
+      "quote": "公司制定《未来三年（2022年-2024年）股东分红回报规划》，以完善对投资者持续、稳定、科学的分红回报规划与机制",
+      "impact": "把强周期航运股重塑为高分红红利资产，显著抬升长期估值中枢。",
+      "source": {
+        "doc": "第六届董事会第二十一次会议独立意见公告",
+        "ref": "第 2 页"
+      },
+      "citations": [
+        {
+          "label": "2022-08-30 2022–2024年股东分红回报规划公告",
+          "short_label": "22-24分红规划",
+          "announcement_id": "10408245",
+          "start": "公司制定《未来三年（2022年-2024年）股东分红回报规划》",
+          "end": "保证公司利润分配政策的连续性和稳定性",
+          "distance": 27,
+          "file": "公司/中远海控/公告/markdown/2022/0830_10408245_海外監管公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0830/2022083002454_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2022-sipg-methanol-ships",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-10-31",
+      "title": "197 亿元战略入股上港集团（14.93%）及广州港，并首次大规模订造 12 艘 24,000 TEU 甲醇双燃料船",
+      "summary": "公司以 189.44 亿元收购上港集团 14.93% 股权、以 7.79 亿元收购广州港 3.24% 股权，深化「航运+港口+物流」战略协同；同日订造 12 艘 24,000 TEU 级甲醇双燃料动力集装箱船（其中 5 艘由大连中远海运川崎建造、7 艘由南通中远海运川崎建造，每艘 2.3985 亿美元），率先抢占绿色甲醇船队制高点。",
+      "quote": "同意出售3,476,051,198股上港股份（約佔本公告日期上港股權的14.93%），總代價為人民幣18,944,479,029.10元……244,105,940股廣州港股份（約佔本公告日期廣州港股權的3.24%），總代價為人民幣778,697,948.60元",
+      "impact": "高效配置超额现金储备：上游绑定国内核心枢纽大港股权收益，船队端率先卡位 IMO 碳减排长期趋势。",
+      "source": {
+        "doc": "收购上市证券及造船交易公告",
+        "ref": "第 1–2 页"
+      },
+      "citations": [
+        {
+          "label": "2022-10-31 收购上港/广州港股权及订造甲醇船公告",
+          "short_label": "入股上港与甲醇船",
+          "announcement_id": "10484493",
+          "start": "約佔本公告日期上港股權的14.93%",
+          "end": "人民幣778,697,948.60元",
+          "distance": 143,
+          "file": "公司/中远海控/公告/markdown/2022/1031_10484493_須予披露交易及關連交易收購上市證券及該等造船交易.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1031/2022103100056_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2023-2022-peak-109b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2023-03-31",
+      "title": "2022 年归母净利 1,096.84 亿元创历史巅峰，首破千亿大关",
+      "summary": "2022 年本集团持续经营收入攀升至 3,910.58 亿元（+17.19%），归母净利润达 1,096.84 亿元（+22.76%），首次突破千亿元大关，创下公司上市以来及中国航运企业盈利历史最高纪录。",
+      "quote": "二零二二年度本集團持續經營業務收入為人民幣391,058,497,000元……本公司權益持有人應佔持續經營業務利潤為人民幣109,684,166,000元",
+      "impact": "千亿级净利润彻底夯实公司超千亿元净现金「护城河」，使公司在后续周期下行期具备极强抗风险与逆周期扩张能力。",
+      "source": {
+        "doc": "2022 年度全年业绩公告",
+        "ref": "第 1 页财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2023-03-31 2022 年度全年业绩公告",
+          "short_label": "2022千亿巅峰",
+          "announcement_id": "10658521",
+          "start": "二零二二年度本集團持續經營業務收入為人民幣391,058,497,000元",
+          "end": "應佔持續經營業務利潤為人民幣109,684,166,000元",
+          "distance": 52,
+          "file": "公司/中远海控/公告/markdown/2023/0331_10658521_截至二零二二年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0331/2023033100058_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2023-first-buyback-and-normalization",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2023-08-30",
+      "title": "启动首轮 A+H 股注销式回购；2023 年集运周期回落至 238.60 亿元净利",
+      "summary": "2023 年 8 月 30 日推出首轮集中竞价回购方案，拟回购 3,000 万至 6,000 万股 A 股（同步在港股回购 H 股）并全部注销减少注册资本；随着疫情红利消退，2023 年全年收入回落至 1,754.48 亿元（-55.14%），但仍实现归母净利 238.60 亿元，盈利韧性远胜上一轮周期。",
+      "quote": "拟回购股份数量总额为3,000万股至6,000万股……全部注销并减少注册资本……二零二三年度本公司權益持有人應佔利潤為人民幣23,860,258,000元",
+      "impact": "开启「分红 + 注销式回购」双轮股东回报模式，验证了公司在常态化运价下依然具备 200 亿+ 级别盈利底盘。",
+      "source": {
+        "doc": "2023 年回购 A 股方案公告 / 2023 年度全年业绩公告",
+        "ref": "第 1–2 页"
+      },
+      "citations": [
+        {
+          "label": "2023-08-30 首轮回购A股股份方案公告",
+          "short_label": "首轮注销回购",
+          "announcement_id": "10871538",
+          "start": "全部注销并减少注册资本",
+          "end": "拟回购股份数量总额为3,000万股至6,000万股",
+          "distance": 14,
+          "file": "公司/中远海控/公告/markdown/2023/0830_10871538_海外監管公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0830/2023083000084_c.pdf"
+        },
+        {
+          "label": "2024-03-28 2023 年度全年业绩公告",
+          "short_label": "2023周期回落",
+          "announcement_id": "11131132",
+          "start": "二零二三年度本集團收入為人民幣175,447,747,000元",
+          "end": "應佔利潤為人民幣23,860,258,000元",
+          "distance": 53,
+          "file": "公司/中远海控/公告/markdown/2024/0328_11131132_截至二零二三年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0328/2024032806051_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2024-gm-taoweidong",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-05-29",
+      "title": "杨志坚辞任执行董事兼总经理，陶卫东接任总经理",
+      "summary": "杨志坚因工作岗位变动辞任执行董事及总经理（与 2019 年 8 月上任形成闭环）；董事会同日委任执行董事陶卫东（兼任中远海运集运董事长及东方海外货柜 CEO）出任总经理，并随后于 2026 年 7 月第八届董事会换届中获续任。",
+      "quote": "楊志堅先生（「楊先生」）因工作崗位變動的原因，已向本公司提交辭呈，自願辭去本公司執行董事、總經理……執行董事陶衛東先生（「陶先生」）獲委任為本公司總經理",
+      "impact": "由同时执掌中远海运集运与 OOCL 的陶卫东出任上市公司总经理，进一步强化双品牌一体化运营效率。",
+      "source": {
+        "doc": "执行董事辞任及更换总经理公告",
+        "ref": "第 1 页"
+      },
+      "citations": [
+        {
+          "label": "2024-05-29 更换总经理公告（陶卫东接任）",
+          "short_label": "陶卫东任总经理",
+          "announcement_id": "11226372",
+          "start": "楊志堅先生（「楊先生」）因工作崗位變動的原因",
+          "end": "執行董事陶衛東先生（「陶先生」）獲委任為本公司總經理",
+          "distance": 245,
+          "file": "公司/中远海控/公告/markdown/2024/0529_11226372_執行董事辭任及更換總經理.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0529/2024052901404_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2024-12-methanol-ships-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "announced_date": "2024-08-30",
+      "ddl": "2029-03-31",
+      "status": "pending",
+      "title": "订造 12 艘 14,000 TEU 甲醇双燃料动力集装箱船（预计 2027-05 至 2029-03 交付）",
+      "summary": "向扬州中远海运重工订造 12 艘 14,000 TEU 型甲醇双燃料动力集装箱船（每艘 1.795 亿美元，总价 21.54 亿美元），预期于 2027 年 5 月至 2029 年 3 月期间陆续交付，持续扩大绿色低碳船队占比。",
+      "quote": "COSCO MERCURY船舶預期於二零二七年五月至二零二九年三月之間交付",
+      "impact": "中大型绿色运力有序接续，提升欧美及新兴市场航线绿色合规溢价与单箱燃油经济性。",
+      "source": {
+        "doc": "订造十二艘 14,000 TEU 甲醇双燃料船公告",
+        "ref": "第 2–3 页"
+      },
+      "citations": [
+        {
+          "label": "2024-08-30 订造12艘14,000TEU甲醇双燃料船公告",
+          "short_label": "12艘甲醇船",
+          "announcement_id": "11343659",
+          "start": "1.795億美元",
+          "end": "預期於二零二七年五月至二零二九年三月之間交付",
+          "distance": 1125,
+          "file": "公司/中远海控/公告/markdown/2024/0830_11343659_須予披露交易及關連交易訂造十二艘14,000TEU型甲醇雙燃料動力集裝箱船.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0830/2024083000018_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2024-2025-buyback-series",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-10-20",
+      "title": "常态化回购成型：2024 年 10 月、2025 年 4 月及 10 月连续三轮启动 A+H 股注销式回购",
+      "summary": "2024 年 10 月 20 日推出新一轮 A 股（5,000 万至 1 亿股，上限 20 亿元）及 H 股注销式回购；2025 年 4 月 8 日与 10 月 14 日又先后两度推出同规模（各 5,000 万至 1 亿股 A 股 + 同步 H 股）注销式回购，持续缩减总股本（截至 2026-12 总股本已降至 152.18 亿股）。",
+      "quote": "A股回購方案下回購的A股將全部用於註銷並減少註冊資本。回購A股數量總額為5,000萬股至1億股",
+      "impact": "在股价破净或低位区间高频实施注销式回购，直接增厚每股净资产（BVPS）与每股分红（DPS）。",
+      "source": {
+        "doc": "2024-10 / 2025-04 / 2025-10 回购方案自愿性公告",
+        "ref": "第 2 页"
+      },
+      "citations": [
+        {
+          "label": "2024-10-20 A+H股回购方案公告",
+          "short_label": "24年10月回购",
+          "announcement_id": "11409872",
+          "start": "A股回購方案下回購的A股將全部用於註銷並減少註冊資本。",
+          "end": "資金總額上限為人民幣20億元。",
+          "distance": 331,
+          "file": "公司/中远海控/公告/markdown/2024/1020_11409872_關於A股回購方案及H股回購安排的自願性公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1020/2024102000046_c.pdf"
+        },
+        {
+          "label": "2025-04-08 A+H股回购方案公告",
+          "short_label": "25年4月回购",
+          "announcement_id": "11619320",
+          "start": "A股回購方案下回購的A股將全部用於註銷並減少註冊資本。",
+          "end": "資金總額上限為人民幣14.83億元。",
+          "distance": 83,
+          "file": "公司/中远海控/公告/markdown/2025/0408_11619320_關於A股回購方案及H股回購安排的自願性公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040801630_c.pdf"
+        },
+        {
+          "label": "2025-10-14 A+H股回购方案公告",
+          "short_label": "25年10月回购",
+          "announcement_id": "11878065",
+          "start": "A股回購方案下回購的A股將全部用於註銷並減少註冊資本。",
+          "end": "資金總額上限為人民幣14.98億元。",
+          "distance": 82,
+          "file": "公司/中远海控/公告/markdown/2025/1014_11878065_關於A股回購方案及H股回購安排的自願性公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1014/2025101400064_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2025-2024-rebound",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-03-21",
+      "title": "红海绕行驱动景气反弹：2024 年归母净利翻倍至 491.72 亿元",
+      "summary": "受红海局势导致亚欧航线绕行好望角、有效运力收紧及货量稳健增长推动，2024 年本集团收入同比增长 33.29% 至 2,338.59 亿元，归母净利润同比大增 106.09% 至 491.72 亿元；董事会建议派发末期股息每股 1.03 元（全年维持约 50% 高分红率）。",
+      "quote": "二零二四年度本集團收入為人民幣233,859,079,000元，較二零二三年度（經重列）增加人民幣58,406,104,000元，增幅33.29%。二零二四年度本公司權益持有人應佔利潤為人民幣49,172,465,000元，較二零二三年度（經重列）增加人民幣25,312,296,000元，增幅106.09%。",
+      "impact": "印证地缘扰动下头部联盟运力供给弹性，高盈利与高现金流继续支撑高额分红与持续回购。",
+      "source": {
+        "doc": "2024 年度全年业绩公告",
+        "ref": "第 1 页财务摘要"
+      },
+      "citations": [
+        {
+          "label": "2025-03-21 2024 年度全年业绩公告",
+          "short_label": "2024业绩翻倍",
+          "announcement_id": "11581226",
+          "start": "二零二四年度本集團收入為人民幣233,859,079,000元",
+          "end": "派發二零二四年度末期股息每股普通股人民幣1.03元（含稅）。",
+          "distance": 168,
+          "file": "公司/中远海控/公告/markdown/2025/0321_11581226_截至二零二四年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0321/2025032102092_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2025-dividend-plan-25-27",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "announced_date": "2025-05-07",
+      "ddl": "2027-12-31",
+      "status": "pending",
+      "title": "延续《未来三年（2025–2027）股东分红回报规划》，承诺 30%–50% 现金分红率",
+      "summary": "在 2022–2024 规划期满后，公司无缝续签《未来三年股东分红回报规划（2025 年–2027 年）》，继续承诺年度现金分红总额（不含现金回购金额）占归母净利润的 30% 至 50%，并同步取消监事会以响应新《公司法》治理改革（2025 全年及 2026 中期均已按约 50% 上限兑现）。",
+      "quote": "在二零二二年制定的《中遠海運控股股份有限公司未來三年股東分紅回報規劃（2022年－2024年）》基礎上，本公司制定了《中遠海運控股股份有限公司未來三年股東分紅回報規劃（2025年－2027年）》",
+      "impact": "锁定未来三年核心股东回报底线，将分红率预期从阶段性事件固化为制度化长期承诺。",
+      "source": {
+        "doc": "2024 年度股东周年大会通函",
+        "ref": "董事会函件第 11 页"
+      },
+      "citations": [
+        {
+          "label": "2025-05-07 2024年度股东周年大会通函（2025-2027分红规划）",
+          "short_label": "25-27分红规划",
+          "announcement_id": "11667043",
+          "start": "二零二五年上半年實現的歸屬於上市公司股東淨利潤的30%至50%",
+          "end": "未來三年股東分紅回報規劃（202",
+          "distance": 316,
+          "file": "公司/中远海控/公告/markdown/2025/0507_11667043_2024年度股東週年大會通函.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0507/2025050701827_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2026-2025-results-digital",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-20",
+      "title": "2025 年归母净利 308.60 亿元展现韧性，数智化供应链与区块链电子提单突破 80 万票",
+      "summary": "2025 年公司实现收入 2,195.04 亿元（-6.14%）、归母净利润 308.60 亿元（-37.24%），建议派发末期股息每股 0.44 元；2025 年报披露以「货」为中心的全球数字化供应链加速落地，AI+ 覆盖运价/舱位/调箱场景，依托 GSBN 签发电子提单累计突破 80 万票。",
+      "quote": "二零二五年度本集團收入為人民幣219,503,805,000元……本公司權益持有人應佔利潤為人民幣30,859,651,000元……依托GSBN開發的電子提單累計簽發量突破80萬票",
+      "impact": "在运价高位回落后仍保持超 300 亿元年化盈利，端到端数字化供应链逐步成为平抑纯海运周期波动的第二增长曲线。",
+      "source": {
+        "doc": "2025 年度全年业绩公告 / 2025 年报",
+        "ref": "财务摘要 & 董事长致辞"
+      },
+      "citations": [
+        {
+          "label": "2026-03-20 2025 年度全年业绩公告",
+          "short_label": "2025全年业绩",
+          "announcement_id": "12059823",
+          "start": "二零二五年度本集團收入為人民幣219,503,805,000元",
+          "end": "派發二零二五年度末期股息每股普通股人民幣0.44元（含稅）。",
+          "distance": 156,
+          "file": "公司/中远海控/公告/markdown/2026/0320_12059823_截至二零二五年十二月三十一日止年度全年業績.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000006_c.pdf"
+        },
+        {
+          "label": "2026-04-24 2025 年报（数智化供应链与GSBN电子提单）",
+          "short_label": "2025数智化",
+          "announcement_id": "12121781",
+          "start": "大力推動以「貨」為中心的全球數字化供應鏈平台建設",
+          "end": "電子提單累計簽發量突破80萬票",
+          "distance": 256,
+          "file": "公司/中远海控/公告/markdown/2026/0424_12121781_2025年報.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401982_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2026-board-8th-and-q3-surge",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-29",
+      "title": "第八届董事会平稳换届（万敏连任、陶卫东续任），2026Q3 归母净利同比暴增 80.73%",
+      "summary": "2026 年 7 月 1 日第八届董事会正式履职，万敏连任董事长、张峰任副董事长、陶卫东续任执行董事兼总经理，治理团队高度稳定；2026 年前三季度实现收入 1,876.14 亿元（+11.94%）、归母净利润 306.49 亿元（+13.22%），其中 Q3 单季收入 756.92 亿元（+29.39%）、归母净利 172.30 亿元（+80.73%），期末总资产首破 5,021 亿元。",
+      "quote": "自二零二六年七月一日起，萬敏先生獲委任為第八屆董事會董事長……營業收入75,691,788,243.39……歸屬於上市公司股東的淨利潤17,230,012,400.17",
+      "impact": "2026 年前三季度归母净利已接近 2025 年全年水平，叠加充沛净现金与稳定领导层，全年业绩与高股息兑现确定性大幅增强。",
+      "source": {
+        "doc": "第八届董事会委任公告 / 2026 年第三季度报告",
+        "ref": "第 1–3 页"
+      },
+      "citations": [
+        {
+          "label": "2026-07-01 第八届董事会委任公告",
+          "short_label": "第八届董事会",
+          "announcement_id": "12224587",
+          "start": "自二零二六年七月一日起，萬敏先生獲委任為第八屆董事會董事長",
+          "end": "張峰先生獲委任為第八屆董事會副董事長",
+          "distance": 2,
+          "file": "公司/中远海控/公告/markdown/2026/0701_12224587_(1)委任董事(2)委任第八屆董事會董事長、副董事長及董事會轄下委員會成員及(3.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0701/2026070100116_c.pdf"
+        },
+        {
+          "label": "2026-10-29 2026 年第三季度报告（主要财务数据）",
+          "short_label": "2026三季报",
+          "announcement_id": "12388454",
+          "start": "營業收入75,691,788,243.39",
+          "end": "30,648,933,177.57",
+          "distance": 111,
+          "file": "公司/中远海控/公告/markdown/2026/1029_12388454_二零二六年第三季度報告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901592_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cosco-2026-12-newbuilds-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "announced_date": "2026-12-10",
+      "ddl": "2030-12-31",
+      "status": "pending",
+      "title": "东方海外再斥 16.86 亿美元订造 12 艘集装箱船（预计 2029Q3–2030Q4 交付）",
+      "summary": "2026 年内公司持续大规模更新绿色运力（4 月东方海外订造 12 艘 13,600 TEU LNG 双燃料船后，12 月 10 日再以总价 16.86 亿美元订造 12 艘新船），预期于 2029 年第三季度至 2030 年第四季度之间交付，面向下一个十年锁定先进船队梯队。",
+      "quote": "全部該等船舶之總價格為1,686.0百萬美元……該等船舶預期於二零二九年第三季度至二零三零年第四季度之間交付",
+      "impact": "以充沛现金流和低杠杆逆周期/顺势推进船队绿色迭代，持续拉大与中小船东的单位箱成本差距。",
+      "source": {
+        "doc": "须予披露交易：建造十二艘船舶公告",
+        "ref": "第 1–3 页"
+      },
+      "citations": [
+        {
+          "label": "2026-12-10 东方海外订造12艘船舶公告",
+          "short_label": "12艘新船订单",
+          "announcement_id": "12450567",
+          "start": "全部該等船舶之總價格為1,686.0百萬美元",
+          "end": "該等船舶預期於二零二九年第三季度至二零三零年第四季度之間交付",
+          "distance": 810,
+          "file": "公司/中远海控/公告/markdown/2026/1210_12450567_須予披露交易-建造十二艘船舶.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001590_c.pdf"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

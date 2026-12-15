@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-12-16T03:23:05+08:00",
+  "stock": {
+    "code": "01919.HK",
+    "name": "中遠海控",
+    "name_hans": "中远海控",
+    "name_en": "COSCO SHIPPING Holdings Co., Ltd."
+  },
+  "records": 2989,
+  "date_range": [
+    "2007-06-25",
+    "2026-12-15"
+  ],
+  "by_year": {
+    "2007": 82,
+    "2008": 78,
+    "2009": 60,
+    "2010": 67,
+    "2011": 85,
+    "2012": 96,
+    "2013": 115,
+    "2014": 115,
+    "2015": 145,
+    "2016": 165,
+    "2017": 225,
+    "2018": 232,
+    "2019": 232,
+    "2020": 170,
+    "2021": 154,
+    "2022": 196,
+    "2023": 239,
+    "2024": 163,
+    "2025": 208,
+    "2026": 162
+  },
+  "by_theme": {
+    "业绩与财报": 169,
+    "融资与股本运作": 340,
+    "股本结构月报": 217,
+    "股权激励": 0,
+    "股东会与通函": 526,
+    "治理与合规": 206,
+    "关联交易": 113,
+    "上市与招股文件": 8,
+    "其他公告": 1410
+  },
+  "by_category": {
+    "公告及通告": 1941,
+    "翌日披露報表": 340,
+    "通函": 276,
+    "月報表": 217,
+    "委任代表表格": 100,
+    "財務報表/環境、社會及管治資料": 38,
+    "憲章文件": 22,
+    "Financial Statements": 11,
+    "財務報表": 11,
+    "展示文件": 8,
+    "(修改後標題) 公告及通告": 6,
+    "(取消 - 標題已被取代及更換) 公告及通告": 5,
+    "(Cancelled since Headlines Superseded and Replaced) Announcements and Notices": 5,
+    "(Headline Revised) Announcements and Notices": 5,
+    "Announcements and Notices": 1,
+    "Debt and Structured Products": 1,
+    "債券及結構性產品": 1,
+    "(Headlines Revised) Announcements and Notices": 1
+  },
+  "bytes": 2227771228,
+  "pages": 53059,
+  "markdown_converted": 2976
+}
