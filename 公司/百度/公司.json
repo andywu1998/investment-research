@@ -1,0 +1,20 @@
+{
+  "name_zh": "百度",
+  "name_hans": "百度",
+  "name_en": "Baidu, Inc.",
+  "code": "BIDU",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001329099",
+  "listing_date": "2005-08-05",
+  "industry": "搜索与数字广告 / AI 大模型与智能云 / 自动驾驶（萝卜快跑）",
+  "website": "https://ir.baidu.com",
+  "ir_page": "https://ir.baidu.com",
+  "notes": "美股（BIDU.US / NASDAQ，2005-08-05 上市；港股 09888.HK 于 2021-03-23 二次上市，按最早上市市场选美股 BIDU）。SEC EDGAR CIK=0001329099。收录 2005-01-01 至今的核心 SEC 申报文件（F-1/20-F/6-K），保留英文原文。",
+  "aliases": [
+    "百度",
+    "BIDU",
+    "BIDU.US",
+    "09888.HK",
+    "Baidu, Inc."
+  ]
+}

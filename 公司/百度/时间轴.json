@@ -1,0 +1,749 @@
+{
+  "company": {
+    "name": "百度",
+    "code": "BIDU",
+    "exchange": "NASDAQ",
+    "industry": "搜索与数字广告 / AI 大模型与智能云 / 自动驾驶（萝卜快跑）"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "bidu-2005-ipo",
+      "type": "fact",
+      "event_date": "2005-08-05",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "纳斯达克挂牌上市（BIDU），确立中国搜索龙头地位",
+      "summary": "百度于 2005 年 8 月 5 日在纳斯达克国家市场挂牌上市（代码 BIDU），并于 8 月 10 日完成 IPO 交割，创始人李彦宏（Robin Yanhong Li）任董事长兼 CEO、王湛生（Shawn Wang）任 CFO，采用 A/B 股双重股权结构。",
+      "quote": "On August 5, 2005, we listed our ADSs on the Nasdaq National Market, or Nasdaq, under the symbol “BIDU.”",
+      "impact": "开启中概互联网巨头赴美上市标杆时代，为后续十年中文搜索商业化奠定资本与治理基础。",
+      "citations": [
+        {
+          "label": "FY2005 Form 20-F（2006-06-21）",
+          "short_label": "2005年20-F",
+          "announcement_id": "0001193125-06-133151",
+          "start": "On August 5, 2005, we listed our ADSs",
+          "end": "under the symbol “BIDU.”",
+          "distance": 35
+        }
+      ]
+    },
+    {
+      "id": "bidu-2008-jennifer-li-cfo",
+      "type": "fact",
+      "event_date": "2008-03",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "李昕晢（Jennifer Li）出任 CFO，接棒财务掌舵近十年",
+      "summary": "原 CFO 王湛生于 2007 年底意外离世后，百度于 2008 年 3 月延揽原通用汽车金融（GMAC）财务总监李昕晢（Jennifer Li）出任 CFO，开启近十年的稳健财务治理周期。",
+      "quote": "Jennifer Li joined our company in March 2008 as our chief financial officer.",
+      "impact": "平稳度过初创核心高管离世冲击，支撑百度 PC 搜索黄金期及移动转型期的一系列大型并购与资本运作。",
+      "citations": [
+        {
+          "label": "FY2007 Form 20-F（2008-06-05）",
+          "short_label": "2007年20-F",
+          "announcement_id": "0001145549-08-001006",
+          "start": "Jennifer Li joined our company in March 2008",
+          "end": "chief financial officer.",
+          "distance": 5
+        }
+      ]
+    },
+    {
+      "id": "bidu-2010-ads-split",
+      "type": "fact",
+      "event_date": "2010-05-12",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "实施 1 拆 10 ADS 比例调整，提升美股流动性",
+      "summary": "2010 年 5 月 12 日，百度将 ADS 与 Class A 普通股的对应比例由 1:1 调整为 10 ADS 代表 1 股 Class A 普通股，等效于 1 拆 10 拆股。",
+      "quote": "On May 12, 2010, we effected a change of the ADS to Class A ordinary share ratio from 1 ADS representing 1 Class A ordinary share to 10 ADSs representing 1 Class A ordinary share.",
+      "impact": "Google 退出中国内地搜索市场后百度股价大涨，拆股显著降低单股门槛并提升二级市场流动性。",
+      "citations": [
+        {
+          "label": "FY2010 Form 20-F（2011-03-29）",
+          "short_label": "2010年20-F",
+          "announcement_id": "0000950123-11-030187",
+          "start": "On May 12, 2010, we effected a change",
+          "end": "effect as a 10-for-1 ADS split;",
+          "distance": 139
+        }
+      ]
+    },
+    {
+      "id": "bidu-2012-iqiyi-control",
+      "type": "fact",
+      "event_date": "2012-11",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "控股爱奇艺（Qiyi/iQIYI）并入合并报表，重仓长视频赛道",
+      "summary": "2012 年 11 月百度取得原权益法被投企业爱奇艺（Qiyi.com, Inc.）的控股权并纳入合并报表；随后收购 PPStream（PPS）在线视频业务并与爱奇艺合并，奠定百度系长视频版图。",
+      "quote": "In November 2012, we obtained the controlling interest in Qiyi.com, Inc., a prior equity method investee, and have since then consolidated its financial results",
+      "impact": "长视频成为百度除核心搜索外最重要的第二营收支柱，但也带来长期内容版权投入与利润率拖累。",
+      "citations": [
+        {
+          "label": "FY2013 Form 20-F（2014-03-28）",
+          "short_label": "2013年20-F",
+          "announcement_id": "0001193125-14-120068",
+          "start": "In November 2012, we obtained the controlling interest",
+          "end": "prior equity method investee",
+          "distance": 17
+        }
+      ]
+    },
+    {
+      "id": "bidu-2013-91-wireless",
+      "type": "fact",
+      "event_date": "2013-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成收购 91 无线（91 Wireless）100% 股权，押注移动应用分发",
+      "summary": "2013 年 10 月，百度完成从网龙等股东手中收购 91 无线 100% 股权的交易，成为当时中国互联网史上最大规模并购案之一，试图通过应用商店补齐移动端入口。",
+      "quote": "In October 2013, we acquired 100% equity interest of 91 Wireless from NetDragon Websoft Inc. and the other shareholders of 91 Wireless",
+      "impact": "短期补强了安卓分发份额，但随着手机厂商自带应用商店崛起，91 无线后续逐步边缘化，成为百度移动转型期的标志性高溢价并购案例。",
+      "citations": [
+        {
+          "label": "FY2013 Form 20-F（2014-03-28）",
+          "short_label": "2013年20-F",
+          "announcement_id": "0001193125-14-120068",
+          "start": "In October 2013, we acquired 100% equity interest",
+          "end": "other shareholders of 91 Wireless",
+          "distance": 42
+        }
+      ]
+    },
+    {
+      "id": "bidu-2013-qunar-ipo",
+      "type": "fact",
+      "event_date": "2013-11-01",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "控股子公司去哪儿（Qunar）纳斯达克上市",
+      "summary": "百度控股的在线旅游平台去哪儿（Qunar）于 2013 年 11 月 1 日在纳斯达克全球市场完成 IPO，上市后百度仍为去哪儿控股股东并继续合并报表。",
+      "quote": "On November 1, 2013, Qunar listed its ADSs, each representing three Class B ordinary shares of Qunar, on the NASDAQ Global Market in connection with its initial public offering.",
+      "impact": "验证百度早期在垂直搜索与 OTA 赛道的孵化能力，为两年后与携程换股奠定筹码。",
+      "citations": [
+        {
+          "label": "FY2013 Form 20-F（2014-03-28）",
+          "short_label": "2013年20-F",
+          "announcement_id": "0001193125-14-120068",
+          "start": "On November 1, 2013, Qunar listed its ADSs",
+          "end": "majority shareholder of Qunar after its initial public offering.",
+          "distance": 129
+        }
+      ]
+    },
+    {
+      "id": "bidu-2015-ctrip-qunar-swap",
+      "type": "fact",
+      "event_date": "2015-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "与携程完成去哪儿换股交易，剥离去哪儿并表并成携程大股东",
+      "summary": "2015 年 10 月，百度以所持 1.787 亿股去哪儿 A 类普通股及 1,145 万股 B 类普通股，按 0.725 携程 ADS 换 1 去哪儿 ADS 的比例，置换携程（Ctrip）新发行的 1,148.8 万股普通股，去哪儿自此出表，百度转为持有携程重要股权。",
+      "quote": "In October 2015, we completed a share exchange transaction with Ctrip, in which we exchanged 178,702,519 Class A ordinary shares and 11,450,000 Class B ordinary shares in Qunar for 11,488,381 newly-issued ordinary shares of Ctrip",
+      "impact": "结束 OTA 烧钱内耗，将重亏损控股资产转化为高流动性头部资产（携程股权后来亦成为 2025 年 20 亿美元可交换债的底层资产）。",
+      "citations": [
+        {
+          "label": "FY2015 Form 20-F（2016-04-08）",
+          "short_label": "2015年20-F",
+          "announcement_id": "0001193125-16-534644",
+          "start": "In October 2015, we completed a share exchange transaction with Ctrip",
+          "end": "0.725 Ctrip ADSs per Qunar ADS.",
+          "distance": 156
+        }
+      ]
+    },
+    {
+      "id": "bidu-2016-healthcare-regulation",
+      "type": "fact",
+      "event_date": "2016-05",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "医疗竞价排名舆情（魏则西事件）触发付费搜索全面监管整改",
+      "summary": "2016 年中国媒体曝光大学生因百度付费搜索医疗广告就医身故事件后，监管部门要求百度整改付费搜索机制、限制每页商业推广展示数量并严格审核客户资质，百度同步清理不合规客户并重构信誉评级体系。",
+      "quote": "in 2016, Chinese media reported that a Chinese college student had died from cancer following unsuccessful treatment received at a hospital that the student had found through a paid search listing on Baidu.",
+      "impact": "医疗等高毛利广告主大幅清退，直接导致 2016 年核心搜索营收增速断崖放缓，并深刻改变百度品牌声誉与监管环境。",
+      "citations": [
+        {
+          "label": "FY2016 Form 20-F（2017-03-31）",
+          "short_label": "2016年20-F",
+          "announcement_id": "0001193125-17-105041",
+          "start": "in 2016, Chinese media reported that a Chinese college student",
+          "end": "paid search listing on Baidu.",
+          "distance": 96
+        }
+      ]
+    },
+    {
+      "id": "bidu-2017-qi-lu-join",
+      "type": "fact",
+      "event_date": "2017-01",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "前微软全球执副陆奇（Qi Lu）出任集团总裁兼 COO，确立“All in AI”",
+      "summary": "2017 年 1 月，原微软全球执行副总裁陆奇加盟百度担任集团总裁兼首席运营官（COO），并于次月出任董事会副董事长，主导百度战略全面转向人工智能（AI）。",
+      "quote": "Qi Lu joined us in January 2017 as group president and chief operating officer and has served as a director and the vice chairman of the board of directors",
+      "impact": "确立百度“夯实移动基础、决胜 AI 时代”的顶层框架，推动 Apollo 自动驾驶、DuerOS 等 AI 平台化落地。",
+      "citations": [
+        {
+          "label": "FY2016 Form 20-F（2017-03-31）",
+          "short_label": "2016年20-F",
+          "announcement_id": "0001193125-17-105041",
+          "start": "Qi Lu joined us in January 2017",
+          "end": "vice chairman of the board of directors",
+          "distance": 69
+        }
+      ]
+    },
+    {
+      "id": "bidu-2017-apollo-launch",
+      "type": "fact",
+      "event_date": "2017-07",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "发布 Apollo 自动驾驶开放平台，获批国家新一代 AI 开放创新平台",
+      "summary": "2017 年百度正式推出开源自动驾驶开放平台 Apollo，获中国中央政府指定为国家自动驾驶开放创新平台，并迅速聚集超过 90 家海内外产业链合作伙伴。",
+      "quote": "In 2017, we launched Apollo, our open source autonomous driving platform. Apollo has been designated by China’s central government as the national autonomous driving platform.",
+      "impact": "奠定百度在 L4 级自动驾驶与 Robotaxi（萝卜快跑）长达近十年的先发技术积累与政策路测优势。",
+      "citations": [
+        {
+          "label": "FY2017 Form 20-F（2018-03-15）",
+          "short_label": "2017年20-F",
+          "announcement_id": "0001193125-18-084050",
+          "start": "In 2017, we launched Apollo",
+          "end": "national autonomous driving platform.",
+          "distance": 94
+        }
+      ]
+    },
+    {
+      "id": "bidu-2017-herman-yu-cfo",
+      "type": "fact",
+      "event_date": "2017-09",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "余正钧（Herman Yu）接任 CFO，原微博 CFO 掌舵百度财务",
+      "summary": "2017 年 9 月，原微博 CFO 余正钧（Herman Yu）加盟百度出任 CFO，接替执掌财务近十年的李昕晢（Jennifer Li，转任百度资本 CEO）。",
+      "quote": "Herman Yu has served as our chief financial officer since September 2017 and is in charge of our overall finance functions.",
+      "impact": "主导爱奇艺分拆上市、度小满剥离及 2021 年港股二次上市等重大资本交易。",
+      "citations": [
+        {
+          "label": "FY2017 Form 20-F（2018-03-15）",
+          "short_label": "2017年20-F",
+          "announcement_id": "0001193125-18-084050",
+          "start": "Herman Yu has served as our chief financial officer",
+          "end": "overall finance functions.",
+          "distance": 36
+        }
+      ]
+    },
+    {
+      "id": "bidu-2018-iqiyi-ipo",
+      "type": "fact",
+      "event_date": "2018-03-29",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "爱奇艺（IQ）纳斯达克分拆上市，募资约 24 亿美元",
+      "summary": "2018 年 3 月，百度控股的长视频平台爱奇艺完成纳斯达克独立 IPO，募集净资金约 24 亿美元；百度上市后继续保持控股股东地位并将爱奇艺作为独立报告分部并表。",
+      "quote": "In March 2018, iQIYI raised approximately US$2.4 billion of net proceeds through its initial public offering.",
+      "impact": "实现长视频业务独立融资输血，减轻百度集团现金流压力，同时形成“Baidu Core + iQIYI”双分部财务披露结构。",
+      "citations": [
+        {
+          "label": "FY2018 Form 20-F（2019-03-15）",
+          "short_label": "2018年20-F",
+          "announcement_id": "0001193125-19-076779",
+          "start": "In March 2018, iQIYI raised approximately US$2.4 billion",
+          "end": "initial public offering.",
+          "distance": 23
+        }
+      ]
+    },
+    {
+      "id": "bidu-2018-qi-lu-exit",
+      "type": "fact",
+      "event_date": "2018-06",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "陆奇卸任集团总裁兼 COO（保留副董事长），结束 18 个月掌舵",
+      "summary": "2018 年 5 月宣布调整、6 月正式卸任：陆奇结束自 2017 年 1 月至 2018 年 6 月的百度 COO 任期，转任非执行副董事长（后续出任 YC 中国创始人）。",
+      "quote": "Dr. Lu served as our chief operating officer from January 2017 to June 2018.",
+      "impact": "核心“二号位”离任引发市场对百度 AI 战略执行力与组织变革持续性的担忧，李彦宏重新全面直接抓业务。",
+      "citations": [
+        {
+          "label": "FY2018 Form 20-F（2019-03-15）",
+          "short_label": "2018年20-F",
+          "announcement_id": "0001193125-19-076779",
+          "start": "Qi Lu has served as vice chairman of the board",
+          "end": "from January 2017 to June 2018.",
+          "distance": 66
+        }
+      ]
+    },
+    {
+      "id": "bidu-2018-du-xiaoman-divest",
+      "type": "fact",
+      "event_date": "2018-08",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成度小满金融（Du Xiaoman）多数股权分拆剥离并出表",
+      "summary": "2018 年 8 月，百度完成原金融服务事业群组（更名为度小满金融）多数股权的剥离交易，百度保留少数股权并将度小满自合并报表中出表。",
+      "quote": "In August 2018, we completed the divestiture of a majority equity stake in our financial services business unit, which has been rebranded as Du Xiaoman Financial, or Du Xiaoman.",
+      "impact": "主动剥离强监管、重资本的消费金融业务并表风险，使资产负债表回归搜索与 AI 主业。",
+      "citations": [
+        {
+          "label": "FY2018 Form 20-F（2019-03-15）",
+          "short_label": "2018年20-F",
+          "announcement_id": "0001193125-19-076779",
+          "start": "In August 2018, we completed the divestiture",
+          "end": "deconsolidated the financial results of Du Xiaoman",
+          "distance": 187
+        }
+      ]
+    },
+    {
+      "id": "bidu-2019-dou-shen-evp",
+      "type": "fact",
+      "event_date": "2019-05",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "沈抖（Dou Shen）晋升执行副总裁（EVP），接掌百度移动生态",
+      "summary": "2019 年 5 月，原搜索公司总裁向海龙离任，百度晋升沈抖（Dou Shen）为执行副总裁（EVP），统筹百度 App、好看视频与智能小程序等移动生态业务（后于 2022 年转任智能云事业群组 ACG 总裁）。",
+      "quote": "Dou Shen has served as executive vice president since May 2019. Previously, Dr. Shen served as senior vice president of Baidu’s mobile products",
+      "impact": "标志百度核心搜索与信息流业务完成代际交替，推动“搜索+信息流”双引擎及百家号/智能小程序生态建设。",
+      "citations": [
+        {
+          "label": "FY2019 Form 20-F（2020-03-13）",
+          "short_label": "2019年20-F",
+          "announcement_id": "0001193125-20-073092",
+          "start": "Dou Shen has served as executive vice president since May 2019",
+          "end": "Smart Mini Program.",
+          "distance": 127
+        }
+      ]
+    },
+    {
+      "id": "bidu-2020-yy-live-sign",
+      "type": "fact",
+      "event_date": "2020-11-17",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "签约拟以 36 亿美元收购欢聚集团（JOYY）YY Live 国内直播业务",
+      "summary": "2020 年 11 月 17 日，百度宣布与欢聚集团签署收购协议，拟以约 36 亿美元现金收购 YY Live 国内视频娱乐直播业务，意图加速百度移动生态的非广告变现。",
+      "quote": "aggregate purchase price of approximately US$3.6 billion in cash, subject to certain adjustments.",
+      "impact": "引发市场对传统秀场直播高溢价并购的争议，该交易后续因监管审批久拖不决，历经 2024 年终止与 2025 年 21 亿美元和解交割的漫长波折。",
+      "citations": [
+        {
+          "label": "Form 6-K（2020-11-17）",
+          "short_label": "2020-11 6-K",
+          "announcement_id": "0001193125-20-295510",
+          "start": "Baidu to Acquire JOYY’s Live Streaming Business in China",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2020 Form 20-F（2021-03-09）",
+          "short_label": "2020年20-F",
+          "announcement_id": "0001193125-21-074038",
+          "start": "aggregate purchase price of approximately US$3.6 billion",
+          "end": "subject to certain adjustments.",
+          "distance": 7
+        }
+      ]
+    },
+    {
+      "id": "bidu-2021-hk-secondary-listing",
+      "type": "fact",
+      "event_date": "2021-03-23",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "1 拆 80 股份拆细并完成港股二次上市（09888.HK）",
+      "summary": "2021 年 3 月 1 日百度股东大会通过普通股 1 拆 80 拆细方案，3 月 23 日 A 类普通股依据港交所主板第 19C 章正式在香港二次上市（代码 9888）。",
+      "quote": "completed our public offering in Hong Kong in March 2021 and the trading of our Class A ordinary shares on the Hong Kong Stock Exchange commenced on March 23, 2021 under the stock code “9888.”",
+      "impact": "拓宽亚洲投资者基础并对冲中美审计摩擦风险，为 2026 年转为双重主要上市与纳入港股通铺平道路。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2022-03-28）",
+          "short_label": "2021年20-F",
+          "announcement_id": "0001193125-22-086036",
+          "start": "completed our public offering in Hong Kong in March 2021",
+          "end": "under the stock code “9888.”",
+          "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "bidu-2021-rong-luo-cfo",
+      "type": "fact",
+      "event_date": "2021-11",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "原好未来 CFO 罗戎（Rong Luo）接替余正钧出任 CFO",
+      "summary": "2021 年 11 月，曾任好未来（TAL）CFO 长达七年的罗戎（Rong Luo）加盟百度担任 CFO，原 CFO 余正钧（Herman Yu）转任首席战略官（CSO）。",
+      "quote": "Rong Luo has served as our chief financial officer since November 2021. Prior to joining us, Mr. Luo served as the chief financial officer of TAL Education Group",
+      "impact": "在互联网行业步入降本增效周期之际，强化百度内部预算管控与自由现金流纪律。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2022-03-28）",
+          "short_label": "2021年20-F",
+          "announcement_id": "0001193125-22-086036",
+          "start": "Rong Luo has served as our chief financial officer since November 2021",
+          "end": "TAL Education Group",
+          "distance": 58
+        }
+      ]
+    },
+    {
+      "id": "bidu-2021-antitrust-compliance",
+      "type": "fact",
+      "event_date": "2021-11",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "平台反垄断执法强化与《反垄断法》修法合规升级",
+      "summary": "2021 年中国市场监管总局（SAMR）持续强化互联网平台反垄断执法并于 11 月挂牌成立国家反垄断局，同步推进《反垄断法》修订以大幅提高未依法申报经营者集中处罚上限，百度在年报中重点提示并购申报与广告合规风险。",
+      "quote": "the SAMR has continued to strengthen anti-monopoly enforcement. In November, 2021, the National Anti-monopoly Bureau was inaugurated by the State Council",
+      "impact": "倒逼百度及全行业收敛无序并购扩张，亦直接拖慢了 YY Live 等存量交易的反垄断审批节奏。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2022-03-28）",
+          "short_label": "2021年20-F",
+          "announcement_id": "0001193125-22-086036",
+          "start": "the SAMR has continued to strengthen anti-monopoly enforcement",
+          "end": "inaugurated by the State Council",
+          "distance": 50
+        }
+      ]
+    },
+    {
+      "id": "bidu-2022-pcaob-hfcaa",
+      "type": "fact",
+      "event_date": "2022-12-15",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "PCAOB 撤销 2021 年认定，HFCAA 美股强制退市风险解除",
+      "summary": "2022 年 12 月 15 日，美国公众公司会计监督委员会（PCAOB）发布报告撤销 2021 年 12 月 16 日的原先认定，将中国内地与香港移出无法检查名单，百度因《外国公司问责法》（HFCAA）面临的退市阴霾大幅缓解。",
+      "quote": "On December 15, 2022, the PCAOB issued a report that vacated its December 16, 2021 determination and removed mainland China and Hong Kong from the list",
+      "impact": "消除压制中概股估值长达两年的最大系统性尾部风险。",
+      "citations": [
+        {
+          "label": "FY2022 Form 20-F（2023-03-22）",
+          "short_label": "2022年20-F",
+          "announcement_id": "0001193125-23-076192",
+          "start": "On December 15, 2022, the PCAOB issued a report",
+          "end": "mainland China and Hong Kong from the list",
+          "distance": 52
+        }
+      ]
+    },
+    {
+      "id": "bidu-2023-5b-buyback",
+      "type": "fact",
+      "event_date": "2023-02-22",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "批准 50 亿美元股份回购计划（2023–2025）",
+      "summary": "2023 年 2 月 22 日，百度董事会批准一项总额高达 50 亿美元的股份回购计划（2023 Program），有效期至 2025 年 12 月 31 日。",
+      "quote": "In February 2023, our board of directors authorized a share repurchase program, or the 2023 Program, under which we may repurchase up to US$5.0 billion of our ADSs or shares, effective until December 31, 2025.",
+      "impact": "标志百度开始依托账面充沛现金加大股东回报，在低估值区间托底股本。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-02-22）",
+          "short_label": "2023-02 6-K",
+          "announcement_id": "0001193125-23-044848",
+          "start": "Baidu Announces US$5 Billion Share Repurchase Program",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001193125-26-109289",
+          "start": "In February 2023, our board of directors authorized a share repurchase program",
+          "end": "effective until December 31, 2025.",
+          "distance": 78
+        }
+      ]
+    },
+    {
+      "id": "bidu-2023-ernie-bot",
+      "type": "fact",
+      "event_date": "2023-03",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "率先发布文心一言（ERNIE Bot）与文心 4.0，以大模型重构全系产品",
+      "summary": "2023 年一季度百度在国内大厂中率先推出自研对话式大模型产品文心一言（ERNIE Bot），并于 2023 年 10 月发布文心 4.0（EB4），围绕 ERNIE 全面重构搜索、智能云与企业级 AI 原生应用。",
+      "quote": "we launched ERNIE Bot, our conversational AI bot powered by ERNIE, our in-house foundation model, in the first quarter of 2023... In October 2023, we launched ERNIE 4.0 (EB4)",
+      "impact": "确立百度在国内基础大模型与智能云 MaaS 的先发身位，但也面临开源模型与字节/腾讯等大厂的激烈追赶。",
+      "citations": [
+        {
+          "label": "FY2023 Form 20-F（2024-03-15）",
+          "short_label": "2023年20-F",
+          "announcement_id": "0001193125-24-068527",
+          "start": "we launched ERNIE Bot, our conversational AI bot",
+          "end": "we launched ERNIE 4.0 (EB4)",
+          "distance": 176
+        }
+      ]
+    },
+    {
+      "id": "bidu-2024-yy-live-terminate",
+      "type": "fact",
+      "event_date": "2024-01-01",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "因交割条件未满足，宣布终止 36 亿美元收购 YY Live 协议",
+      "summary": "由于原股份购买协议约定的交割先决条件未能在 2023 年 12 月 31 日最终截止日前全部满足，百度于 2024 年 1 月 1 日行使合同终止权，终止 2020 年签署的 36 亿美元收购 YY Live 协议。",
+      "quote": "on January 1, 2024, we exercised our right to terminate the share purchase agreement based on the terms of the share purchase agreement.",
+      "impact": "打破持续三年多的交易僵局，使托管账户内巨额预付款进入重新谈判与回收通道。",
+      "citations": [
+        {
+          "label": "FY2023 Form 20-F（2024-03-15）",
+          "short_label": "2023年20-F",
+          "announcement_id": "0001193125-24-068527",
+          "start": "on January 1, 2024, we exercised our right to terminate",
+          "end": "terms of the share purchase agreement.",
+          "distance": 35
+        }
+      ]
+    },
+    {
+      "id": "bidu-2024-junjie-he-interim-cfo",
+      "type": "fact",
+      "event_date": "2024-10",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "何俊杰（Junjie He）出任代理 CFO，罗戎转任移动生态 MEG 负责人",
+      "summary": "2024 年 10 月，百度启动核心高管轮岗：原移动生态事业群组（MEG）负责人何俊杰（2019 年加入百度、曾掌管 M&A 与战略投资）出任代理 CFO，原 CFO 罗戎调任执行副总裁负责 MEG。",
+      "quote": "Junjie He has served as our interim chief financial officer since October 2024. Mr. He joined Baidu in June 2019 and served as our senior vice president and the head of the Baidu Mobile Ecosystem Group (MEG) from May 2022 to October 2024.",
+      "impact": "以高管轮岗方式强化财务与核心广告业务线的协同，同时为引入具备云计算背景的正式 CFO 过渡。",
+      "citations": [
+        {
+          "label": "FY2024 Form 20-F（2025-03-28）",
+          "short_label": "2024年20-F",
+          "announcement_id": "0001193125-25-066199",
+          "start": "Junjie He has served as our interim chief financial officer",
+          "end": "from May 2022 to October 2024.",
+          "distance": 121
+        }
+      ]
+    },
+    {
+      "id": "bidu-2025-yy-live-settle",
+      "type": "fact",
+      "event_date": "2025-02-25",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "与欢聚集团达成新协议，以约 21 亿美元完成 YY Live 收购闭环",
+      "summary": "2025 年 2 月 25 日，百度（香港）与欢聚集团（JOYY）签署新协议，以总价约 21 亿美元（较原 36 亿美元大幅折价）正式完成 YY Live 收购交割，并释放此前存入托管账户的约 16 亿美元资金用于云与 AI 基础设施投入。",
+      "quote": "Baidu (Hong Kong) Limited entered into new agreements on February 25, 2025 with JOYY to acquire, and acquired, YY Live for an aggregate price of approximately US$2.1 billion.",
+      "impact": "历时四年多的 YY Live 收购案彻底尘埃落定，大幅折价闭环并释放沉淀美元现金。",
+      "citations": [
+        {
+          "label": "Form 6-K（2025-02-25）",
+          "short_label": "2025-02 6-K",
+          "announcement_id": "0001193125-25-034196",
+          "start": "Baidu Acquires JOYY’s Live Streaming Business in China",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001193125-26-109289",
+          "start": "entered into new agreements on February 25, 2025 with JOYY",
+          "end": "approximately US$2.1 billion.",
+          "distance": 49
+        }
+      ]
+    },
+    {
+      "id": "bidu-2025-bonds-exchangeable",
+      "type": "fact",
+      "event_date": "2025-03-12",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成 100 亿元点心债与 20 亿美元零息可交换债券发行",
+      "summary": "2025 年 3 月，百度成功完成 100 亿元人民币优先票据及 20 亿美元 2032 年到期零息可交换债券（挂钩携程股份）的发行交割，并于 9 月再发行 44 亿元人民币优先票据。",
+      "quote": "In March 2025, we issued an aggregate of US$2 billion exchangeable bonds due 2032, or the 2032 Exchangeable Bonds, which bear no regular interest.",
+      "impact": "以极低融资成本锁定长期离岸资金，在不直接二级市场抛售携程股票的前提下盘活存量投资资产，支持回购与 AI 资本开支。",
+      "citations": [
+        {
+          "label": "Form 6-K（2025-03-12）",
+          "short_label": "2025-03 6-K",
+          "announcement_id": "0001193125-25-052591",
+          "start": "Completion of US$2 Billion Offering of Zero Coupon Exchangeable Bonds",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001193125-26-109289",
+          "start": "In March 2025, we issued an aggregate of US$2 billion",
+          "end": "bear no regular interest.",
+          "distance": 57
+        }
+      ]
+    },
+    {
+      "id": "bidu-2025-haijian-he-cfo",
+      "type": "fact",
+      "event_date": "2025-07-01",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "原金山云 CFO 何海建（Haijian He）正式出任 CFO，完成财务掌舵交接",
+      "summary": "2025 年 7 月 1 日，百度宣布高管任命：原金山云执行董事兼 CFO 何海建（Haijian He）加盟出任正式 CFO，代理 CFO 何俊杰卸任代理职务并转任其他管理职责。",
+      "quote": "Haijian He has served as our chief financial officer since July 2025. Mr. He joined Baidu from Kingsoft Cloud Holdings Limited, where he served as executive director and chief financial officer",
+      "impact": "结束长达九个月的代理 CFO 过渡期；引入深度熟悉云基础设施与 AI 算力资本运作的 CFO，契合百度 AI 云与芯片分拆战略。",
+      "citations": [
+        {
+          "label": "Form 6-K（2025-07-01）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001193125-25-153388",
+          "start": "Baidu Announces Management Changes",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001193125-26-109289",
+          "start": "Haijian He has served as our chief financial officer since July 2025",
+          "end": "Kingsoft Cloud Holdings Limited",
+          "distance": 21
+        }
+      ]
+    },
+    {
+      "id": "bidu-2026-kunlunxin-spinoff",
+      "type": "fact",
+      "event_date": "2026-01-02",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "宣布拟分拆旗下 AI 芯片子公司昆仑芯（Kunlunxin）赴港独立上市",
+      "summary": "2026 年 1 月 2 日，百度发布公告宣布拟将旗下自研 AI 算力芯片子公司昆仑芯（Kunlunxin）分拆并于香港联交所主板独立上市。",
+      "quote": "Proposed Spin-off and Separate Listing of Kunlunxin on the Main Board of the Stock Exchange of Hong Kong Limited",
+      "impact": "释放国产 AI 芯片资产的独立估值重估空间，拓宽昆仑芯外部融资与生态客户拓展渠道。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-01-02）",
+          "short_label": "2026-01 6-K",
+          "announcement_id": "0001193125-26-000097",
+          "start": "Proposed Spin-off and Separate Listing of Kunlunxin",
+          "end": "Main Board",
+          "distance": 68
+        }
+      ]
+    },
+    {
+      "id": "bidu-2026-buyback-dividend-policy",
+      "type": "commitment",
+      "announced_date": "2026-02-05",
+      "ddl": "2026-12-31",
+      "status": "met",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "批准新一期 50 亿美元回购计划并首次确立股息政策（承诺 2026 年内首次派息）",
+      "summary": "2026 年 2 月 5 日，百度董事会批准新一期最高 50 亿美元的股份回购计划，并首次正式采纳普通股股息政策，明确预期在 2026 年内宣布首次股息派发（已于 2026 年 12 月 10 日兑现）。",
+      "quote": "our board approved the adoption of a dividend policy for our ordinary shares. We expect to declare the first payment of dividend in 2026.",
+      "impact": "百度上市二十余年来首次建立常态化现金分红框架，从“纯成长/回购”向“回购+派息双轮股东回报”转型。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-02-05）",
+          "short_label": "2026-02 6-K",
+          "announcement_id": "0001193125-26-038477",
+          "start": "Baidu Announces New Share Repurchase Program and Dividend Policy",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001193125-26-109289",
+          "start": "approved the adoption of a dividend policy for our ordinary shares",
+          "end": "first payment of dividend in 2026.",
+          "distance": 21
+        }
+      ]
+    },
+    {
+      "id": "bidu-2026-apollo-go-segment",
+      "type": "fact",
+      "event_date": "2026-03-17",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "萝卜快跑（Apollo Go）全球落地达 26 城，年报分部重命名为 Baidu General Business",
+      "summary": "2025 年报（2026-03-17 披露）显示，截至 2026 年 2 月百度自动驾驶出行服务萝卜快跑（Apollo Go）全球业务覆盖已达 26 个城市；同期公司将两大报告分部口径调整为 Baidu General Business（含在线营销与智能云等）与 iQIYI。",
+      "quote": "as of February 2026, Apollo Go’s global footprint reached 26 cities... As of December 31, 2023, 2024 and 2025, we had two reportable segments, Baidu General Business and iQIYI.",
+      "impact": "萝卜快跑进入全球化规模复制阶段，同时核心业务结构加速从传统搜索向 AI 驱动的云与自动驾驶切换。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F·Apollo Go",
+          "announcement_id": "0001193125-26-109289",
+          "start": "as of February 2026, Apollo Go’s global footprint reached 26 cities",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F（2026-03-17）",
+          "short_label": "2025年20-F·分部口径",
+          "announcement_id": "0001193125-26-109289",
+          "start": "we had two reportable segments, Baidu General Business and iQIYI",
+          "end": "including cloud services.",
+          "distance": 67
+        }
+      ]
+    },
+    {
+      "id": "bidu-2026-dual-primary-stock-connect",
+      "type": "fact",
+      "event_date": "2026-09-01",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "自愿转为港股双重主要上市生效，并宣布纳入港股通",
+      "summary": "2026 年 7 月 16 日百度启动自愿转为港交所主板双重主要上市申请，8 月 26 日获股东大会批准，9 月 1 日双重主要上市正式生效；9 月 4 日公司宣布 A 类普通股即将纳入沪港通/港股通标的。",
+      "quote": "Baidu Announces Dual-Primary Listing on the Main Board of The Stock Exchange of Hong Kong Limited... Upcoming Inclusion of Its Class A Ordinary Shares in the Shanghai-Hong Kong Stock Connect Program",
+      "impact": "打通内地南向资金直接买入通道，显著改善港股流动性与估值定价权，完成自 2021 年二次上市以来的资本市场升级闭环。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-09-01）",
+          "short_label": "2026-09双重上市",
+          "announcement_id": "0001193125-26-377438",
+          "start": "Baidu Announces Dual-Primary Listing on the Main Board",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Form 6-K（2026-09-04）",
+          "short_label": "2026-09港股通",
+          "announcement_id": "0001193125-26-382873",
+          "start": "Upcoming Inclusion of Its Class A Ordinary Shares in the Shanghai-Hong Kong Stock Connect",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "bidu-2026-inaugural-dividend",
+      "type": "fact",
+      "event_date": "2026-12-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "正式宣布首次现金派息（Inaugural Cash Dividend），兑现 2026 年分红承诺",
+      "summary": "2026 年 12 月 10 日，百度正式发布新闻稿宣布公司史上首次现金股息派发（Inaugural Cash Dividend），如期兑现 2026 年 2 月确立股息政策时“预计 2026 年内宣布首次派息”的承诺。",
+      "quote": "Press Release – Baidu Announces Inaugural Cash Dividend",
+      "impact": "标志百度正式迈入稳定现金分红阶段，与 50 亿美元回购及港股通纳入共同构成估值重塑催化。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-12-10）",
+          "short_label": "2026-12首次派息",
+          "announcement_id": "0001193125-26-492626",
+          "start": "Baidu Announces Inaugural Cash Dividend",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}
