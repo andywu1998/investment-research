@@ -1,0 +1,493 @@
+{
+  "company": {
+    "name": "英伟达",
+    "code": "NVDA.US",
+    "exchange": "NASDAQ",
+    "industry": "AI 芯片 / GPU / 数据中心加速计算平台"
+  },
+  "updated_at": "2026-12-15",
+  "events": [
+    {
+      "id": "nvda-2029-supply-commitments",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-09",
+      "ddl": "2029",
+      "title": "3,900 亿美元供应链与产能锁单（FY28 单年达 2,030 亿，总承诺 5,180 亿）",
+      "summary": "截至 2026-10-25，英伟达面向晶圆、基板、先进封装与组件的供应链及产能采购承诺高达 3,900 亿美元（FY27 剩余 690 亿、FY28 达 2,030 亿、FY29 为 920 亿），叠加上云、数据中心租赁与股权投资，未来总承诺达 5,180 亿美元。",
+      "quote": "Future commitments by fiscal year as of October 25, 2026... Supply and capacity: $390 billion... Total: $518 billion.",
+      "impact": "FY28 单年超 2,000 亿美元的供应链锁单既彰显客户需求极度旺盛，也意味着若下游 AI CapEx 周期出现消化波动，库存与违约风险敞口将显著放大。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（5,180 亿美元未来年度承诺明细表）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "Future commitments by fiscal year as of October 25, 2026, were as follows:",
+          "end": "Total $82 $222 $103 $22 $16 $73 $518",
+          "distance": 222
+        }
+      ]
+    },
+    {
+      "id": "nvda-2033-dc-leases",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-09",
+      "ddl": "2033",
+      "title": "740 亿美元未起租数据中心租赁承诺（FY27Q4–FY33 陆续起租）",
+      "summary": "公司已签署尚未起租的数据中心租赁承诺总额达 740 亿美元，主要用于计算系统与网络产品的工程研发、设计与测试，预计于 FY27Q4 至 FY33 间陆续起租，租期最长 20 年。",
+      "quote": "Data center leases not commenced – These leases will be primarily used for engineering, product design, and testing of our compute systems and networking products. They are expected to begin between the fourth quarter of fiscal year 2027 and fiscal year 2033 and have terms up to twenty years.",
+      "impact": "反映新一代 AI 集群（Rubin 及后续架构）软硬件协同验证对超大规模自用算力测试环境的刚性需求，也锁死了未来十年的长期研发固定成本。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（未起租数据中心租赁 740 亿美元及起租窗口）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "Data center leases not commenced – These leases will be primarily used for engineering",
+          "end": "have terms up to twenty years.",
+          "distance": 147
+        }
+      ]
+    },
+    {
+      "id": "nvda-2027-poolside-payment",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-09",
+      "ddl": "2027-11",
+      "title": "66 亿美元 Poolside 非独家授权协议余款 40 亿美元于 2027-11 前付清",
+      "summary": "2026 年 8 月与 AI 编程模型公司 Poolside 达成总对价 66 亿美元的非独家技术授权与人才引进协议，其中 40 亿美元须在 2027 年 11 月前分期支付。",
+      "quote": "In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc. and hired certain employees. Total consideration was $6.6 billion, of which $4.0 billion is payable through November 2027",
+      "impact": "与 Groq 授权交易类似，英伟达采用“非独家授权+核心团队引进”结构规避传统并购反垄断审查，快速补强推理与代码生成软硬件生态。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（Note 15 Poolside 66 亿美元协议与 2027-11 付款期限）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc.",
+          "end": "$4.0 billion is payable through November 2027",
+          "distance": 65
+        }
+      ]
+    },
+    {
+      "id": "nvda-2028-cloud-equity-commitments",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-09",
+      "ddl": "2028",
+      "title": "280 亿美元云服务与 200 亿美元股权投资承诺（支撑开源模型与生态绑定）",
+      "summary": "截至 2026-10-25，英伟达持有 280 亿美元云服务协议承诺（支撑 Nemotron、Cosmos、GR00T 开源模型及自动驾驶研发）与 200 亿美元股权投资承诺（FY27 剩余 50 亿、FY28 达 110 亿）。",
+      "quote": "Cloud service agreements – These commitments provide the cloud infrastructure to support our research and development of our open models, such as NVIDIA Nemotron, Cosmos, and GR00T, and our autonomous vehicle software.",
+      "impact": "英伟达通过大额云算力回租与生态股权投资深度绑定头部 AI 实验室与 Neocloud 伙伴，在维持硬件需求的同时也引入了生态循环交易的估值审视。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（云服务协议用途：Nemotron/Cosmos/GR00T）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "Cloud service agreements – These commitments provide the cloud infrastructure",
+          "end": "and our autonomous vehicle software.",
+          "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "nvda-2026-rubin-ramp",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-02-25",
+      "ddl": "2026H2",
+      "title": "新一代 Rubin 平台承诺 FY27H2 量产出货（已于 FY27Q3 兑现且创史上最快爬坡）",
+      "summary": "FY26 10-K 披露推出面向 Agentic AI 与长上下文推理的 Rubin 平台（单 Token 成本较 Blackwell 最高降 10 倍），预计 FY27H2 开启量产出货；FY27Q3 10-Q 确认已顺利量产并创公司史上最快架构爬坡纪录。",
+      "quote": "In fiscal year 2026, we unveiled the NVIDIA Rubin platform, which is expected to commence production shipments in the second half of fiscal year 2027... driven by the introduction of our Rubin infrastructure, our fastest architecture ramp ever",
+      "impact": "成功兑现“一年一代”架构迭代节奏，将竞争对手甩在身后，直接驱动 FY27Q3 数据中心单季营收突破千亿美元。",
+      "source": {
+        "doc": "FY26 10-K / FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000021；id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY26 10-K（发布 Rubin 平台并承诺 FY27H2 量产出货）",
+          "short_label": "FY26 10-K",
+          "announcement_id": "0001045810-26-000021",
+          "start": "In fiscal year 2026, we unveiled the NVIDIA Rubin platform, which is expected to commence production shipments",
+          "end": "10x reduction in cost per token compared to Blackwell.",
+          "distance": 154
+        },
+        {
+          "label": "FY27 Q3 10-Q（Rubin 兑现量产，创史上最快架构爬坡）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "driven by the introduction of our Rubin infrastructure, our fastest architecture ramp ever",
+          "end": "continued growth of Blackwell Ultra.",
+          "distance": 26
+        }
+      ]
+    },
+    {
+      "id": "nvda-2026-fy27q3-rubin-surge",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-12-09",
+      "title": "FY27Q3 单季营收 1,158.4 亿美元（+103%），数据中心单季首破千亿大关（1,076 亿）",
+      "summary": "截至 2026-10-25 的 FY27Q3 单季总营收 1,158.44 亿美元（同比 +103.2%），前三季度累计营收 2,936.81 亿美元（同比 +98.7%）；数据中心单季营收达 1,076 亿美元（同比 +110%、环比 +21%），由 Rubin 基础设施、独立 Vera CPU 及 Blackwell Ultra 共同拉动。",
+      "quote": "Data Center revenue was $107.6 billion, up 110% from a year ago and up 21% sequentially.",
+      "impact": "单季营收超 1,150 亿美元、年化奔向 4,600 亿美元以上，再次刷新全球半导体与硬件公司盈利规模上限。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（利润表：单季营收 1,158.44 亿、9M 营收 2,936.81 亿）",
+          "short_label": "FY27Q3 营收",
+          "announcement_id": "0001045810-26-000101",
+          "start": "Revenue $115,844 $57,006 $293,681 $147,811",
+          "end": "Gross profit 86,676 41,849 219,976 102,370",
+          "distance": 37
+        },
+        {
+          "label": "FY27 Q3 10-Q（数据中心单季营收 1,076 亿美元，同比 +110%）",
+          "short_label": "数据中心1076亿",
+          "announcement_id": "0001045810-26-000101",
+          "start": "Data Center revenue was $107.6 billion, up 110% from a year ago and up 21% sequentially.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "nvda-2026-dividend-25x-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-05-18",
+      "title": "季度现金股息暴增 25 倍至 $0.25/股，剩余回购授权高达 2,273 亿美元",
+      "summary": "2026-05-18 将季度现金股息由 $0.01/股 大幅上调 25 倍至 $0.25/股（FY27 前九个月已派息 123 亿美元）；同时截至 2026-10-25 仍持有高达 2,273 亿美元的永久有效股票回购授权。",
+      "quote": "As of October 25, 2026, we had, subject to certain specifications, $227.3 billion of share repurchase authorization remaining for our common stock... On May 18, 2026, we increased our quarterly cash dividend from $0.01 per share to $0.25 per share.",
+      "impact": "标志着英伟达从象征性派息转向真金白银的大规模现金分红+回购双轮股东回报，为巨额自由现金流建立常态化消化出口。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（2,273 亿美元剩余回购授权与 25 倍提息）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "$227.3 billion of share repurchase authorization remaining for our common stock.",
+          "end": "increased our quarterly cash dividend from $0.01 per share to $0.25 per share.",
+          "distance": 192
+        }
+      ]
+    },
+    {
+      "id": "nvda-2026-fy26-rev-216b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-02-25",
+      "title": "FY26 全年营收首破 2,000 亿美元（2,159.4 亿），净利润 1,200.7 亿，GB300 量产",
+      "summary": "FY26 全年营收同比大增 65% 至 2,159.38 亿美元，净利润 1,200.67 亿美元（净利率 55.6%），毛利率 71.1%；FY26Q2 起开始量产出货 Blackwell Ultra（含 GB300）平台。",
+      "quote": "Revenue for fiscal year 2026 was $215.9 billion, up 65%... We began shipping production units of our new Blackwell Ultra platforms including GB300 in the second quarter of fiscal year 2026.",
+      "impact": "首次实现单财年千亿美元级净利润，且在 Blackwell 初期良率爬坡后迅速切入 GB300，验证了极致的工程迭代与定价权。",
+      "source": {
+        "doc": "FY26 10-K",
+        "ref": "id 0001045810-26-000021"
+      },
+      "citations": [
+        {
+          "label": "FY26 10-K（全年营收 2,159.38 亿、净利润 1,200.67 亿）",
+          "short_label": "FY26 业绩",
+          "announcement_id": "0001045810-26-000021",
+          "start": "Revenue $215,938 $130,497 Up 65%",
+          "end": "Net income $120,067 $72,880 Up 65%",
+          "distance": 99
+        },
+        {
+          "label": "FY26 10-K（FY26Q2 开启 Blackwell Ultra / GB300 量产出货）",
+          "short_label": "GB300量产",
+          "announcement_id": "0001045810-26-000021",
+          "start": "We began shipping production units of our new Blackwell Ultra platforms including GB300",
+          "end": "second quarter of fiscal year 2026.",
+          "distance": 5
+        }
+      ]
+    },
+    {
+      "id": "nvda-2025-h20-export-control",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-04-14",
+      "title": "美国政府对华出口 H20 芯片实施无限期许可管制",
+      "summary": "2025-04-09 美国政府通知向中国出口 H20 及同等带宽芯片须申请许可，2025-04-14 进一步明确该许可要求“无限期生效”，导致公司对华特供产品线遭受重大政策冲击。",
+      "quote": "On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future.",
+      "impact": "地缘政治与出口管制成为英伟达中国区收入的核心外生变量，倒逼其收入结构进一步向北美超大规模云厂与主权 AI 集中。",
+      "source": {
+        "doc": "2025-04-15 8-K",
+        "ref": "id 0001045810-25-000082"
+      },
+      "citations": [
+        {
+          "label": "2025-04-15 8-K（美国政府对 H20 实施无限期出口许可要求）",
+          "short_label": "2025-04 8-K",
+          "announcement_id": "0001045810-25-000082",
+          "start": "of the Company’s H20 integrated circuits and any other circuits achieving the H20’s memory bandwidth",
+          "end": "will be in effect for the indefinite future.",
+          "distance": 233
+        }
+      ]
+    },
+    {
+      "id": "nvda-2025-fy25-rev-130b-blackwell",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-02-26",
+      "title": "FY25 营收翻倍至 1,305.0 亿美元（毛利率 75.0%），推出 Blackwell 全栈架构",
+      "summary": "FY25 全年营收暴增 114% 至 1,304.97 亿美元，毛利率攀升至历史高位 75.0%，净利润 728.80 亿美元（+145%）；同年推出涵盖 GPU/CPU/DPU/交换芯片与互联系统的 Blackwell 全栈数据中心架构。",
+      "quote": "In fiscal year 2025, we launched the NVIDIA Blackwell architecture, a full set of data center scale infrastructure that includes GPUs, CPUs, DPUs, interconnects, switch chips and systems, and networking adapters.",
+      "impact": "英伟达从“卖芯片”彻底进化为“卖整机柜 AI 超级计算机”，系统级协同设计极大抬升了单机价值量与客户迁移门槛。",
+      "source": {
+        "doc": "FY25 10-K",
+        "ref": "id 0001045810-25-000023"
+      },
+      "citations": [
+        {
+          "label": "FY25 10-K（全年营收 1,304.97 亿、毛利率 75.0%、净利润 728.80 亿）",
+          "short_label": "FY25 业绩",
+          "announcement_id": "0001045810-25-000023",
+          "start": "Revenue $130,497 $60,922 Up 114%",
+          "end": "Net income $72,880 $29,760 Up 145%",
+          "distance": 100
+        },
+        {
+          "label": "FY25 10-K（推出 Blackwell 全栈数据中心架构）",
+          "short_label": "Blackwell",
+          "announcement_id": "0001045810-25-000023",
+          "start": "In fiscal year 2025, we launched the NVIDIA Blackwell architecture",
+          "end": "and networking adapters.",
+          "distance": 103
+        }
+      ]
+    },
+    {
+      "id": "nvda-2024-stock-split-10for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-06",
+      "title": "实施 10-for-1 拆股，顺应市值跃升并扩大投资者基数",
+      "summary": "2024 年 5 月宣布并于 2024 年 6 月完成普通股 1 拆 10 拆股（通过修订公司章程按比例增加股本），进一步提升股票流动性。",
+      "quote": "In May 2024, we announced a ten-for-one stock split, or the Stock Split, of our issued common stock... In June 2024, the Company filed the Amendment to effect the Stock Split",
+      "impact": "降低单股交易门槛，为后续纳入道琼斯工业平均指数（DJIA）及全球零售资金流入铺平道路。",
+      "source": {
+        "doc": "FY25 10-K",
+        "ref": "id 0001045810-25-000023"
+      },
+      "citations": [
+        {
+          "label": "FY25 10-K（2024 年 5 月宣布、6 月生效 10-for-1 拆股）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001045810-25-000023",
+          "start": "In May 2024, we announced a ten-for-one stock split",
+          "end": "effect the Stock Split",
+          "distance": 226
+        }
+      ]
+    },
+    {
+      "id": "nvda-2024-fy24-ai-inflection",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2024-02-21",
+      "title": "FY24 生成式 AI 爆发拐点：总营收飙升 126% 至 609.2 亿，净利润暴增 581%",
+      "summary": "在 ChatGPT 引爆全球大模型训练与推理算力需求的推动下，FY24 总营收由 269.7 亿美元飙升 126% 至 609.22 亿美元，毛利率跃升 15.8 个百分点至 72.7%，净利润暴增 581% 至 297.60 亿美元。",
+      "impact": "确立生成式 AI 算力基础设施超级周期的历史性拐点，英伟达正式成为全球 AI 浪潮的核心“卖水人”。",
+      "source": {
+        "doc": "FY24 10-K",
+        "ref": "id 0001045810-24-000029"
+      },
+      "citations": [
+        {
+          "label": "FY24 10-K（营收 609.22 亿 +126%、净利润 297.60 亿 +581%）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001045810-24-000029",
+          "start": "Revenue $60,922 $26,974 Up 126%",
+          "end": "Net income $29,760 $4,368 Up 581%",
+          "distance": 99
+        }
+      ]
+    },
+    {
+      "id": "nvda-2022-arm-termination",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-02-08",
+      "title": "因全球反垄断监管阻力终止收购 Arm 协议，计提 13.6 亿美元解约费",
+      "summary": "2022-02-08 英伟达与软银宣布因重大监管挑战终止收购 Arm Limited 的股权购买协议，并于 FY23Q1 计提 13.6 亿美元运营费用解约成本。",
+      "quote": "On February 8, 2022, NVIDIA and SoftBank Group Corp., or SoftBank, announced the termination of the Share Purchase Agreement whereby NVIDIA would have acquired Arm Limited... record in operating expenses a $1.36 billion charge",
+      "impact": "虽未能控股 Arm，但英伟达保留了 20 年期架构授权并自研出 Grace / Vera Arm 服务器 CPU，反而避免了对客户生态的潜在疏离。",
+      "source": {
+        "doc": "FY22 10-K",
+        "ref": "id 0001045810-22-000036"
+      },
+      "citations": [
+        {
+          "label": "FY22 10-K（2022-02-08 终止收购 Arm 并计提 13.6 亿美元解约费）",
+          "short_label": "FY22 10-K",
+          "announcement_id": "0001045810-22-000036",
+          "start": "On February 8, 2022, NVIDIA and SoftBank Group Corp., or SoftBank, announced the termination",
+          "end": "a $1.36 billion charge in the first quarter of fiscal year 2023",
+          "distance": 229
+        }
+      ]
+    },
+    {
+      "id": "nvda-2020-mellanox-close",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2020-04-27",
+      "title": "71.3 亿美元完成收购 Mellanox，补齐数据中心高速互联底座",
+      "summary": "2020-04-27 以 71.3 亿美元总对价完成对以色列高速网络互联厂商 Mellanox Technologies 的收购，打通计算、网络与存储端到端数据中心集群优化。",
+      "quote": "On April 27, 2020, we completed the acquisition of all outstanding shares of Mellanox for a total purchase consideration of $7.13 billion.",
+      "impact": "英伟达史上最具战略远见的并购：InfiniBand 与 Spectrum-X 以太网成为日后十万卡级 AI 集群不可或缺的护城河组件。",
+      "source": {
+        "doc": "FY21 10-K",
+        "ref": "id 0001045810-21-000010"
+      },
+      "citations": [
+        {
+          "label": "FY21 10-K（2020-04-27 以 71.3 亿美元完成收购 Mellanox）",
+          "short_label": "FY21 10-K",
+          "announcement_id": "0001045810-21-000010",
+          "start": "On April 27, 2020, we completed the acquisition of all outstanding shares of Mellanox",
+          "end": "purchase consideration of $7.13 billion.",
+          "distance": 9
+        }
+      ]
+    },
+    {
+      "id": "nvda-2016-deep-learning-pivot",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2017-03-01",
+      "title": "GPU 深度学习步入企业级规模化落地，确立 AI 加速计算平台转型",
+      "summary": "FY17 10-K 正式将“GPU 驱动的深度学习”列为核心增长叙事，指出数千家企业正加速采用 GPU 训练人工智能算法，服务于数据中心、机器人与自动驾驶。",
+      "quote": "GPU-powered deep learning is being rapidly adopted by thousands of enterprises to deliver services and features that would have been impossible with traditional coding.",
+      "impact": "标志着英伟达从游戏显卡周期股正式迈向“硬件+CUDA软件+AI框架”垂直整合的加速计算平台。",
+      "source": {
+        "doc": "FY17 10-K",
+        "ref": "id 0001045810-17-000027"
+      },
+      "citations": [
+        {
+          "label": "FY17 10-K（GPU 深度学习被数千家企业快速采用）",
+          "short_label": "FY17 10-K",
+          "announcement_id": "0001045810-17-000027",
+          "start": "GPU-powered deep learning is being rapidly adopted by thousands of enterprises",
+          "end": "impossible with traditional coding.",
+          "distance": 45
+        }
+      ]
+    },
+    {
+      "id": "nvda-2006-cuda-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2006",
+      "title": "推出 CUDA 并行计算架构，将 GPU 转化为通用超级计算平台",
+      "summary": "2006 年推出 CUDA（Compute Unified Device Architecture）编程模型并在 FY08 发布首个公开版本，向全球科学家与工程师开放 GPU 并行计算能力，为 2012 年 AlexNet 引爆现代深度学习埋下伏笔。",
+      "quote": "Compute Unified Device Architecture, or CUDA, software has been acknowledged for its ability to transform a GPU into a supercomputer... With our introduction of the CUDA programming model in 2006, we opened the parallel processing capabilities of our GPU",
+      "impact": "耗时十余年持续烧钱培育的 CUDA 软件生态，最终成为英伟达最深、最难被竞争对手复制的护城河。",
+      "source": {
+        "doc": "FY08 10-K / FY24 10-K",
+        "ref": "id 0001045810-08-000011；id 0001045810-24-000029"
+      },
+      "citations": [
+        {
+          "label": "FY08 10-K（CUDA 将 GPU 转化为桌面级超级计算机）",
+          "short_label": "FY08 10-K",
+          "announcement_id": "0001045810-08-000011",
+          "start": "Compute Unified Device Architecture, or CUDA, software has been acknowledged",
+          "end": "desktop of scientists and engineers around the world.",
+          "distance": 145
+        },
+        {
+          "label": "FY24 10-K（2006 年推出 CUDA 并铺就 2012 AlexNet 现代 AI 之路）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001045810-24-000029",
+          "start": "With our introduction of the CUDA programming model in 2006",
+          "end": "emergence of modern AI.",
+          "distance": 113
+        }
+      ]
+    },
+    {
+      "id": "nvda-1999-ipo-and-gpu",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "1999-01-22",
+      "title": "纳斯达克挂牌上市（NVDA），同年发明全球首款 GPU",
+      "summary": "1998-03-06 递交 S-1 招股书，1999-01-22 正式在纳斯达克挂牌交易（代码 NVDA）；同年发明 GPU（图形处理器），引爆 PC 游戏市场并重新定义计算机图形与并行计算。",
+      "quote": "Public trading of our common stock began on January 22, 1999... Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics.",
+      "impact": "以 GPU 为起点开启长达近三十年的独立图形与加速计算霸业，是美股历史上最具复利效应的科技股之一。",
+      "source": {
+        "doc": "FY02 10-K / FY24 10-K",
+        "ref": "id 0001012870-02-002262；id 0001045810-24-000029"
+      },
+      "citations": [
+        {
+          "label": "FY02 10-K（1999-01-22 纳斯达克挂牌交易）",
+          "short_label": "FY02 10-K",
+          "announcement_id": "0001012870-02-002262",
+          "start": "Public trading of our common stock began on January 22, 1999.",
+          "end": "no public market for our common stock.",
+          "distance": 20
+        },
+        {
+          "label": "FY24 10-K（1999 年发明 GPU 引爆 PC 游戏与图形革命）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001045810-24-000029",
+          "start": "Our invention of the GPU in 1999 sparked the growth of the PC gaming market",
+          "end": "redefined computer graphics.",
+          "distance": 3
+        }
+      ]
+    }
+  ]
+}
