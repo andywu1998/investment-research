@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "directory": "投资/公司/地平线机器人/研报与专题/2026-12-04_摩根士丹利_供应中断担忧过度与双路径供应安全/_raw",
+  "file_count": 3,
+  "total_bytes": 586775,
+  "files": [
+    {
+      "name": "图表/page-01.png",
+      "size_bytes": 290623,
+      "sha256": "5b1ddd2bd4369689188ec1aa5489890cb971923ef281d21e16f256927e903694",
+      "git_tracked": false
+    },
+    {
+      "name": "图表/page-02.png",
+      "size_bytes": 101634,
+      "sha256": "05753c003fd61dee4c2a8478c56939b1822d9bd768ac0ce69c422b49935395f9",
+      "git_tracked": false
+    },
+    {
+      "name": "图表/page-04.png",
+      "size_bytes": 194518,
+      "sha256": "a25fa07c752d81f30ea3bba7969cc5101549fbc52d3ed9cb625ec6aa30a7685c",
+      "git_tracked": false
+    }
+  ]
+}
