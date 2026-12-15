@@ -207,7 +207,7 @@ function buildSidebar(companies: CompanyMeta[]): DefaultTheme.Sidebar {
 
     sidebar.push({
       text: label,
-      collapsed: false,
+      collapsed: true,
       items,
     })
   }
