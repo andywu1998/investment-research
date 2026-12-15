@@ -1,0 +1,509 @@
+{
+  "company": {
+    "name": "谷歌",
+    "code": "GOOGL.US",
+    "exchange": "NASDAQ",
+    "industry": "搜索与数字广告 / 云计算 / AI 大模型（Gemini）"
+  },
+  "updated_at": "2026-12-15",
+  "events": [
+    {
+      "id": "googl-2031-supply-commitments",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-29",
+      "ddl": "2031",
+      "title": "8,021 亿美元长期技术基建与供应链采购承诺（主要付款延至 2031 年）",
+      "summary": "截至 2026-09-30，Alphabet 剩余期限超 1 年的长期合约采购承诺高达 8,021 亿美元，主要用于锁定未来 AI 技术基础设施与核心组件产能，合同延至 2032 年，预计绝大部分付款将在 2031 年前完成。",
+      "quote": "As of September 30, 2026, total commitments under these obligations were $802.1 billion... Contract durations under these long-term supply agreements extend through 2032 and we expect to make the significant majority of the commitment payments through 2031.",
+      "impact": "8,021 亿美元的长期算力与供应链锁单规模空前，直接决定了未来 5 年的资本开支刚性与自由现金流节奏；若 Cloud 与 AI 商业化增速不及预期，将形成显著折旧与付款压力。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（8,021 亿美元长期供应链采购承诺与 2031 年付款周期）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001652044-26-000084",
+          "start": "As of September 30, 2026, total commitments under these obligations were $802.1 billion",
+          "end": "commitment payments through 2031.",
+          "distance": 394
+        }
+      ]
+    },
+    {
+      "id": "googl-2029-mandatory-convert",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-06-05",
+      "ddl": "2029-05-15",
+      "title": "190 亿美元 6.25% 强制可转优先股到期强制转股",
+      "summary": "2026-06-05 发行的 3.85 亿份 Series A/B 存托股（对应 1,900 万股 6.25% 强制可转优先股，净募资 190 亿美元用于 AI 基建 CapEx），除非提前转股，将于 2029-05-15 前后自动强制转换为 Class A / Class C 普通股。",
+      "quote": "Unless earlier converted, each outstanding share will automatically convert on the mandatory conversion date, which is on or about May 15, 2029.",
+      "impact": "为 2026 年 AI 算力 CapEx 浪潮引入罕见股权类融资工具；2029-05-15 将形成确定性股本摊薄节点（Series A 每股转 2.2520–2.8160 股 Class A，Series B 转 2.2740–2.8420 股 Class C）。",
+      "source": {
+        "doc": "2026 Q3 10-Q / 2026-06-05 8-K",
+        "ref": "id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（强制可转优先股 2029-05-15 自动转股条款）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001652044-26-000084",
+          "start": "Unless earlier converted, each outstanding share will automatically convert on the mandatory conversion date",
+          "end": "on or about May 15, 2029.",
+          "distance": 8
+        },
+        {
+          "label": "2026-06-05 8-K（Series A 优先股强制转股比例与日期）",
+          "short_label": "2026-06 8-K",
+          "announcement_id": "0001193125-26-259830",
+          "start": "each outstanding share of Series A Preferred Stock will automatically convert for settlement on or about May 15, 2029",
+          "end": "2.8160 shares of Class A Common Stock",
+          "distance": 21
+        }
+      ]
+    },
+    {
+      "id": "googl-2028q3-cloud-backlog",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-29",
+      "ddl": "2028Q3",
+      "title": "5,677 亿美元收入积压（Cloud 占 5,608 亿）预计 24 个月内确认超 55%",
+      "summary": "截至 2026-09-30，Alphabet 尚未确认的履约义务（Revenue Backlog）飙升至 5,677 亿美元（其中 Google Cloud 占 5,608 亿美元），公司预计未来 24 个月（至 2028Q3）确认略超 55%（约 3,120 亿美元）。",
+      "quote": "As of September 30, 2026, we had $567.7 billion of remaining performance obligations (“revenue backlog”), of which $560.8 billion related to Google Cloud... We expect to recognize just over 55% of the revenue backlog as revenues over the next 24 months",
+      "impact": "超 5,600 亿美元的云合同积压为未来两年 Google Cloud 高速增长提供了极高能见度，是验证巨额 AI CapEx 投资回报率（ROI）的核心锚。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（5,677 亿美元 Revenue Backlog 及 24 个月确认指引）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001652044-26-000084",
+          "start": "As of September 30, 2026, we had $567.7 billion of remaining performance obligations",
+          "end": "over the next 24 months with the remainder to be recognized thereafter.",
+          "distance": 211
+        }
+      ]
+    },
+    {
+      "id": "googl-2027-antitrust-appeals",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-29",
+      "ddl": "2027",
+      "title": "DOJ 搜索与广告技术反垄断双案上诉及德州案庭审推进",
+      "summary": "搜索反垄断案（2025-12 终审判决施加分发限制与数据共享义务）双方已于 2026 年初互提上诉且仍待裁决；广告技术案 2026-09 法院驳回 DOJ 拆分诉求仅判行为救济，公司计划在终审判决后上诉，德州州总检察长案将在之后开庭。",
+      "quote": "In January 2026, we appealed the final judgment... In February 2026, the DOJ and state Attorneys General also appealed. The appeals remain pending... In September 2026, the Court issued its remedies decision, denying the DOJ's request for structural divestitures",
+      "impact": "广告技术案免于强制拆分显著缓解了最坏情景，但搜索分发协议限制与数据共享义务的上诉结果仍直接影响核心搜索护城河与苹果/OEM 渠道分成模式。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（DOJ 搜索反垄断终审判决与双方上诉进展）",
+          "short_label": "搜索案上诉",
+          "announcement_id": "0001652044-26-000084",
+          "start": "A final judgment was entered in December 2025, which, among other things, imposes restrictions",
+          "end": "The appeals remain pending.",
+          "distance": 381
+        },
+        {
+          "label": "2026 Q3 10-Q（广告技术案驳回拆分并拟上诉）",
+          "short_label": "广告技术案",
+          "announcement_id": "0001652044-26-000084",
+          "start": "In September 2026, the Court issued its remedies decision, denying the DOJ's request for structural divestitures",
+          "end": "we plan to appeal the adverse portion of the April 2025 decision",
+          "distance": 170
+        }
+      ]
+    },
+    {
+      "id": "googl-2026-wiz-close",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-03-18",
+      "ddl": "2026",
+      "title": "签署 320 亿美元收购云安全龙头 Wiz 协议（已于 2026-03-11 交割兑现）",
+      "summary": "2025-03-18 宣布以 320 亿美元现金收购云安全平台 Wiz，经监管审批与价格调整后于 2026-03-11 以 295 亿美元正式完成交割，成为 Alphabet 史上最大并购。",
+      "quote": "On March 11, 2026, we completed our acquisition of Wiz for $29.5 billion, after purchase price adjustments and excluding post combination compensation arrangements.",
+      "impact": "顺利通过美欧反垄断审查并落地交割，大幅补齐 Google Cloud 在多云安全与 AI 时代企业级安全上的短板，直接推动 2026 年云商誉与大客户签约爆发。",
+      "source": {
+        "doc": "2025-03-18 8-K / 2026 Q3 10-Q",
+        "ref": "id 0001652044-25-000027；id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（2026-03-11 完成 295 亿美元 Wiz 交割）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001652044-26-000084",
+          "start": "On March 11, 2026, we completed our acquisition of Wiz for $29.5 billion",
+          "end": "capabilities in multicloud and AI-driven security.",
+          "distance": 147
+        }
+      ]
+    },
+    {
+      "id": "googl-2026q3-cloud-surge",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-29",
+      "title": "2026Q3 Google Cloud 单季营收破 307 亿美元（+103%），9M CapEx 达 1,319.5 亿美元",
+      "summary": "2026 前三季度总营收 3,572.69 亿美元（Q3 单季 1,275.77 亿美元，同比 +24.7%）；Google Cloud Q3 单季营收暴增 102.6% 至 307.09 亿美元；前三季度资本开支（购置物业及设备）飙升至 1,319.53 亿美元（去年同期 635.96 亿）。",
+      "impact": "AI 算力需求正式在 Google Cloud 报表端兑现翻倍式增长，同时单年奔向 1,800 亿美元级别的 CapEx 强度标志着科技巨头进入重资产算力军备竞赛新阶段。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（Q3 及前三季度分部营收表）",
+          "short_label": "2026Q3 营收",
+          "announcement_id": "0001652044-26-000084",
+          "start": "Google Cloud 15,157 30,709 41,041 75,505",
+          "end": "Total revenues $102,346 $127,577 $289,007 $357,269",
+          "distance": 60
+        },
+        {
+          "label": "2026 Q3 10-Q（前三季度资本开支 1,319.53 亿美元）",
+          "short_label": "2026Q3 CapEx",
+          "announcement_id": "0001652044-26-000084",
+          "start": "Purchases of property and equipment (63,596) (131,953)",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "googl-2026-preferred-atm",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-06-05",
+      "title": "发行 190 亿美元强制可转优先股并启动 ATM 增发计划筹资 AI 基建",
+      "summary": "2026-06-01 启动 ATM（At-the-Market）普通股发行计划（截至 9 月底已净募资 124 亿美元，剩余 276 亿额度）；2026-06-05 发行 190 亿美元 6.25% 强制可转优先股，明确用于扩展 AI 基础设施与全球算力资本开支。",
+      "quote": "On June 5, 2026, the company issued an aggregate amount of 385 million Series A and Series B depositary shares... Aggregate net proceeds were $19.0 billion which will be used for general corporate purposes, including capital expenditures to scale AI infrastructure and global compute.",
+      "impact": "向来现金流充裕、持续大额净回购的 Alphabet 开始动用优先股与 ATM 股权融资，凸显 2026 年 AI CapEx 资金消耗已超越纯经营现金流覆盖上限。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001652044-26-000084"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（190 亿美元强制可转优先股发行与资金用途）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001652044-26-000084",
+          "start": "On June 5, 2026, the company issued an aggregate amount of 385 million Series A and Series B depositary shares",
+          "end": "scale AI infrastructure and global compute.",
+          "distance": 464
+        }
+      ]
+    },
+    {
+      "id": "googl-2025-rev-400b-gemini3",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-02-05",
+      "title": "2025 财年总营收首破 4,000 亿美元（4,028.4 亿），Cloud 营业利润翻倍并推出 Gemini 3",
+      "summary": "2025 财年总营收 4,028.36 亿美元（同比 +15.1%），营业利润 1,290.39 亿美元；Google Cloud 营收增至 587.05 亿美元（+35.8%），营业利润暴增 127.6% 至 139.10 亿美元；同时在全生态落地新一代多模态推理模型 Gemini 3。",
+      "quote": "Designed to deliver advanced multimodal understanding, Gemini 3 represents our most capable iteration of agentic and generative coding technologies.",
+      "impact": "Alphabet 迈入 4,000 亿美元营收俱乐部，Google Cloud 营业利润率跃升至 23.7%，打破“搜索单一现金牛”叙事。",
+      "source": {
+        "doc": "2025 财年 10-K",
+        "ref": "id 0001652044-26-000018"
+      },
+      "citations": [
+        {
+          "label": "2025 财年 10-K（总营收 4,028.36 亿与 Google Cloud 587.05 亿）",
+          "short_label": "2025 10-K 营收",
+          "announcement_id": "0001652044-26-000018",
+          "start": "Google Cloud 43,229 58,705",
+          "end": "Total revenues $350,018 $402,836",
+          "distance": 47
+        },
+        {
+          "label": "2025 财年 10-K（Gemini 3 模型定位与生态集成）",
+          "short_label": "Gemini 3",
+          "announcement_id": "0001652044-26-000018",
+          "start": "Designed to deliver advanced multimodal understanding, Gemini 3 represents our most capable iteration",
+          "end": "including Search and the Gemini app.",
+          "distance": 165
+        }
+      ]
+    },
+    {
+      "id": "googl-2024-dividend-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-04",
+      "title": "首次启动季度现金股息计划，并追加 700 亿美元股票回购授权",
+      "summary": "2024 年 4 月董事会批准公司史上首个常规现金股息计划，面向 Class A/B/C 股东派发季度现金股息，并同步追加 700 亿美元 A/C 类股回购授权（2024 全年实际回购 620 亿美元）。",
+      "quote": "In April 2024, we announced the approval of our cash dividend program and began paying regular cash dividends to our Class A, Class B, and Class C stockholders.",
+      "impact": "与 Meta 同年开启分红纪元，标志着 Alphabet 从纯成长股迈入“高研发+强股东回报”并行的成熟科技巨头阶段。",
+      "source": {
+        "doc": "2024 财年 10-K",
+        "ref": "id 0001652044-25-000014"
+      },
+      "citations": [
+        {
+          "label": "2024 财年 10-K（2024 年 4 月首次批准现金股息计划）",
+          "short_label": "2024 10-K 股息",
+          "announcement_id": "0001652044-25-000014",
+          "start": "In April 2024, we announced the approval of our cash dividend program",
+          "end": "Class A, Class B, and Class C stockholders.",
+          "distance": 39
+        },
+        {
+          "label": "2024 财年 10-K（追加 700 亿美元回购授权）",
+          "short_label": "700亿回购",
+          "announcement_id": "0001652044-25-000014",
+          "start": "In April 2024, the Board of Directors of Alphabet authorized the company to repurchase up to an additional $70.0 billion",
+          "end": "$44.7 billion remained available for Class A and Class C share repurchases.",
+          "distance": 47
+        }
+      ]
+    },
+    {
+      "id": "googl-2023-cloud-profit-gemini",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2023-12",
+      "title": "Google Cloud 实现首次全年盈利（17.16 亿美元），发布原生多模态模型 Gemini",
+      "summary": "2023 财年 Google Cloud 营收增至 330.88 亿美元，营业利润由 2022 年亏损 19.22 亿美元扭亏为盈至 17.16 亿美元；2023 年 12 月推出从底层构建的原生多模态大模型 Gemini。",
+      "quote": "In December 2023, we launched Gemini, our most capable and general model. It was built from the ground up to be multimodal",
+      "impact": "Google Cloud 跨越盈利拐点确立第二增长曲线，Gemini 奠定 Alphabet 反击 OpenAI、重塑搜索与云生态的底层模型基座。",
+      "source": {
+        "doc": "2023 财年 10-K",
+        "ref": "id 0001652044-24-000022"
+      },
+      "citations": [
+        {
+          "label": "2023 财年 10-K（Google Cloud 营业利润扭亏为盈至 17.16 亿美元）",
+          "short_label": "Cloud首盈",
+          "announcement_id": "0001652044-24-000022",
+          "start": "Google Cloud (1,922) 1,716",
+          "end": "Total income from operations $74,842 $84,293",
+          "distance": 64
+        },
+        {
+          "label": "2023 财年 10-K（2023-12 发布多模态模型 Gemini）",
+          "short_label": "Gemini发布",
+          "announcement_id": "0001652044-24-000022",
+          "start": "In December 2023, we launched Gemini, our most capable and general model.",
+          "end": "including text, code, audio, images, and video.",
+          "distance": 141
+        }
+      ]
+    },
+    {
+      "id": "googl-2022-stock-split",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-07-15",
+      "title": "完成 20-for-1 拆股，降低散户交易门槛与指数纳入阻力",
+      "summary": "2022-02-01 宣布、2022-07-15 生效，以一次性特别股票股利形式对 Class A/B/C 股实施 1 拆 20 拆股。",
+      "quote": "On July 15, 2022, the company executed a 20-for-one stock split with a record date of July 1, 2022, effected in the form of a one-time special stock dividend",
+      "impact": "大幅改善股票流动性，为散户参与及后续期权/指数生态扩展创造条件。",
+      "source": {
+        "doc": "2022 财年 10-K",
+        "ref": "id 0001652044-23-000016"
+      },
+      "citations": [
+        {
+          "label": "2022 财年 10-K（2022-07-15 生效 20-for-1 拆股）",
+          "short_label": "2022 10-K",
+          "announcement_id": "0001652044-23-000016",
+          "start": "On July 15, 2022, the company executed a 20-for-one stock split",
+          "end": "Class A, Class B, and Class C stock.",
+          "distance": 101
+        }
+      ]
+    },
+    {
+      "id": "googl-2019-pichai-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-12-03",
+      "title": "创始人 Larry Page 与 Sergey Brin 交棒，Sundar Pichai 兼任 Alphabet CEO",
+      "summary": "董事会批准 Google CEO Sundar Pichai 即刻出任 Alphabet CEO（同时继续担任 Google CEO），两位联合创始人保留董事及控股股东身份。",
+      "quote": "The Board of Directors of Alphabet has approved the appointment of Sundar Pichai, Chief Executive Officer of Google LLC (“Google”), as Alphabet’s Chief Executive Officer, effective immediately.",
+      "impact": "完成从创始人直接执掌到职业经理人统筹母子公司的平稳权力交接，推动后续更注重资本效率、云计算商业化与 AI-first 战略执行。",
+      "source": {
+        "doc": "2019-12-04 8-K",
+        "ref": "id 0001193125-19-305505"
+      },
+      "citations": [
+        {
+          "label": "2019-12-04 8-K（任命 Sundar Pichai 为 Alphabet CEO）",
+          "short_label": "2019-12 8-K",
+          "announcement_id": "0001193125-19-305505",
+          "start": "The Board of Directors of Alphabet has approved the appointment of Sundar Pichai",
+          "end": "board members of Alphabet.",
+          "distance": 232
+        }
+      ]
+    },
+    {
+      "id": "googl-2015-alphabet-reorg",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2015-10-02",
+      "title": "完成 Alphabet Inc. 控股公司架构重组，主业 Google 与 Other Bets 分账披露",
+      "summary": "2015-08-10 宣布并于 2015-10-02 完成控股公司重组，Alphabet Inc. 取代 Google Inc. 成为上市主体（SEC CIK 由 0001288776 切换为 0001652044），将搜索/广告/YouTube/Android 划归 Google，创新业务独立为 Other Bets。",
+      "quote": "On October 2, 2015, Google implemented the Alphabet Merger pursuant to the Agreement and Plan of Merger... Alphabet, a Delaware corporation, became the successor issuer to Google",
+      "impact": "极大提升了核心广告业务盈利透明度，也隔离了 Waymo、Verily 等前沿登月项目的财务亏损对主业估值的干扰。",
+      "source": {
+        "doc": "2015-08-10 8-K / 2015-10-02 8-K",
+        "ref": "id 0001288776-15-000039；id 0001193125-15-336550"
+      },
+      "citations": [
+        {
+          "label": "2015-08-10 8-K（宣布成立控股公司 Alphabet 与新运营架构）",
+          "short_label": "2015-08 8-K",
+          "announcement_id": "0001288776-15-000039",
+          "start": "On August 10, 2015, Google Inc. (“Google”) announced plans to create a new public holding company, Alphabet Inc.",
+          "end": "search, ads, maps, apps, YouTube and Android",
+          "distance": 161
+        },
+        {
+          "label": "2015-10-02 8-K（Alphabet 控股重组生效交割）",
+          "short_label": "2015-10 8-K",
+          "announcement_id": "0001193125-15-336550",
+          "start": "Following the Alphabet Merger, Alphabet, a Delaware corporation, became the successor issuer to Google",
+          "end": "dated as of October 2, 2015",
+          "distance": 258
+        }
+      ]
+    },
+    {
+      "id": "googl-2008-doubleclick-android",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2008-03",
+      "title": "完成 DoubleClick 收购并借开源 Android 抢占移动互联网入口",
+      "summary": "2008 年 3 月完成对在线展示广告平台 DoubleClick 的收购；同年联合 45+ 家厂商组成开放手机联盟（Open Handset Alliance）推广免费开源移动操作系统 Android。",
+      "quote": "We completed our acquisition of DoubleClick in March 2008... Android is a free, open-source mobile software platform... developed with the Open Handset Alliance, a group of more than 45 technology and mobile companies",
+      "impact": "DoubleClick 补齐展示广告技术栈，Android 则确保 Google 在从 PC 转向移动互联网的时代牢牢掌控全球数十亿终端的搜索与分发入口。",
+      "source": {
+        "doc": "2008 财年 10-K",
+        "ref": "id 0001193125-09-029448"
+      },
+      "citations": [
+        {
+          "label": "2008 财年 10-K（2008-03 完成 DoubleClick 收购）",
+          "short_label": "DoubleClick",
+          "announcement_id": "0001193125-09-029448",
+          "start": "We completed our acquisition of DoubleClick in March 2008",
+          "end": "delivering display advertising.",
+          "distance": 154
+        },
+        {
+          "label": "2008 财年 10-K（开源移动平台 Android 与开放手机联盟）",
+          "short_label": "Android",
+          "announcement_id": "0001193125-09-029448",
+          "start": "Android is a free, open-source mobile software platform",
+          "end": "more than 45 technology and mobile companies",
+          "distance": 151
+        }
+      ]
+    },
+    {
+      "id": "googl-2006-youtube",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2006-10",
+      "title": "收购在线视频平台 YouTube，开启全球视频广告支柱",
+      "summary": "2006 年第四季度收购在线视频消费媒体平台 YouTube，拓展品牌视频广告库存与全球用户时长。",
+      "quote": "In the fourth quarter of 2006, we acquired YouTube, a consumer media company for people to watch and share original videos worldwide through a web experience.",
+      "impact": "科技史上最具回报率的并购之一，YouTube 日后成长为年收入数百亿美元的全球第一大在线视频与 CTV 平台。",
+      "source": {
+        "doc": "2006 财年 10-K",
+        "ref": "id 0001193125-07-044494"
+      },
+      "citations": [
+        {
+          "label": "2006 财年 10-K（2006Q4 收购 YouTube）",
+          "short_label": "2006 10-K",
+          "announcement_id": "0001193125-07-044494",
+          "start": "In the fourth quarter of 2006, we acquired YouTube, a consumer media company",
+          "end": "through a web experience.",
+          "distance": 47
+        }
+      ]
+    },
+    {
+      "id": "googl-2004-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2004-08-19",
+      "title": "纳斯达克挂牌上市（GOOG），确立荷兰式拍卖发行与双重股权架构",
+      "summary": "2004-08-18 IPO 注册生效、2004-08-19 Class A 普通股正式在纳斯达克上市交易，成为美国资本市场罕见采用拍卖定价与创始人超级投票权（Class B）的科技公司。",
+      "quote": "Our Class A common stock has been quoted on The Nasdaq National Market under the symbol “GOOG” since August 19, 2004.",
+      "impact": "双重股权架构使创始人长期掌控公司战略方向，得以承受 YouTube、Android、DeepMind 与 AI 基础设施等长周期重投入。",
+      "source": {
+        "doc": "2004 财年 10-K",
+        "ref": "id 0001193125-05-065298"
+      },
+      "citations": [
+        {
+          "label": "2004 财年 10-K（2004-08-19 纳斯达克挂牌上市）",
+          "short_label": "2004 10-K",
+          "announcement_id": "0001193125-05-065298",
+          "start": "Our Class A common stock has been quoted on The Nasdaq National Market under the symbol",
+          "end": "since August 19, 2004.",
+          "distance": 6
+        }
+      ]
+    },
+    {
+      "id": "googl-2004-s1-founders-letter",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2004-04-29",
+      "title": "首次递交 S-1 招股书并发表《致股东公开信》，宣示长期主义治理哲学",
+      "summary": "Google Inc. 首次向 SEC 递交 Form S-1 招股说明书，并在卷首附载创始人《An Owner's Manual》公开信，明确宣称“Google is not a conventional company”，拒绝迎合季度短期盈利预期。",
+      "quote": "Google is not a conventional company. We do not intend to become one. Throughout Google’s evolution as a privately held company, we have managed Google differently.",
+      "impact": "奠定此后二十余年 Alphabet 的治理底色——强调长期研发投入、容忍短期波动、不给出传统季度 EPS 指引。",
+      "source": {
+        "doc": "2004-04-29 Form S-1",
+        "ref": "id 0001193125-04-073639"
+      },
+      "citations": [
+        {
+          "label": "2004-04-29 S-1（创始人公开信：Google is not a conventional company）",
+          "short_label": "2004 S-1",
+          "announcement_id": "0001193125-04-073639",
+          "start": "Google is not a conventional company. We do not intend to become one.",
+          "end": "we have managed Google differently.",
+          "distance": 51
+        }
+      ]
+    }
+  ]
+}

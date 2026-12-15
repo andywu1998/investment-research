@@ -57,7 +57,7 @@ def resolve_cik(ticker: str) -> str:
     raise RuntimeError(f"SEC EDGAR 查不到美股代码：{ticker}")
 
 
-def iter_filings(sub: dict, date_from: str, date_to: str, all_forms: bool) -> list[dict]:
+def iter_filings(sub: dict, date_from: str, date_to: str, all_forms: bool, cik_int: str) -> list[dict]:
     """合并 filings.recent 与必要的 historical files（若起始日期更早）。"""
     blocks = [sub.get("filings", {}).get("recent") or {}]
     for fmeta in sub.get("filings", {}).get("files") or []:
@@ -91,6 +91,7 @@ def iter_filings(sub: dict, date_from: str, date_to: str, all_forms: bool) -> li
             seen.add(acc)
             rows.append({
                 "acc": acc,
+                "cik_int": cik_int,
                 "form": form,
                 "filingDate": fdate,
                 "reportDate": str(rdates[idx]) if idx < len(rdates) else "",
@@ -113,13 +114,29 @@ def main() -> int:
 
     profile = json.loads(PROFILE.read_text(encoding="utf-8"))
     code = str(args.code or profile["code"]).upper().strip()
-    cik = str(profile.get("sec_cik") or resolve_cik(code)).zfill(10)
-    cik_int = str(int(cik))
-    print(f"CIK={cik}  Ticker={code}  区间={args.date_from}..{args.date_to}")
+    primary_cik = str(profile.get("sec_cik") or resolve_cik(code)).zfill(10)
+    ciks: list[str] = []
+    for raw_cik in [primary_cik, *(profile.get("extra_sec_ciks") or [])]:
+        c = str(raw_cik).strip().zfill(10)
+        if c and c not in ciks:
+            ciks.append(c)
+    print(f"CIKs={','.join(ciks)}  Ticker={code}  区间={args.date_from}..{args.date_to}")
 
-    sub = sec_get_json(f"https://data.sec.gov/submissions/CIK{cik}.json")
-    filings = iter_filings(sub, args.date_from, args.date_to, args.all_forms)
-    print(f"SEC EDGAR 返回 {len(filings)} 条核心申报记录")
+    filings: list[dict] = []
+    seen_acc: set[str] = set()
+    for cik in ciks:
+        cik_int = str(int(cik))
+        sub = sec_get_json(f"https://data.sec.gov/submissions/CIK{cik}.json")
+        part = iter_filings(sub, args.date_from, args.date_to, args.all_forms, cik_int)
+        added = 0
+        for row in part:
+            if row["acc"] not in seen_acc:
+                seen_acc.add(row["acc"])
+                filings.append(row)
+                added += 1
+        print(f"  CIK {cik}: 返回 {len(part)} 条，合并新增 {added} 条")
+        time.sleep(0.2)
+    print(f"SEC EDGAR 合并共 {len(filings)} 条核心申报记录")
 
     prev_by_id: dict[str, dict] = {}
     if MANIFEST.exists():
@@ -137,7 +154,8 @@ def main() -> int:
         acc = f["acc"]
         acc_nodash = acc.replace("-", "")
         pdoc = f["primaryDocument"]
-        url = f"https://www.sec.gov/Archives/edgar/data/{cik_int}/{acc_nodash}/{pdoc}" if pdoc else ""
+        f_cik_int = f["cik_int"]
+        url = f"https://www.sec.gov/Archives/edgar/data/{f_cik_int}/{acc_nodash}/{pdoc}" if pdoc else ""
         ext = os.path.splitext(pdoc)[1].lower().lstrip(".") or "htm"
         form = f["form"]
         desc = f["primaryDocDescription"].strip()
