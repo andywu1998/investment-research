@@ -1,0 +1,21 @@
+{
+  "name_zh": "阿里巴巴",
+  "name_hans": "阿里巴巴",
+  "name_en": "Alibaba Group Holding Ltd",
+  "code": "BABA",
+  "exchange": "NYSE",
+  "sec_cik": "0001577552",
+  "listing_date": "2014-09-19",
+  "industry": "数字商业与跨境电商 / 云计算与 AI（通义千问） / 智慧物流（菜鸟）",
+  "website": "https://www.alibabagroup.com",
+  "ir_page": "https://www.alibabagroup.com/en-US/ir-home",
+  "notes": "美股（BABA.US / NYSE，2014-09-19 上市；港股 09988.HK 于 2019-11-26 二次上市并于 2024-08-28 转为双重主要上市，按最早上市市场选美股 BABA）。SEC EDGAR CIK=0001577552。收录 2014-01-01 至今的核心 SEC 申报文件（F-1/20-F/6-K），保留英文原文。",
+  "aliases": [
+    "阿里",
+    "阿里巴巴",
+    "BABA",
+    "BABA.US",
+    "09988.HK",
+    "Alibaba Group Holding Ltd"
+  ]
+}

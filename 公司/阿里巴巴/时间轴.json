@@ -1,0 +1,724 @@
+{
+  "company": {
+    "name": "阿里巴巴",
+    "code": "BABA",
+    "exchange": "NYSE",
+    "industry": "数字商业与跨境电商 / 云计算与 AI（通义千问） / 智慧物流（菜鸟）"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "baba-2014-nyse-ipo",
+      "type": "fact",
+      "event_date": "2014-09-19",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "纽交所挂牌上市（BABA），创当时全球史上最大规模 IPO",
+      "summary": "阿里巴巴于 2014 年 9 月 19 日在纽约证券交易所挂牌上市（股票代码 BABA），行使超额配售权后总募资达 250 亿美元，采用独特的“阿里巴巴合伙人”治理架构，由马云任董事局主席、陆兆禧任 CEO、武卫任 CFO。",
+      "quote": "listed on the New York Stock Exchange since September 19, 2014 under the symbol \"BABA.\"",
+      "impact": "奠定中国互联网电商龙头的全球资本定价基准，筹得巨额资本开启此后十年新零售、文娱与云计算的全面扩张。",
+      "citations": [
+        {
+          "label": "FY2015 Form 20-F（2015-06-25）",
+          "short_label": "FY2015 20-F",
+          "announcement_id": "0001047469-15-005768",
+          "start": "listed on the New York Stock Exchange since September 19, 2014",
+          "end": "under the symbol \"BABA.\"",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2015-daniel-zhang-ceo",
+      "type": "fact",
+      "event_date": "2015-05",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "张勇（Daniel Zhang）出任集团 CEO，开启新零售与无线化时代",
+      "summary": "2015 年 5 月，原 COO 张勇（曾主导天猫独立与双十一大促）接替陆兆禧出任阿里巴巴集团 CEO，全面执掌集团日常经营。",
+      "quote": "Daniel Yong ZHANG has been our chief executive officer since May 2015 and our director since September 2014.",
+      "impact": "顺利完成“无线化”转型，并推动阿里从纯线上平台向线上线下融合的“新零售”及多元化生态扩张。",
+      "citations": [
+        {
+          "label": "FY2015 Form 20-F（2015-06-25）",
+          "short_label": "FY2015 20-F",
+          "announcement_id": "0001047469-15-005768",
+          "start": "has been our chief executive officer since May 2015",
+          "end": "director since September 2014.",
+          "distance": 6
+        }
+      ]
+    },
+    {
+      "id": "baba-2016-youku-lazada",
+      "type": "fact",
+      "event_date": "2016-04",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "全资私有化优酷土豆并控股东南亚电商 Lazada",
+      "summary": "2016 年 4 月，阿里巴巴完成对国内头部视频平台优酷土豆（Youku Tudou）的私有化收购，同月收购东南亚电商平台 Lazada 控股权，大文娱与海外电商双线落子。",
+      "quote": "In April 2016, we acquired Youku Tudou, a leading multi-screen entertainment and media company in China... our recent acquisition of a controlling stake in Lazada",
+      "impact": "奠定大文娱与国际数字商业（AIDC）两大板块的资产底座，但也带来持续多年的高额内容与海外补贴投入。",
+      "citations": [
+        {
+          "label": "FY2016 Form 20-F（2016-05-24）·优酷",
+          "short_label": "FY2016 20-F·优酷",
+          "announcement_id": "0001047469-16-013400",
+          "start": "In April 2016, we acquired Youku Tudou",
+          "end": "entertainment and media company in China",
+          "distance": 21
+        },
+        {
+          "label": "FY2016 Form 20-F（2016-05-24）·Lazada",
+          "short_label": "FY2016 20-F·Lazada",
+          "announcement_id": "0001047469-16-013400",
+          "start": "acquisition of a controlling stake in Lazada",
+          "end": "negative effect on our financial results",
+          "distance": 45
+        }
+      ]
+    },
+    {
+      "id": "baba-2017-intime-privatization",
+      "type": "fact",
+      "event_date": "2017-05",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成银泰商业（Intime）私有化，拉开线下新零售重资产布局序幕",
+      "summary": "2017 年 5 月，阿里巴巴牵头完成港股百货龙头银泰商业的私有化并纳入合并报表，将其作为百货业态“新零售”数字化改造标杆（后于 FY2025–FY2026 亏损出售剥离）。",
+      "quote": "such as our recent privatization of Intime, are important to our overall business but will have a negative effect on our financial results",
+      "impact": "标志阿里开始大举并表线下重资产零售，短期推高营收规模但拉低集团整体利润率，最终在 2024–2025 年战略收缩中被彻底剥离。",
+      "citations": [
+        {
+          "label": "FY2017 Form 20-F（2017-06-15）",
+          "short_label": "FY2017 20-F",
+          "announcement_id": "0001047469-17-004019",
+          "start": "our recent privatization of Intime",
+          "end": "negative effect on our financial results",
+          "distance": 45
+        }
+      ]
+    },
+    {
+      "id": "baba-2018-eleme-acquisition",
+      "type": "fact",
+      "event_date": "2018-05",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "斥资 55 亿美元全资收购饿了么（Ele.me），重仓本地生活服务",
+      "summary": "在前期入股基础上，2018 年 5 月阿里巴巴联合投资实体斥资总计 55 亿美元收购饿了么全部剩余流通股份，将其纳入本地生活服务核心版图。",
+      "quote": "In May 2018, we invested, through the joint investment vehicle, a total consideration of US$5.5 billion to acquire all outstanding",
+      "impact": "正面切入即时配送与外卖高频赛道，与美团展开长期补贴消耗战，直至近年逐步与淘宝闪购/即时零售深度整合。",
+      "citations": [
+        {
+          "label": "FY2018 Form 20-F（2018-07-27）",
+          "short_label": "FY2018 20-F",
+          "announcement_id": "0001047469-18-005257",
+          "start": "In May 2018, we invested, through the joint investment vehicle",
+          "end": "US$5.5 billion to acquire all outstanding",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "baba-2019-jack-ma-retire-zhang-chairman",
+      "type": "fact",
+      "event_date": "2019-09-10",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "马云正式卸任董事局主席，张勇接任董事局主席兼 CEO",
+      "summary": "2019 年 9 月 10 日，创始人马云按一年前公布的传承计划正式卸任阿里巴巴集团董事局主席，由 CEO 张勇（Daniel Yong Zhang）接任董事局主席并兼任 CEO。",
+      "quote": "Daniel Yong ZHANG (张勇) has served as our chairman since September 2019, has been our chief executive officer since May 2015",
+      "impact": "完成中国互联网巨头首次创始人平稳交棒，张勇时代进入全面掌舵期。",
+      "citations": [
+        {
+          "label": "FY2020 Form 20-F（2020-07-09）",
+          "short_label": "FY2020 20-F",
+          "announcement_id": "0001104659-20-082409",
+          "start": "has served as our chairman since September 2019",
+          "end": "chief executive officer since May 2015",
+          "distance": 11
+        }
+      ]
+    },
+    {
+      "id": "baba-2019-ant-33-percent",
+      "type": "fact",
+      "event_date": "2019-09",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "正式取得蚂蚁集团（Ant Group）33% 股权",
+      "summary": "2019 年 9 月，阿里巴巴依据修订后的协议正式获得蚂蚁集团（原蚂蚁金服）33% 的新发行股份，终止此前的利润分成安排并转为权益法核算联营企业。",
+      "quote": "starting from September 2019, we have held a 33% equity interest in Ant Group (formerly known as Ant Financial);",
+      "impact": "锁定中国最大数字支付与金融科技平台三分之一股权，但后续蚂蚁 IPO 暂缓与整改亦直接牵动阿里投资收益与估值。",
+      "citations": [
+        {
+          "label": "FY2020 Form 20-F（2020-07-09）",
+          "short_label": "FY2020 20-F",
+          "announcement_id": "0001104659-20-082409",
+          "start": "starting from September 2019, we have held a 33% equity interest",
+          "end": "Ant Financial);",
+          "distance": 26
+        }
+      ]
+    },
+    {
+      "id": "baba-2019-hk-secondary-listing",
+      "type": "fact",
+      "event_date": "2019-11-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成香港联交所二次上市（09988.HK），开启中概回港潮",
+      "summary": "2019 年 11 月 26 日，阿里巴巴在实施 1 拆 8 拆股后于香港联交所主板完成二次上市（代码 9988），成为首家同时在美股与港股上市的大型中概互联网公司。",
+      "quote": "Hong Kong Stock Exchange during fiscal year 2020 since our listing in November 2019",
+      "impact": "拉开网易、京东、百度等中概股回港二次上市大幕，并为 2024 年 8 月转为港股双重主要上市埋下伏笔。",
+      "citations": [
+        {
+          "label": "FY2020 Form 20-F（2020-07-09）",
+          "short_label": "FY2020 20-F",
+          "announcement_id": "0001104659-20-082409",
+          "start": "Hong Kong Stock Exchange during fiscal year 2020",
+          "end": "listing in November 2019",
+          "distance": 8
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "under the stock code “9988.” On August 28, 2024",
+          "end": "voluntary conversion",
+          "distance": 15
+        }
+      ]
+    },
+    {
+      "id": "baba-2020-sun-art-control",
+      "type": "fact",
+      "event_date": "2020-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "斥资 36 亿美元增持控股高鑫零售（大润发），新零售重资产登顶",
+      "summary": "在 2017 年首次入股基础上，2020 年 10 月阿里巴巴再斥资 36 亿美元现金增持高鑫零售（Sun Art Retail），有效持股比例由约 31% 升至约 67% 并纳入合并报表（后于 2025 年初亏损出售剥离）。",
+      "quote": "In October 2020, we acquired additional effective equity interest in Sun Art for a cash consideration of US$3.6 billion. Upon the completion of the transaction, our effective equity interest in Sun Art increased from approximately 31% to approximately 67%",
+      "impact": "标志阿里线下重资产新零售扩张达到顶峰，后续商超业态受社区团购与折扣零售冲击，最终在 FY2025 录得 131 亿元处置亏损出表。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2021-07-27）",
+          "short_label": "FY2021 20-F",
+          "announcement_id": "0001104659-21-096092",
+          "start": "In October 2020, we acquired additional effective equity interest in Sun Art",
+          "end": "became our consolidated subsidiary.",
+          "distance": 161
+        }
+      ]
+    },
+    {
+      "id": "baba-2020-ant-ipo-suspended",
+      "type": "fact",
+      "event_date": "2020-11-03",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "蚂蚁集团 A+H 股 IPO 紧急暂缓，触发金融科技全面监管整改",
+      "summary": "2020 年 11 月初，联营公司蚂蚁集团宣布暂缓原定沪港两地同步上市计划，并启动金融业务合规整改；阿里巴巴股价随之剧烈承压并在美国面临多起股东集体诉讼。",
+      "quote": "shortly after Ant Group’s announcement of the suspension of its proposed dual-listing and initial public offering in November 2020, the trading prices of our ADSs and Shares declined significantly.",
+      "impact": "成为中国互联网平台经济强监管周期的标志性转折点，直接改写阿里及整个中概板块的估值中枢。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2021-07-27）",
+          "short_label": "FY2021 20-F",
+          "announcement_id": "0001104659-21-096092",
+          "start": "Ant Group’s announcement of the suspension of its proposed dual-listing",
+          "end": "declined significantly.",
+          "distance": 73
+        }
+      ]
+    },
+    {
+      "id": "baba-2021-samr-antitrust-fine",
+      "type": "fact",
+      "event_date": "2021-04-10",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "市场监管总局开出 182.28 亿元反垄断罚单并责令三年全面整改",
+      "summary": "2021 年 4 月 10 日，国家市场监管总局（SAMR）认定阿里巴巴实施“二选一”垄断行为违反《反垄断法》，处以 182.28 亿元（RMB18.2 billion）行政罚款并下发《行政指导书》，责令开展全面整改并连续三年提交自查合规报告。",
+      "quote": "on April 10, 2021, the SAMR issued an administrative penalty decision finding that we violated provisions of the PRC Anti-monopoly Law... and imposed a fine of RMB18.2 billion. The SAMR also issued an administrative guidance, instructing us to implement a comprehensive rectification program",
+      "impact": "打破平台独家排他壁垒，推动电商行业进入拼多多、抖音电商全面同台竞争时代；阿里随后按要求完成三年合规整改周期。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2021-07-27）",
+          "short_label": "FY2021 20-F",
+          "announcement_id": "0001104659-21-096092",
+          "start": "on April 10, 2021, the SAMR issued an administrative penalty decision",
+          "end": "imposed a fine of RMB18.2 billion.",
+          "distance": 202
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "implement a comprehensive rectification program",
+          "end": "three consecutive years.",
+          "distance": 57
+        }
+      ]
+    },
+    {
+      "id": "baba-2022-toby-xu-cfo",
+      "type": "fact",
+      "event_date": "2022-04-01",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "徐宏（Toby Xu）接替武卫出任 CFO，开启资本配置与股东回报纪律期",
+      "summary": "2022 年 4 月，原副 CFO 徐宏（Toby Hong Xu，2018 年加入阿里、前普华永道合伙人）正式接替武卫（Maggie Wei Wu）出任集团 CFO。",
+      "quote": "Toby Hong XU (徐宏) has been our chief financial officer since April 2022. He joined our company in July 2018 and was our deputy chief financial officer from July 2019 to March 2022.",
+      "impact": "主导此后大规模股份回购扩容、首次现金派息、可转债融资及非核心重资产剥离。",
+      "citations": [
+        {
+          "label": "FY2022 Form 20-F（2022-07-26）",
+          "short_label": "FY2022 20-F",
+          "announcement_id": "0001104659-22-082622",
+          "start": "has been our chief financial officer since April 2022",
+          "end": "from July 2019 to March 2022.",
+          "distance": 65
+        }
+      ]
+    },
+    {
+      "id": "baba-2022-pcaob-hfcaa",
+      "type": "fact",
+      "event_date": "2022-12-15",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "PCAOB 撤销 2021 年认定，HFCAA 强制退市风险解除",
+      "summary": "2022 年 12 月 15 日，美国公众公司会计监督委员会（PCAOB）宣布已取得对中国内地及香港审计机构全面检查权限并撤销 2021 年原认定，阿里巴巴美股退市风险解除。",
+      "quote": "On December 15, 2022, the PCAOB announced that it was able to secure complete access to inspect and investigate PCAOB-registered public accounting firms headquartered in Chinese mainland and Hong Kong in 2022.",
+      "impact": "消除悬在 BABA 头顶近两年的系统性退市警报。",
+      "citations": [
+        {
+          "label": "FY2023 Form 20-F（2023-07-21）",
+          "short_label": "FY2023 20-F",
+          "announcement_id": "0000950170-23-033752",
+          "start": "On December 15, 2022, the PCAOB announced",
+          "end": "vacated its previous 2021 determinations",
+          "distance": 151
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-ant-voting-and-fine",
+      "type": "fact",
+      "event_date": "2023-07-07",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "蚂蚁集团投票权调整与 70.7 亿元罚单落地，监管整改步入尾声",
+      "summary": "2023 年 1 月蚂蚁集团宣布调整主要股东投票权结构（马云不再控制蚂蚁）；7 月中国金融监管部门对蚂蚁集团处以 70.7 亿元罚款并宣告整改收官，同期蚂蚁启动股份回购计划（阿里选择维持 33% 持股比例）。",
+      "quote": "In July 2023, PRC regulators announced a RMB7.07 billion fine for Ant Group, which was also reflected in the Company’s share of results of equity method investees",
+      "impact": "历时近三年的蚂蚁金融监管整改靴子落地，显著降低联营资产的政策不确定性。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-01-09）",
+          "short_label": "2023-01 6-K",
+          "announcement_id": "0001104659-23-001961",
+          "start": "Ant Group Announced Changes to Major Shareholders’ Voting Structure",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "In July 2023, PRC regulators announced a RMB7.07 billion fine for Ant Group",
+          "end": "equity method investees",
+          "distance": 52
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-16n-restructuring",
+      "type": "fact",
+      "event_date": "2023-03-28",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "启动“1+6+N”组织与治理架构大重构，重划六大业务集团",
+      "summary": "2023 年 3 月 28 日，阿里巴巴宣布成立 24 年来最大规模组织变革：设立阿里巴巴集团控股公司（1）+ 六大业务集团（云智能、淘天、本地生活、阿里国际数字商业 AIDC、菜鸟、大文娱）+ 多家业务公司（N），并同步重塑财务报告分部口径。",
+      "quote": "“6” refers to six major business groups - Cloud Intelligence Group, Taobao and Tmall Group, Local Services Group, Alibaba International Digital Commerce (AIDC) Group, Cainiao Smart Logistics Network Limited, and Digital Media and Entertainment Group",
+      "impact": "试图通过放权与独立融资释放分部估值，虽然随后云智能与菜鸟分拆均被叫停，但彻底打破了僵化的大中台体制并推动了后续聚焦核心的二次重构。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-03-28）",
+          "short_label": "2023-03 6-K",
+          "announcement_id": "0001104659-23-037408",
+          "start": "Alibaba Group Announces New Organizational and Governance Structure",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2023 Form 20-F（2023-07-21）",
+          "short_label": "FY2023 20-F",
+          "announcement_id": "0000950170-23-033752",
+          "start": "refers to six major business groups",
+          "end": "Digital Media and Entertainment Group",
+          "distance": 149
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-tsai-wu-succession",
+      "type": "fact",
+      "event_date": "2023-09-10",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "蔡崇信接任董事局主席、吴泳铭出任 CEO 并兼掌阿里云，张勇全面卸任",
+      "summary": "2023 年 6 月 20 日宣布接班计划，9 月 10 日正式生效：联合创始人蔡崇信（Joseph C. Tsai）接任集团董事局主席，联合创始人吴泳铭（Eddie Yongming Wu）接任集团 CEO 并兼任云智能集团主席兼 CEO；张勇全面卸任集团及阿里云职务。",
+      "quote": "Joseph C. TSAI (蔡崇信) ... executive vice chairman until September 2023 and is currently our chairman... Eddie Yongming WU (吴泳銘) has served as our Chief Executive Officer and director since September 2023.",
+      "impact": "创始元老回归一线掌舵，迅速确立“用户为先、AI 驱动”两大战略重心，扭转此前过度分散的“拆家”思路。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-06-20）",
+          "short_label": "2023-06交班6-K",
+          "announcement_id": "0001104659-23-072478",
+          "start": "Alibaba Group Announces Chairman and CEO Succession Plan",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Form 6-K（2023-09-11）",
+          "short_label": "2023-09阿里云6-K",
+          "announcement_id": "0001104659-23-099414",
+          "start": "Change of Chairman and CEO of Alibaba Cloud Intelligence Group",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2024 Form 20-F（2024-05-23）",
+          "short_label": "FY2024 20-F",
+          "announcement_id": "0000950170-24-063767",
+          "start": "has served as our Chief Executive Officer and director since September 2023",
+          "end": "Alibaba Partnership.",
+          "distance": 42
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-cainiao-ipo-filing",
+      "type": "fact",
+      "event_date": "2023-09-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "提交菜鸟智慧物流港交所主板分拆上市申请",
+      "summary": "2023 年 9 月 26 日，阿里巴巴正式向港交所递交菜鸟智慧物流网络（Cainiao）独立分拆上市申请，成为“1+6+N”架构下首个正式冲刺 IPO 的业务集团（后于 2024 年 3 月主动撤回）。",
+      "quote": "Proposed Spin-off and Separate Listing of Cainiao Smart Logistics Network Limited on the Main Board of The Stock Exchange of Hong Kong Limited",
+      "impact": "测试“1+6+N”独立上市路径的市场承接度，最终因港股估值低迷与战略协同考量在半年后逆转。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-09-26）",
+          "short_label": "2023-09菜鸟6-K",
+          "announcement_id": "0001104659-23-103638",
+          "start": "Proposed Spin-off and Separate Listing of Cainiao Smart Logistics Network Limited",
+          "end": "Hong Kong Limited",
+          "distance": 34
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-first-dividend-cloud-halt",
+      "type": "fact",
+      "event_date": "2023-11-16",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "首次宣布派发年度现金股息（1 美元/ADS），同期季报叫停云智能完全分拆",
+      "summary": "2023 年 11 月 16 日，阿里巴巴发布 2023 年 9 月季度业绩并首次宣布派发 FY2023 年度定期现金股息（每股普通股 0.125 美元 / 每 ADS 1.00 美元，总额约 179.46 亿元人民币）；同日季报（Exhibit 99.1）因美国芯片出口限制升级宣布不再推进云智能集团完全分拆。",
+      "quote": "An annual dividend for the year ended March 31, 2023 of US$0.125 per ordinary share or US$1.00 per ADS was declared on November 16, 2023. The annual dividend of RMB17,946 million was paid",
+      "impact": "确立常态化现金分红传统，并将阿里云重新锁定为集团 AI 时代不可分割的核心战略资产。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-11-16）",
+          "short_label": "2023-11分红6-K",
+          "announcement_id": "0001104659-23-119088",
+          "start": "Cash Dividend Announcement for Equity Issuer",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2024 Form 20-F（2024-05-23）",
+          "short_label": "FY2024 20-F",
+          "announcement_id": "0000950170-24-063767",
+          "start": "An annual dividend for the year ended March 31, 2023 of US$0.125",
+          "end": "RMB17,946 million was paid",
+          "distance": 79
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-eddie-wu-taotian-ceo",
+      "type": "fact",
+      "event_date": "2023-12-20",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "吴泳铭兼任淘天集团 CEO，全面统管电商与云两大核心引擎",
+      "summary": "2023 年 12 月 20 日，阿里巴巴宣布集团 CEO 吴泳铭兼任淘天集团（Taobao and Tmall Group）CEO（接替戴珊），一人同时直管集团、淘天与阿里云三大核心组织。",
+      "quote": "Alibaba Group Announces Change of CEO of Taobao and Tmall Group",
+      "impact": "彻底消除集团与核心电商之间的决策层级壁垒，推动淘宝天猫回归“用户为先”与年轻化管理团队改革。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-12-20）",
+          "short_label": "2023-12 6-K",
+          "announcement_id": "0001104659-23-127472",
+          "start": "Alibaba Group Announces Change of CEO of Taobao and Tmall Group",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-buyback-upsize-cb",
+      "type": "fact",
+      "event_date": "2024-05-23",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "回购额度扩容至 2027 年并发行 50 亿美元可转债加速回购",
+      "summary": "2024 年 2 月董事会进一步大幅扩容股份回购计划（延续至 2027 年 3 月）；2024 年 5 月阿里巴巴发行 50 亿美元 2031 年到期可转换优先票据，募资主要用于同步回购 ADS 与看涨期权价差交易，叠加年度+特别现金股息实现极高股东回报率。",
+      "quote": "In May 2024, we issued convertible unsecured senior notes for an aggregate principal amount of US$5.0 billion due on June 1, 2031.",
+      "impact": "以低息离岸可转债置换高股息率/低估值股权，在 2024–2025 财年显著缩减净流通股本。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-05-23）",
+          "short_label": "2024-05可转债6-K",
+          "announcement_id": "0001193125-24-145548",
+          "start": "Proposed Offering of Convertible Senior Notes",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "In May 2024, we issued convertible unsecured senior notes",
+          "end": "due on June 1, 2031.",
+          "distance": 44
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-cainiao-ipo-withdraw",
+      "type": "fact",
+      "event_date": "2024-03-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "撤回菜鸟港股 IPO 申请并提出要约收购少数股东股份（闭环）",
+      "summary": "2024 年 3 月 26 日，阿里巴巴宣布正式撤回菜鸟智慧物流的港交所上市申请，并提出以最高 37.5 亿美元现金要约收购菜鸟少数股东及员工所持全部剩余股份，强化物流与国内外电商的深度协同。",
+      "quote": "Alibaba Group Announces Withdrawal of Cainiao IPO Application and Proposal to Acquire All Outstanding Shares from Cainiao Minority Shareholders",
+      "impact": "标志“1+6+N”拆分上市路线全面转向“聚焦协同”，菜鸟与阿里云双双回归集团核心生态。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-03-26）",
+          "short_label": "2024-03菜鸟6-K",
+          "announcement_id": "0001104659-24-038666",
+          "start": "Withdrawal of Cainiao IPO Application and Proposal to Acquire All Outstanding Shares",
+          "end": "Minority Shareholders",
+          "distance": 11
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-dual-primary-stock-connect",
+      "type": "fact",
+      "event_date": "2024-08-28",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "正式转为港交所双重主要上市，9 月纳入沪深港通（港股通）",
+      "summary": "2024 年 8 月 28 日，阿里巴巴自愿由港交所二次上市转为主要上市生效，成为纽交所与港交所双重主要上市公司；9 月 9 日公司宣布普通股获纳入沪港通及深港通（9 月 10 日生效）。",
+      "quote": "On August 28, 2024, we completed the voluntary conversion of our secondary listing status to a primary listing status on the Hong Kong Stock Exchange, and became a dual-primary listed company",
+      "impact": "彻底打通内地南向资金买入通道，为港股估值重塑带来持续增量活水。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-08-28）",
+          "short_label": "2024-08双重上市",
+          "announcement_id": "0001104659-24-093618",
+          "start": "Dual Primary Listing on the Main Board of The Stock Exchange of Hong Kong Limited",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Form 6-K（2024-09-09）",
+          "short_label": "2024-09港股通",
+          "announcement_id": "0001104659-24-097992",
+          "start": "Inclusion of Its Ordinary Shares in the Shanghai-Hong Kong Stock Connect",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "On August 28, 2024, we completed the voluntary conversion",
+          "end": "dual-primary listed company",
+          "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-fan-jiang-ecommerce",
+      "type": "fact",
+      "event_date": "2024-11",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "整合成立阿里电商事业群，蒋凡（Fan Jiang）出任 CEO 统管国内外电商",
+      "summary": "2024 年 11 月，阿里巴巴整合国内淘宝天猫与国际数字商业（AIDC）成立阿里电商事业群，任命合伙人委员会成员蒋凡（原 AIDC 总裁、前淘宝天猫总裁）出任电商事业群 CEO。",
+      "quote": "Fan JIANG (蔣凡) currently serves as chief executive officer of Alibaba E-commerce Business Group and is a member of the Alibaba Partnership.",
+      "impact": "打通国内供应链与跨境出海商流，确立电商核心业务的新一代最高操盘手。",
+      "citations": [
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "currently serves as chief executive officer of Alibaba E-commerce Business Group",
+          "end": "Alibaba Partnership.",
+          "distance": 17
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-2025-intime-sunart-exit",
+      "type": "fact",
+      "event_date": "2025-01-02",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "亏损清仓出售银泰商业与高鑫零售，彻底剥离重资产线下新零售（闭环）",
+      "summary": "2024 年 12 月 17 日宣布出售银泰商业（Intime），2025 年 1 月 2 日宣布清仓出售高鑫零售（Sun Art）全部股权；高鑫零售于 FY2025 完成交割并录得 131.23 亿元处置亏损，银泰商业亦于 FY2026 完成全部交割。",
+      "quote": "In fiscal year 2025, the sale of Sun Art was completed and the sale of Intime was substantially completed. The sale of Intime was fully completed during the year ended March 31, 2026... a loss on disposal of RMB13,123 million was recorded",
+      "impact": "果断斩断上一轮重资产新零售包袱，显著改善集团资产负债表与盈利质量，将资金全面回笼至电商与 AI 云主航道。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-12-17）",
+          "short_label": "2024-12售银泰",
+          "announcement_id": "0001104659-24-129119",
+          "start": "Alibaba Group Sells Intime",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Form 6-K（2025-01-02）",
+          "short_label": "2025-01售高鑫",
+          "announcement_id": "0001104659-25-000039",
+          "start": "Disposal of the Alibaba Sale Shares in Sun Art",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "The sale of Sun Art was completed in the year ended March 31, 2025",
+          "end": "RMB13,123 million was recorded",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "baba-2025-banma-spinoff",
+      "type": "fact",
+      "event_date": "2025-08-21",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "宣布拟分拆智能座舱子公司斑马智行（Banma）赴港独立上市",
+      "summary": "2025 年 8 月 21 日，阿里巴巴公告拟将旗下智能汽车操作系统子公司斑马网络技术（Banma Network Technology）分拆并于香港联交所主板独立上市。",
+      "quote": "Proposed Spin-off and Separate Listing of Banma Network Technology Co., Ltd. on the Main Board of The Stock Exchange of Hong Kong Limited",
+      "impact": "继续有序推进非核心生态资产的独立资本化与价值释放。",
+      "citations": [
+        {
+          "label": "Form 6-K（2025-08-21）",
+          "short_label": "2025-08斑马6-K",
+          "announcement_id": "0001104659-25-081052",
+          "start": "Proposed Spin-off and Separate Listing of Banma Network Technology",
+          "end": "Hong Kong Limited",
+          "distance": 42
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-qwen-ai-cloud-fy26",
+      "type": "fact",
+      "event_date": "2026-05-20",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "FY2026 营收首破万亿元人民币，通义千问迭代至 Qwen3.7-Max 驱动 AI 云高增",
+      "summary": "2026 年 5 月披露的 FY2026 年报（截至 2026-03-31）显示，阿里全年营收首次突破 1 万亿元人民币（达 10,236.70 亿元 / 1,484.01 亿美元）；通义千问大模型快速迭代至面向智能体编程与复杂推理的 Qwen3.7-Max，业务架构全面收敛至中国电商、国际数字商业、云智能与 All Others 四大板块。",
+      "quote": "Our latest generation large language model, Qwen3.7-Max, is specifically engineered for agents and expands the frontier of model capabilities, including in core competencies such as agentic coding and complex reasoning.",
+      "impact": "确立通义千问开源生态与阿里云 AI 算力在国内的领先身位，FY2027 上半年 AI 云与算力服务营收同比暴增 49%。",
+      "citations": [
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "Our latest generation large language model, Qwen3.7-Max",
+          "end": "agentic coding and complex reasoning.",
+          "distance": 108
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-cmc-list",
+      "type": "fact",
+      "event_date": "2026-06-09",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "公告被列入美国国防部 CMC 清单，地缘与合规风险再受关注",
+      "summary": "2026 年 6 月 9 日，阿里巴巴向 SEC 与港交所提交公告，披露阿里巴巴集团被列入美国相关中国军事企业（CMC）清单。",
+      "quote": "Announcement – Inclusion of Alibaba Group on the CMC List",
+      "impact": "触发部分海外机构合规审查与估值折价风险，是 2026 年压制美股中概估值的重要地缘事件之一。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-06-09）",
+          "short_label": "2026-06 CMC清单",
+          "announcement_id": "0001104659-26-071542",
+          "start": "Inclusion of Alibaba Group on the CMC List",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-hk80b-placing",
+      "type": "fact",
+      "event_date": "2026-08-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成 800 亿港元香港新股配售，补充 AI 基础设施与算力军火库",
+      "summary": "2026 年 8 月 24 日启动、8 月 26 日完成：阿里巴巴在香港市场完成总额高达 800 亿港元的新股配售，为大规模 AI 算力资本开支与生态投入补充巨额离岸资金。",
+      "quote": "Alibaba Group Announced Completion of HK$80 Billion Placing of New Shares in Hong Kong",
+      "impact": "从前期纯收缩回购转向“大额股权融资重仓 AI 算力”，标志阿里 AI 军备竞赛进入资本开支高峰期。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-08-26）",
+          "short_label": "2026-08配售6-K",
+          "announcement_id": "0001193125-26-365894",
+          "start": "Completion of HK$80 Billion Placing of New Shares in Hong Kong",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-thead-spinoff",
+      "type": "fact",
+      "event_date": "2026-11-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "宣布拟分拆旗下芯片公司平头哥半导体（T-Head）赴港交所主板独立上市",
+      "summary": "2026 年 11 月 10 日，阿里巴巴发布公告宣布拟将旗下自研芯片业务平头哥半导体（T-Head）分拆并于香港联交所主板独立上市。",
+      "quote": "Proposed Spin-off and Separate Listing of T-Head on the Main Board of the Stock Exchange of Hong Kong Limited",
+      "impact": "与百度昆仑芯分拆遥相呼应，释放国产云大厂自研 AI/服务器芯片资产的独立估值与外部生态拓展潜力。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-11-10）",
+          "short_label": "2026-11平头哥6-K",
+          "announcement_id": "0001104659-26-124859",
+          "start": "Proposed Spin-off and Separate Listing of T-Head",
+          "end": "Hong Kong Limited",
+          "distance": 34
+        }
+      ]
+    }
+  ]
+}

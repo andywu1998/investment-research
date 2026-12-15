@@ -1,0 +1,2609 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>阿里巴巴 (BABA) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "阿里巴巴",
+    "code": "BABA",
+    "exchange": "NYSE",
+    "industry": "数字商业与跨境电商 / 云计算与 AI（通义千问） / 智慧物流（菜鸟）"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "baba-2014-nyse-ipo",
+      "type": "fact",
+      "event_date": "2014-09-19",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "纽交所挂牌上市（BABA），创当时全球史上最大规模 IPO",
+      "summary": "阿里巴巴于 2014 年 9 月 19 日在纽约证券交易所挂牌上市（股票代码 BABA），行使超额配售权后总募资达 250 亿美元，采用独特的“阿里巴巴合伙人”治理架构，由马云任董事局主席、陆兆禧任 CEO、武卫任 CFO。",
+      "quote": "listed on the New York Stock Exchange since September 19, 2014 under the symbol \"BABA.\"",
+      "impact": "奠定中国互联网电商龙头的全球资本定价基准，筹得巨额资本开启此后十年新零售、文娱与云计算的全面扩张。",
+      "citations": [
+        {
+          "label": "FY2015 Form 20-F（2015-06-25）",
+          "short_label": "FY2015 20-F",
+          "announcement_id": "0001047469-15-005768",
+          "start": "listed on the New York Stock Exchange since September 19, 2014",
+          "end": "under the symbol \"BABA.\"",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2015/0625_0001047469-15-005768_20_F_20_F_(Period_2015_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000104746915005768/a2225010z20-f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2015-daniel-zhang-ceo",
+      "type": "fact",
+      "event_date": "2015-05",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "张勇（Daniel Zhang）出任集团 CEO，开启新零售与无线化时代",
+      "summary": "2015 年 5 月，原 COO 张勇（曾主导天猫独立与双十一大促）接替陆兆禧出任阿里巴巴集团 CEO，全面执掌集团日常经营。",
+      "quote": "Daniel Yong ZHANG has been our chief executive officer since May 2015 and our director since September 2014.",
+      "impact": "顺利完成“无线化”转型，并推动阿里从纯线上平台向线上线下融合的“新零售”及多元化生态扩张。",
+      "citations": [
+        {
+          "label": "FY2015 Form 20-F（2015-06-25）",
+          "short_label": "FY2015 20-F",
+          "announcement_id": "0001047469-15-005768",
+          "start": "has been our chief executive officer since May 2015",
+          "end": "director since September 2014.",
+          "distance": 6,
+          "file": "公司/阿里巴巴/公告/markdown/2015/0625_0001047469-15-005768_20_F_20_F_(Period_2015_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000104746915005768/a2225010z20-f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2016-youku-lazada",
+      "type": "fact",
+      "event_date": "2016-04",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "全资私有化优酷土豆并控股东南亚电商 Lazada",
+      "summary": "2016 年 4 月，阿里巴巴完成对国内头部视频平台优酷土豆（Youku Tudou）的私有化收购，同月收购东南亚电商平台 Lazada 控股权，大文娱与海外电商双线落子。",
+      "quote": "In April 2016, we acquired Youku Tudou, a leading multi-screen entertainment and media company in China... our recent acquisition of a controlling stake in Lazada",
+      "impact": "奠定大文娱与国际数字商业（AIDC）两大板块的资产底座，但也带来持续多年的高额内容与海外补贴投入。",
+      "citations": [
+        {
+          "label": "FY2016 Form 20-F（2016-05-24）·优酷",
+          "short_label": "FY2016 20-F·优酷",
+          "announcement_id": "0001047469-16-013400",
+          "start": "In April 2016, we acquired Youku Tudou",
+          "end": "entertainment and media company in China",
+          "distance": 21,
+          "file": "公司/阿里巴巴/公告/markdown/2016/0524_0001047469-16-013400_20_F_20_F_FORM_20_F_((Period_2016_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000104746916013400/a2228766z20-f.htm"
+        },
+        {
+          "label": "FY2016 Form 20-F（2016-05-24）·Lazada",
+          "short_label": "FY2016 20-F·Lazada",
+          "announcement_id": "0001047469-16-013400",
+          "start": "acquisition of a controlling stake in Lazada",
+          "end": "negative effect on our financial results",
+          "distance": 45,
+          "file": "公司/阿里巴巴/公告/markdown/2016/0524_0001047469-16-013400_20_F_20_F_FORM_20_F_((Period_2016_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000104746916013400/a2228766z20-f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2017-intime-privatization",
+      "type": "fact",
+      "event_date": "2017-05",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成银泰商业（Intime）私有化，拉开线下新零售重资产布局序幕",
+      "summary": "2017 年 5 月，阿里巴巴牵头完成港股百货龙头银泰商业的私有化并纳入合并报表，将其作为百货业态“新零售”数字化改造标杆（后于 FY2025–FY2026 亏损出售剥离）。",
+      "quote": "such as our recent privatization of Intime, are important to our overall business but will have a negative effect on our financial results",
+      "impact": "标志阿里开始大举并表线下重资产零售，短期推高营收规模但拉低集团整体利润率，最终在 2024–2025 年战略收缩中被彻底剥离。",
+      "citations": [
+        {
+          "label": "FY2017 Form 20-F（2017-06-15）",
+          "short_label": "FY2017 20-F",
+          "announcement_id": "0001047469-17-004019",
+          "start": "our recent privatization of Intime",
+          "end": "negative effect on our financial results",
+          "distance": 45,
+          "file": "公司/阿里巴巴/公告/markdown/2017/0615_0001047469-17-004019_20_F_20_F_(Period_2017_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000104746917004019/a2231121z20-f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2018-eleme-acquisition",
+      "type": "fact",
+      "event_date": "2018-05",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "斥资 55 亿美元全资收购饿了么（Ele.me），重仓本地生活服务",
+      "summary": "在前期入股基础上，2018 年 5 月阿里巴巴联合投资实体斥资总计 55 亿美元收购饿了么全部剩余流通股份，将其纳入本地生活服务核心版图。",
+      "quote": "In May 2018, we invested, through the joint investment vehicle, a total consideration of US$5.5 billion to acquire all outstanding",
+      "impact": "正面切入即时配送与外卖高频赛道，与美团展开长期补贴消耗战，直至近年逐步与淘宝闪购/即时零售深度整合。",
+      "citations": [
+        {
+          "label": "FY2018 Form 20-F（2018-07-27）",
+          "short_label": "FY2018 20-F",
+          "announcement_id": "0001047469-18-005257",
+          "start": "In May 2018, we invested, through the joint investment vehicle",
+          "end": "US$5.5 billion to acquire all outstanding",
+          "distance": 22,
+          "file": "公司/阿里巴巴/公告/markdown/2018/0727_0001047469-18-005257_20_F_20_F_(Period_2018_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000104746918005257/a2235254z20-f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2019-jack-ma-retire-zhang-chairman",
+      "type": "fact",
+      "event_date": "2019-09-10",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "马云正式卸任董事局主席，张勇接任董事局主席兼 CEO",
+      "summary": "2019 年 9 月 10 日，创始人马云按一年前公布的传承计划正式卸任阿里巴巴集团董事局主席，由 CEO 张勇（Daniel Yong Zhang）接任董事局主席并兼任 CEO。",
+      "quote": "Daniel Yong ZHANG (张勇) has served as our chairman since September 2019, has been our chief executive officer since May 2015",
+      "impact": "完成中国互联网巨头首次创始人平稳交棒，张勇时代进入全面掌舵期。",
+      "citations": [
+        {
+          "label": "FY2020 Form 20-F（2020-07-09）",
+          "short_label": "FY2020 20-F",
+          "announcement_id": "0001104659-20-082409",
+          "start": "has served as our chairman since September 2019",
+          "end": "chief executive officer since May 2015",
+          "distance": 11,
+          "file": "公司/阿里巴巴/公告/markdown/2020/0709_0001104659-20-082409_20_F_20_F_FORM_20_F_((Period_2020_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465920082409/baba-20200331x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2019-ant-33-percent",
+      "type": "fact",
+      "event_date": "2019-09",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "正式取得蚂蚁集团（Ant Group）33% 股权",
+      "summary": "2019 年 9 月，阿里巴巴依据修订后的协议正式获得蚂蚁集团（原蚂蚁金服）33% 的新发行股份，终止此前的利润分成安排并转为权益法核算联营企业。",
+      "quote": "starting from September 2019, we have held a 33% equity interest in Ant Group (formerly known as Ant Financial);",
+      "impact": "锁定中国最大数字支付与金融科技平台三分之一股权，但后续蚂蚁 IPO 暂缓与整改亦直接牵动阿里投资收益与估值。",
+      "citations": [
+        {
+          "label": "FY2020 Form 20-F（2020-07-09）",
+          "short_label": "FY2020 20-F",
+          "announcement_id": "0001104659-20-082409",
+          "start": "starting from September 2019, we have held a 33% equity interest",
+          "end": "Ant Financial);",
+          "distance": 26,
+          "file": "公司/阿里巴巴/公告/markdown/2020/0709_0001104659-20-082409_20_F_20_F_FORM_20_F_((Period_2020_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465920082409/baba-20200331x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2019-hk-secondary-listing",
+      "type": "fact",
+      "event_date": "2019-11-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成香港联交所二次上市（09988.HK），开启中概回港潮",
+      "summary": "2019 年 11 月 26 日，阿里巴巴在实施 1 拆 8 拆股后于香港联交所主板完成二次上市（代码 9988），成为首家同时在美股与港股上市的大型中概互联网公司。",
+      "quote": "Hong Kong Stock Exchange during fiscal year 2020 since our listing in November 2019",
+      "impact": "拉开网易、京东、百度等中概股回港二次上市大幕，并为 2024 年 8 月转为港股双重主要上市埋下伏笔。",
+      "citations": [
+        {
+          "label": "FY2020 Form 20-F（2020-07-09）",
+          "short_label": "FY2020 20-F",
+          "announcement_id": "0001104659-20-082409",
+          "start": "Hong Kong Stock Exchange during fiscal year 2020",
+          "end": "listing in November 2019",
+          "distance": 8,
+          "file": "公司/阿里巴巴/公告/markdown/2020/0709_0001104659-20-082409_20_F_20_F_FORM_20_F_((Period_2020_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465920082409/baba-20200331x20f.htm"
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "under the stock code “9988.” On August 28, 2024",
+          "end": "voluntary conversion",
+          "distance": 15,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2020-sun-art-control",
+      "type": "fact",
+      "event_date": "2020-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "斥资 36 亿美元增持控股高鑫零售（大润发），新零售重资产登顶",
+      "summary": "在 2017 年首次入股基础上，2020 年 10 月阿里巴巴再斥资 36 亿美元现金增持高鑫零售（Sun Art Retail），有效持股比例由约 31% 升至约 67% 并纳入合并报表（后于 2025 年初亏损出售剥离）。",
+      "quote": "In October 2020, we acquired additional effective equity interest in Sun Art for a cash consideration of US$3.6 billion. Upon the completion of the transaction, our effective equity interest in Sun Art increased from approximately 31% to approximately 67%",
+      "impact": "标志阿里线下重资产新零售扩张达到顶峰，后续商超业态受社区团购与折扣零售冲击，最终在 FY2025 录得 131 亿元处置亏损出表。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2021-07-27）",
+          "short_label": "FY2021 20-F",
+          "announcement_id": "0001104659-21-096092",
+          "start": "In October 2020, we acquired additional effective equity interest in Sun Art",
+          "end": "became our consolidated subsidiary.",
+          "distance": 161,
+          "file": "公司/阿里巴巴/公告/markdown/2021/0727_0001104659-21-096092_20_F_20_F_FORM_20_F_((Period_2021_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465921096092/baba-20210331x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2020-ant-ipo-suspended",
+      "type": "fact",
+      "event_date": "2020-11-03",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "蚂蚁集团 A+H 股 IPO 紧急暂缓，触发金融科技全面监管整改",
+      "summary": "2020 年 11 月初，联营公司蚂蚁集团宣布暂缓原定沪港两地同步上市计划，并启动金融业务合规整改；阿里巴巴股价随之剧烈承压并在美国面临多起股东集体诉讼。",
+      "quote": "shortly after Ant Group’s announcement of the suspension of its proposed dual-listing and initial public offering in November 2020, the trading prices of our ADSs and Shares declined significantly.",
+      "impact": "成为中国互联网平台经济强监管周期的标志性转折点，直接改写阿里及整个中概板块的估值中枢。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2021-07-27）",
+          "short_label": "FY2021 20-F",
+          "announcement_id": "0001104659-21-096092",
+          "start": "Ant Group’s announcement of the suspension of its proposed dual-listing",
+          "end": "declined significantly.",
+          "distance": 73,
+          "file": "公司/阿里巴巴/公告/markdown/2021/0727_0001104659-21-096092_20_F_20_F_FORM_20_F_((Period_2021_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465921096092/baba-20210331x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2021-samr-antitrust-fine",
+      "type": "fact",
+      "event_date": "2021-04-10",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "市场监管总局开出 182.28 亿元反垄断罚单并责令三年全面整改",
+      "summary": "2021 年 4 月 10 日，国家市场监管总局（SAMR）认定阿里巴巴实施“二选一”垄断行为违反《反垄断法》，处以 182.28 亿元（RMB18.2 billion）行政罚款并下发《行政指导书》，责令开展全面整改并连续三年提交自查合规报告。",
+      "quote": "on April 10, 2021, the SAMR issued an administrative penalty decision finding that we violated provisions of the PRC Anti-monopoly Law... and imposed a fine of RMB18.2 billion. The SAMR also issued an administrative guidance, instructing us to implement a comprehensive rectification program",
+      "impact": "打破平台独家排他壁垒，推动电商行业进入拼多多、抖音电商全面同台竞争时代；阿里随后按要求完成三年合规整改周期。",
+      "citations": [
+        {
+          "label": "FY2021 Form 20-F（2021-07-27）",
+          "short_label": "FY2021 20-F",
+          "announcement_id": "0001104659-21-096092",
+          "start": "on April 10, 2021, the SAMR issued an administrative penalty decision",
+          "end": "imposed a fine of RMB18.2 billion.",
+          "distance": 202,
+          "file": "公司/阿里巴巴/公告/markdown/2021/0727_0001104659-21-096092_20_F_20_F_FORM_20_F_((Period_2021_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465921096092/baba-20210331x20f.htm"
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "implement a comprehensive rectification program",
+          "end": "three consecutive years.",
+          "distance": 57,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2022-toby-xu-cfo",
+      "type": "fact",
+      "event_date": "2022-04-01",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "徐宏（Toby Xu）接替武卫出任 CFO，开启资本配置与股东回报纪律期",
+      "summary": "2022 年 4 月，原副 CFO 徐宏（Toby Hong Xu，2018 年加入阿里、前普华永道合伙人）正式接替武卫（Maggie Wei Wu）出任集团 CFO。",
+      "quote": "Toby Hong XU (徐宏) has been our chief financial officer since April 2022. He joined our company in July 2018 and was our deputy chief financial officer from July 2019 to March 2022.",
+      "impact": "主导此后大规模股份回购扩容、首次现金派息、可转债融资及非核心重资产剥离。",
+      "citations": [
+        {
+          "label": "FY2022 Form 20-F（2022-07-26）",
+          "short_label": "FY2022 20-F",
+          "announcement_id": "0001104659-22-082622",
+          "start": "has been our chief financial officer since April 2022",
+          "end": "from July 2019 to March 2022.",
+          "distance": 65,
+          "file": "公司/阿里巴巴/公告/markdown/2022/0726_0001104659-22-082622_20_F_20_F_FORM_20_F_((Period_2022_03_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465922082622/baba-20220331x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2022-pcaob-hfcaa",
+      "type": "fact",
+      "event_date": "2022-12-15",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "PCAOB 撤销 2021 年认定，HFCAA 强制退市风险解除",
+      "summary": "2022 年 12 月 15 日，美国公众公司会计监督委员会（PCAOB）宣布已取得对中国内地及香港审计机构全面检查权限并撤销 2021 年原认定，阿里巴巴美股退市风险解除。",
+      "quote": "On December 15, 2022, the PCAOB announced that it was able to secure complete access to inspect and investigate PCAOB-registered public accounting firms headquartered in Chinese mainland and Hong Kong in 2022.",
+      "impact": "消除悬在 BABA 头顶近两年的系统性退市警报。",
+      "citations": [
+        {
+          "label": "FY2023 Form 20-F（2023-07-21）",
+          "short_label": "FY2023 20-F",
+          "announcement_id": "0000950170-23-033752",
+          "start": "On December 15, 2022, the PCAOB announced",
+          "end": "vacated its previous 2021 determinations",
+          "distance": 151,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0721_0000950170-23-033752_20_F_20_F_(Period_2023_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000095017023033752/baba-20230331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-ant-voting-and-fine",
+      "type": "fact",
+      "event_date": "2023-07-07",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "蚂蚁集团投票权调整与 70.7 亿元罚单落地，监管整改步入尾声",
+      "summary": "2023 年 1 月蚂蚁集团宣布调整主要股东投票权结构（马云不再控制蚂蚁）；7 月中国金融监管部门对蚂蚁集团处以 70.7 亿元罚款并宣告整改收官，同期蚂蚁启动股份回购计划（阿里选择维持 33% 持股比例）。",
+      "quote": "In July 2023, PRC regulators announced a RMB7.07 billion fine for Ant Group, which was also reflected in the Company’s share of results of equity method investees",
+      "impact": "历时近三年的蚂蚁金融监管整改靴子落地，显著降低联营资产的政策不确定性。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-01-09）",
+          "short_label": "2023-01 6-K",
+          "announcement_id": "0001104659-23-001961",
+          "start": "Ant Group Announced Changes to Major Shareholders’ Voting Structure",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0109_0001104659-23-001961_6_K_6_K_FORM_6_K_((Period_2023_01_09)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923001961/tm232663d1_6k.htm"
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "In July 2023, PRC regulators announced a RMB7.07 billion fine for Ant Group",
+          "end": "equity method investees",
+          "distance": 52,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-16n-restructuring",
+      "type": "fact",
+      "event_date": "2023-03-28",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "启动“1+6+N”组织与治理架构大重构，重划六大业务集团",
+      "summary": "2023 年 3 月 28 日，阿里巴巴宣布成立 24 年来最大规模组织变革：设立阿里巴巴集团控股公司（1）+ 六大业务集团（云智能、淘天、本地生活、阿里国际数字商业 AIDC、菜鸟、大文娱）+ 多家业务公司（N），并同步重塑财务报告分部口径。",
+      "quote": "“6” refers to six major business groups - Cloud Intelligence Group, Taobao and Tmall Group, Local Services Group, Alibaba International Digital Commerce (AIDC) Group, Cainiao Smart Logistics Network Limited, and Digital Media and Entertainment Group",
+      "impact": "试图通过放权与独立融资释放分部估值，虽然随后云智能与菜鸟分拆均被叫停，但彻底打破了僵化的大中台体制并推动了后续聚焦核心的二次重构。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-03-28）",
+          "short_label": "2023-03 6-K",
+          "announcement_id": "0001104659-23-037408",
+          "start": "Alibaba Group Announces New Organizational and Governance Structure",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0328_0001104659-23-037408_6_K_6_K_FORM_6_K_((Period_2023_03_28)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923037408/tm2310734d1_6k.htm"
+        },
+        {
+          "label": "FY2023 Form 20-F（2023-07-21）",
+          "short_label": "FY2023 20-F",
+          "announcement_id": "0000950170-23-033752",
+          "start": "refers to six major business groups",
+          "end": "Digital Media and Entertainment Group",
+          "distance": 149,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0721_0000950170-23-033752_20_F_20_F_(Period_2023_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000095017023033752/baba-20230331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-tsai-wu-succession",
+      "type": "fact",
+      "event_date": "2023-09-10",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "蔡崇信接任董事局主席、吴泳铭出任 CEO 并兼掌阿里云，张勇全面卸任",
+      "summary": "2023 年 6 月 20 日宣布接班计划，9 月 10 日正式生效：联合创始人蔡崇信（Joseph C. Tsai）接任集团董事局主席，联合创始人吴泳铭（Eddie Yongming Wu）接任集团 CEO 并兼任云智能集团主席兼 CEO；张勇全面卸任集团及阿里云职务。",
+      "quote": "Joseph C. TSAI (蔡崇信) ... executive vice chairman until September 2023 and is currently our chairman... Eddie Yongming WU (吴泳銘) has served as our Chief Executive Officer and director since September 2023.",
+      "impact": "创始元老回归一线掌舵，迅速确立“用户为先、AI 驱动”两大战略重心，扭转此前过度分散的“拆家”思路。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-06-20）",
+          "short_label": "2023-06交班6-K",
+          "announcement_id": "0001104659-23-072478",
+          "start": "Alibaba Group Announces Chairman and CEO Succession Plan",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0620_0001104659-23-072478_6_K_6_K_FORM_6_K_((Period_2023_06_20)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923072478/tm2319146d1_6k.htm"
+        },
+        {
+          "label": "Form 6-K（2023-09-11）",
+          "short_label": "2023-09阿里云6-K",
+          "announcement_id": "0001104659-23-099414",
+          "start": "Change of Chairman and CEO of Alibaba Cloud Intelligence Group",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0911_0001104659-23-099414_6_K_6_K_FORM_6_K_((Period_2023_09_11)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923099414/tm2325852d1_6k.htm"
+        },
+        {
+          "label": "FY2024 Form 20-F（2024-05-23）",
+          "short_label": "FY2024 20-F",
+          "announcement_id": "0000950170-24-063767",
+          "start": "has served as our Chief Executive Officer and director since September 2023",
+          "end": "Alibaba Partnership.",
+          "distance": 42,
+          "file": "公司/阿里巴巴/公告/markdown/2024/0523_0000950170-24-063767_20_F_20_F_(Period_2024_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000095017024063767/baba-20240331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-cainiao-ipo-filing",
+      "type": "fact",
+      "event_date": "2023-09-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "提交菜鸟智慧物流港交所主板分拆上市申请",
+      "summary": "2023 年 9 月 26 日，阿里巴巴正式向港交所递交菜鸟智慧物流网络（Cainiao）独立分拆上市申请，成为“1+6+N”架构下首个正式冲刺 IPO 的业务集团（后于 2024 年 3 月主动撤回）。",
+      "quote": "Proposed Spin-off and Separate Listing of Cainiao Smart Logistics Network Limited on the Main Board of The Stock Exchange of Hong Kong Limited",
+      "impact": "测试“1+6+N”独立上市路径的市场承接度，最终因港股估值低迷与战略协同考量在半年后逆转。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-09-26）",
+          "short_label": "2023-09菜鸟6-K",
+          "announcement_id": "0001104659-23-103638",
+          "start": "Proposed Spin-off and Separate Listing of Cainiao Smart Logistics Network Limited",
+          "end": "Hong Kong Limited",
+          "distance": 34,
+          "file": "公司/阿里巴巴/公告/markdown/2023/0926_0001104659-23-103638_6_K_6_K_FORM_6_K_((Period_2023_09_26)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923103638/tm2326925d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-first-dividend-cloud-halt",
+      "type": "fact",
+      "event_date": "2023-11-16",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "首次宣布派发年度现金股息（1 美元/ADS），同期季报叫停云智能完全分拆",
+      "summary": "2023 年 11 月 16 日，阿里巴巴发布 2023 年 9 月季度业绩并首次宣布派发 FY2023 年度定期现金股息（每股普通股 0.125 美元 / 每 ADS 1.00 美元，总额约 179.46 亿元人民币）；同日季报（Exhibit 99.1）因美国芯片出口限制升级宣布不再推进云智能集团完全分拆。",
+      "quote": "An annual dividend for the year ended March 31, 2023 of US$0.125 per ordinary share or US$1.00 per ADS was declared on November 16, 2023. The annual dividend of RMB17,946 million was paid",
+      "impact": "确立常态化现金分红传统，并将阿里云重新锁定为集团 AI 时代不可分割的核心战略资产。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-11-16）",
+          "short_label": "2023-11分红6-K",
+          "announcement_id": "0001104659-23-119088",
+          "start": "Cash Dividend Announcement for Equity Issuer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2023/1116_0001104659-23-119088_6_K_6_K_FORM_6_K_((Period_2023_11_16)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923119088/tm2330915d2_6k.htm"
+        },
+        {
+          "label": "FY2024 Form 20-F（2024-05-23）",
+          "short_label": "FY2024 20-F",
+          "announcement_id": "0000950170-24-063767",
+          "start": "An annual dividend for the year ended March 31, 2023 of US$0.125",
+          "end": "RMB17,946 million was paid",
+          "distance": 79,
+          "file": "公司/阿里巴巴/公告/markdown/2024/0523_0000950170-24-063767_20_F_20_F_(Period_2024_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000095017024063767/baba-20240331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2023-eddie-wu-taotian-ceo",
+      "type": "fact",
+      "event_date": "2023-12-20",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "吴泳铭兼任淘天集团 CEO，全面统管电商与云两大核心引擎",
+      "summary": "2023 年 12 月 20 日，阿里巴巴宣布集团 CEO 吴泳铭兼任淘天集团（Taobao and Tmall Group）CEO（接替戴珊），一人同时直管集团、淘天与阿里云三大核心组织。",
+      "quote": "Alibaba Group Announces Change of CEO of Taobao and Tmall Group",
+      "impact": "彻底消除集团与核心电商之间的决策层级壁垒，推动淘宝天猫回归“用户为先”与年轻化管理团队改革。",
+      "citations": [
+        {
+          "label": "Form 6-K（2023-12-20）",
+          "short_label": "2023-12 6-K",
+          "announcement_id": "0001104659-23-127472",
+          "start": "Alibaba Group Announces Change of CEO of Taobao and Tmall Group",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2023/1220_0001104659-23-127472_6_K_6_K_FORM_6_K_((Period_2023_12_20)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465923127472/tm2333340d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-buyback-upsize-cb",
+      "type": "fact",
+      "event_date": "2024-05-23",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "回购额度扩容至 2027 年并发行 50 亿美元可转债加速回购",
+      "summary": "2024 年 2 月董事会进一步大幅扩容股份回购计划（延续至 2027 年 3 月）；2024 年 5 月阿里巴巴发行 50 亿美元 2031 年到期可转换优先票据，募资主要用于同步回购 ADS 与看涨期权价差交易，叠加年度+特别现金股息实现极高股东回报率。",
+      "quote": "In May 2024, we issued convertible unsecured senior notes for an aggregate principal amount of US$5.0 billion due on June 1, 2031.",
+      "impact": "以低息离岸可转债置换高股息率/低估值股权，在 2024–2025 财年显著缩减净流通股本。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-05-23）",
+          "short_label": "2024-05可转债6-K",
+          "announcement_id": "0001193125-24-145548",
+          "start": "Proposed Offering of Convertible Senior Notes",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2024/0523_0001193125-24-145548_6_K_6_K_FORM_6_K_((Period_2024_05_23)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312524145548/d843528d6k.htm"
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "In May 2024, we issued convertible unsecured senior notes",
+          "end": "due on June 1, 2031.",
+          "distance": 44,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-cainiao-ipo-withdraw",
+      "type": "fact",
+      "event_date": "2024-03-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "撤回菜鸟港股 IPO 申请并提出要约收购少数股东股份（闭环）",
+      "summary": "2024 年 3 月 26 日，阿里巴巴宣布正式撤回菜鸟智慧物流的港交所上市申请，并提出以最高 37.5 亿美元现金要约收购菜鸟少数股东及员工所持全部剩余股份，强化物流与国内外电商的深度协同。",
+      "quote": "Alibaba Group Announces Withdrawal of Cainiao IPO Application and Proposal to Acquire All Outstanding Shares from Cainiao Minority Shareholders",
+      "impact": "标志“1+6+N”拆分上市路线全面转向“聚焦协同”，菜鸟与阿里云双双回归集团核心生态。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-03-26）",
+          "short_label": "2024-03菜鸟6-K",
+          "announcement_id": "0001104659-24-038666",
+          "start": "Withdrawal of Cainiao IPO Application and Proposal to Acquire All Outstanding Shares",
+          "end": "Minority Shareholders",
+          "distance": 11,
+          "file": "公司/阿里巴巴/公告/markdown/2024/0326_0001104659-24-038666_6_K_6_K_FORM_6_K_((Period_2024_03_26)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465924038666/tm249803d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-dual-primary-stock-connect",
+      "type": "fact",
+      "event_date": "2024-08-28",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "正式转为港交所双重主要上市，9 月纳入沪深港通（港股通）",
+      "summary": "2024 年 8 月 28 日，阿里巴巴自愿由港交所二次上市转为主要上市生效，成为纽交所与港交所双重主要上市公司；9 月 9 日公司宣布普通股获纳入沪港通及深港通（9 月 10 日生效）。",
+      "quote": "On August 28, 2024, we completed the voluntary conversion of our secondary listing status to a primary listing status on the Hong Kong Stock Exchange, and became a dual-primary listed company",
+      "impact": "彻底打通内地南向资金买入通道，为港股估值重塑带来持续增量活水。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-08-28）",
+          "short_label": "2024-08双重上市",
+          "announcement_id": "0001104659-24-093618",
+          "start": "Dual Primary Listing on the Main Board of The Stock Exchange of Hong Kong Limited",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2024/0828_0001104659-24-093618_6_K_6_K_FORM_6_K_((Period_2024_08_28)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465924093618/tm2422772d1_6k.htm"
+        },
+        {
+          "label": "Form 6-K（2024-09-09）",
+          "short_label": "2024-09港股通",
+          "announcement_id": "0001104659-24-097992",
+          "start": "Inclusion of Its Ordinary Shares in the Shanghai-Hong Kong Stock Connect",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2024/0909_0001104659-24-097992_6_K_6_K_FORM_6_K_((Period_2024_09_09)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465924097992/tm2423602d1_6k.htm"
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "On August 28, 2024, we completed the voluntary conversion",
+          "end": "dual-primary listed company",
+          "distance": 87,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-fan-jiang-ecommerce",
+      "type": "fact",
+      "event_date": "2024-11",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "整合成立阿里电商事业群，蒋凡（Fan Jiang）出任 CEO 统管国内外电商",
+      "summary": "2024 年 11 月，阿里巴巴整合国内淘宝天猫与国际数字商业（AIDC）成立阿里电商事业群，任命合伙人委员会成员蒋凡（原 AIDC 总裁、前淘宝天猫总裁）出任电商事业群 CEO。",
+      "quote": "Fan JIANG (蔣凡) currently serves as chief executive officer of Alibaba E-commerce Business Group and is a member of the Alibaba Partnership.",
+      "impact": "打通国内供应链与跨境出海商流，确立电商核心业务的新一代最高操盘手。",
+      "citations": [
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "currently serves as chief executive officer of Alibaba E-commerce Business Group",
+          "end": "Alibaba Partnership.",
+          "distance": 17,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-2025-intime-sunart-exit",
+      "type": "fact",
+      "event_date": "2025-01-02",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "亏损清仓出售银泰商业与高鑫零售，彻底剥离重资产线下新零售（闭环）",
+      "summary": "2024 年 12 月 17 日宣布出售银泰商业（Intime），2025 年 1 月 2 日宣布清仓出售高鑫零售（Sun Art）全部股权；高鑫零售于 FY2025 完成交割并录得 131.23 亿元处置亏损，银泰商业亦于 FY2026 完成全部交割。",
+      "quote": "In fiscal year 2025, the sale of Sun Art was completed and the sale of Intime was substantially completed. The sale of Intime was fully completed during the year ended March 31, 2026... a loss on disposal of RMB13,123 million was recorded",
+      "impact": "果断斩断上一轮重资产新零售包袱，显著改善集团资产负债表与盈利质量，将资金全面回笼至电商与 AI 云主航道。",
+      "citations": [
+        {
+          "label": "Form 6-K（2024-12-17）",
+          "short_label": "2024-12售银泰",
+          "announcement_id": "0001104659-24-129119",
+          "start": "Alibaba Group Sells Intime",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2024/1217_0001104659-24-129119_6_K_6_K_FORM_6_K_((Period_2024_12_17)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465924129119/tm2431305d1_6k.htm"
+        },
+        {
+          "label": "Form 6-K（2025-01-02）",
+          "short_label": "2025-01售高鑫",
+          "announcement_id": "0001104659-25-000039",
+          "start": "Disposal of the Alibaba Sale Shares in Sun Art",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2025/0102_0001104659-25-000039_6_K_6_K_FORM_6_K_((Period_2025_01_02)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465925000039/tm2432340d1_6k.htm"
+        },
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "The sale of Sun Art was completed in the year ended March 31, 2025",
+          "end": "RMB13,123 million was recorded",
+          "distance": 20,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2025-banma-spinoff",
+      "type": "fact",
+      "event_date": "2025-08-21",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "宣布拟分拆智能座舱子公司斑马智行（Banma）赴港独立上市",
+      "summary": "2025 年 8 月 21 日，阿里巴巴公告拟将旗下智能汽车操作系统子公司斑马网络技术（Banma Network Technology）分拆并于香港联交所主板独立上市。",
+      "quote": "Proposed Spin-off and Separate Listing of Banma Network Technology Co., Ltd. on the Main Board of The Stock Exchange of Hong Kong Limited",
+      "impact": "继续有序推进非核心生态资产的独立资本化与价值释放。",
+      "citations": [
+        {
+          "label": "Form 6-K（2025-08-21）",
+          "short_label": "2025-08斑马6-K",
+          "announcement_id": "0001104659-25-081052",
+          "start": "Proposed Spin-off and Separate Listing of Banma Network Technology",
+          "end": "Hong Kong Limited",
+          "distance": 42,
+          "file": "公司/阿里巴巴/公告/markdown/2025/0821_0001104659-25-081052_6_K_6_K_FORM_6_K_((Period_2025_08_21)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465925081052/tm2524076d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-qwen-ai-cloud-fy26",
+      "type": "fact",
+      "event_date": "2026-05-20",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "FY2026 营收首破万亿元人民币，通义千问迭代至 Qwen3.7-Max 驱动 AI 云高增",
+      "summary": "2026 年 5 月披露的 FY2026 年报（截至 2026-03-31）显示，阿里全年营收首次突破 1 万亿元人民币（达 10,236.70 亿元 / 1,484.01 亿美元）；通义千问大模型快速迭代至面向智能体编程与复杂推理的 Qwen3.7-Max，业务架构全面收敛至中国电商、国际数字商业、云智能与 All Others 四大板块。",
+      "quote": "Our latest generation large language model, Qwen3.7-Max, is specifically engineered for agents and expands the frontier of model capabilities, including in core competencies such as agentic coding and complex reasoning.",
+      "impact": "确立通义千问开源生态与阿里云 AI 算力在国内的领先身位，FY2027 上半年 AI 云与算力服务营收同比暴增 49%。",
+      "citations": [
+        {
+          "label": "FY2026 Form 20-F（2026-05-20）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "Our latest generation large language model, Qwen3.7-Max",
+          "end": "agentic coding and complex reasoning.",
+          "distance": 108,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0520_0001193125-26-231755_20_F_20_F_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-cmc-list",
+      "type": "fact",
+      "event_date": "2026-06-09",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "公告被列入美国国防部 CMC 清单，地缘与合规风险再受关注",
+      "summary": "2026 年 6 月 9 日，阿里巴巴向 SEC 与港交所提交公告，披露阿里巴巴集团被列入美国相关中国军事企业（CMC）清单。",
+      "quote": "Announcement – Inclusion of Alibaba Group on the CMC List",
+      "impact": "触发部分海外机构合规审查与估值折价风险，是 2026 年压制美股中概估值的重要地缘事件之一。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-06-09）",
+          "short_label": "2026-06 CMC清单",
+          "announcement_id": "0001104659-26-071542",
+          "start": "Inclusion of Alibaba Group on the CMC List",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0609_0001104659-26-071542_6_K_6_K_FORM_6_K_((Period_2026_06_09)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926071542/tm2617210d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-hk80b-placing",
+      "type": "fact",
+      "event_date": "2026-08-26",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "完成 800 亿港元香港新股配售，补充 AI 基础设施与算力军火库",
+      "summary": "2026 年 8 月 24 日启动、8 月 26 日完成：阿里巴巴在香港市场完成总额高达 800 亿港元的新股配售，为大规模 AI 算力资本开支与生态投入补充巨额离岸资金。",
+      "quote": "Alibaba Group Announced Completion of HK$80 Billion Placing of New Shares in Hong Kong",
+      "impact": "从前期纯收缩回购转向“大额股权融资重仓 AI 算力”，标志阿里 AI 军备竞赛进入资本开支高峰期。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-08-26）",
+          "short_label": "2026-08配售6-K",
+          "announcement_id": "0001193125-26-365894",
+          "start": "Completion of HK$80 Billion Placing of New Shares in Hong Kong",
+          "end": "",
+          "distance": 0,
+          "file": "公司/阿里巴巴/公告/markdown/2026/0826_0001193125-26-365894_6_K_6_K_(Period_2026_08_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526365894/project_turing_closing.htm"
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-thead-spinoff",
+      "type": "fact",
+      "event_date": "2026-11-10",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "宣布拟分拆旗下芯片公司平头哥半导体（T-Head）赴港交所主板独立上市",
+      "summary": "2026 年 11 月 10 日，阿里巴巴发布公告宣布拟将旗下自研芯片业务平头哥半导体（T-Head）分拆并于香港联交所主板独立上市。",
+      "quote": "Proposed Spin-off and Separate Listing of T-Head on the Main Board of the Stock Exchange of Hong Kong Limited",
+      "impact": "与百度昆仑芯分拆遥相呼应，释放国产云大厂自研 AI/服务器芯片资产的独立估值与外部生态拓展潜力。",
+      "citations": [
+        {
+          "label": "Form 6-K（2026-11-10）",
+          "short_label": "2026-11平头哥6-K",
+          "announcement_id": "0001104659-26-124859",
+          "start": "Proposed Spin-off and Separate Listing of T-Head",
+          "end": "Hong Kong Limited",
+          "distance": 34,
+          "file": "公司/阿里巴巴/公告/markdown/2026/1110_0001104659-26-124859_6_K_6_K_FORM_6_K_((Period_2026_11_10)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926124859/tm2629456d1_6k.htm"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
