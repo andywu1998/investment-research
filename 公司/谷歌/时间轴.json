@@ -5,7 +5,7 @@
     "exchange": "NASDAQ",
     "industry": "搜索与数字广告 / 云计算 / AI 大模型（Gemini）"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "events": [
     {
       "id": "googl-2031-supply-commitments",
@@ -365,6 +365,31 @@
       ]
     },
     {
+      "id": "googl-2024-raghavan-chief-technologist",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-10-17",
+      "title": "搜索与知识信息掌门 Prabhakar Raghavan 转任 Google 首席技术专家",
+      "summary": "2024-10-17 宣布，长期执掌搜索、广告、商业与地理等核心创收板块的高级副总裁（SVP, Knowledge and Information）Prabhakar Raghavan 即刻转任新设的 Google 首席技术专家（Chief Technologist）一职。",
+      "quote": "On October 17, 2024, Alphabet Inc. announced that Prabhakar Raghavan, Senior Vice President, Knowledge and Information, will be transitioning to the newly created role of Chief Technologist of Google LLC, effective immediately.",
+      "impact": "搜索核心高管换防，配合 Gemini 全面融入搜索（AI Overviews / AI Mode）的组织架构提速与产品决策链条缩短。",
+      "source": {
+        "doc": "2024-10-17 8-K",
+        "ref": "id 0001193125-24-238769"
+      },
+      "citations": [
+        {
+          "label": "2024-10-17 8-K（Prabhakar Raghavan 转任 Chief Technologist）",
+          "short_label": "2024-10 8-K",
+          "announcement_id": "0001193125-24-238769",
+          "start": "On October 17, 2024, Alphabet Inc. announced that Prabhakar Raghavan, Senior Vice President, Knowledge and Information",
+          "end": "Chief Technologist of Google LLC, effective immediately.",
+          "distance": 43
+        }
+      ]
+    },
+    {
       "id": "googl-2024-character-ai-license",
       "type": "fact",
       "category": "资本与股本",
@@ -411,6 +436,39 @@
           "start": "the DOJ and a number of state Attorneys General filed a lawsuit alleging that Google violated antitrust laws relating to Search",
           "end": "ruled that Google violated such antitrust laws.",
           "distance": 81
+        }
+      ]
+    },
+    {
+      "id": "googl-2024-porat-cio-ashkenazi-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-07-31",
+      "title": "CFO 换帅：Ruth Porat 转任总裁兼首席投资官，礼来前 CFO Anat Ashkenazi 接棒",
+      "summary": "2023-07-25 宣布执掌财务 8 年的 Ruth Porat 自 2023-09-01 起出任新设的 Alphabet 及 Google 总裁兼首席投资官（President & CIO）；2024-06-05 宣布任命礼来（Eli Lilly）前 CFO Anat Ashkenazi 为新任 SVP & CFO，并于 2024-07-31 正式履新。",
+      "quote": "On June 5, 2024, Alphabet Inc. (“Alphabet”) announced the appointment of Anat Ashkenazi, age 51, as the new Chief Financial Officer and Senior Vice President of Alphabet and Google LLC, effective July 31, 2024.",
+      "impact": "Anat Ashkenazi 在 AI 算力 CapEx 飙升至千亿美元级的关键周期接棒 CFO，成为把控资本开支强度、股东回报与优先股/发债融资节奏的核心操盘手。",
+      "source": {
+        "doc": "2023-07-25 8-K / 2024-06-05 8-K",
+        "ref": "id 0001652044-23-000067；id 0001193125-24-154725"
+      },
+      "citations": [
+        {
+          "label": "2023-07-25 8-K（Ruth Porat 转任总裁兼首席投资官 CIO）",
+          "short_label": "Porat转任CIO",
+          "announcement_id": "0001652044-23-000067",
+          "start": "On July 25, 2023, Alphabet announced that Ruth Porat will assume the newly created role of President and Chief Investment Officer",
+          "end": "effective September 1, 2023.",
+          "distance": 33
+        },
+        {
+          "label": "2024-06-05 8-K（任命礼来前 CFO Anat Ashkenazi 为 Alphabet 新任 CFO）",
+          "short_label": "Ashkenazi任CFO",
+          "announcement_id": "0001193125-24-154725",
+          "start": "On June 5, 2024, Alphabet Inc. (“Alphabet”) announced the appointment of Anat Ashkenazi, age 51, as the new Chief Financial Officer",
+          "end": "effective July 31, 2024.",
+          "distance": 45
         }
       ]
     },
@@ -622,14 +680,39 @@
       ]
     },
     {
+      "id": "googl-2020-david-drummond-retires",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2020-01-31",
+      "title": "元老级首席法务官兼企业发展高级副总裁 David Drummond 退休",
+      "summary": "2020-01-10 公告，自 2002 年加入、长期主管法务、投资并购（YouTube / DoubleClick / Android 等）与 Alphabet 架构重组的元老级高管 David Drummond 退休，于 2020-01-31 生效。",
+      "quote": "On January 10, 2020, Alphabet Inc. (“Alphabet”) announced that David Drummond has informed the company that he will be retiring from Alphabet, effective as of January 31, 2020.",
+      "impact": "紧随两位创始人退居二线后，早期核心班底进一步完成代际更替，公司治理全面过渡至 Sundar Pichai 主导的新管理层。",
+      "source": {
+        "doc": "2020-01-10 8-K",
+        "ref": "id 0001193125-20-005271"
+      },
+      "citations": [
+        {
+          "label": "2020-01-10 8-K（David Drummond 宣布于 2020-01-31 退休）",
+          "short_label": "2020-01 8-K",
+          "announcement_id": "0001193125-20-005271",
+          "start": "On January 10, 2020, Alphabet Inc. (“Alphabet”) announced that David Drummond has informed the company",
+          "end": "effective as of January 31, 2020.",
+          "distance": 33
+        }
+      ]
+    },
+    {
       "id": "googl-2019-pichai-ceo",
       "type": "fact",
       "category": "治理与关联",
       "source_trust": "official",
       "event_date": "2019-12-03",
-      "title": "创始人 Larry Page 与 Sergey Brin 交棒，Sundar Pichai 兼任 Alphabet CEO",
-      "summary": "董事会批准 Google CEO Sundar Pichai 即刻出任 Alphabet CEO（同时继续担任 Google CEO），两位联合创始人保留董事及控股股东身份。",
-      "quote": "The Board of Directors of Alphabet has approved the appointment of Sundar Pichai, Chief Executive Officer of Google LLC (“Google”), as Alphabet’s Chief Executive Officer, effective immediately.",
+      "title": "Larry Page 正式卸任 Alphabet CEO、Sergey Brin 卸任总裁，Sundar Pichai 全面接棒",
+      "summary": "2019-12-03 宣布：两位联合创始人正式退出日常经营——Larry Page 卸任 Alphabet CEO、Sergey Brin 卸任 Alphabet 总裁（保留董事与控股股东身份）；董事会即刻任命 Google CEO Sundar Pichai 兼任 Alphabet CEO。",
+      "quote": "On December 3, 2019, Alphabet Inc. (“Alphabet”) announced that Larry Page and Sergey Brin have decided to transition from their roles as Alphabet’s Chief Executive Officer and President, respectively. The Board of Directors of Alphabet has approved the appointment of Sundar Pichai... as Alphabet’s Chief Executive Officer, effective immediately.",
       "impact": "完成从创始人直接执掌到职业经理人统筹母子公司的平稳权力交接，推动后续更注重资本效率、云计算商业化与 AI-first 战略执行。",
       "source": {
         "doc": "2019-12-04 8-K",
@@ -637,12 +720,12 @@
       },
       "citations": [
         {
-          "label": "2019-12-04 8-K（任命 Sundar Pichai 为 Alphabet CEO）",
+          "label": "2019-12-04 8-K（Larry Page 卸任 CEO、Sergey Brin 卸任总裁，Sundar Pichai 接任）",
           "short_label": "2019-12 8-K",
           "announcement_id": "0001193125-19-305505",
-          "start": "The Board of Directors of Alphabet has approved the appointment of Sundar Pichai",
+          "start": "On December 3, 2019, Alphabet Inc. (“Alphabet”) announced that Larry Page and Sergey Brin have decided to transition",
           "end": "board members of Alphabet.",
-          "distance": 232
+          "distance": 373
         }
       ]
     },
@@ -680,6 +763,39 @@
       ]
     },
     {
+      "id": "googl-2018-schmidt-hennessy",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2018-01-31",
+      "title": "Eric Schmidt 卸任执行董事长，“三驾马车”时代谢幕，John Hennessy 接任董事长",
+      "summary": "2017-12-18 Eric Schmidt 宣布自 2018 年 1 月起卸任 Alphabet 执行董事长并改任技术顾问；2018-01-31 董事会任命自 2004 年起担任董事的前斯坦福大学校长 John L. Hennessy 出任独立董事长。",
+      "quote": "On December 18, 2017, Alphabet Inc.’s Executive Chairman, Eric E. Schmidt, informed the company of his intent to step down as its Executive Chairman... On January 31, 2018, the Board of Directors (the “Board”) of Alphabet appointed John L. Hennessy to serve as Chair of Alphabet’s Board.",
+      "impact": "自 2001 年起辅佐 Larry Page 与 Sergey Brin 的 Eric Schmidt 淡出核心治理层，独立非执行董事长制度正式确立。",
+      "source": {
+        "doc": "2017-12-21 8-K / 2018-02-01 8-K",
+        "ref": "id 0001193125-17-376656；id 0001652044-18-000004"
+      },
+      "citations": [
+        {
+          "label": "2017-12-21 8-K（Eric Schmidt 宣布卸任 Alphabet 执行董事长）",
+          "short_label": "Schmidt卸任",
+          "announcement_id": "0001193125-17-376656",
+          "start": "On December 18, 2017, Alphabet Inc.’s Executive Chairman, Eric E. Schmidt, informed the company of his intent to step down",
+          "end": "new role as a technical advisor to Alphabet.",
+          "distance": 159
+        },
+        {
+          "label": "2018-02-01 8-K（董事会任命 John L. Hennessy 为 Alphabet 董事长）",
+          "short_label": "Hennessy任董事长",
+          "announcement_id": "0001652044-18-000004",
+          "start": "On January 31, 2018, the Board of Directors (the “Board”) of Alphabet appointed John L. Hennessy to serve as Chair of Alphabet’s Board.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
       "id": "googl-2018-htc-pixel",
       "type": "fact",
       "category": "产品与量产",
@@ -710,8 +826,8 @@
       "category": "治理与关联",
       "source_trust": "official",
       "event_date": "2015-10-02",
-      "title": "完成 Alphabet Inc. 控股公司架构重组，主业 Google 与 Other Bets 分账披露",
-      "summary": "2015-08-10 宣布并于 2015-10-02 完成控股公司重组，Alphabet Inc. 取代 Google Inc. 成为上市主体（SEC CIK 由 0001288776 切换为 0001652044），将搜索/广告/YouTube/Android 划归 Google，创新业务独立为 Other Bets。",
+      "title": "成立控股母公司 Alphabet：Larry Page 升任 Alphabet CEO，Sundar Pichai 接任 Google CEO",
+      "summary": "2015-08-10 宣布、2015-10-02 生效：Alphabet Inc. 取代 Google Inc. 成为上市主体，主业 Google 与 Other Bets 分账；同步完成核心管理层交棒——Larry Page 卸任 Google CEO 升任母公司 Alphabet CEO，Sergey Brin 任 Alphabet 总裁，原产品高级副总裁 Sundar Pichai 正式出任 Google CEO。",
       "quote": "On October 2, 2015, Google implemented the Alphabet Merger pursuant to the Agreement and Plan of Merger... Alphabet, a Delaware corporation, became the successor issuer to Google",
       "impact": "极大提升了核心广告业务盈利透明度，也隔离了 Waymo、Verily 等前沿登月项目的财务亏损对主业估值的干扰。",
       "source": {
@@ -720,12 +836,12 @@
       },
       "citations": [
         {
-          "label": "2015-08-10 8-K（宣布成立控股公司 Alphabet 与新运营架构）",
-          "short_label": "2015-08 8-K",
+          "label": "2015-08-10 8-K（宣布成立 Alphabet，Larry 任 Alphabet CEO、Sundar 接任 Google CEO）",
+          "short_label": "Alphabet人事交棒",
           "announcement_id": "0001288776-15-000039",
-          "start": "On August 10, 2015, Google Inc. (“Google”) announced plans to create a new public holding company, Alphabet Inc.",
-          "end": "search, ads, maps, apps, YouTube and Android",
-          "distance": 161
+          "start": "Larry Page will become the Chief Executive Officer (CEO) of Alphabet, Sergey Brin will become the President of Alphabet",
+          "end": "Sundar Pichai, age 43, will become the new CEO of Google Inc.",
+          "distance": 426
         },
         {
           "label": "2015-10-02 8-K（Alphabet 控股重组生效交割）",
@@ -734,6 +850,39 @@
           "start": "Following the Alphabet Merger, Alphabet, a Delaware corporation, became the successor issuer to Google",
           "end": "dated as of October 2, 2015",
           "distance": 258
+        }
+      ]
+    },
+    {
+      "id": "googl-2015-ruth-porat-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2015-05-26",
+      "title": "摩根士丹利前 CFO Ruth Porat 出任 Google CFO（接替退休的 Patrick Pichette）",
+      "summary": "2015-03-04 CFO Patrick Pichette 宣布退休意向；2015-03-24 宣布聘请摩根士丹利 EVP 兼 CFO Ruth M. Porat 出任 Google 高级副总裁兼 CFO，并于 2015-05-26 正式上任（随后兼任 Alphabet CFO）。",
+      "quote": "On March 24, 2015, Google Inc. (Google) announced that it had appointed Ruth M. Porat to be Google’s new Chief Financial Officer (CFO) and Senior Vice President effective May 26, 2015.",
+      "impact": "华尔街最标志性的科技高管挖角之一，Ruth Porat 上任后迅速推动 Alphabet 分部透明化、严控 Other Bets 烧钱并开启百亿美元级股票回购，重塑市场估值信心。",
+      "source": {
+        "doc": "2015-03-10 8-K / 2015-03-24 8-K",
+        "ref": "id 0001193125-15-085361；id 0001193125-15-102633"
+      },
+      "citations": [
+        {
+          "label": "2015-03-24 8-K（任命摩根士丹利前 CFO Ruth Porat 为 Google 新任 CFO）",
+          "short_label": "Ruth Porat任CFO",
+          "announcement_id": "0001193125-15-102633",
+          "start": "On March 24, 2015, Google Inc. (Google) announced that it had appointed Ruth M. Porat to be Google’s new Chief Financial Officer",
+          "end": "Chief Financial Officer of Morgan Stanley since January 2010.",
+          "distance": 94
+        },
+        {
+          "label": "2015-03-10 8-K（原 CFO Patrick Pichette 宣布退休意向）",
+          "short_label": "Pichette退休",
+          "announcement_id": "0001193125-15-085361",
+          "start": "On March 4, 2015, Google Inc.’s Chief Financial Officer (CFO), Patrick Pichette, informed the company of his intent to retire.",
+          "end": "",
+          "distance": 0
         }
       ]
     },
@@ -851,18 +1000,26 @@
       "category": "治理与关联",
       "source_trust": "official",
       "event_date": "2011-04-04",
-      "title": "联合创始人 Larry Page 重任 CEO 接管日常运营，推动组织提速",
-      "summary": "2011-04-04 联合创始人 Larry Page 接替 Eric Schmidt 出任 CEO 执掌日常经营，明确提出“提升 Google 的速度与执行力”，大刀阔斧精简产品线并加码 Android、Chrome 与前沿研发。",
+      "title": "Eric Schmidt 卸任 CEO 转任执行董事长，创始人 Larry Page 接任 Google CEO",
+      "summary": "2011-01-20 宣布、2011-04-04 生效：执掌十年的 Eric Schmidt 卸任 Google CEO 改任执行董事长（Executive Chairman）；联合创始人 Larry Page 从产品总裁升任 Google CEO 接管日常运营，明确提出“提升 Google 的速度与执行力”。",
       "quote": "On April 4, 2011, Larry Page, our Co-Founder, assumed day-to-day operations as our Chief Executive Officer. Since then, Larry’s primary focus has been on “increasing Google’s velocity and execution”",
       "impact": "开启 Google 历史上最具野心的扩张十年（摩托罗拉、DeepMind、Alphabet 重组均在 Larry Page 任内拍板），奠定移动与 AI 双时代底座。",
       "source": {
-        "doc": "2011 财年 10-K",
-        "ref": "id 0001193125-12-025336"
+        "doc": "2011-01-20 8-K / 2011 财年 10-K",
+        "ref": "id 0001193125-11-011026；id 0001193125-12-025336"
       },
       "citations": [
         {
-          "label": "2011 财年 10-K（2011-04-04 Larry Page 出任 CEO）",
-          "short_label": "Larry Page任CEO",
+          "label": "2011-01-20 8-K（Larry Page 接任 CEO、Eric Schmidt 改任执行董事长）",
+          "short_label": "2011-01 8-K",
+          "announcement_id": "0001193125-11-011026",
+          "start": "Larry Page, Google’s Co-Founder and President of Products, will become Google’s Chief Executive Officer, effective April 4, 2011.",
+          "end": "will serve as Google’s Executive Chairman.",
+          "distance": 98
+        },
+        {
+          "label": "2011 财年 10-K（2011-04-04 Larry Page 接管日常运营）",
+          "short_label": "2011 10-K",
           "announcement_id": "0001193125-12-025336",
           "start": "On April 4, 2011, Larry Page, our Co-Founder, assumed day-to-day operations as our Chief Executive Officer.",
           "end": "increasing Google’s velocity and execution",
@@ -900,6 +1057,39 @@
           "start": "In 2010, we acquired AdMob, Inc. (AdMob)",
           "end": "for application developers and advertisers.",
           "distance": 40
+        }
+      ]
+    },
+    {
+      "id": "googl-2008-pichette-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2008-08-12",
+      "title": "Bell Canada 高管 Patrick Pichette 出任 Google CFO（接替退休的 George Reyes）",
+      "summary": "继 IPO 元老 CFO George Reyes 于 2007-08 宣布退休意向后，2008-06-25 Google 宣布聘请曾任 Bell Canada 运营总裁兼 CFO 及麦肯锡合伙人的 Patrick Pichette 出任 SVP & CFO，并于 2008-08-12 正式履新。",
+      "quote": "On June 25, 2008, Google Inc. issued a press release in which it announced that it had signed an offer letter with Patrick Pichette who will join Google as an employee on August 1, 2008 and will become Google’s new Chief Financial Officer and Senior Vice President on August 12, 2008.",
+      "impact": "Patrick Pichette 执掌 Google 财务近 7 年，护航公司度过 2008 金融危机、完成摩托罗拉/Nest/Waze 等重大并购并实现营收从 200 亿跃升至 660 亿美元。",
+      "source": {
+        "doc": "2007-08-28 8-K / 2008-06-25 8-K",
+        "ref": "id 0001193125-07-190912；id 0001193125-08-140342"
+      },
+      "citations": [
+        {
+          "label": "2008-06-25 8-K（任命 Patrick Pichette 为 Google 新任 CFO，2008-08-12 生效）",
+          "short_label": "Pichette任CFO",
+          "announcement_id": "0001193125-08-140342",
+          "start": "On June 25, 2008, Google Inc. issued a press release in which it announced that it had signed an offer letter with Patrick Pichette",
+          "end": "Chief Financial Officer and Senior Vice President on August 12, 2008.",
+          "distance": 67
+        },
+        {
+          "label": "2007-08-28 8-K（首任上市 CFO George Reyes 宣布退休意向）",
+          "short_label": "George Reyes退休",
+          "announcement_id": "0001193125-07-190912",
+          "start": "On August 27, 2007 George Reyes informed Google of his intention to retire as Chief Financial Officer.",
+          "end": "",
+          "distance": 0
         }
       ]
     },
