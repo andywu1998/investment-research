@@ -1,0 +1,3126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>招商银行 (600036.SH) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "招商银行",
+    "code": "600036.SH",
+    "exchange": "SSE",
+    "industry": "全国性股份制商业银行（零售银行龙头）"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "cmb-2027-h1-2026-div",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-05",
+      "ddl": "2027-01-05",
+      "title": "2026 年半年度中期现金分红派发（每股 1.043 元，约 263.04 亿元）",
+      "summary": "2026 年 12 月 4 日第十三届董事会审议通过 2026 年半年度利润分配方案，拟向全体普通股股东每股派发现金红利人民币 1.043 元（含税），合计拟派发约 263.04 亿元，占 2026 年半年度归属于本行普通股股东净利润的 35.01%；A 股现金红利发放日预计为 2027 年 1 月 5 日前后。",
+      "quote": "每股派发现金红利人民币1.043元（含税）……合计拟派发现金红利约人民币263.04亿元（含税），现金分红比例为35.01%。",
+      "impact": "继 2025 年首次实施中期分红后连续第二年落地 35% 高比例中期分红，强化高股息现金流预期；距预计发放日仅余 20 天，跟踪 A/H 股分红派息实施公告。",
+      "revisions": [
+        {
+          "date": "2026-06-26",
+          "note": "2025 年度股东会审议通过《关于 2026 年度中期利润分配计划的议案》，明确 2026 中期现金分红比例为 35%"
+        },
+        {
+          "date": "2026-12-05",
+          "note": "董事会明确每股派发 1.043 元（含税）、合计 263.04 亿元，预计 2027-01-05 前后发放 A 股红利"
+        }
+      ],
+      "source": {
+        "doc": "2026年半年度利润分配方案公告",
+        "ref": "id 1225709900 · p1-p2"
+      },
+      "citations": [
+        {
+          "label": "2026年半年度利润分配方案公告（每股1.043元、预计2027-01-05发放）",
+          "short_label": "2026中期分红",
+          "announcement_id": "1225709900",
+          "start": "每股派发现金红利人民币1.043",
+          "end": "现金红利发放日预计为2027",
+          "distance": 65,
+          "file": "公司/招商银行/公告/markdown/2026/1205_1225709900_招商银行股份有限公司2026年半年度利润分配方案公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709900.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2026-pref-redemption",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-03-14",
+      "ddl": "2026-04-15",
+      "title": "全额赎回 275 亿元境内优先股「招银优1」并摘牌（如期兑现）",
+      "summary": "2026 年 3 月 14 日公告拟全额赎回 2017 年 12 月发行的 2.75 亿股、275 亿元境内优先股「招银优1」（360028）；2026 年 4 月 15 日顺利完成全部赎回兑付并于上交所摘牌，叠加 2022 年 10 月已全额赎回的 10 亿美元境外优先股，招商银行存续优先股全部清零，改以更低票息的永续债优化其他一级资本结构。",
+      "impact": "在利率下行周期用低息永续债置换早期高息优先股，直接增厚归属于普通股股东的净利润与 ROE。",
+      "revisions": [
+        {
+          "date": "2026-03-14",
+          "note": "发布关于拟赎回优先股的公告及第一次提示性公告"
+        },
+        {
+          "date": "2026-04-17",
+          "note": "公告已于 2026 年 4 月 15 日完成 275 亿元境内优先股全部赎回及摘牌"
+        }
+      ],
+      "source": {
+        "doc": "关于拟赎回优先股的公告 / 关于优先股全部赎回及摘牌完成的公告",
+        "ref": "id 1225008567 · p1；id 1225111786 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026-03-14 关于拟赎回优先股的公告",
+          "short_label": "拟赎回优先股",
+          "announcement_id": "1225008567",
+          "start": "招银优1”，优先股代码36002",
+          "end": "次H股类别股东会议审议通过了",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2026/0314_1225008567_招商银行股份有限公司关于拟赎回优先股的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-14/1225008567.PDF"
+        },
+        {
+          "label": "2026-04-17 关于优先股全部赎回及摘牌完成的公告",
+          "short_label": "优先股摘牌完成",
+          "announcement_id": "1225111786",
+          "start": "275亿元，优先股简称“招银优1",
+          "end": "》。本公司已于2026年4月",
+          "distance": 60,
+          "file": "公司/招商银行/公告/markdown/2026/0417_1225111786_招商银行股份有限公司关于优先股全部赎回及摘牌完成的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225111786.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2025-h1-first-interim-div",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-12-30",
+      "ddl": "2026-01-16",
+      "title": "上市以来首次推出半年度中期分红（2025H1 每股 1.013 元，如期发放）",
+      "summary": "响应「提质增效重回报」行动方案，2025 年 12 月 30 日公告 2025 年半年度利润分配方案，每股派发现金红利 1.013 元（含税），A 股现金红利发放日定于 2026 年 1 月 16 日并如期实施；叠加 2025 年度末期分红每股 1.003 元，2025 全年每股分红达 2.016 元。",
+      "impact": "打破上市二十余年仅年度分红的惯例，一年两次分红显著提升高股息配置资金的持仓体验。",
+      "revisions": [
+        {
+          "date": "2025-12-30",
+          "note": "公告 2025 年半年度利润分配方案，每股派现 1.013 元（含税）"
+        },
+        {
+          "date": "2026-01-10",
+          "note": "发布 2025 年半年度 A 股分红派息实施公告，明确 2026-01-16 发放"
+        }
+      ],
+      "source": {
+        "doc": "2025年半年度利润分配方案公告 / 2025年半年度A股分红派息实施公告",
+        "ref": "id 1224904616 · p1；id 1224927640 · p1"
+      },
+      "citations": [
+        {
+          "label": "2025年半年度利润分配方案公告（首次中期分红每股1.013元）",
+          "short_label": "2025中期分红方案",
+          "announcement_id": "1224904616",
+          "start": "每股派发现金红利人民币1.013",
+          "end": "基数，A股现金红利发放日预计",
+          "distance": 60,
+          "file": "公司/招商银行/公告/markdown/2025/1230_1224904616_招商银行股份有限公司2025年半年度利润分配方案公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-12-30/1224904616.PDF"
+        },
+        {
+          "label": "2025年半年度A股分红派息实施公告",
+          "short_label": "2025中期分红实施",
+          "announcement_id": "1224927640",
+          "start": "1.013元（含税）相关日期股",
+          "end": "26/1/162026/1/",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2026/0110_1224927640_招商银行股份有限公司2025年半年度A股分红派息实施公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-01-10/1224927640.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2025-aic-setup",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-05-09",
+      "ddl": "2025-12-31",
+      "title": "150 亿元全资设立招银金融资产投资有限公司（AIC 牌照年内获批开业）",
+      "summary": "2025 年 5 月 9 日公告拟出资 150 亿元全资发起设立金融资产投资公司（AIC）；7 月 4 日获国家金融监督管理总局批复筹建，11 月 24 日获准开业，成为股份制银行首批落地的 AIC 牌照之一，补齐科技金融股权投资与市场化债转股综合化拼图。",
+      "impact": "打通「商行+投行+股权投资」服务科创企业的闭环，强化批发金融与科技金融差异化竞争力。",
+      "revisions": [
+        {
+          "date": "2025-05-09",
+          "note": "董事会通过出资 150 亿元全资发起设立金融资产投资公司"
+        },
+        {
+          "date": "2025-07-04",
+          "note": "获金融监管总局批复筹建招银金融资产投资有限公司"
+        },
+        {
+          "date": "2025-11-24",
+          "note": "获金融监管总局批复开业（金复〔2025〕667 号）"
+        }
+      ],
+      "source": {
+        "doc": "关于投资设立金融资产投资公司的公告 / 获准筹建及开业公告",
+        "ref": "id 1223495049 · p1；id 1224071312 · p1；id 1224821496 · p1"
+      },
+      "citations": [
+        {
+          "label": "2025-05-09 关于投资设立金融资产投资公司的公告（150亿元）",
+          "short_label": "设立招银投资",
+          "announcement_id": "1223495049",
+          "start": "拟出资人民币150亿元，全资发起",
+          "end": "批准。本次投资尚需取得有关监",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2025/0509_1223495049_招商银行股份有限公司关于投资设立金融资产投资公司的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-05-09/1223495049.PDF"
+        },
+        {
+          "label": "2025-11-24 关于招银金融资产投资有限公司获准开业的公告",
+          "short_label": "招银投资开业",
+          "announcement_id": "1224821496",
+          "start": "招银金融资产投资有限公司获准开业的公告>巨潮",
+          "end": "时公告·共1页>>原文：A股",
+          "distance": 39,
+          "file": "公司/招商银行/公告/markdown/2025/1124_1224821496_招商银行股份有限公司关于招银金融资产投资有限公司获准开业的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-11-24/1224821496.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2026-12-perp-redemption",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-12-09",
+      "title": "全额赎回 2021 年 430 亿元永续债，持续滚动优化其他一级资本成本",
+      "summary": "2026 年 12 月 9 日公告已于 2026 年 12 月 7 日第 5 年末行使有条件赎回权，全额赎回 2021 年 12 月发行的 430 亿元无固定期限资本债券；前一日（12 月 8 日）同步公告新发永续债发行完毕，延续 2025 年 7 月赎回首期 500 亿元永续债后的低息置换节奏。",
+      "impact": "在低利率环境下滚动赎回高息存量永续债并新发低息资本债，有效压降资本工具付息压力、维护资本充足率充裕度。",
+      "source": {
+        "doc": "关于对2021年无固定期限资本债券行使赎回选择权的公告",
+        "ref": "id 1225714296 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026-12-09 赎回2021年430亿元永续债公告",
+          "short_label": "赎回430亿永续债",
+          "announcement_id": "1225714296",
+          "start": "发行规模为人民币430亿元，并刊",
+          "end": "条款的规定，债券设有发行人有",
+          "distance": 60,
+          "file": "公司/招商银行/公告/markdown/2026/1209_1225714296_招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714296.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2026-q3-rebound",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-31",
+      "title": "2026 前三季度营收同比增长 5.34% 重回正增长，净息差环比企稳",
+      "summary": "2026 年三季报披露，1–9 月集团实现营业收入 2,648.52 亿元（同比 +5.34%）、归属于本行股东的净利润 1,164.76 亿元（同比 +2.38%），扭转 2023–2024 年营收微降格局；前三季度净利息收益率（NIM）1.82%、Q3 单季 1.82% 环比持平，期末总资产达 13.76 万亿元，不良贷款率 0.94% 与上年末持平、拨备覆盖率 389.39%。",
+      "impact": "营收增速重回 5% 以上且单季净息差企稳，标志着招商银行率先走出本轮 LPR 连续下调带来的息差底部压力期。",
+      "source": {
+        "doc": "2026年第三季度报告",
+        "ref": "id 1225649239 · p2, p17"
+      },
+      "citations": [
+        {
+          "label": "2026年第三季度报告（营收2648.52亿元+5.34%、归母净利1164.76亿元）",
+          "short_label": "2026三季报业绩",
+          "announcement_id": "1225649239",
+          "start": "264,8525.34利润总额4",
+          "end": "股东的净利润40,0313.",
+          "distance": 25,
+          "file": "公司/招商银行/公告/markdown/2026/1031_1225649239_招商银行股份有限公司2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649239.PDF"
+        },
+        {
+          "label": "2026年第三季度报告（不良率0.94%、拨备覆盖率389.39%、净息差1.82%）",
+          "short_label": "2026Q3息差与质量",
+          "announcement_id": "1225649239",
+          "start": "不良贷款率0.94%，与上年末持平；拨备覆盖",
+          "end": "。2026年1-9月，本集团",
+          "distance": 49,
+          "file": "公司/招商银行/公告/markdown/2026/1031_1225649239_招商银行股份有限公司2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649239.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2026-president-wangxiaoqing",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-07-29",
+      "title": "行长新老交接完成：王良服务 31 年到龄离任，王小青获核准出任行长",
+      "summary": "2026 年 4 月 30 日，在招行服务近 31 年的执行董事、行长王良因年龄原因辞任（获授「招商银行终身荣誉行员」称号），同日董事会聘任王小青为行长并代为履职；7 月 29 日公告收到金融监管总局批复（金复〔2026〕390 号），王小青行长任职资格自 2026 年 7 月 28 日起正式生效。",
+      "impact": "与 2022 年突发人事震荡不同，本次行长交接由内部培养高管平稳接棒，确保「价值银行」战略与风控文化的连续性。",
+      "source": {
+        "doc": "关于执行董事及行长离任的公告 / 董事会决议公告 / 关于行长任职资格核准的公告",
+        "ref": "id 1225272650 · p1；id 1225272642 · p1；id 1225444610 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026-05-01 执行董事及行长王良离任公告",
+          "short_label": "王良到龄离任",
+          "announcement_id": "1225272650",
+          "start": "王良先生因年龄原因，向本公司董事",
+          "end": "上市规则》第3.05条项下的",
+          "distance": 55,
+          "file": "公司/招商银行/公告/markdown/2026/0501_1225272650_招商银行股份有限公司关于执行董事及行长离任的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-05-01/1225272650.PDF"
+        },
+        {
+          "label": "2026-07-29 王小青行长任职资格核准公告",
+          "short_label": "王小青行长核准",
+          "announcement_id": "1225444610",
+          "start": "王小青先生招商银行行长的任职资格",
+          "end": "第十三届董事会届满之日止。王",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2026/0729_1225444610_招商银行股份有限公司关于行长任职资格核准的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444610.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2026-fy2025-annual",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-28",
+      "title": "2025 年报：总资产突破 13 万亿元，营收企稳转正、归母净利首破 1,500 亿",
+      "summary": "2025 年集团实现营业收入 3,375.32 亿元（同比 +0.01%，重回正增长）、归母净利润 1,501.81 亿元（同比 +1.21%）；年末总资产 13.07 万亿元（+7.56%），净利息收益率 1.87%（-11bps），不良贷款率 0.94%（-1bp），拨备覆盖率 391.79%；全年每股分红 2.016 元，维持 35% 以上高分红水平。",
+      "impact": "在行业净息差普遍收窄背景下率先实现营收止跌、归母净利跨过 1,500 亿元门槛，验证堡垒式资产负债表韧性。",
+      "source": {
+        "doc": "2025年度报告摘要 / 2025年度利润分配方案公告",
+        "ref": "id 1225047778 · p3-p4；id 1225047465 · p1"
+      },
+      "citations": [
+        {
+          "label": "2025年度报告摘要（营收3375.32亿元、归母净利1501.81亿元）",
+          "short_label": "2025年报业绩",
+          "announcement_id": "1225047778",
+          "start": "营业收入337,532337,4",
+          "end": "8,6520.19176,6",
+          "distance": 55,
+          "file": "公司/招商银行/公告/markdown/2026/0328_1225047778_招商银行股份有限公司2025年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047778.PDF"
+        },
+        {
+          "label": "2025年度利润分配方案公告（全年每股现金分红2.016元）",
+          "short_label": "2025年分红方案",
+          "announcement_id": "1225047465",
+          "start": "全年每股现金分红人民币2.016",
+          "end": "税）。本次利润分配以实施分",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2026/0328_1225047465_招商银行股份有限公司2025年度利润分配方案公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047465.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2025-return-action-plan",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-06-28",
+      "title": "发布「提质增效重回报」行动方案，明确四大板块协同与 AI+金融战略",
+      "summary": "2025 年 6 月 28 日发布「提质增效重回报」行动方案，明确以「打造价值银行」为战略目标，坚持零售金融主体地位并促进零售金融、公司金融、投行与金融市场、财富管理与资产管理四大板块协同，全力推进「AI+金融」「人+数智化」转型，并承诺制定连续稳定的高水平分红政策。",
+      "impact": "系统性对外定调招行新一轮市值管理与股东回报框架，直接催生 2025 年底首次中期分红落地。",
+      "source": {
+        "doc": "“提质增效重回报”行动方案",
+        "ref": "id 1224017292 · p1-p4"
+      },
+      "citations": [
+        {
+          "label": "2025-06-28 “提质增效重回报”行动方案",
+          "short_label": "提质增效重回报",
+          "announcement_id": "1224017292",
+          "start": "以“打造价值银行”为战略目标，立",
+          "end": "、股东、合作伙伴、社会综合价",
+          "distance": 65,
+          "file": "公司/招商银行/公告/markdown/2025/0628_1224017292_招商银行股份有限公司“提质增效重回报”行动方案.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-06-28/1224017292.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2025-fy2024-annual",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-03-26",
+      "title": "2024 年报：低利率下营收降幅收窄至 -0.48%，每股分红迈上 2.00 元",
+      "summary": "2024 年实现营业收入 3,374.88 亿元（同比 -0.48%，较 2023 年降幅显著收窄）、归母净利润 1,483.91 亿元（同比 +1.22%），净利息收益率 1.98%（-17bps），不良贷款率 0.95% 保持稳定、拨备覆盖率 411.98%；拟派发 2024 年度现金红利每股 2.000 元（含税），分红率保持 35% 以上。",
+      "impact": "在存量房贷利率下调与保险/基金费率改革双重冲击下守住盈利正增长与 2 元每股分红底线，高股息防御属性凸显。",
+      "source": {
+        "doc": "2024年度报告摘要 / 2024年度利润分配方案公告",
+        "ref": "id 1222895153 · p3；id 1222895147 · p1"
+      },
+      "citations": [
+        {
+          "label": "2024年度报告摘要（营收3374.88亿元-0.48%、归母净利1483.91亿元+1.22%）",
+          "short_label": "2024年报业绩",
+          "announcement_id": "1222895153",
+          "start": "营业收入337,488339,1",
+          "end": "76,6181.15165,",
+          "distance": 55,
+          "file": "公司/招商银行/公告/markdown/2025/0326_1222895153_招商银行股份有限公司2024年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-03-26/1222895153.PDF"
+        },
+        {
+          "label": "2024年度利润分配方案公告（每股派现2.000元）",
+          "short_label": "2024年分红2元",
+          "announcement_id": "1222895147",
+          "start": "每股派发现金红利人民币2.000",
+          "end": "，具体股权登记日期将在分红派",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2025/0326_1222895147_招商银行股份有限公司2024年度利润分配方案公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-03-26/1222895147.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2024-fy2023-div35",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-03-26",
+      "title": "2023 年报营收首现小幅负增（-1.64%），现金分红率上台阶至 35%",
+      "summary": "受 LPR 下调与资本市场波动影响，2023 年集团实现营业收入 3,391.23 亿元（同比 -1.64%）、归母净利润 1,466.02 亿元（+6.22%），净利息收益率 2.15%；面对增速换挡，董事会主动将 2023 年度现金分红比例由 33% 提升至 35%（每股 1.972 元含税），强化股东现金回报。",
+      "impact": "标志招行从高成长估值逻辑向「稳健ROE + 35%高现金分红」价值银行定价逻辑切换的关键分水岭。",
+      "source": {
+        "doc": "2023年度报告摘要 / 2023年度利润分配方案公告",
+        "ref": "id 1219403501 · p3；id 1219403502 · p1"
+      },
+      "citations": [
+        {
+          "label": "2023年度报告摘要（营收3391.23亿元-1.64%、归母净利1466.02亿元）",
+          "short_label": "2023年报业绩",
+          "announcement_id": "1219403501",
+          "start": "营业收入339,123344,7",
+          "end": "65,1136.97148,",
+          "distance": 55,
+          "file": "公司/招商银行/公告/markdown/2024/0326_1219403501_招商银行股份有限公司2023年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-03-26/1219403501.PDF"
+        },
+        {
+          "label": "2023年度利润分配方案公告（每股1.972元）",
+          "short_label": "2023分红提至35%",
+          "announcement_id": "1219403502",
+          "start": "每股派发现金红利人民币1.972",
+          "end": "登记日期将在分红派息实施公告",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2024/0326_1219403502_招商银行股份有限公司2023年度利润分配方案公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-03-26/1219403502.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2023-cfo-secretary-pengjiawen",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2023-04-29",
+      "title": "核心高管分工理顺：彭家文接任财务负责人与董事会秘书",
+      "summary": "2023 年 2 月 17 日及 4 月 29 日，董事会先后聘任在招行深耕逾 20 年、原总行资产负债管理部总经理彭家文出任财务负责人和董事会秘书，原兼任该两职的行长王良不再兼任（彭家文后于 2023 年 11 月获核准出任副行长），核心管理层分工全面归位。",
+      "impact": "完成 2022 年人事变动后的高管梯队补位，资产负债管理出身的 CFO/董秘直接增强了息差管理与资本市场沟通专业度。",
+      "source": {
+        "doc": "关于变更财务负责人的公告 / 关于变更董事会秘书的公告",
+        "ref": "id 1215880161 · p1；id 1216699092 · p1"
+      },
+      "citations": [
+        {
+          "label": "2023-02-17 关于变更财务负责人的公告（聘任彭家文）",
+          "short_label": "彭家文任财务负责人",
+          "announcement_id": "1215880161",
+          "start": "聘任彭家文先生为招商银行财务负责人的议案》，",
+          "end": "董事会届满之日止。因行内分工",
+          "distance": 39,
+          "file": "公司/招商银行/公告/markdown/2023/0217_1215880161_招商银行股份有限公司关于变更财务负责人的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2023-02-17/1215880161.PDF"
+        },
+        {
+          "label": "2023-04-29 关于变更董事会秘书的公告（聘任彭家文）",
+          "short_label": "彭家文任董秘",
+          "announcement_id": "1216699092",
+          "start": "聘任彭家文先生为招商银行董事会秘",
+          "end": "任招商银行董事会秘书。王良先",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2023/0429_1216699092_招商银行股份有限公司关于变更董事会秘书的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216699092.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2023-fy2022-10trillion",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2023-03-25",
+      "title": "2022 年报：总资产首破 10 万亿元，披露原行长案进展及合规边界",
+      "summary": "2022 年末集团总资产达 10.14 万亿元（+9.62%），首次跨过十万亿大关；全年营业收入 3,447.83 亿元（+4.08%）、归母净利润 1,380.12 亿元（+15.08%）。同年报第 6.13 节正式披露原行长田惠宇 2022 年 4 月接受审查调查、10 月被双开并依法逮捕及提起公诉，同时确认本公司及其他董监高无重大行政处罚或强制措施。",
+      "impact": "验证招行在核心高管突发落马的极端压力测试下，业务基本盘与十万亿资产扩张未受实质性冲击。",
+      "source": {
+        "doc": "2022年度报告摘要 / 2022年度报告",
+        "ref": "id 1216221316 · p3-p4；id 1216221326 · 第6.13节"
+      },
+      "citations": [
+        {
+          "label": "2022年度报告摘要（总资产10.14万亿、归母净利1380.12亿元）",
+          "short_label": "总资产破10万亿",
+          "announcement_id": "1216221316",
+          "start": "总资产10,138,9129,2",
+          "end": "4595,570,0348.",
+          "distance": 35,
+          "file": "公司/招商银行/公告/markdown/2023/0325_1216221316_招商银行股份有限公司2022年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2023-03-25/1216221316.PDF"
+        },
+        {
+          "label": "2022年度报告（原行长田惠宇审查调查、双开逮捕及公诉官方披露）",
+          "short_label": "田惠宇合规披露",
+          "announcement_id": "1216221326",
+          "start": "田惠宇因涉嫌严重违纪违法接受中央",
+          "end": "外，本公司其他董事、监事及高",
+          "distance": 65,
+          "file": "公司/招商银行/公告/markdown/2023/0325_1216221326_招商银行股份有限公司2022年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2023-03-25/1216221326.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2022-offshore-pref-redemption",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-10-27",
+      "title": "全额赎回 10 亿美元境外优先股，开启优先股存量出清",
+      "summary": "2022 年 10 月 25 日，公司依约按赎回价全额赎回并注销 2017 年 10 月发行的 10 亿美元（股息率 4.40%）非累积永续境外优先股，赎回后公司不再有存续境外优先股，并向香港联交所申请撤回上市地位。",
+      "impact": "与 2017 年发行形成首个优先股闭环，在美元加息周期前夕果断赎回外币资本工具，规避汇率及重定价成本上升风险。",
+      "source": {
+        "doc": "境外优先股完成赎回公告",
+        "ref": "id 1214923759 · p1"
+      },
+      "citations": [
+        {
+          "label": "2022-10-27 境外优先股完成赎回公告",
+          "short_label": "境外优先股赎回",
+          "announcement_id": "1214923759",
+          "start": "赎回上述全部境外优先股。在赎回日",
+          "end": "公司申请将相关境外优先股除牌",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2022/1027_1214923759_招商银行股份有限公司境外优先股完成赎回公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-10-27/1214923759.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2022-president-crisis-wangliang",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2022-04-19",
+      "title": "原行长田惠宇被免职，常务副行长王良临危受命并获核准出任行长",
+      "summary": "2022 年 4 月 18 日第十一届董事会第三十八次会议审议通过免去田惠宇行长及董事职务，由常务副行长兼财务负责人、董秘王良主持全行工作；5 月 19 日董事会正式聘任王良为行长，6 月 15 日获中国银保监会核准生效（银保监复〔2022〕388 号），两月内完成最高经营层平稳过渡。",
+      "impact": "4 月事件曾引发股价短期剧烈波动，但老招行人王良迅速接棒稳住了零售与公司业务阵脚，成为检验招行体制韧性的标志性事件。",
+      "source": {
+        "doc": "关于行长变动的公告 / 关于聘任行长的公告 / 关于行长任职资格核准的公告",
+        "ref": "id 1212960432 · p1-p2；id 1213415442 · p1；id 1213721880 · p1"
+      },
+      "citations": [
+        {
+          "label": "2022-04-19 关于行长变动的公告（免去田惠宇职务、王良主持工作）",
+          "short_label": "田惠宇免职公告",
+          "announcement_id": "1212960432",
+          "start": "同意免去田惠宇先生的招商银行行长",
+          "end": "东大会审议。同意：15票反对",
+          "distance": 50,
+          "file": "公司/招商银行/公告/markdown/2022/0419_1212960432_招商银行股份有限公司关于行长变动的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-04-19/1212960432.PDF"
+        },
+        {
+          "label": "2022-06-16 关于王良行长任职资格核准的公告",
+          "short_label": "王良行长核准",
+          "announcement_id": "1213721880",
+          "start": "王良先生招商银行行长的任职资格已",
+          "end": "先生的简历请参见刊登在上海证",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2022/0616_1213721880_招商银行股份有限公司关于行长任职资格核准的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-06-16/1213721880.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2022-fy2021-wealth-100b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2022-03-19",
+      "title": "2021 年报：聚焦「大财富管理价值循环链」，归母净利首破千亿",
+      "summary": "2021 年全面推进「大财富管理价值循环链」战略，集团实现营业收入 3,312.53 亿元（+14.04%）、归母净利润 1,199.22 亿元（+23.20%），历史上首次突破千亿元大关；年末不良贷款率降至 0.91%，拨备覆盖率升至 483.87%，创上市以来资产质量与盈利高点。",
+      "impact": "大财富管理与低成本活期存款飞轮在 2021 年达到峰值，同时也确立了后续穿越低利率周期的厚实拨备安全垫。",
+      "source": {
+        "doc": "2021年度报告摘要",
+        "ref": "id 1212626207 · p3-p4"
+      },
+      "citations": [
+        {
+          "label": "2021年度报告摘要（归母净利1199.22亿元、不良率0.91%、拨备覆盖率483.87%）",
+          "short_label": "2021净利破千亿",
+          "announcement_id": "1212626207",
+          "start": "不良贷款率0.91%，较上年末下",
+          "end": ".42%，较上年末下降0.2",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2022/0319_1212626207_招商银行股份有限公司2021年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-03-19/1212626207.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2021-dsib-group3",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2021-10-15",
+      "title": "入选我国首份国内系统重要性银行（D-SIBs）第三组，监管地位跃升",
+      "summary": "2021 年 10 月，人民银行、银保监会发布我国首份国内系统重要性银行名单及附加监管规定，招商银行位列第三组（全部股份行最高组别），适用 0.75% 附加资本与 0.375% 附加杠杆率要求（2021–2025 年报持续披露并达标）。",
+      "impact": "确立招行仅次于四大行的系统重要性金融地位，附加资本要求也倒逼公司长期坚持「轻型银行」与内生资本积累路径。",
+      "source": {
+        "doc": "2021年度报告（资本管理与系统重要性银行披露）",
+        "ref": "id 1212626208 · 第三章"
+      },
+      "citations": [
+        {
+          "label": "2021年度报告（入选国内系统重要性银行第三组，附加资本0.75%）",
+          "short_label": "入选D-SIBs第三组",
+          "announcement_id": "1212626208",
+          "start": "本公司位列名单内第三组，面临附加",
+          "end": "营指标均保持在较高水平，可以",
+          "distance": 50,
+          "file": "公司/招商银行/公告/markdown/2022/0319_1212626208_招商银行股份有限公司2021年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-03-19/1212626208.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2021-cmbwm-jpmorgan",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2021-03-20",
+      "title": "招银理财引入摩根资产管理战略入股 10%（2022-05 完成交割闭环）",
+      "summary": "2021 年 3 月 20 日公告引入摩根资产管理（JPMorgan Asset Management (Asia Pacific) Limited）对全资子公司招银理财现金增资，增资完成后摩根资产管理持股 10%、招行持股 90% 保持控股；2021 年 12 月获银保监会批复，2022 年 5 月 24 日完成增资扩股及工商变更登记。",
+      "impact": "首家引入外资资管巨头的股份行理财子公司，显著提升招银理财在多资产配置、投研体系与全球化产品上的能力。",
+      "source": {
+        "doc": "关于引入战略投资者对招银理财增资的公告 / 完成增资扩股公告",
+        "ref": "id 1209418147 · p1；id 1213463048 · p1"
+      },
+      "citations": [
+        {
+          "label": "2021-03-20 引入摩根资产管理增资招银理财公告（持股10%）",
+          "short_label": "摩根资管入股签约",
+          "announcement_id": "1209418147",
+          "start": "战略投资者对招银理财的持股比例为",
+          "end": "，仍然拥有对招银理财的控制权",
+          "distance": 50,
+          "file": "公司/招商银行/公告/markdown/2021/0320_1209418147_招商银行股份有限公司关于引入战略投资者对全资子公司招银理财有限责任公司增资的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2021-03-20/1209418147.PDF"
+        },
+        {
+          "label": "2022-05-24 招银理财完成增资扩股及工商变更公告",
+          "short_label": "招银理财增资交割",
+          "announcement_id": "1213463048",
+          "start": "完成增资扩股及工商登记变更等相关",
+          "end": "上海证券交易所网站（www.",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2022/0524_1213463048_招商银行股份有限公司关于招银理财有限责任公司完成增资扩股及变更注册资本的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-05-24/1213463048.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2020-tuopu-direct-bank",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2020-12-12",
+      "title": "获准与京东数科旗下网银在线共同筹建独立法人直销银行「招商拓扑银行」",
+      "summary": "2020 年 12 月 12 日公告获中国银保监会批准，与网银在线（北京）商务服务有限公司共同筹建独立法人直销银行招商拓扑银行（注册资本 20 亿元，招行持股 70%、网银在线持股 30%）。2021 年报披露其尚待监管批准开业，2022–2025 年报不再列示开业进展（按披露边界如实记录）。",
+      "impact": "反映监管对互联网平台合作设立独立法人直销银行的审慎节奏变化，招行线上获客与经营主阵地仍回归自有双 App。",
+      "source": {
+        "doc": "关于独立法人直销银行获准筹建的公告 / 2021年度报告",
+        "ref": "id 1208894364 · p1；id 1212626208 · 第三章"
+      },
+      "citations": [
+        {
+          "label": "2020-12-12 独立法人直销银行获准筹建公告",
+          "short_label": "拓扑银行获准筹建",
+          "announcement_id": "1208894364",
+          "start": "独立法人直销银行获准筹建的公告>",
+          "end": "共1页>>原文：A股简称：招",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2020/1212_1208894364_关于独立法人直销银行获准筹建的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-12-12/1208894364.PDF"
+        },
+        {
+          "label": "2021年度报告（招商拓扑银行注册资本20亿元、持股70%及待批开业）",
+          "short_label": "2021年报拓扑进展",
+          "announcement_id": "1212626208",
+          "start": "招商拓扑注册资本20亿元，拟定位",
+          "end": "式成立后，根据公司治理安排，",
+          "distance": 50,
+          "file": "公司/招商银行/公告/markdown/2022/0319_1212626208_招商银行股份有限公司2021年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-03-19/1212626208.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2020-chairman-miaojianmin",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2020-09-26",
+      "title": "董事长交棒：李建红辞任，招商局集团董事长缪建民接任招商银行董事长",
+      "summary": "2020 年 8 月 19 日，任职六年的董事长李建红因工作变动辞任；9 月 9 日临时股东大会选举缪建民为非执行董事、9 月 10 日董事会选举其为董事长，9 月 26 日公告获中国银保监会核准（自 2020 年 9 月 24 日起生效），掌舵至今。",
+      "impact": "延续招商局集团一把手兼任招行董事长的治理传统，缪建民任内推动「价值银行」战略及 2022 年、2026 年两次行长平稳交接。",
+      "source": {
+        "doc": "关于董事长辞任的公告 / 关于非执行董事和董事长任职资格核准的公告",
+        "ref": "id 1208195380 · p1；id 1208496500 · p1"
+      },
+      "citations": [
+        {
+          "label": "2020-08-19 董事长李建红辞任公告",
+          "short_label": "李建红辞任董事长",
+          "announcement_id": "1208195380",
+          "start": "李建红先生因工作变动原因，申请辞",
+          "end": "已确认与本公司董事会并无不同",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2020/0819_1208195380_关于董事长辞任的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-08-19/1208195380.PDF"
+        },
+        {
+          "label": "2020-09-26 缪建民董事长任职资格核准公告",
+          "short_label": "缪建民核准任董事长",
+          "announcement_id": "1208496500",
+          "start": "缪建民先生的任职资格获得中国银保",
+          "end": "意见，亦无任何其他事项需提请",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2020/0926_1208496500_关于非执行董事和董事长任职资格核准的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-09-26/1208496500.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2020-first-perp-bond",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2020-07-10",
+      "title": "首次发行 500 亿元无固定期限资本债券（2025-07 到期全额赎回闭环）",
+      "summary": "2020 年 7 月 7–9 日首次在银行间市场发行 500 亿元无固定期限资本债券（永续债），全部用于补充其他一级资本；2025 年 7 月 11 日公告在第 5 年末行使赎回选择权全额赎回，形成首笔永续债发行→赎回完整生命周期。",
+      "impact": "开辟不稀释普通股本的常规其他一级资本补充通道，使招行在 2013 年配股后再无普通股股权再融资摊薄。",
+      "source": {
+        "doc": "关于无固定期限资本债券发行完毕的公告 / 关于对2020年第一期无固定期限资本债券行使赎回选择权的公告",
+        "ref": "id 1208018689 · p1；id 1224130195 · p1"
+      },
+      "citations": [
+        {
+          "label": "2020-07-10 首期500亿元永续债发行完毕公告",
+          "short_label": "首期500亿永续债",
+          "announcement_id": "1208018689",
+          "start": "发行规模为人民币500亿元，前5",
+          "end": "赎回权。本期债券募集的资金将",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2020/0710_1208018689_关于无固定期限资本债券发行完毕的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-07-10/1208018689.PDF"
+        },
+        {
+          "label": "2025-07-11 赎回2020年第一期500亿元永续债公告",
+          "short_label": "赎回首期永续债",
+          "announcement_id": "1224130195",
+          "start": "发行规模为人民币500亿元，并刊",
+          "end": "明书相关条款的规定，债券设有",
+          "distance": 55,
+          "file": "公司/招商银行/公告/markdown/2025/0711_1224130195_招商银行股份有限公司关于对2020年第一期无固定期限资本债券行使赎回选择权的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-07-11/1224130195.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2020-div33-stepup",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2020-03-21",
+      "title": "2019 年度现金分红率由 30% 上调至 33%（每股 1.20 元）",
+      "summary": "2020 年 3 月 21 日公告 2019 年度利润分配方案，每股派发现金红利 1.20 元（含税），现金分红比例突破此前长期维持的 30% 水平、跃升至 33%（并在 2019–2022 连续四个财年保持 33% 档位，直至 2023 年度再提至 35%）。",
+      "impact": "标志招行内生资本创造能力步入成熟收获期，分红率阶梯式抬升（30%→33%→35%）成为长期估值重估核心催化。",
+      "source": {
+        "doc": "2019年度利润分配方案公告",
+        "ref": "id 1207390596 · p1"
+      },
+      "citations": [
+        {
+          "label": "2019年度利润分配方案公告（每股派现1.20元、分红率跃升至33%）",
+          "short_label": "2019分红率提至33%",
+          "announcement_id": "1207390596",
+          "start": "每股派发现金红利人民币1.20元",
+          "end": "记日期将在分红派息实施公告中",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2020/0321_1207390596_2019年度利润分配方案公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-03-21/1207390596.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2019-cmbwm-open",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2019-11-02",
+      "title": "全资子公司招银理财获准开业（注册资本 50 亿元），承接资管新规转型",
+      "summary": "继 2018 年 3 月公告拟设立资产管理子公司、2019 年 4 月获批筹建后，2019 年 11 月 2 日公告全资子公司招银理财有限责任公司获中国银保监会批复开业（银保监复〔2019〕981 号），注册资本 50 亿元、注册地深圳，主营公募/私募理财及理财顾问业务。",
+      "impact": "成为股份制银行最早开业的理财子公司之一，迅速成长为国内规模最大的银行理财子，构筑招行「大财富管理」核心资管引擎。",
+      "source": {
+        "doc": "关于招银理财有限责任公司获准筹建的公告 / 获准开业的公告",
+        "ref": "id 1206058916 · p1；id 1207059733 · p1"
+      },
+      "citations": [
+        {
+          "label": "2019-11-02 招银理财有限责任公司获准开业公告（注册资本50亿元）",
+          "short_label": "招银理财开业",
+          "announcement_id": "1207059733",
+          "start": "招银理财注册资本为50亿元人民币",
+          "end": "。近年来，本公司深化“一体两",
+          "distance": 50,
+          "file": "公司/招商银行/公告/markdown/2019/1102_1207059733_关于全资子公司招银理财有限责任公司获准开业的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2019-11-02/1207059733.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2018-winglung-rename",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2018-09-29",
+      "title": "全资子公司永隆银行正式更名为「招商永隆银行」，深化粤港澳一体化",
+      "summary": "2018 年 9 月 29 日公告，全资子公司永隆银行有限公司已于 2018 年 9 月 28 日正式更名为「招商永隆银行有限公司」，完成收购十年后的品牌统一与境内外跨境金融平台整合。",
+      "impact": "统一「招商」母品牌后强化香港本地及跨境私人银行、投行与公司金融协同，构成招行海外业务压舱石。",
+      "source": {
+        "doc": "关于全资子公司更名的公告",
+        "ref": "id 1205478442 · p1"
+      },
+      "citations": [
+        {
+          "label": "2018-09-29 关于全资子公司更名为招商永隆银行的公告",
+          "short_label": "永隆更名招商永隆",
+          "announcement_id": "1205478442",
+          "start": "更名为招商永隆银行有限公司。特此",
+          "end": "",
+          "distance": 0,
+          "file": "公司/招商银行/公告/markdown/2018/0929_1205478442_关于全资子公司更名的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2018-09-29/1205478442.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2017-preferred-shares-issue",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2017-12-27",
+      "title": "境内外合计发行约 340 亿元优先股补充其他一级资本（2022/2026 已全部赎回）",
+      "summary": "2017 年 10 月 26 日完成发行 10 亿美元境外优先股（股息率 4.40%），12 月 27 日完成非公开发行 2.75 亿股、募资 275 亿元境内优先股「招银优1」，大幅充实其他一级资本；该两笔优先股已分别于 2022 年 10 月与 2026 年 4 月全额赎回摘牌。",
+      "impact": "在严监管与资管新规前夜以非稀释性资本工具夯实资本充足率，支撑 2018–2021 年零售与财富管理高速扩张。",
+      "source": {
+        "doc": "关于境外优先股发行完成的公告 / 非公开发行优先股发行情况报告书",
+        "ref": "id 1204071079 · p1；id 1204270589 · p1"
+      },
+      "citations": [
+        {
+          "label": "2017-10-26 境外10亿美元优先股发行完成公告",
+          "short_label": "10亿美元境外优先股",
+          "announcement_id": "1204071079",
+          "start": "发行10亿美元4.40%股息率的",
+          "end": "每股票面金额为人民币100元",
+          "distance": 50,
+          "file": "公司/招商银行/公告/markdown/2017/1026_1204071079_关于境外优先股发行完成的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2017-10-26/1204071079.PDF"
+        },
+        {
+          "label": "2017-12-27 境内275亿元优先股发行情况报告书",
+          "short_label": "275亿境内优先股",
+          "announcement_id": "1204270589",
+          "start": "发行2.75亿股优先股、募集资金",
+          "end": "管理委员会A股普通股指境内上",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2017/1227_1204270589_非公开发行优先股发行情况报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2017-12-27/1204270589.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2015-return-plan-30pct",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2015-04-23",
+      "title": "发布 2015–2017 股东回报规划确立 30% 分红底线，同步推出员工持股草案",
+      "summary": "2015 年 4 月 23 日发布《2015–2017 年股东回报规划》，以制度形式明确每年现金分红不低于归母净利润的 30%，奠定招行长期高分红基因；同期公司曾推出 2015 年度第一期员工持股计划草案（拟通过非公开发行认购），但受市场波动及监管政策影响最终未实施落地。",
+      "impact": "30% 现金分红底线写入规划后从未失信且一路上调至 35%，成为招行长期估值溢价的重要基石。",
+      "source": {
+        "doc": "2015-2017年股东回报规划 / 2015年度第一期员工持股计划（草案）",
+        "ref": "id 1200892020 · p2；id 1200892017 · p1"
+      },
+      "citations": [
+        {
+          "label": "2015-04-23 《2015-2017年股东回报规划》（现金分红不低于30%）",
+          "short_label": "30%分红底线规划",
+          "announcement_id": "1200892020",
+          "start": "30%。本行可以进行中期现金分红",
+          "end": "计年度实现盈利，但董事会在上",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2015/0423_1200892020_2015-2017年股东回报规划.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2015-04-23/1200892020.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2015-light-bank-strategy",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-03-19",
+      "title": "2014 年报正式确立「轻型银行、一体两翼」战略，全面转向资本集约增长",
+      "summary": "2015 年 3 月披露的 2014 年度报告摘要正式提出「轻型银行、一体两翼」战略思路：以更少的资本消耗、更集约的经营方式实现高效价值回报，确立「零售金融为主体、公司金融与同业金融为两翼」的业务布局，摆脱传统银行依赖频繁股权融资的「重资本」老路。",
+      "quote": "轻型银行战略的本质和核心就是要以更少的资本消耗、更集约的经营方式、更灵巧的应变能力，实现更高效的发展和更丰厚的价值回报。",
+      "impact": "招行过去十年高 ROE 与免于普通股再融资的根本战略转折点，确立与同业拉开估值代差的核心护城河。",
+      "source": {
+        "doc": "2014年年度报告摘要",
+        "ref": "id 1200715891 · 第3.4.1节"
+      },
+      "citations": [
+        {
+          "label": "2014年年度报告摘要（确立「轻型银行、一体两翼」战略）",
+          "short_label": "轻型银行战略",
+          "announcement_id": "1200715891",
+          "start": "战略思路——轻型银行、一体两翼本",
+          "end": "。轻型银行战略的本质和核心就",
+          "distance": 65,
+          "file": "公司/招商银行/公告/markdown/2015/0319_1200715891_2014年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2015-03-19/1200715891.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2014-anbang-stake",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2014-12-11",
+      "title": "安邦财险二级市场举牌增持至 10%，险资入股重塑重要股东格局",
+      "summary": "2014 年 12 月 11 日披露简式权益变动报告书，安邦财产保险股份有限公司通过二级市场增持招行 A 股，持股比例达到 10%（此前 2013 年 12 月首次举牌达 5%）；后续安邦系相关持股承继至大家人寿及和谐健康保险，至今和谐健康仍位列前十大股东。",
+      "impact": "险资大举买入印证招行低估值、高 ROE 与高股息配置价值，亦推动大股东招商局系随后增持巩固第一大股东地位。",
+      "source": {
+        "doc": "简式权益变动报告书（安邦财产保险股份有限公司）",
+        "ref": "id 1200456866 · p1"
+      },
+      "citations": [
+        {
+          "label": "2014-12-11 安邦财险简式权益变动报告书",
+          "short_label": "安邦举牌招行",
+          "announcement_id": "1200456866",
+          "start": "信息披露义务人名称：安邦财产保险",
+          "end": "福田区益田路西6009号新世",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2014/1211_1200456866_简式权益变动报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2014-12-11/1200456866.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2014-chairman-lijianhong",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2014-08-09",
+      "title": "董事长交棒：傅育宁调任辞职，李建红获核准接任招商银行董事长",
+      "summary": "2014 年 7 月 11 日公告，董事长傅育宁因工作原因辞任（调任华润集团）；第九届董事会第十九次会议选举招商局集团新任董事长李建红出任招行董事长，2014 年 8 月 8 日获中国银监会核准（银监复[2014]551 号）正式履职。",
+      "impact": "李建红任内（2014–2020）坚定支持「轻型银行」「金融科技银行」转型，招行市值与盈利能力迈上新台阶。",
+      "source": {
+        "doc": "董事长辞任公告 / 关于董事长任职资格核准的公告",
+        "ref": "id 1200046682 · p1；id 1200112980 · p1"
+      },
+      "citations": [
+        {
+          "label": "2014-07-11 傅育宁辞任董事长公告",
+          "short_label": "傅育宁辞任董事长",
+          "announcement_id": "1200046682",
+          "start": "傅育宁先生因工作原因，现辞去本公",
+          "end": "辞任自2014年7月10日生",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2014/0711_1200046682_董事长辞任公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2014-07-11/1200046682.PDF"
+        },
+        {
+          "label": "2014-08-09 李建红董事长任职资格核准公告",
+          "short_label": "李建红核准任董事长",
+          "announcement_id": "1200112980",
+          "start": "李建红先生担任招商银行董事长的任",
+          "end": "证券交易所网站（www.ss",
+          "distance": 35,
+          "file": "公司/招商银行/公告/markdown/2014/0809_1200112980_关于董事长任职资格核准的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2014-08-09/1200112980.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2013-cmf-cigna-ma",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2013-10-25",
+      "title": "综合化布局提速：控股招商基金（55%）并完成收购招商信诺人寿 50% 股权",
+      "summary": "2013 年 10 月 12 日公告增持招商基金股权完成工商变更登记，持股比例由 33.4% 升至 55% 实现控股；10 月 25 日公告完成收购招商信诺人寿保险 50% 股权交易，与招银国际、招银金租共同构建公募基金、寿险、投行与金融租赁综合化金融平台。",
+      "impact": "补齐银行系公募基金控股牌照与合资寿险牌照，为后续财富管理与大资管中收增长奠定子公司矩阵基础。",
+      "source": {
+        "doc": "关于增持招商基金股权完成工商变更登记的公告 / 关于完成招商信诺50%股权收购交易的公告",
+        "ref": "id 63147560 · p1；id 63192134 · p1"
+      },
+      "citations": [
+        {
+          "label": "2013-10-12 增持招商基金至55%控股完成工商变更公告",
+          "short_label": "控股招商基金55%",
+          "announcement_id": "63147560",
+          "start": "55%的股权。目前，有关本次股权",
+          "end": "于上海证券交易所（www.s",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2013/1012_63147560_关于增持招商基金股权完成工商变更登记的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2013-10-12/63147560.PDF"
+        },
+        {
+          "label": "2013-10-25 完成收购招商信诺50%股权公告",
+          "short_label": "收购招商信诺50%",
+          "announcement_id": "63192134",
+          "start": "招商信诺50%股权收购交易的公告>巨潮资讯网",
+          "end": "·重大交易与关联·共1页>>",
+          "distance": 34,
+          "file": "公司/招商银行/公告/markdown/2013/1025_63192134_关于完成招商信诺50%股权收购交易的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2013-10-25/63192134.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2013-rights-issue-35b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2013-09-05",
+      "title": "完成上市以来最后一次 A+H 配股融资（A 股募资 275 亿元、A+H 合计约 350 亿元）",
+      "summary": "2013 年 9 月完成 A+H 股每 10 股配 1.74 股配股发行，其中 A 股有效认购 29.63 亿股（认购率 96.39%）、募集资金 275.25 亿元，9 月 27 日公告完成 H 股配股；本次配股后，招行凭借高 ROE 实现内生资本自循环，至今逾十三年未再进行普通股股权再融资。",
+      "impact": "成为招行资本史的分水岭：此后资本内生循环能力彻底跑通，普通股股东免受再融资摊薄。",
+      "source": {
+        "doc": "2013年度A股配股发行结果公告 / 2013年度H股配股发行结果公告",
+        "ref": "id 63050244 · p1；id 63116034 · p1"
+      },
+      "citations": [
+        {
+          "label": "2013-09-05 2013年度A股配股发行结果公告（有效认购275.25亿元）",
+          "short_label": "2013年A股配股",
+          "announcement_id": "63050244",
+          "start": "27,524,537,823.76——二、发",
+          "end": "配股发行公告，本次招商银行配",
+          "distance": 9,
+          "file": "公司/招商银行/公告/markdown/2013/0905_63050244_2013年度A股配股发行结果公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2013-09-05/63050244.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2013-president-tianhuiyu",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2013-09-10",
+      "title": "行长新老交替：执掌 14 年的马蔚华卸任，田惠宇获核准出任行长",
+      "summary": "2013 年 5 月 31 日第九届董事会第一次会议聘任田惠宇接替执掌招行十四年、缔造零售银行基因的马蔚华出任行长；2013 年 9 月 10 日公告获中国银监会核准（银监复[2013]454 号）正式履职，开启九年「轻型银行」与「大财富管理」任期（直至 2022 年 4 月被免职）。",
+      "impact": "完成招行历史上最重要的第一代向第二代经营层交接，延续零售立行基因并升级为轻型银行战略。",
+      "source": {
+        "doc": "第九届董事会第一次会议决议公告 / 关于田惠宇先生行长任职资格核准的公告",
+        "ref": "id 62543493 · p1；id 63067336 · p1"
+      },
+      "citations": [
+        {
+          "label": "2013-09-10 田惠宇行长任职资格核准公告",
+          "short_label": "田惠宇行长核准",
+          "announcement_id": "63067336",
+          "start": "核准田惠宇先生招商银行行长的任职",
+          "end": "com.cn）的本公司《第九",
+          "distance": 35,
+          "file": "公司/招商银行/公告/markdown/2013/0910_63067336_关于田惠宇先生行长任职资格核准的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2013-09-10/63067336.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2012-tibet-trust-terminated",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2012-07-04",
+      "title": "终止收购西藏信托 60.5% 股权协议（2009 签约历时逾两年半未获批）",
+      "summary": "2012 年 7 月 4 日公告，鉴于 2009 年 8 月签署的拟以 3.64 亿元收购西藏信托 60.5% 产权协议已超两年半仍未获监管批准，经协商决定终止该收购协议，完成信托牌照收购尝试的闭环退出。",
+      "impact": "体现商业银行跨业并购信托牌照的严格监管边界，招行后续转向控股公募基金（招商基金）、合资寿险（招商信诺）及自建理财子公司（招银理财）路径。",
+      "source": {
+        "doc": "关于终止西藏信托产权收购协议的公告",
+        "ref": "id 61217347 · p1"
+      },
+      "citations": [
+        {
+          "label": "2012-07-04 关于终止西藏信托产权收购协议的公告",
+          "short_label": "终止收购西藏信托",
+          "announcement_id": "61217347",
+          "start": "收购西藏信托60.5%的产权。鉴",
+          "end": "不确定状态，同时也为了促进西",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2012/0704_61217347_关于终止西藏信托产权收购协议的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2012-07-04/61217347.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2010-chairman-fuyuning",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2010-10-29",
+      "title": "董事长交棒：秦晓荣休辞任，傅育宁获核准接任招商银行董事长",
+      "summary": "2010 年 9 月 20 日第八届董事会第五次会议决议，上市以来担任董事长的秦晓因年龄原因荣休辞任，董事会一致推选招商局集团新任董事长傅育宁接任；2010 年 10 月 29 日公告获中国银监会核准（银监复【2010】518 号，自 10 月 28 日起生效）。",
+      "impact": "完成招行上市后首次董事长平稳交接，傅育宁任内（2010–2014）统筹完成了 2013 年配股与马蔚华→田惠宇的行长换届。",
+      "source": {
+        "doc": "第八届董事会第五次会议决议公告 / 关于傅育宁董事长任职资格核准的公告",
+        "ref": "id 58461758 · p1；id 58595167 · p1"
+      },
+      "citations": [
+        {
+          "label": "2010-09-21 第八届董事会第五次会议决议公告（秦晓荣休、推选傅育宁）",
+          "short_label": "秦晓荣休推选傅育宁",
+          "announcement_id": "58461758",
+          "start": "秦晓先生因年龄原因荣休，辞任招商",
+          "end": "0票弃权：0票董事会谨此就秦",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2010/0921_58461758_第八届董事会第五次会议决议公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2010-09-21/58461758.PDF"
+        },
+        {
+          "label": "2010-10-29 傅育宁董事长任职资格核准公告",
+          "short_label": "傅育宁核准任董事长",
+          "announcement_id": "58595167",
+          "start": "核准傅育宁招商银行董事长的任职资",
+          "end": "28日起生效，至本公司第八届",
+          "distance": 35,
+          "file": "公司/招商银行/公告/markdown/2010/1029_58595167_关于傅育宁董事长任职资格核准的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2010-10-29/58595167.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2010-rights-issue-22b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2010-03-15",
+      "title": "完成首次 A+H 配股（A 股募资 177.64 亿元），补充收购永隆后核心资本",
+      "summary": "2010 年 3 月完成 A 股每 10 股配 1.3 股发行，有效认购 20.07 亿股（认购率 98.60%）、募集资金 177.64 亿元；4 月 8 日公告完成 H 股配股（4.50 亿股），有效补充 2008 年全现金收购永隆银行及 2009 年信贷高增后的核心资本充足率。",
+      "impact": "以极高认购率完成金融危机后首轮大额核心资本补充，解除资本约束并开启「二次转型」。",
+      "source": {
+        "doc": "2010年度A股配股发行结果公告 / 2010年度H股配股发行结果公告",
+        "ref": "id 57687453 · p1；id 57783714 · p1"
+      },
+      "citations": [
+        {
+          "label": "2010-03-15 2010年度A股配股发行结果公告（有效认购177.64亿元）",
+          "short_label": "2010年A股配股",
+          "announcement_id": "57687453",
+          "start": "17,764,081,690.65——二、发",
+          "end": "配股发行公告，本次招商银行配",
+          "distance": 9,
+          "file": "公司/招商银行/公告/markdown/2010/0315_57687453_2010年度A股配股发行结果公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2010-03-15/57687453.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2008-winglung-acquisition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2008-06-03",
+      "title": "跨境并购香港永隆银行：193 亿港元控股签约→10 月交割→2009-01 私有化退市",
+      "summary": "2008 年 6 月 3 日公告拟以 193.02 亿港元收购香港永隆银行 53.12% 控股权（触发全面要约）；10 月 6 日完成控股权益交割、10 月 28 日全面收购结束，2009 年 1 月 16 日完成强制性收购并撤回永隆银行港交所上市地位，实现 100% 私有化全资控股（2018 年更名招商永隆银行）。",
+      "impact": "招行历史上最大规模跨境并购，虽在 2008 金融危机前夕高溢价成交一度引发短期商誉与资本压力，但长期奠定了香港全牌照国际化枢纽地位。",
+      "source": {
+        "doc": "关于收购永隆银行有限公司的公告 / 控股权益完成公告 / 强制性收购完成及撤回上市地位公告",
+        "ref": "id 40205978 · p1；id 43800899 · p1；id 48428468 · p1"
+      },
+      "citations": [
+        {
+          "label": "2008-06-03 关于收购永隆银行有限公司的公告（193.02亿港元）",
+          "short_label": "签约收购永隆银行",
+          "announcement_id": "40205978",
+          "start": "19,302,110,605.00元的对价收",
+          "end": "银行有限公司（以下简称“永隆",
+          "distance": 39,
+          "file": "公司/招商银行/公告/markdown/2008/0603_40205978_关于收购永隆银行有限公司的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2008-06-03/40205978.PDF"
+        },
+        {
+          "label": "2009-01-16 强制性收购永隆银行完成及撤回上市地位公告",
+          "short_label": "永隆银行私有化",
+          "announcement_id": "48428468",
+          "start": "强制性收购永隆银行有限公司股份完成及撤回其股",
+          "end": "1-1606:30·重大交易",
+          "distance": 39,
+          "file": "公司/招商银行/公告/markdown/2009/0116_48428468_强制性收购永隆银行有限公司股份完成及撤回其股份上市地位的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2009-01-16/48428468.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2008-cmbfl-open",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2008-04-16",
+      "title": "全资子公司招银金融租赁获准开业，综合化经营迈出关键第一步",
+      "summary": "继 2007 年 10 月获银监会批准筹建后，2008 年 4 月 16 日公告全资子公司招银金融租赁有限公司获中国银监会批复开业（银监复［2008］110 号），成为国内首批银行系金融租赁公司之一。",
+      "impact": "开启招行从单一商业银行向「金融租赁+投行+基金+保险+理财+AIC」综合化金融集团演进的序幕。",
+      "source": {
+        "doc": "关于招银金融租赁有限公司获准开业的公告",
+        "ref": "id 38819159 · p1"
+      },
+      "citations": [
+        {
+          "label": "2008-04-16 招银金融租赁有限公司获准开业公告",
+          "short_label": "招银金租开业",
+          "announcement_id": "38819159",
+          "start": "批准招商金融租赁有限公司开业的批",
+          "end": "赁有限公司开业。该公司中文名",
+          "distance": 40,
+          "file": "公司/招商银行/公告/markdown/2008/0416_38819159_关于招银金融租赁有限公司获准开业的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2008-04-16/38819159.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2006-hshare-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2006-09-22",
+      "title": "完成股权分置改革并登陆香港联交所主板，实现 A+H 两地上市（03968.HK）",
+      "summary": "2006 年 2 月实施股权分置改革（流通股每 10 股获转增 2.59632 股及 6 份认沽权证）；同年 9 月 22 日正式在香港联交所主板挂牌上市（代号 03968），并由联席保荐人于 9 月 27 日全额行使 2.2 亿股超额配售权，成为首家通过完全市场化询价在港上市的股份制银行。",
+      "impact": "打通国际资本市场融资通道并引入国际机构投资者与治理标准，为 2008 年收购香港永隆银行与全球化布局铺平道路。",
+      "source": {
+        "doc": "股权分置改革方案实施公告 / 关于H股超额配售股份上市交易的公告",
+        "ref": "id 16476009 · p1；id 18426361 · p1"
+      },
+      "citations": [
+        {
+          "label": "2006-02-22 股权分置改革方案实施公告",
+          "short_label": "股权分置改革",
+          "announcement_id": "16476009",
+          "start": "流通股股东每10股新增股份2.5",
+          "end": "2、股权分置改革方案实施股权",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2006/0222_16476009_股权分置改革方案实施公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2006-02-22/16476009.PDF"
+        },
+        {
+          "label": "2006-10-10 H股超额配售股份上市交易公告（行使2.2亿股绿鞋）",
+          "short_label": "H股上市与绿鞋",
+          "announcement_id": "18426361",
+          "start": "本公司H股发行上市工作现已完成，",
+          "end": "27日行使（以下简称“本次超",
+          "distance": 45,
+          "file": "公司/招商银行/公告/markdown/2006/1010_18426361_关于H股超额配售股份上市交易的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2006-10-10/18426361.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2004-retail-transformation",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2005-03-31",
+      "title": "2004 年报：一次零售转型全面起势，一卡通、信用卡与金葵花理财确立先发优势",
+      "summary": "2004 年报披露，在公司发行可转换公司债券补充资本的同时，个人银行业务迎来爆发式增长：全年「一卡通」累计发卡超 3,300 万张、信用卡新增发卡 222 万张（消费额 136 亿元）、「金葵花」理财客户达 5.8 万户（户均余额 110 万元）、网上个人银行专业版交易量同比增长 86.4%。",
+      "impact": "在同业普遍聚焦大企业信贷的年代率先抢占零售银行与中高端财富管理心智，奠定招行「零售之王」二十年护城河。",
+      "source": {
+        "doc": "2004年年度报告摘要",
+        "ref": "id 15165991 · p9-p10"
+      },
+      "citations": [
+        {
+          "label": "2004年年度报告摘要（一卡通3300万张、信用卡222万张、金葵花5.8万户）",
+          "short_label": "2004零售转型起势",
+          "announcement_id": "15165991",
+          "start": "信用卡新增发卡222万张，全年累",
+          "end": "户5.8万户，新增1.3万户",
+          "distance": 60,
+          "file": "公司/招商银行/公告/markdown/2005/0331_15165991_招商银行2004年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2005-03-31/15165991.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cmb-2002-ashare-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2002-04-09",
+      "title": "招商银行登陆上海证券交易所（600036.SH），募资 109.5 亿元开启资本市场征程",
+      "summary": "2002 年 4 月 9 日，由秦晓任董事长、马蔚华任行长的招商银行在上海证券交易所挂牌上市，以 7.30 元/股公开发行 15 亿股 A 股，募集资金总额 109.50 亿元，创当时国内商业银行 IPO 募资纪录，由此开启长达二十余年的高质量零售银行成长周期。",
+      "impact": "作为中国首家完全由企业法人持股的股份制商业银行登陆 A 股，市场化基因与资本实力双重加持。",
+      "source": {
+        "doc": "首次公开发行股票上市公告书",
+        "ref": "id 563542 · p1-p2, p6-p7"
+      },
+      "citations": [
+        {
+          "label": "2002-04-03 招商银行上市公告书（2002-04-09上交所上市）",
+          "short_label": "A股上市日期",
+          "announcement_id": "563542",
+          "start": "上市日期：2002年4月9日股票",
+          "end": "市推荐人：中国国际金融有限公",
+          "distance": 25,
+          "file": "公司/招商银行/公告/markdown/2002/0403_563542_招商银行上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2002-04-03/563542.PDF"
+        },
+        {
+          "label": "2002-04-03 招商银行上市公告书（发行15亿股、7.30元/股、募资109.5亿元）",
+          "short_label": "IPO募资109.5亿",
+          "announcement_id": "563542",
+          "start": "发行数量：150,000万股2、",
+          "end": "除发行费用）4、发行方式：网",
+          "distance": 35,
+          "file": "公司/招商银行/公告/markdown/2002/0403_563542_招商银行上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2002-04-03/563542.PDF"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
