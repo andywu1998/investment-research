@@ -1,0 +1,19 @@
+{
+  "name_zh": "苹果",
+  "name_hans": "苹果",
+  "name_en": "Apple Inc.",
+  "code": "AAPL",
+  "exchange": "NASDAQ",
+  "sec_cik": "0000320193",
+  "listing_date": "1980-12-12",
+  "industry": "消费电子 / 智能终端（iPhone/Mac/iPad/穿戴）/ 软件与服务生态",
+  "website": "https://www.apple.com",
+  "ir_page": "https://investor.apple.com",
+  "notes": "美股（AAPL.US / NASDAQ）。SEC EDGAR CIK=0000320193。默认收录 1994-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "苹果",
+    "AAPL",
+    "AAPL.US",
+    "Apple Inc."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2024": 3910.35,
+    "FY2025": 4161.61,
+    "FY2026": 4788.34
+  },
+  "ttm": {
+    "formula": "最新年报 FY2026(10-K，截至 2026-09-26)",
+    "fy": "FY2026",
+    "current": "",
+    "prior": ""
+  },
+  "sources": {
+    "FY2026": {
+      "value_million_usd": 478834,
+      "accession_number": "0000320193-26-000026",
+      "where": "FY2026 Form 10-K (Ended Sep 26, 2026, Filed 2026-11-03) · Consolidated Statements of Operations"
+    },
+    "FY2025": {
+      "value_million_usd": 416161,
+      "accession_number": "0000320193-26-000026",
+      "where": "FY2026 Form 10-K · Consolidated Statements of Operations comparative"
+    },
+    "FY2024": {
+      "value_million_usd": 391035,
+      "accession_number": "0000320193-26-000026",
+      "where": "FY2026 Form 10-K · Consolidated Statements of Operations comparative"
+    }
+  },
+  "comparability": "Apple Inc.（AAPL）财年截至每年 9 月最后一个周六（FY2026 截至 2026-09-26），美元报告、美元计价，无需汇率换算。最新披露为 FY2026 年报（10-K），故 TTM 营收直接取 FY2026 全年值。"
+}

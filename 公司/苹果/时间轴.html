@@ -1,0 +1,2879 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>苹果 (AAPL.US) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "苹果",
+    "code": "AAPL.US",
+    "exchange": "NASDAQ",
+    "industry": "消费电子 / 智能终端（iPhone/Mac/iPad/穿戴）/ 软件与服务生态"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "aapl-2031-purchase-obligations",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-03",
+      "ddl": "2031",
+      "title": "248.44 亿美元一年期以上无条件采购承诺（2027–2030 年年均 55–67 亿美元）",
+      "summary": "截至 2026-09-26，苹果剩余期限超 1 年的资产负债表外无条件采购承诺合计 248.44 亿美元（主要涵盖供应链协议、内容分发权与知识产权授权），其中 FY2027 支付 67.12 亿、FY2028 支付 64.18 亿、FY2029 支付 55.15 亿、FY2030 支付 54.94 亿、FY2031 支付 1.78 亿。",
+      "quote": "Future payments under unconditional purchase obligations with a remaining term in excess of one year as of September 26, 2026, are as follows (in millions): 2027 $6,712 ... Total $24,844",
+      "impact": "反映苹果锁定核心芯片/元器件产能与媒体内容版权的刚性现金流出节奏；相对 1,580 亿美元年营业利润而言负担轻，但可观测供应链与内容投入趋势。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Note 13（248.44 亿美元无条件采购承诺分年付款表）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "Future payments under unconditional purchase obligations with a remaining term in excess of one year as of September 26, 2026",
+          "end": "Total $24,844",
+          "distance": 83,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2027-buyback-exec",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-03",
+      "ddl": "2027",
+      "title": "1,140 亿美元剩余股票回购额度（2025 计划余 140 亿 + 2026 新增 1,000 亿）",
+      "summary": "截至 2026-09-26，2025 年 5 月回购计划尚余 140 亿美元额度，叠加 2026-04-30 新批准的 1,000 亿美元回购计划，合计可用回购额度达 1,140 亿美元；FY2026 全年已回购 2.97 亿股耗资 858 亿美元。",
+      "quote": "As of September 26, 2026, remaining availability under the May 2025 program was $14.0 billion. On April 30, 2026, the Company announced an additional program to repurchase up to $100 billion of the Company’s common stock.",
+      "impact": "持续每年约 800–1,000 亿美元级别的回购是苹果 EPS 复利与估值中枢的核心支柱，需跟踪 FY2027 实际执行进度与现金净中性目标。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（剩余 140 亿美元额度与 2026-04-30 新增 1,000 亿美元回购计划）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "As of September 26, 2026, remaining availability under the May 2025 program was $14.0 billion.",
+          "end": "repurchase up to $100 billion of the Company’s common stock.",
+          "distance": 55,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2027-term-debt-maturity",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-03",
+      "ddl": "2027",
+      "title": "FY2027 到期应付定期债券本金 99.91 亿美元（总定期债 786.78 亿美元）",
+      "summary": "截至 2026-09-26，苹果存量定期债券本金合计 786.78 亿美元，其中 FY2027 到期 99.91 亿美元、FY2028 到期 93.00 亿美元；公司随后于 2026-11-09 发行 75 亿美元新债进行再融资。",
+      "quote": "The future principal payments for the Company’s Notes as of September 26, 2026, are as follows (in millions): 2027 $9,991 ... Total term debt principal $78,678",
+      "impact": "低息旧债陆续到期并置换为 4.65%–5.35% 新债，将温和推升利息支出，但相对 1,369 亿美元现金及有价证券储备仍高度可控。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（定期债券分年到期本金表，2027 年到期 99.91 亿美元）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "The future principal payments for the Company’s Notes as of September 26, 2026",
+          "end": "Total term debt principal $78,678",
+          "distance": 88,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2027-scotus-epic",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-03",
+      "ddl": "2027Q2",
+      "title": "美国最高法院审理 Epic Games 案民事藐视法庭法律标准复审",
+      "summary": "在加州地院 2025-04-30 裁定苹果违反 2021 禁令、第九巡回法院 2025-12-11 部分改判后，苹果于 2026-05-21 申请最高法院复审，美国最高法院已于 2026-06-30 正式受理，预计在 2026–2027 司法年度作出终审裁决。",
+      "quote": "On May 21, 2026, the Company filed a petition seeking Supreme Court review of the Ninth Circuit Court’s opinion. On June 30, 2026, the Supreme Court granted the Company’s petition to review the applicable legal standard for civil contempt.",
+      "impact": "直接决定 App Store 美国区外部链接抽成边界与合规成本，是 Services（年营收 1,233 亿美元、毛利率 76.2%）最关键的法律风向标之一。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Item 3（美国最高法院 2026-06-30 受理 Epic Games 案复审）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "On May 21, 2026, the Company filed a petition seeking Supreme Court review",
+          "end": "review the applicable legal standard for civil contempt.",
+          "distance": 90,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2026-11-bond-offering",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-11-09",
+      "title": "发行 75 亿美元 7 档美元债券（2028–2036 年到期）",
+      "summary": "苹果完成总计 75 亿美元 7 档无担保美元优先票据发行，包含 2028/2029 年浮息债 12.5 亿美元及 2028–2036 年固息债 62.5 亿美元（票息 4.650%–5.350%），用于一般公司用途及到期债务再融资。",
+      "quote": "On November 9, 2026, Apple Inc. (“Apple”) consummated the issuance and sale of $500,000,000 aggregate principal amount of its Floating Rate Notes due 2028... and $2,000,000,000 aggregate principal amount of its 5.350% Notes due 2036",
+      "impact": "保持债务滚动与资本回报节奏，验证 AAA/AA+ 级别顶级信用主体在利率高位下的畅通融资能力。",
+      "source": {
+        "doc": "2026-11-09 Form 8-K",
+        "ref": "id 0001140361-26-042798"
+      },
+      "citations": [
+        {
+          "label": "2026-11-09 8-K（75 亿美元 7 档美元债发行交割）",
+          "short_label": "2026-11 8-K",
+          "announcement_id": "0001140361-26-042798",
+          "start": "On November 9, 2026, Apple Inc. (“Apple”) consummated the issuance and sale of $500,000,000",
+          "end": "5.350% Notes due 2036",
+          "distance": 569,
+          "file": "公司/苹果/公告/markdown/2026/1109_0001140361-26-042798_8_K_8_K_(Period_2026_11_05).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2026-11-fy26-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-11-03",
+      "title": "FY2026 营收跃升至 4,788.34 亿美元（+15.1%），Services 破 1,233 亿美元",
+      "summary": "FY2026（截至 2026-09-26）总营收达 4,788.34 亿美元（FY2025 为 4,161.61 亿美元），其中 Products 3,555.33 亿美元、Services 1,233.01 亿美元（毛利 939.43 亿美元、毛利率 76.2%）；研发投入大幅增至 457.65 亿美元（同比 +32.5%）。",
+      "quote": "Total net sales 478,834 ... Products $355,533 ... Services 123,301 ... Research and development 45,765 ... Operating income 158,063",
+      "impact": "摆脱 FY2023–FY2024 低速增长区间，AI 换机周期与高毛利 Services 双轮驱动盈利创历史新高，同时 R&D 大幅提速反映 AI 与自研芯片投入加码。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K 合并利润表（营收 4,788.34 亿、Services 1,233.01 亿、研发 457.65 亿）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "Products $355,533",
+          "end": "Operating income 158,063",
+          "distance": 362,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2026-09-ceo-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-09-01",
+      "title": "CEO 时代更迭落地：Tim Cook 转任执行董事长，John Ternus 正式出任 CEO",
+      "summary": "继 2026-04-20 官宣接班计划后，2026-09-01 交接正式生效：执掌苹果 15 年的 Tim Cook 卸任 CEO 转任董事会执行董事长（FY2027 年薪 200 万美元 + 4,500 万目标股权）；2001 年加入苹果的硬件工程高级副总裁 John Ternus（50 岁）正式出任 CEO 并进入董事会（年薪 300 万美元 + FY2027 目标股权 5,500 万美元）；Art Levinson 转任首席独立董事。",
+      "quote": "On April 20, 2026, Apple Inc. (“Apple”) announced that Tim Cook will transition from his role as Chief Executive Officer to Executive Chair of Apple’s Board of Directors (the “Board”), effective September 1, 2026 (the “Transition Date”). On April 17, 2026, the Board appointed John Ternus, Apple’s Senior Vice President of Hardware Engineering, as Chief Executive Officer and a member of the Board",
+      "impact": "苹果历史上继乔布斯→库克之后最重大的权力交接；硬件工程出身的 Ternus 掌舵叠加库克留任执行董事长护航，平稳过渡且凸显硬件与端侧 AI 战略权重。",
+      "source": {
+        "doc": "2026-04-20 8-K & 2026-09-01 8-K/A",
+        "ref": "id 0001140361-26-015711 / 0001140361-26-035325"
+      },
+      "citations": [
+        {
+          "label": "2026-04-20 8-K Item 5.02（官宣 Cook 转任执行董事长、Ternus 接任 CEO）",
+          "short_label": "2026-04 8-K",
+          "announcement_id": "0001140361-26-015711",
+          "start": "On April 20, 2026, Apple Inc. (“Apple”) announced that Tim Cook will transition",
+          "end": "will become Lead Independent Director on the Transition Date.",
+          "distance": 343,
+          "file": "公司/苹果/公告/markdown/2026/0420_0001140361-26-015711_8_K_8_K_(Period_2026_04_17).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm"
+        },
+        {
+          "label": "2026-09-01 8-K/A Item 5.02（交接生效及 Ternus / Cook 新薪酬与股权方案）",
+          "short_label": "2026-09 8-K/A",
+          "announcement_id": "0001140361-26-035325",
+          "start": "Mr. Ternus’ annual salary was increased to $3 million on the Transition Date.",
+          "end": "target value of $55 million to be granted in fiscal 2027.",
+          "distance": 288,
+          "file": "公司/苹果/公告/markdown/2026/0901_0001140361-26-035325_8_KA_8_KA_(Period_2026_04_17).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035325/ef20081427_8ka.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2025-12-gc-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-12-04",
+      "title": "总法律顾问交接：Jennifer Newstead 接替 Kate Adams",
+      "summary": "苹果宣布 Jennifer Newstead 将于 2026-03-01 接替自 2017 年任职的 Kate Adams 出任总法律顾问（General Counsel），Kate Adams 继续负责政府事务直至 2026 年底退休。",
+      "quote": "On December 4, 2025, Apple Inc. (“Apple”) announced that Jennifer Newstead will become Apple’s general counsel on March 1, 2026, following a transition of duties from Kate Adams, who has served as Apple’s general counsel since 2017.",
+      "impact": "在欧盟 DMA、美国 DOJ 反垄断与 Epic 最高法院诉讼并行的关键期完成法务一把手换代。",
+      "source": {
+        "doc": "2025-12-05 Form 8-K",
+        "ref": "id 0001140361-25-044561"
+      },
+      "citations": [
+        {
+          "label": "2025-12-05 8-K Item 5.02（Jennifer Newstead 接任总法律顾问）",
+          "short_label": "2025-12 8-K",
+          "announcement_id": "0001140361-25-044561",
+          "start": "On December 4, 2025, Apple Inc. (“Apple”) announced that Jennifer Newstead will become Apple’s general counsel",
+          "end": "until her retirement in late 2026, after which it will be led by Ms. Newstead.",
+          "distance": 281,
+          "file": "公司/苹果/公告/markdown/2025/1205_0001140361-25-044561_8_K_8_K_(Period_2025_12_04).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036125044561/ef20060722_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2025-07-coo-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-07-25",
+      "title": "COO 交接闭环：Jeff Williams 卸任退休，Sabih Khan 接任 COO",
+      "summary": "苹果 2025-07-08 宣布长期继任计划，2025-07-25 正式任命在苹果效力 30 年（1995 年加入）的运营高级副总裁 Sabih Khan 出任首席运营官（COO），接替 Jeff Williams；Williams 于 2025 年底退休，设计团队转由 CEO 直管。",
+      "quote": "As part of Apple Inc.’s (“Apple’s”) previously announced Chief Operating Officer transition plan, Apple’s Board of Directors appointed Sabih Khan, 58, as Apple’s Chief Operating Officer, effective July 25, 2025. Mr. Khan succeeds Jeff Williams in the role of COO.",
+      "impact": "供应链与全球制造核心掌门人平稳迭代，叠加 2025 年初 CFO 交接与 2026 年 CEO 交接，标志着苹果新一届最高管理层全面成型。",
+      "source": {
+        "doc": "2025-07-09 8-K & 2025-07-25 8-K",
+        "ref": "id 0001140361-25-025275 / 0001140361-25-027340"
+      },
+      "citations": [
+        {
+          "label": "2025-07-09 8-K Item 5.02（Jeff Williams 卸任 COO 与年底退休安排）",
+          "short_label": "2025-07-09 8-K",
+          "announcement_id": "0001140361-25-025275",
+          "start": "On July 8, 2025, Apple Inc. (“Apple”) announced that Jeff Williams will transition his role as Chief Operating Officer",
+          "end": "retires late in the year.",
+          "distance": 318,
+          "file": "公司/苹果/公告/markdown/2025/0709_0001140361-25-025275_8_K_8_K_(Period_2025_07_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036125025275/ef20051741_8k.htm"
+        },
+        {
+          "label": "2025-07-25 8-K Item 5.02（Sabih Khan 正式出任 COO）",
+          "short_label": "2025-07-25 8-K",
+          "announcement_id": "0001140361-25-027340",
+          "start": "appointed Sabih Khan, 58, as Apple’s Chief Operating Officer, effective July 25, 2025.",
+          "end": "succeeds Jeff Williams in the role of COO.",
+          "distance": 7,
+          "file": "公司/苹果/公告/markdown/2025/0725_0001140361-25-027340_8_K_8_K_(Period_2025_07_21).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036125027340/ef20052355_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2025-04-eu-dma-fine",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-04-23",
+      "title": "欧盟 DMA 调查落地首张 5 亿欧元罚单，并就条款 6(4) 发初步违规认定",
+      "summary": "继 2024-03-25 启动《数字市场法案》（DMA）Article 5(4) 调查后，欧盟委员会于 2025-04-23 以限制开发者引导用户至 App Store 外渠道为由对苹果罚款 5 亿欧元并下达停止令（苹果已上诉）；同日对 Article 6(4) 第三方应用商店与合约条款发布初步违规认定（最高可罚全球年营收 10%）。",
+      "quote": "On April 23, 2025, the Commission fined the Company €500 million in the Article 5(4) Investigation and issued a cease and desist order requiring the Company to remove technical and commercial restrictions that prevent developers from steering users to alternative distribution channels outside the App Store.",
+      "impact": "欧盟 DMA 从立法进入实质罚款与强制开放阶段，倒逼苹果持续修改欧洲区 App Store 抽成与侧载规则。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Item 3（欧盟 DMA 5 亿欧元罚单及 Article 6(4) 初步认定）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "On April 23, 2025, the Commission fined the Company €500 million in the Article 5(4) Investigation",
+          "end": "up to 10% of the Company’s annual worldwide net sales.",
+          "distance": 465,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2025-04-epic-injunction",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-04-30",
+      "title": "Epic Games 案演进：地院裁定藐视禁令禁止外链抽成，第九巡回法院年底部分改判",
+      "summary": "2025-04-30 加州地院裁定苹果违反 2021 年反引导禁令，禁止对应用外跳转消费收取任何佣金（2025 Injunction）；苹果上诉后，第九巡回法院于 2025-12-11 部分改判，允许苹果要求外链按钮样式对等并对跳转消费收取一定佣金，发回地院重审（苹果随后于 2026-05-21 上诉至最高法院）。",
+      "quote": "On April 30, 2025, the California District Court found the Company to be in violation of the 2021 Injunction and enjoined the Company from imposing any commission or any fee on purchases that consumers make outside an app... On December 11, 2025, the Ninth Circuit Court issued an order upholding the 2025 Injunction in part... also held that the Company can charge some commission on link-out purchases",
+      "impact": "2025 年地院禁令一度威胁苹果美国区 App Store 抽成体系，第九巡回法院确认可收取一定外链佣金大幅缓和了最坏情景。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Item 3（2025-04-30 地院禁令与 2025-12-11 第九巡回法院部分改判）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "On April 30, 2025, the California District Court found the Company to be in violation of the 2021 Injunction",
+          "end": "can charge some commission on link-out purchases",
+          "distance": 657,
+          "file": "公司/苹果/公告/markdown/2026/1103_0000320193-26-000026_10_K_10_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2025-01-cfo-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-01-01",
+      "title": "CFO 交接闭环：Luca Maestri 卸任，Kevan Parekh 正式出任 CFO",
+      "summary": "继 2024-08-26 宣布交接计划后，执掌苹果财务逾 10 年的 Luca Maestri 于 2025-01-01 卸任 CFO（留任企业服务团队），原财务规划与分析副总裁 Kevan Parekh（53 岁）正式出任高级副总裁兼 CFO。",
+      "quote": "On August 26, 2024, Apple Inc. (“Apple”) announced that Chief Financial Officer Luca Maestri will transition from his role on January 1, 2025... Apple’s Board of Directors appointed Kevan Parekh, 53, as Apple’s Senior Vice President, Chief Financial Officer",
+      "impact": "资本配置与现金回馈体系核心掌舵人平稳交班，延续“净现金中性”与千亿级年度回购框架。",
+      "source": {
+        "doc": "2024-08-26 8-K & 2025-01-03 8-K",
+        "ref": "id 0001140361-24-038601 / 0001140361-25-000228"
+      },
+      "citations": [
+        {
+          "label": "2024-08-26 8-K Item 5.02（Luca Maestri 宣布 2025-01-01 卸任 CFO）",
+          "short_label": "2024-08 8-K",
+          "announcement_id": "0001140361-24-038601",
+          "start": "On August 26, 2024, Apple Inc. (“Apple”) announced that Chief Financial Officer Luca Maestri will transition",
+          "end": "on January 1, 2025.",
+          "distance": 11,
+          "file": "公司/苹果/公告/markdown/2024/0826_0001140361-24-038601_8_K_8_K_FORM_8_K_((Period_2024_08_26)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036124038601/ny20033611x3_8k.htm"
+        },
+        {
+          "label": "2025-01-03 8-K Item 5.02（Kevan Parekh 正式任命为 CFO）",
+          "short_label": "2025-01 8-K",
+          "announcement_id": "0001140361-25-000228",
+          "start": "Apple’s Board of Directors appointed Kevan Parekh, 53, as Apple’s Senior Vice President",
+          "end": "Chief Financial Officer",
+          "distance": 1,
+          "file": "公司/苹果/公告/markdown/2025/0103_0001140361-25-000228_8_K_8_K_FORM_8_K_((Period_2024_12_30)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000114036125000228/ef20040370_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2024-09-ireland-tax-final",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2024-09-10",
+      "title": "欧盟爱尔兰税务案八年终审落槌：一次性计提 102 亿美元净税负",
+      "summary": "欧洲法院（ECJ）于 2024-09-10 推翻 2020 年普通法院判决、终审维持欧盟委员会 2016 年国家援助（State Aid）裁定；苹果于 FY2024 Q4 一次性计提 102 亿美元净所得税费用（释放 158 亿美元托管款支付给爱尔兰，部分由 48 亿美元美国境外税收抵免抵销）。",
+      "quote": "On September 10, 2024, the ECJ announced that it had set aside the 2020 judgment of the General Court and confirmed the Commission’s 2016 State Aid Decision. As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, which represents $15.8 billion payable to Ireland via release of the escrow",
+      "impact": "历时八年（2016–2024）的欧洲史上最大跨境税务纠纷彻底出清，因资金早已存入托管账户，对当期流动性冲击有限。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0000320193-24-000123"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K Note 7（ECJ 终审维持 2016 爱尔兰税务裁定与 102 亿美元净税负）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000320193-24-000123",
+          "start": "On September 10, 2024, the ECJ announced that it had set aside the 2020 judgment",
+          "end": "$15.8 billion payable to Ireland via release of the escrow",
+          "distance": 179,
+          "file": "公司/苹果/公告/markdown/2024/1101_0000320193-24-000123_10_K_10_K_(Period_2024_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2024-05-110b-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-05-02",
+      "title": "批准史上最大规模 1,100 亿美元股票回购授权",
+      "summary": "董事会于 2024-05-02 批准高达 1,100 亿美元的新一轮普通股回购计划，创美股企业单次回购授权历史纪录。",
+      "quote": "authorized by the Board to purchase up to $110 billion of the Company’s common stock under a share repurchase program announced on May 2, 2024",
+      "impact": "在硬件阶段性承压期以空前回购规模锚定市场信心，持续缩减流通股本。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0000320193-24-000123"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（2024-05-02 批准 1,100 亿美元股票回购计划）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000320193-24-000123",
+          "start": "authorized by the Board to purchase up to $110 billion of the Company’s common stock",
+          "end": "announced on May 2, 2024",
+          "distance": 28,
+          "file": "公司/苹果/公告/markdown/2024/1101_0000320193-24-000123_10_K_10_K_(Period_2024_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2024-03-doj-lawsuit",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2024-03-21",
+      "title": "美国司法部（DOJ）联合多州提起智能手机反垄断诉讼",
+      "summary": "美国司法部联合多州总检察长在新泽西州联邦地院对苹果提起反垄断民事诉讼，指控其在“高性能智能手机”与“智能手机”市场涉嫌垄断，寻求衡平法救济（行为整改）。",
+      "quote": "On March 21, 2024, the DOJ and a number of state and district attorneys general filed a civil antitrust lawsuit in the U.S. District Court for the District of New Jersey against the Company alleging monopolization or attempted monopolization in the markets for “performance smartphones” and “smartphones”",
+      "impact": "直指 iOS 软硬件闭环生态（iMessage、Apple Watch、Apple Pay、云游戏与超级应用限制），是苹果在美国本土面临的最长期系统性监管风险。",
+      "source": {
+        "doc": "FY2024 Form 10-K / FY2026 Form 10-K",
+        "ref": "id 0000320193-24-000123"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（2024-03-21 美国司法部智能手机反垄断诉讼立案）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000320193-24-000123",
+          "start": "On March 21, 2024, the U.S. Department of Justice (the “DOJ”) and a number of state",
+          "end": "in violation of U.S. antitrust laws.",
+          "distance": 220,
+          "file": "公司/苹果/公告/markdown/2024/1101_0000320193-24-000123_10_K_10_K_(Period_2024_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2024-02-vision-pro",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2024-02-02",
+      "title": "首款空间计算设备 Apple Vision Pro 商业化上市，开启 visionOS 平台",
+      "summary": "苹果在 FY2024 推出基于 visionOS 操作系统的首款空间计算设备 Apple Vision Pro，纳入「Wearables, Home and Accessories」产品线，成为继 Apple Watch 之后近十年首个全新硬件大类。",
+      "quote": "Apple Vision Pro™ is the Company’s first spatial computer based on its visionOS™ operating system.",
+      "impact": "开辟空间计算新形态，短期受定价与内容生态制约对营收贡献有限，但代表苹果在下一代交互平台上的长期卡位。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0000320193-24-000123"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K Item 1（Apple Vision Pro 与 visionOS 正式纳入产品线）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000320193-24-000123",
+          "start": "Apple Vision Pro™ is the Company’s first spatial computer",
+          "end": "based on its visionOS™ operating system.",
+          "distance": 0,
+          "file": "公司/苹果/公告/markdown/2024/1101_0000320193-24-000123_10_K_10_K_(Period_2024_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2021-10-apple-silicon-m1",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2021-10-18",
+      "title": "自研芯片 Apple silicon（M1 / M1 Pro / M1 Max）全面落地 Mac 与 iPad",
+      "summary": "苹果自 2020 年底启动 Mac 去 Intel 化，至 2021 年 10 月已将自研 M1 / M1 Pro / M1 Max 芯片全面覆盖 iMac、iPad Pro 与新款 14/16 英寸 MacBook Pro，实现移动端与桌面端 ARM 架构统一。",
+      "quote": "redesigned iMac®, all powered by the Apple M1 chip. In October 2021, the Company released a redesigned MacBook Pro, available in 14- and 16-inch models and powered by the Apple M1 Pro or M1 Max chip.",
+      "impact": "摆脱 Intel 制程拖累，大幅提升 Mac 能效比与毛利率，确立苹果跨全终端垂直整合自研芯片的深护城河。",
+      "source": {
+        "doc": "FY2021 Form 10-K",
+        "ref": "id 0000320193-21-000105"
+      },
+      "citations": [
+        {
+          "label": "FY2021 10-K Item 1（M1 / M1 Pro / M1 Max 自研芯片全面搭载 Mac 与 iPad Pro）",
+          "short_label": "FY2021 10-K",
+          "announcement_id": "0000320193-21-000105",
+          "start": "all powered by the Apple M1 chip. In October 2021, the Company released a redesigned MacBook Pro",
+          "end": "powered by the Apple M1 Pro or M1 Max chip.",
+          "distance": 34,
+          "file": "公司/苹果/公告/markdown/2021/1029_0000320193-21-000105_10_K_10_K_(Period_2021_09_25).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2020-08-stock-split-4for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2020-08-28",
+      "title": "实施 1 拆 4 股票拆细",
+      "summary": "苹果于 2020-08-28 向 2020-08-24 登记在册股东实施 4-for-1 拆股，这是继 2005 年（1 拆 2）和 2014 年（1 拆 7）后本世纪第三次拆股。",
+      "quote": "On August 28, 2020, the Company effected a four-for-one stock split to shareholders of record as of August 24, 2020.",
+      "impact": "降低单股交易门槛、提升散户与员工持股流动性，同期苹果市值突破 2 万亿美元大关。",
+      "source": {
+        "doc": "FY2020 Form 10-K",
+        "ref": "id 0000320193-20-000096"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K Item 5（2020-08-28 实施 1 拆 4 拆股）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0000320193-20-000096",
+          "start": "On August 28, 2020, the Company effected a four-for-one stock split",
+          "end": "shareholders of record as of August 24, 2020.",
+          "distance": 2,
+          "file": "公司/苹果/公告/markdown/2020/1030_0000320193-20-000096_10_K_10_K_(Period_2020_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2019-10-services-gm-disclosure",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2019-10-31",
+      "title": "财报披露口径重构：首次拆分 Products / Services 毛利率并单设可穿戴大类",
+      "summary": "自 FY2019 起，苹果不再披露硬件单品出货量，转而在利润表与 MD&A 中首次分别列示 Products 与 Services 的收入及毛利率（FY2019 Services 毛利达 295.05 亿美元，远高于硬件毛利率 32.2%），并将 AirPods / Apple Watch 归入新设的「Wearables, Home and Accessories」大类。",
+      "quote": "Products and Services gross margin and gross margin percentage for 2019, 2018 and 2017 were as follows... Products $68,887 ... Services 29,505",
+      "impact": "引导资本市场从“硬件周期估值（PE）”转向“活跃装机量 + 高毛利订阅服务复利估值”，是苹果估值中枢重塑的关键会计沟通节点。",
+      "source": {
+        "doc": "FY2019 Form 10-K",
+        "ref": "id 0000320193-19-000119"
+      },
+      "citations": [
+        {
+          "label": "FY2019 10-K（首次分列 Products 与 Services 毛利及毛利率）",
+          "short_label": "FY2019 10-K",
+          "announcement_id": "0000320193-19-000119",
+          "start": "Products and Services gross margin and gross margin percentage for 2019, 2018 and 2017",
+          "end": "Services 29,505",
+          "distance": 86,
+          "file": "公司/苹果/公告/markdown/2019/1031_0000320193-19-000119_10_K_10_K_(Period_2019_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2019-04-qualcomm-settlement",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2019-04-16",
+      "title": "与高通（Qualcomm）达成全球专利和解并签署多年期 5G 基带供应协议",
+      "summary": "针对 2017-01-20 苹果起诉高通专利费率过高引发的全球诉讼拉锯，双方于 2019-04-16 宣布全面和解：撤销全球所有诉讼、苹果向高通支付一次性款项，并签署多年期专利许可与芯片供应协议。",
+      "quote": "On January 20, 2017, the Company filed a lawsuit against Qualcomm Incorporated... reached a settlement agreement to dismiss all litigation between the two companies worldwide. The companies also reached a multi-year license agreement and a multi-year supply agreement.",
+      "impact": "消除了 iPhone 切入 5G 时代的最大供应链隐患，同时推动苹果坚定推进自研基带芯片战略。",
+      "source": {
+        "doc": "FY2019 Form 10-K",
+        "ref": "id 0000320193-19-000119"
+      },
+      "citations": [
+        {
+          "label": "FY2019 10-K（高通诉讼立案与 2019-04-16 全球和解及多年期供应协议）",
+          "short_label": "FY2019 10-K",
+          "announcement_id": "0000320193-19-000119",
+          "start": "reached a settlement agreement to dismiss all litigation between the two companies worldwide.",
+          "end": "a multi-year license agreement and a multi-year supply agreement.",
+          "distance": 23,
+          "file": "公司/苹果/公告/markdown/2019/1031_0000320193-19-000119_10_K_10_K_(Period_2019_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2018-05-100b-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2018-05-01",
+      "title": "启动首个 1,000 亿美元股票回购计划，开启“净现金中性”时代",
+      "summary": "受益于美国 2017 年底税改允许海外现金回流，苹果于 2018 年 5 月批准高达 1,000 亿美元的新回购授权，截至 FY2018 末已迅速执行 290 亿美元。",
+      "quote": "authorized a program to repurchase up to $100 billion of the Company’s common stock, of which $29.0 billion had been utilized as of September 29, 2018.",
+      "impact": "正式将千亿美元级别回购常态化，成为美股科技股资本配置标杆。",
+      "source": {
+        "doc": "FY2018 Form 10-K",
+        "ref": "id 0000320193-18-000145"
+      },
+      "citations": [
+        {
+          "label": "FY2018 10-K（首个 1,000 亿美元股票回购授权）",
+          "short_label": "FY2018 10-K",
+          "announcement_id": "0000320193-18-000145",
+          "start": "authorized a program to repurchase up to $100 billion of the Company’s common stock",
+          "end": "utilized as of September 29, 2018.",
+          "distance": 27,
+          "file": "公司/苹果/公告/markdown/2018/1105_0000320193-18-000145_10_K_10_K_(Period_2018_09_29).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2015-04-apple-watch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-04-24",
+      "title": "推出 Apple Watch 与 watchOS，开辟智能穿戴与健康生态",
+      "summary": "苹果在 FY2015 正式发售 Apple Watch 并推出 watchOS，叠加同期推广的 Apple Pay，成为后乔布斯时代首个从零打造的全新爆款硬件品类。",
+      "quote": "The Company’s products and services include iPhone®, iPad®, Mac®, iPod®, Apple Watch®, Apple TV®... iOS, OS X® and watchOS™ operating systems, iCloud®, Apple Pay®",
+      "impact": "与随后的 AirPods 共同构成数百亿美元规模的可穿戴与配件帝国，大幅提升 iPhone 用户粘性与换机壁垒。",
+      "source": {
+        "doc": "FY2015 Form 10-K",
+        "ref": "id 0001193125-15-356351"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K Item 1（Apple Watch、watchOS 与 Apple Pay 正式纳入核心产品矩阵）",
+          "short_label": "FY2015 10-K",
+          "announcement_id": "0001193125-15-356351",
+          "start": "Apple Watch®, Apple TV®, a portfolio of consumer and professional software applications",
+          "end": "watchOS™ operating systems, iCloud®, Apple Pay®",
+          "distance": 12,
+          "file": "公司/苹果/公告/markdown/2015/1028_0001193125-15-356351_10_K_10_K_FORM_10_K_((Period_2015_09_26)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2014-07-beats-acquisition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2014-07-31",
+      "title": "收购 Beats Electronics 与 Beats Music（苹果史上最大规模并购）",
+      "summary": "苹果于 2014-07-31 完成对 Beats Electronics（耳机音频硬件）与 Beats Music（流媒体音乐服务）的收购，并向原股东发行约 510 万股限制性普通股（现金+股权总对价约 30 亿美元），为次年推出 Apple Music 奠定核心班底与曲库能力。",
+      "quote": "On July 31, 2014, in connection with its acquisitions of Beats Music, LLC and Beats Electronics, LLC (collectively “Beats”), the Company issued approximately 5.1 million shares of its common stock",
+      "impact": "打破苹果历来只做小型技术收购的传统，直接补齐流媒体音乐短板并助推 Services 订阅业务起飞。",
+      "source": {
+        "doc": "FY2014 Form 10-K",
+        "ref": "id 0001193125-14-383437"
+      },
+      "citations": [
+        {
+          "label": "FY2014 10-K（2014-07-31 完成收购 Beats Music 与 Beats Electronics）",
+          "short_label": "FY2014 10-K",
+          "announcement_id": "0001193125-14-383437",
+          "start": "On July 31, 2014, in connection with its acquisitions of Beats Music, LLC and Beats Electronics, LLC",
+          "end": "issued approximately 5.1 million shares of its common stock",
+          "distance": 32,
+          "file": "公司/苹果/公告/markdown/2014/1027_0001193125-14-383437_10_K_10_K_(Period_2014_09_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2014-06-stock-split-7for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2014-06-06",
+      "title": "实施 1 拆 7 股票拆细",
+      "summary": "苹果于 2014-06-06 向 2014-06-02 登记在册股东实施 7-for-1 拆股，将股价从 600 美元上方降至约 90 美元区间，随后于 2015 年顺利纳入道琼斯工业平均指数。",
+      "quote": "On June 6, 2014, the Company effected a seven-for-one stock split to shareholders of record as of June 2, 2014.",
+      "impact": "大幅改善流动性并为纳入道指（价格加权指数）扫清障碍。",
+      "source": {
+        "doc": "FY2014 Form 10-K",
+        "ref": "id 0001193125-14-383437"
+      },
+      "citations": [
+        {
+          "label": "FY2014 10-K Item 5（2014-06-06 实施 1 拆 7 拆股）",
+          "short_label": "FY2014 10-K",
+          "announcement_id": "0001193125-14-383437",
+          "start": "On June 6, 2014, the Company effected a seven-for-one stock split",
+          "end": "shareholders of record as of June 2, 2014.",
+          "distance": 2,
+          "file": "公司/苹果/公告/markdown/2014/1027_0001193125-14-383437_10_K_10_K_(Period_2014_09_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2014-03-cfo-maestri",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2014-03-04",
+      "title": "CFO 交接：Peter Oppenheimer 宣布退休，Luca Maestri 接任",
+      "summary": "苹果于 2014-03-04 宣布效力多年的 CFO Peter Oppenheimer 将于 2014 年 9 月底退休，由财务副总裁 Luca Maestri 接任 CFO（Maestri 随后执掌苹果财务十年直至 2025-01-01 交棒 Kevan Parekh）。",
+      "quote": "On March 4, 2014, Apple Inc. (the “Company”) announced that Peter Oppenheimer, the Company’s Senior Vice President, Chief Financial Officer, will retire at the end of September 2014.",
+      "impact": "开启 Luca Maestri 十年财务时代，主导构建了苹果发债回购与“净现金中性”的现代资本架构。",
+      "source": {
+        "doc": "2014-03-05 Form 8-K",
+        "ref": "id 0001193125-14-084697"
+      },
+      "citations": [
+        {
+          "label": "2014-03-05 8-K Item 5.02（Peter Oppenheimer 退休与 CFO 交接）",
+          "short_label": "2014-03 8-K",
+          "announcement_id": "0001193125-14-084697",
+          "start": "On March 4, 2014, Apple Inc. (the “Company”) announced that Peter Oppenheimer",
+          "end": "will retire",
+          "distance": 55,
+          "file": "公司/苹果/公告/markdown/2014/0305_0001193125-14-084697_8_K_8_K_(Period_2014_02_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312514084697/d684095d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2012-03-capital-return",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2012-03-19",
+      "title": "重启季度现金分红并启动首个 100 亿美元股票回购计划",
+      "summary": "库克上任半年后打破乔布斯时代不分红传统：FY2012 Q4 起派发每股 $2.65 季度现金股息（拆股前），并由董事会批准自 FY2013 起执行为期三年的 100 亿美元股票回购计划，开启苹果长期股东回报纪元。",
+      "quote": "During the fourth quarter of 2012, the Company paid a quarterly dividend of $2.65 per share... the Company’s Board of Directors authorized a program to repurchase up to $10 billion of the Company’s common stock beginning in 2013.",
+      "impact": "确立现金分红 + 持续回购双轨股东回报机制，成为此后十余年吸引长线价值资金的核心锚。",
+      "source": {
+        "doc": "FY2012 Form 10-K",
+        "ref": "id 0001193125-12-444068"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（重启季度分红每股 $2.65）",
+          "short_label": "FY2012 10-K分红",
+          "announcement_id": "0001193125-12-444068",
+          "start": "During the fourth quarter of 2012, the Company paid a quarterly dividend of $2.65 per share",
+          "end": "subject to declaration by its Board of Directors.",
+          "distance": 45,
+          "file": "公司/苹果/公告/markdown/2012/1031_0001193125-12-444068_10_K_10_K_FORM_10_K_((Period_2012_09_29)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm"
+        },
+        {
+          "label": "FY2012 10-K（首个 100 亿美元股票回购授权）",
+          "short_label": "FY2012 10-K回购",
+          "announcement_id": "0001193125-12-444068",
+          "start": "authorized a program to repurchase up to $10 billion of the Company’s common stock beginning in 2013.",
+          "end": "over a three-year period",
+          "distance": 42,
+          "file": "公司/苹果/公告/markdown/2012/1031_0001193125-12-444068_10_K_10_K_FORM_10_K_((Period_2012_09_29)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2011-08-cook-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2011-08-24",
+      "title": "Tim Cook 接任苹果 CEO 并进入董事会（开启十五年库克时代）",
+      "summary": "2011 年 8 月，自 2005 年起担任 COO 的 Tim Cook 正式接替 Steve Jobs 出任苹果首席执行官并获任董事，开启长达 15 年（2011–2026）的库克时代，带领苹果市值从约 3,500 亿美元攀升至逾 4 万亿美元。",
+      "quote": "From 2005 until his appointment as Chief Executive Officer in August 2011, Mr. Cook served as the Company’s Chief Operating Officer.",
+      "impact": "苹果从天才创始人驱动成功转型为全球供应链、生态复利与资本回报的顶级平台巨头。",
+      "source": {
+        "doc": "2012 DEF 14A Proxy Statement",
+        "ref": "id 0001193125-12-006704"
+      },
+      "citations": [
+        {
+          "label": "2012 DEF 14A（Tim Cook 于 2011 年 8 月出任 CEO 并进入董事会）",
+          "short_label": "2012 DEF 14A",
+          "announcement_id": "0001193125-12-006704",
+          "start": "was appointed as a director in August 2011.",
+          "end": "served as the Company’s Chief Operating Officer.",
+          "distance": 70,
+          "file": "公司/苹果/公告/markdown/2012/0109_0001193125-12-006704_DEF_14A_DEF_14A_DEFINITIVE_PROXY_STATEMENT_(.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312512006704/d275281ddef14a.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2010-04-ipad-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2010-04-03",
+      "title": "初代 iPad 上市，发售仅五个月即贡献全年 8% 营收",
+      "summary": "苹果于 2010 年 4 月在美国发售初代 iPad 并迅速拓展至 26 个国家，发售仅五个月即占 FY2010 总净销售额的 8%，成功开辟平板电脑新赛道。",
+      "quote": "iPad was released in the U.S. in April 2010 and in various other countries over the remainder of 2010... Net sales of iPad and related products and services accounted for 8% of the Company’s total net sales for 2010",
+      "impact": "进一步扩大 iOS 生态设备基数，确立苹果在手机与 PC 之外的第三大硬件支柱。",
+      "source": {
+        "doc": "FY2010 Form 10-K",
+        "ref": "id 0001193125-10-238044"
+      },
+      "citations": [
+        {
+          "label": "FY2010 10-K（2010-04 iPad 上市即占全年总营收 8%）",
+          "short_label": "FY2010 10-K",
+          "announcement_id": "0001193125-10-238044",
+          "start": "iPad was released in the U.S. in April 2010",
+          "end": "accounted for 8% of the Company’s total net sales for 2010",
+          "distance": 284,
+          "file": "公司/苹果/公告/markdown/2010/1027_0001193125-10-238044_10_K_10_K_FOR_THE_FISCAL_YEAR_ENDED_SEPTEMBE.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2009-07-schmidt-resign",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2009-07-31",
+      "title": "Google CEO Eric Schmidt 辞任苹果董事（Android 与 iOS 正式分道扬镳）",
+      "summary": "2006-08-29 加入苹果董事会的 Google CEO Eric Schmidt 于 2009-07-31 正式辞去苹果董事职务，标志着两家科技巨头随 Android 与 Chrome OS 推出而由盟友转为移动操作系统直接竞争对手。",
+      "quote": "On August 29, 2006, Apple Computer, Inc. (the “Company”) appointed Dr. Eric Schmidt to its Board of Directors... Dr. Eric Schmidt resigned from the Board of Directors of Apple Inc. effective July 31, 2009.",
+      "impact": "移动互联网双寡头（iOS vs Android）竞争格局正式定型。",
+      "source": {
+        "doc": "2006-09-01 8-K & 2009-08-04 8-K",
+        "ref": "id 0001104659-06-058808 / 0001181431-09-037492"
+      },
+      "citations": [
+        {
+          "label": "2006-09-01 8-K Item 5.02（Eric Schmidt 加入苹果董事会）",
+          "short_label": "2006-09 8-K",
+          "announcement_id": "0001104659-06-058808",
+          "start": "On August 29, 2006, Apple Computer, Inc. (the “Company”) appointed Dr. Eric Schmidt",
+          "end": "to its Board of Directors",
+          "distance": 0,
+          "file": "公司/苹果/公告/markdown/2006/0901_0001104659-06-058808_8_K_8_K_CURRENT_REPORT_OF_MATERIAL_EVENTS_OR.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000110465906058808/a06-19081_18k.htm"
+        },
+        {
+          "label": "2009-08-04 8-K Item 5.02（Eric Schmidt 辞任苹果董事）",
+          "short_label": "2009-08 8-K",
+          "announcement_id": "0001181431-09-037492",
+          "start": "Dr. Eric Schmidt resigned from the Board of Directors of Apple Inc. effective July 31, 2009.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/苹果/公告/markdown/2009/0804_0001181431-09-037492_8_K_8_K_FORM_8_K;_E._SCHMIDT_RESIGNATION_((P.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000118143109037492/rrd249632.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2009-01-jobs-medical-leave",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2009-01-14",
+      "title": "Steve Jobs 宣布医疗休假，COO Tim Cook 首次全面主持日常运营",
+      "summary": "苹果于 2009-01-14 发布公告，CEO Steve Jobs 休医疗假至 2009 年 6 月底，期间由 COO Tim Cook 负责公司日常运营，成为此后 CEO 继任的实战预演。",
+      "quote": "On January 14, 2009, Apple Inc. (\"Apple\") issued a media advisory announcing Chief Executive Officer Steve Jobs's medical leave of absence until the end of June.",
+      "impact": "首次公开验证了 Tim Cook 独立掌舵苹果日常经营的能力，降低了创始人健康风险引发的治理折价。",
+      "source": {
+        "doc": "2009-01-16 Form 8-K",
+        "ref": "id 0001181431-09-003017"
+      },
+      "citations": [
+        {
+          "label": "2009-01-16 8-K Item 5.02（Steve Jobs 医疗休假公告）",
+          "short_label": "2009-01 8-K",
+          "announcement_id": "0001181431-09-003017",
+          "start": "announcing Chief Executive Officer Steve Jobs's medical leave of absence until the end of June.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/苹果/公告/markdown/2009/0116_0001181431-09-003017_8_K_8_K_FORM_8_K_APPLE_MEDIA_ADVISORY_((Peri.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000118143109003017/rrd229456.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2007-01-iphone-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2007-01-09",
+      "title": "发布初代 iPhone 并更名 Apple Inc.，开启智能手机与移动互联网时代",
+      "summary": "2007 年 1 月，苹果正式发布集移动电话、触控宽屏 iPod 与互联网通信于一体的初代 iPhone（采用 Multi-Touch 多点触控界面），同年公司法定名称由「Apple Computer, Inc.」简化为「Apple Inc.」，宣告从电脑公司全面跃迁为消费电子与移动生态巨头。",
+      "quote": "In January 2007, the Company announced iPhone™, a handheld device that combines in a single product a mobile phone, a widescreen iPod with touch controls, and an Internet communications device.",
+      "impact": "苹果历史上最具决定性的产品拐点，奠定了此后近二十年全球最赚钱硬件单品与 iOS 生态帝国的基石。",
+      "source": {
+        "doc": "FY2007 Form 10-K",
+        "ref": "id 0001047469-07-009340"
+      },
+      "citations": [
+        {
+          "label": "FY2007 10-K Item 1（2007-01 发布初代 iPhone 与多点触控革命）",
+          "short_label": "FY2007 10-K",
+          "announcement_id": "0001047469-07-009340",
+          "start": "In January 2007, the Company announced iPhone™, a handheld device that combines",
+          "end": "control the device with a touchscreen.",
+          "distance": 163,
+          "file": "公司/苹果/公告/markdown/2007/1115_0001047469-07-009340_10_K_10_K_(Period_2007_09_29).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2005-10-cook-coo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2005-10-14",
+      "title": "任命 Tim Cook 为首席运营官（COO）",
+      "summary": "1998 年加入苹果的全球销售与运营执行副总裁 Timothy D. Cook（时年 44 岁）于 2005-10-14 正式获任首席运营官（COO），成为乔布斯核心副手。",
+      "quote": "On October 14, 2005, Apple Computer, Inc. (\"Apple\"), announced the appointment of Timothy D. Cook, Executive Vice President, Worldwide Sales and Operations, as Chief Operating Officer.",
+      "impact": "确立了乔布斯主产品设计、库克主全球供应链与运营的黄金搭档格局。",
+      "source": {
+        "doc": "2005-10-14 Form 8-K",
+        "ref": "id 0001181431-05-056604"
+      },
+      "citations": [
+        {
+          "label": "2005-10-14 8-K Item 5.02（任命 Timothy D. Cook 为 COO）",
+          "short_label": "2005-10 8-K",
+          "announcement_id": "0001181431-05-056604",
+          "start": "announced the appointment of Timothy D. Cook, Executive Vice President",
+          "end": "as Chief Operating Officer.",
+          "distance": 29,
+          "file": "公司/苹果/公告/markdown/2005/1014_0001181431-05-056604_8_K_8_K_(Period_2005_10_14).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000118143105056604/rrd94436.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2005-06-intel-transition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2005-06-06",
+      "title": "宣布 Mac 全面从 PowerPC 转向 Intel 处理器（配 Rosetta 转译）并完成 1 拆 2 拆股",
+      "summary": "2005 年 6 月苹果宣布 Macintosh 电脑将全面切换至 Intel 处理器（计划 2006 年 6 月起出货、2007 年底前完成全线切换，并推出 Rosetta 转译技术）；同年 2 月 28 日实施 2-for-1 拆股。",
+      "quote": "In June 2005, the Company announced its plan to begin using Intel microprocessors in its Macintosh computers... complete the transition of all of its Macintosh computers to Intel microprocessors by the end of calendar year 2007.",
+      "impact": "打破 PowerPC 性能与功耗瓶颈，推动 Mac 市占率重回增长轨道，也展现了苹果跨架构迁移的工程执行力（为 15 年后转向自研 Apple silicon 埋下方法论伏笔）。",
+      "source": {
+        "doc": "FY2005 Form 10-K",
+        "ref": "id 0001104659-05-058421"
+      },
+      "citations": [
+        {
+          "label": "FY2005 10-K Item 1（2005-06 宣布 Mac 全面转向 Intel 处理器）",
+          "short_label": "FY2005 10-K架构",
+          "announcement_id": "0001104659-05-058421",
+          "start": "In June 2005, the Company announced its plan to begin using Intel microprocessors",
+          "end": "by the end of calendar year 2007.",
+          "distance": 178,
+          "file": "公司/苹果/公告/markdown/2005/1201_0001104659-05-058421_10_K_10_K_ANNUAL_REPORT_PURSUANT_TO_SECTION.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000110465905058421/a05-20674_110k.htm"
+        },
+        {
+          "label": "FY2005 10-K Item 5（2005-02-28 实施 1 拆 2 拆股）",
+          "short_label": "FY2005 10-K拆股",
+          "announcement_id": "0001104659-05-058421",
+          "start": "the Company effected a two-for-one stock split to shareholders of record as of February 18, 2005.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/苹果/公告/markdown/2005/1201_0001104659-05-058421_10_K_10_K_ANNUAL_REPORT_PURSUANT_TO_SECTION.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000110465905058421/a05-20674_110k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2001-10-ipod-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2001-10-23",
+      "title": "推出初代 iPod，开启“硬件 + iTunes 数字内容”消费电子转型",
+      "summary": "2001 年 10 月苹果发布配备 5GB 硬盘、可存储 1,000 首歌曲、与 iTunes 无缝同步的初代 iPod 便携数字音乐播放器，成为苹果走出纯 PC 制造商定位的第一个消费电子爆款。",
+      "quote": "Introduced in October 2001, the original iPod portable digital music player utilized a 5GB hard disk drive allowing it to hold up to 1,000 CD-quality songs in a 6.5 ounce design.",
+      "impact": "首次跑通“爆款消费硬件 + 软件生态（iTunes）”商业模式，为 2007 年 iPhone 爆发积累了供应链、品牌势能与数千万用户。",
+      "source": {
+        "doc": "FY2002 Form 10-K",
+        "ref": "id 0001047469-02-007674"
+      },
+      "citations": [
+        {
+          "label": "FY2002 10-K Item 1（2001-10 推出初代 iPod 数字音乐播放器）",
+          "short_label": "FY2002 10-K",
+          "announcement_id": "0001047469-02-007674",
+          "start": "Introduced in October 2001, the original iPod portable digital music player",
+          "end": "1,000 CD-quality songs in a 6.5 ounce design.",
+          "distance": 45,
+          "file": "公司/苹果/公告/markdown/2002/1219_0001047469-02-007674_10_K_10_K_(Period_2002_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000104746902007674/a2096490z10-k.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2023-05-90b-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2023-05-04",
+      "title": "批准 900 亿美元股票回购授权（延续年度高强度资本回报）",
+      "summary": "董事会于 2023-05-04 批准最高 900 亿美元的普通股回购计划（衔接 2022 年 4 月计划），在消费电子周期放缓阶段稳定每股收益与股东回报。",
+      "quote": "authorized by the Board of Directors to purchase up to $90 billion of the Company’s common stock under a share repurchase program announced on May 4, 2023",
+      "impact": "印证即便在硬件需求平台期，苹果充沛自由现金流仍足以维持近千亿美元级年度回购。",
+      "source": {
+        "doc": "FY2023 Form 10-K",
+        "ref": "id 0000320193-23-000106"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（2023-05-04 批准 900 亿美元股票回购计划）",
+          "short_label": "FY2023 10-K",
+          "announcement_id": "0000320193-23-000106",
+          "start": "authorized by the Board of Directors to purchase up to $90 billion of the Company’s common stock",
+          "end": "announced on May 4, 2023",
+          "distance": 28,
+          "file": "公司/苹果/公告/markdown/2023/1103_0000320193-23-000106_10_K_10_K_(Period_2023_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2016-08-ireland-state-aid-ruling",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2016-08-30",
+      "title": "欧盟裁定爱尔兰给予苹果非法国家援助（State Aid），启动长达八年税务诉讼",
+      "summary": "2016-08-30 欧盟委员会裁定爱尔兰 1991 年与 2007 年税务意见构成对苹果两家爱尔兰子公司的非法国家援助，责令爱尔兰追缴巨额税款（后演进至 2024-09-10 欧洲法院终审确认、苹果计提 102 亿美元净税负闭环）。",
+      "quote": "On August 30, 2016, the European Commission announced its decision that Ireland granted state aid to the Company by providing tax opinions in 1991 and 2007",
+      "impact": "开启跨国科技巨头在欧盟面临系统性税务与监管审查的新阶段。",
+      "source": {
+        "doc": "FY2016 Form 10-K",
+        "ref": "id 0001628280-16-020309"
+      },
+      "citations": [
+        {
+          "label": "FY2016 10-K（2016-08-30 欧盟委员会爱尔兰国家援助税务裁定）",
+          "short_label": "FY2016 10-K",
+          "announcement_id": "0001628280-16-020309",
+          "start": "On August 30, 2016, the European Commission announced its decision that Ireland granted state aid",
+          "end": "State Aid Decision",
+          "distance": 134,
+          "file": "公司/苹果/公告/markdown/2016/1026_0001628280-16-020309_10_K_10_K_(Period_2016_09_24).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm"
+        }
+      ]
+    },
+    {
+      "id": "aapl-2003-04-itunes-music-store",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2003-04-28",
+      "title": "上线 iTunes Music Store，奠定苹果数字内容商店与 Services 商业原型",
+      "summary": "苹果在 FY2003 推出在线数字音乐商店 iTunes Music Store，打通互联网付费购买音乐与 iPod 硬件同步闭环，成为此后 App Store 与千亿美元级 Services 生态的起点。",
+      "quote": "iTunes® digital music management software and the iTunes Music Store, a service that consumers may use to purchase music over the Internet.",
+      "impact": "首次跑通线上数字内容分发与支付账户体系，为 2008 年 App Store 爆发奠定底层账户与商业基础设施。",
+      "source": {
+        "doc": "FY2003 Form 10-K",
+        "ref": "id 0001047469-03-041604"
+      },
+      "citations": [
+        {
+          "label": "FY2003 10-K（iTunes Music Store 线上数字音乐商店上线）",
+          "short_label": "FY2003 10-K",
+          "announcement_id": "0001047469-03-041604",
+          "start": "iTunes® digital music management software and the iTunes Music Store",
+          "end": "purchase music over the Internet.",
+          "distance": 30,
+          "file": "公司/苹果/公告/markdown/2003/1219_0001047469-03-041604_10_K_10_K_(Period_2003_09_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/320193/000104746903041604/a2124888z10-k.htm"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
