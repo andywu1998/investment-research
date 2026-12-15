@@ -1,0 +1,19 @@
+{
+  "name_zh": "微软",
+  "name_hans": "微软",
+  "name_en": "Microsoft Corporation",
+  "code": "MSFT",
+  "exchange": "NASDAQ",
+  "sec_cik": "0000789019",
+  "listing_date": "1986-03-13",
+  "industry": "云计算（Azure）/ 企业软件（Microsoft 365）/ AI 基础设施与 Copilot / 游戏（Xbox & 动视暴雪）",
+  "website": "https://www.microsoft.com",
+  "ir_page": "https://www.microsoft.com/en-us/investor",
+  "notes": "美股（MSFT.US / NASDAQ）。SEC EDGAR CIK=0000789019。默认收录 1994-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "微软",
+    "MSFT",
+    "MSFT.US",
+    "MICROSOFT CORP"
+  ]
+}

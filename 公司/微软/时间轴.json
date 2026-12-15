@@ -1,0 +1,750 @@
+{
+  "company": {
+    "name": "微软",
+    "code": "MSFT.US",
+    "exchange": "NASDAQ",
+    "industry": "云计算（Azure）/ 企业软件（Microsoft 365）/ AI 基础设施与 Copilot / 游戏（Xbox & 动视暴雪）"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "msft-2034-datacenter-leases",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-28",
+      "ddl": "2034",
+      "title": "3,646 亿美元尚未起租数据中心租赁承诺（FY2027–FY2034 陆续起租）",
+      "summary": "截至 2026-09-30，微软已签署但尚未起租的额外租赁承诺高达 3,646 亿美元（主要为 AI 与云计算数据中心），将于 FY2027 至 FY2034 陆续起租，租期 1–20 年，构成未来十年刚性算力基建交付底座。",
+      "quote": "had additional leases, primarily for datacenters, that had not yet commenced of $364.6 billion, with some arrangements subject to certain contractual conditions being met. These leases will commence between fiscal year 2027 and fiscal year 2034 with lease terms of 1 year to 20 years.",
+      "impact": "与谷歌超 8,000 亿美元供应链锁单相呼应，微软以 3,646 亿美元未起租数据中心锁定长期 AI 算力供给；折旧与租赁摊销节奏将成为未来 5 年云毛利率核心变量。",
+      "source": {
+        "doc": "Q1 FY2027 Form 10-Q",
+        "ref": "id 0001193125-26-436133"
+      },
+      "citations": [
+        {
+          "label": "Q1 FY2027 10-Q Note 12（3,646 亿美元未起租数据中心租赁承诺，FY2027–FY2034 起租）",
+          "short_label": "Q1FY27 10-Q",
+          "announcement_id": "0001193125-26-436133",
+          "start": "additional leases, primarily for datacenters, that had not yet commenced of $364.6 billion",
+          "end": "fiscal year 2034 with lease terms of 1 year to 20 years.",
+          "distance": 114
+        }
+      ]
+    },
+    {
+      "id": "msft-2027q3-rpo-recognition",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-28",
+      "ddl": "2027Q3",
+      "title": "6,830 亿美元剩余履约义务（RPO），预计未来 12 个月确认约 30%（约 2,049 亿）",
+      "summary": "截至 2026-09-30，微软总剩余履约义务（RPO）达 6,830 亿美元（商业 RPO 占 6,770 亿美元，加权平均久期约 2.3 年），公司预计在未来 12 个月（至 2027-09-30）确认约 30% 为营业收入。",
+      "quote": "Revenue allocated to remaining performance obligations, which includes unearned revenue and amounts expected to be invoiced and recognized as revenue in future periods, was $683 billion as of September 30, 2026... We expect to recognize approximately 30% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months",
+      "impact": "近 6,800 亿美元商业云积压订单为 Azure 与 AI 商业化提供极高收入能见度，是检验高强度 AI CapEx 投资回报的核心领先指标。",
+      "source": {
+        "doc": "Q1 FY2027 Form 10-Q",
+        "ref": "id 0001193125-26-436133"
+      },
+      "citations": [
+        {
+          "label": "Q1 FY2027 10-Q（6,830 亿美元 RPO 及未来 12 个月确认约 30% 指引）",
+          "short_label": "Q1FY27 10-Q",
+          "announcement_id": "0001193125-26-436133",
+          "start": "was $683 billion as of September 30, 2026.",
+          "end": "over the next 12 months and the remainder thereafter.",
+          "distance": 317
+        }
+      ]
+    },
+    {
+      "id": "msft-2027-buyback-remaining",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-28",
+      "ddl": "2027",
+      "title": "600 亿美元股票回购计划尚余 377 亿美元可用额度",
+      "summary": "2024-09-16 获批、2025 年 4 月启动的 600 亿美元股票回购计划无固定到期日，截至 2026-09-30 尚余 377 亿美元额度待执行。",
+      "quote": "approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, has no expiration date, and may be terminated at any time. As of September 30, 2026, $37.7 billion remained of this $60.0 billion share repurchase program.",
+      "impact": "在单季现金 CapEx 飙升至 394 亿美元的背景下，剩余 377 亿美元回购额度的执行节奏将直观反映资本开支与股东回报之间的资金平衡。",
+      "source": {
+        "doc": "Q1 FY2027 Form 10-Q",
+        "ref": "id 0001193125-26-436133"
+      },
+      "citations": [
+        {
+          "label": "Q1 FY2027 10-Q（600 亿美元回购计划截至 2026-09-30 尚余 377 亿美元）",
+          "short_label": "Q1FY27 10-Q",
+          "announcement_id": "0001193125-26-436133",
+          "start": "authorizing up to $60.0 billion in share repurchases.",
+          "end": "$37.7 billion remained of this $60.0 billion share repurchase program.",
+          "distance": 116
+        }
+      ]
+    },
+    {
+      "id": "msft-2027-irs-tax-dispute",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-07-29",
+      "ddl": "2027",
+      "title": "美国国税局（IRS）289 亿美元历史税款补缴争议持续申诉",
+      "summary": "针对 IRS 于 2023 年发出的 289 亿美元附加税款（另加滞纳金与利息）调整通知，微软仍在行政上诉与潜在诉讼程序中积极抗辩；最终裁决若与账面计提存在差异将影响当期净利润。",
+      "quote": "seeking an additional tax payment of $28.9 billion plus penalties and interest. The final resolution of the proposed adjustments, and other audits or litigation, may differ from the amounts recorded in our consolidated financial statements",
+      "impact": "美国企业史上最大单笔跨境转让定价税务争议之一，虽预计耗时多年且微软已作部分拨备，但仍是资产负债表外不可忽视的或有事项。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0001193125-26-323660"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（IRS 289 亿美元补税通知及或有影响披露）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001193125-26-323660",
+          "start": "seeking an additional tax payment of $28.9 billion plus penalties and interest.",
+          "end": "adversely affect our results of operations",
+          "distance": 140
+        }
+      ]
+    },
+    {
+      "id": "msft-2026-10-openai-related-party-capex",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-28",
+      "title": "Q1 FY2027 披露 OpenAI 约 24% 权益及单季 100 亿美元关联收入，单季 CapEx 翻倍至 394 亿",
+      "summary": "Q1 FY2027（截至 2026-09-30）总营收 922.79 亿美元（同比 +18.8%）。微软按权益法核算持有 OpenAI 约 24% 转换后权益（累计资金承诺 130 亿美元），并在 ASC 850 关联方口径下披露单季来自 OpenAI 的商业协议收入达 100 亿美元（应收账款 72 亿美元）；同期单季资本开支（Additions to property and equipment）翻倍至 393.67 亿美元（上年同期 193.94 亿美元）。",
+      "quote": "We have an investment accounted for under the equity method that represents an approximate 24% interest on an as-converted basis... For the three months ended September 30, 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $10.0 billion.",
+      "impact": "首次以关联方硬口径定量揭示 OpenAI 对微软云收入与算力 CapEx 的巨大拉动：单季 100 亿美元 OpenAI 商业收入与年化超 1,500 亿美元级资本开支双双刷新行业认知。",
+      "source": {
+        "doc": "Q1 FY2027 Form 10-Q",
+        "ref": "id 0001193125-26-436133"
+      },
+      "citations": [
+        {
+          "label": "Q1 FY2027 10-Q（OpenAI 24% 权益法持股、单季 100 亿美元商业收入与 130 亿美元承诺）",
+          "short_label": "Q1FY27 OpenAI",
+          "announcement_id": "0001193125-26-436133",
+          "start": "represents an approximate 24% interest on an as-converted basis.",
+          "end": "Accounts receivable from OpenAI as of September 30, 2026",
+          "distance": 375
+        },
+        {
+          "label": "Q1 FY2027 10-Q 现金流量表（单季资本开支 393.67 亿美元，同比翻倍）",
+          "short_label": "Q1FY27 CapEx",
+          "announcement_id": "0001193125-26-436133",
+          "start": "Additions to property and equipment",
+          "end": "(19,394)",
+          "distance": 8
+        }
+      ]
+    },
+    {
+      "id": "msft-2026-07-fy26-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-07-29",
+      "title": "FY2026 营收破 3,318 亿美元、净利 1,337 亿，Microsoft Cloud 达 2,144 亿美元（Azure +41%）",
+      "summary": "FY2026（截至 2026-06-30）总营收达 3,318.39 亿美元（同比 +17.8%），营业利润 1,552.37 亿美元，净利润 1,337.49 亿美元；Microsoft Cloud 收入同比增 27% 至 2,144 亿美元，Azure 及其他云服务增速飙升至 41%，商业 RPO 同比激增 84% 至 6,780 亿美元。",
+      "quote": "Microsoft Cloud revenue increased 27% to $214.4 billion. Commercial remaining performance obligation increased 84% to $678 billion... Azure and other cloud services revenue increased 41%.",
+      "impact": "标志着 AI 算力与 Copilot 商业化彻底转化为超大规模云增速重加速，Azure 41% 增速与 1,337 亿美元净利润确立微软全球企业级 AI 基础设施霸主地位。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0001193125-26-323660"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K 经营亮点（Microsoft Cloud 2,144 亿、商业 RPO 6,780 亿、Azure +41%）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001193125-26-323660",
+          "start": "Microsoft Cloud revenue increased 27% to $214.4 billion.",
+          "end": "Azure and other cloud services revenue increased 41%.",
+          "distance": 223
+        }
+      ]
+    },
+    {
+      "id": "msft-2024-09-60b-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-09-16",
+      "title": "董事会批准新一轮 600 亿美元股票回购计划",
+      "summary": "继 2021-09-14 批准的 600 亿美元回购计划执行完毕后，微软董事会于 2024-09-16 再次批准高达 600 亿美元的无固定到期日回购计划（于 2025 年 4 月启动执行）。",
+      "quote": "On September 16, 2024, our Board of Directors approved a share repurchase program authorizing up to $60.0 billion in share repurchases. This share repurchase program commenced in April 2025, following completion of the program approved on September 14, 2021",
+      "impact": "在 AI 基础设施投资大周期中坚持常态化回购与稳定分红，向长线股东传递自由现金流信心。",
+      "source": {
+        "doc": "FY2025 Form 10-K",
+        "ref": "id 0000950170-25-100235"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（2024-09-16 批准新一轮 600 亿美元股票回购授权）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000950170-25-100235",
+          "start": "On September 16, 2024, our Board of Directors approved a share repurchase program",
+          "end": "approved on September 14, 2021",
+          "distance": 124
+        }
+      ]
+    },
+    {
+      "id": "msft-2023-10-activision-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2023-10-13",
+      "title": "动视暴雪（Activision Blizzard）收购闭环：历经 21 个月全球反垄断拉锯终以 754 亿美元交割",
+      "summary": "继 2022 年 1 月宣布以 687 亿美元（净现金口径）协议收购动视暴雪、历经美国 FTC 禁令诉讼与英国 CMA 审查（通过向育碧剥离云游戏流媒体权益获批）后，微软于 2023-10-13 正式完成交割，总收购对价 754 亿美元（主要以现金支付），并入「More Personal Computing」分部。",
+      "quote": "In January 2022 we announced a definitive agreement to acquire Activision Blizzard, Inc. for $68.7 billion... On October 13, 2023, we completed our acquisition of Activision Blizzard for a total purchase price of $75.4 billion, consisting primarily of cash.",
+      "impact": "微软史上及全球游戏行业史上最大规模并购；将《使命召唤》《魔兽世界》《糖果传奇》纳入 Xbox 与 Game Pass 生态，重塑全球游戏内容格局。",
+      "source": {
+        "doc": "FY2022 10-K & FY2024 10-K",
+        "ref": "id 0001564590-22-026876 / 0000950170-24-087843"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（2022-01 宣布 687 亿美元收购动视暴雪协议）",
+          "short_label": "FY22 10-K签约",
+          "announcement_id": "0001564590-22-026876",
+          "start": "In January 2022 we announced a definitive agreement to acquire Activision Blizzard, Inc. for $68.7 billion.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2024 10-K（2023-10-13 完成动视暴雪交割，总收购价 754 亿美元）",
+          "short_label": "FY24 10-K交割",
+          "announcement_id": "0000950170-24-087843",
+          "start": "On October 13, 2023, we completed our acquisition of Activision Blizzard",
+          "end": "total purchase price of $75.4 billion, consisting primarily of cash.",
+          "distance": 4
+        }
+      ]
+    },
+    {
+      "id": "msft-2022-03-nuance-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-03-04",
+      "title": "以 188 亿美元完成收购语音与医疗 AI 龙头 Nuance Communications",
+      "summary": "微软于 2022-03-04 完成对对话式 AI 与医疗云软件公司 Nuance Communications 的收购（现金对价 188 亿美元，含承担债务企业价值约 197 亿美元），深度切入医疗行业垂直云与语音 AI 场景。",
+      "quote": "Nuance Communications, Inc. for $18.8 billion.",
+      "impact": "为微软在医疗垂直领域商业化 Copilot（DAX Copilot）与行业云奠定客户入口与数据壁垒。",
+      "source": {
+        "doc": "FY2022 Form 10-K",
+        "ref": "id 0001564590-22-026876"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（188 亿美元完成收购 Nuance Communications）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0001564590-22-026876",
+          "start": "Nuance Communications, Inc. for $18.8 billion.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2021-06-nadella-chairman",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2021-06-16",
+      "title": "Satya Nadella 兼任微软董事会主席，John W. Thompson 转任首席独立董事",
+      "summary": "微软独立董事于 2021-06-16 一致选举 CEO Satya Nadella 兼任董事会主席（Board Chair），原董事长 John W. Thompson 转任首席独立董事。",
+      "quote": "On June 16, 2021, Microsoft Corporation (the “Company”) announced that the independent members of the Company’s board of directors unanimously elected chief executive officer Satya Nadella to the role of board chair and John W. Thompson to the role of lead independent director.",
+      "impact": "在纳德拉带领微软市值突破 2 万亿美元后进一步集中战略决策权，为随后押注 OpenAI 与生成式 AI 浪潮提供极高治理效率。",
+      "source": {
+        "doc": "2021-06-17 Form 8-K",
+        "ref": "id 0001193125-21-192783"
+      },
+      "citations": [
+        {
+          "label": "2021-06-17 8-K（Satya Nadella 全票获选董事会主席）",
+          "short_label": "2021-06 8-K",
+          "announcement_id": "0001193125-21-192783",
+          "start": "unanimously elected chief executive officer Satya Nadella to the role of board chair",
+          "end": "John W. Thompson to the role of",
+          "distance": 3
+        }
+      ]
+    },
+    {
+      "id": "msft-2020-03-gates-resign-board",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2020-03-13",
+      "title": "联合创始人 Bill Gates 辞任微软董事会董事，彻底告别公司治理层",
+      "summary": "2020-03-13，微软联合创始人 Bill Gates 正式辞去微软董事会职务（继续担任 CEO 技术顾问），彻底完成 2000 年卸任 CEO → 2008 年退出日常管理 → 2014 年卸任董事长 → 2020 年退出董事会的二十年渐进退出闭环。",
+      "quote": "Bill Gates, co-founder and member of the Board of Directors of Microsoft, resigned from the Board effective March 13, 2020.",
+      "impact": "创始人时代彻底画上句号，现代职业经理人治理体系完全成熟。",
+      "source": {
+        "doc": "2020-03-13 Form 8-K",
+        "ref": "id 0001193125-20-073072"
+      },
+      "citations": [
+        {
+          "label": "2020-03-13 8-K Item 5.02（Bill Gates 辞任微软董事）",
+          "short_label": "2020-03 8-K",
+          "announcement_id": "0001193125-20-073072",
+          "start": "Bill Gates, co-founder and member of the Board of Directors of Microsoft, resigned from the Board effective March 13, 2020.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2018-10-github-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2018-10-25",
+      "title": "以 75 亿美元全股票对价完成收购全球最大代码托管平台 GitHub",
+      "summary": "微软于 2018-10-25 完成对 GitHub, Inc. 的收购（总对价 75 亿美元），将全球数千万开源与企业开发者纳入微软生态。",
+      "quote": "On October 25, 2018, we completed our acquisition of GitHub, Inc. (“GitHub”), a service that millions of developers around the world rely on to write code together.",
+      "impact": "极具前瞻性的战略并购：不仅扭转了微软历史上对开源生态的对立形象，更成为日后推出 GitHub Copilot（全球首个现象级 AI 编程付费产品）的绝对入口。",
+      "source": {
+        "doc": "FY2019 Form 10-K",
+        "ref": "id 0001564590-19-027952"
+      },
+      "citations": [
+        {
+          "label": "FY2019 10-K（2018-10-25 完成 75 亿美元收购 GitHub）",
+          "short_label": "FY2019 10-K",
+          "announcement_id": "0001564590-19-027952",
+          "start": "On October 25, 2018, we completed our acquisition of GitHub, Inc.",
+          "end": "write code together.",
+          "distance": 65
+        }
+      ]
+    },
+    {
+      "id": "msft-2016-12-linkedin-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2016-12-08",
+      "title": "以 270 亿美元完成收购全球最大职场社交网络 LinkedIn",
+      "summary": "微软于 2016-12-08 完成对 LinkedIn Corporation 的全现金收购（总收购价 270 亿美元），与 Office 365 和 Dynamics 365 形成企业级职业图谱协同。",
+      "quote": "On December 8, 2016, we completed our acquisition of LinkedIn Corporation, the world’s largest professional network on the Internet... completed our acquisition of LinkedIn for $27.0 billion.",
+      "impact": "纳德拉任内第一笔超大规模成功并购，与此前诺基亚并购惨败形成鲜明对比，长期贡献稳定高毛利增长。",
+      "source": {
+        "doc": "FY2017 Form 10-K",
+        "ref": "id 0001564590-17-014900"
+      },
+      "citations": [
+        {
+          "label": "FY2017 10-K（2016-12-08 完成 270 亿美元收购 LinkedIn）",
+          "short_label": "FY2017 10-K",
+          "announcement_id": "0001564590-17-014900",
+          "start": "On December 8, 2016, we completed our acquisition of LinkedIn Corporation",
+          "end": "accelerate the growth of Office 365, Dynamics 365, and LinkedIn.",
+          "distance": 77
+        }
+      ]
+    },
+    {
+      "id": "msft-2016-07-three-segments",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2016-07-28",
+      "title": "FY2016 分部口径重构：确立三大核心支柱（生产力/智能云/更多个人计算）",
+      "summary": "纳德拉主导重构微软财报分部架构，自 FY2016 起确立三大报告分部——Productivity and Business Processes（Office/Dynamics）、Intelligent Cloud（Azure/Server）、More Personal Computing（Windows/Xbox/Surface/Search），沿用至今逾十年。",
+      "quote": "based on our new segments, Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.",
+      "impact": "将“智能云（Intelligent Cloud）”独立为资本市场最核心的观察窗口，极大提升了 Azure 增长曲线的透明度与估值重估效率。",
+      "source": {
+        "doc": "FY2016 Form 10-K",
+        "ref": "id 0001193125-16-662209"
+      },
+      "citations": [
+        {
+          "label": "FY2016 10-K Item 1（重构为 Productivity / Intelligent Cloud / More Personal Computing 三大分部）",
+          "short_label": "FY2016 10-K",
+          "announcement_id": "0001193125-16-662209",
+          "start": "based on our new segments, Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2015-07-nokia-impairment-exit",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-07-31",
+      "title": "诺基亚手机并购惨败闭环：FY2015 计提 75 亿美元减值+25 亿重组，次年剥离功能机",
+      "summary": "2014-04-25 刚完成收购诺基亚设备与服务业务（NDS）仅一年，纳德拉果断止损：FY2015 确认 75 亿美元手机硬件商誉及资产减值与 25 亿美元重组费用（合计拉低营业利润与净利 100 亿美元、稀释 EPS $1.15），并于 2016 年 11 月完成功能机业务出售，彻底退出消费级智能手机硬件赛道。",
+      "quote": "Includes $7.5 billion of goodwill and asset impairment charges related to Phone Hardware, and $2.5 billion of integration and restructuring expenses... which decreased fiscal year 2015 operating income and net income by $10.0 billion... completed the sale of our feature phone business.",
+      "impact": "纳德拉“壮士断腕”的标志性一战：承认在移动操作系统败局，将资源与资本全部集中至云计算（Azure）与跨平台 SaaS（Office 365），彻底改写微软命运。",
+      "source": {
+        "doc": "FY2014 / FY2015 / FY2017 Form 10-K",
+        "ref": "id 0001193125-15-272806"
+      },
+      "citations": [
+        {
+          "label": "FY2014 10-K（2014-04-25 完成收购诺基亚设备与服务业务 NDS）",
+          "short_label": "FY14 10-K收购",
+          "announcement_id": "0001193125-14-289961",
+          "start": "On April 25, 2014, we completed the transaction to acquire substantially all of Nokia Corporation’s",
+          "end": "Phone Hardware segment.",
+          "distance": 87
+        },
+        {
+          "label": "FY2015 10-K（计提 75 亿美元减值 + 25 亿美元重组费用，合计 100 亿美元）",
+          "short_label": "FY15 10-K减值",
+          "announcement_id": "0001193125-15-272806",
+          "start": "Includes $7.5 billion of goodwill and asset impairment charges related to Phone Hardware",
+          "end": "net income by $10.0 billion and diluted earnings per share",
+          "distance": 149
+        },
+        {
+          "label": "FY2017 10-K（2016-11 完成功能机业务出售剥离）",
+          "short_label": "FY17 10-K剥离",
+          "announcement_id": "0001564590-17-014900",
+          "start": "we completed the sale of our feature phone business.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2014-02-nadella-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2014-02-04",
+      "title": "CEO 换帅闭环：Steve Ballmer 退休离董，云计算负责人 Satya Nadella 出任第三任 CEO",
+      "summary": "继 2013-08-21 鲍尔默宣布退休计划后，微软董事会于 2014-02-04 正式任命云计算与企业事业部负责人 Satya Nadella 为公司第三任 CEO；同年 8 月 19 日鲍尔默辞去董事职务。",
+      "quote": "On August 21, 2013, Steven A. Ballmer, Chief Executive Officer (“CEO”), notified the board of directors... On February 4, 2014, Microsoft Corporation (the “Company”) announced that the board of directors of the Company appointed Satya Nadella as Chief Executive Officer... Steven A. Ballmer resigned from the Microsoft Board of Directors effective August 19, 2014.",
+      "impact": "微软历史上最具价值的治理拐点：纳德拉确立“移动为先、云为先（Mobile-first, Cloud-first）”与开放生态文化，开启长达十余年的市值十倍重估之旅。",
+      "source": {
+        "doc": "2013-08-23 / 2014-02-04 / 2014-08-19 8-K",
+        "ref": "id 0001193125-14-035080"
+      },
+      "citations": [
+        {
+          "label": "2013-08-23 8-K Item 5.02（Steve Ballmer 宣布退休计划）",
+          "short_label": "2013-08 8-K",
+          "announcement_id": "0001193125-13-345446",
+          "start": "On August 21, 2013, Steven A. Ballmer, Chief Executive Officer",
+          "end": "notified the board of directors of Microsoft Corporation",
+          "distance": 8
+        },
+        {
+          "label": "2014-02-04 8-K Item 5.02（任命 Satya Nadella 为首席执行官）",
+          "short_label": "2014-02 8-K",
+          "announcement_id": "0001193125-14-035080",
+          "start": "announced that the board of directors of the Company appointed Satya Nadella as Chief Executive Officer",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2014-08-19 8-K Item 5.02（Steve Ballmer 辞任董事会董事）",
+          "short_label": "2014-08 8-K",
+          "announcement_id": "0001193125-14-314623",
+          "start": "Steven A. Ballmer resigned from the Microsoft Board of Directors effective August 19, 2014.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2013-05-amy-hood-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2013-05-08",
+      "title": "任命 Amy Hood 为首席财务官（微软首位女性 CFO，任职逾十三年）",
+      "summary": "在原 CFO Peter Klein 宣布离任后，微软于 2013-05-08 任命时年 41 岁的商业事业部财务负责人 Amy Hood 出任首席财务官，成为此后纳德拉时代最稳固的财务与资本配置搭档。",
+      "quote": "On May 8, 2013, the Company announced the appointment of Amy Hood, age 41, to serve as chief financial officer",
+      "impact": "Amy Hood 主导了微软从软件买断制向云订阅（SaaS/IaaS）财务模型切换、LinkedIn/GitHub/动视暴雪并购融资以及超大规模 AI 资本开支纪律。",
+      "source": {
+        "doc": "2013-05-13 Form 8-K",
+        "ref": "id 0001193125-13-216952"
+      },
+      "citations": [
+        {
+          "label": "2013-05-13 8-K Item 5.02（任命 Amy Hood 出任 CFO）",
+          "short_label": "2013-05 8-K",
+          "announcement_id": "0001193125-13-216952",
+          "start": "On May 8, 2013, the Company announced the appointment of Amy Hood, age 41, to serve as chief financial",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2011-10-skype-acquisition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2011-10-13",
+      "title": "以 85 亿美元完成收购互联网语音通信平台 Skype",
+      "summary": "微软于 2011-10-13 完成对 Skype 的收购，将其音视频通信能力逐步整合入企业通信体系（后演进为 Microsoft Teams 底座）。",
+      "quote": "We acquired Skype on October 13, 2011, and its results of operations from that date are reflected in our results discussed below.",
+      "impact": "鲍尔默任内标志性海外现金并购，虽 C 端声量逐步减弱，但为企业实时协作与 Teams 奠定了音视频技术积累。",
+      "source": {
+        "doc": "FY2012 Form 10-K",
+        "ref": "id 0001193125-12-316848"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（2011-10-13 完成收购 Skype）",
+          "short_label": "FY2012 10-K",
+          "announcement_id": "0001193125-12-316848",
+          "start": "We acquired Skype on October 13, 2011",
+          "end": "reflected in our results discussed below.",
+          "distance": 41
+        }
+      ]
+    },
+    {
+      "id": "msft-2010-02-windows-azure",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2010-02-01",
+      "title": "公有云平台 Windows Azure 与 SQL Azure 正式商用并纳入核心产品矩阵",
+      "summary": "微软于 FY2010 正式推出公有云平台 Windows Azure 与云数据库 SQL Azure，纳入服务器与工具核心产品线，开启长达十六年的公有云与 AI 基础设施征程。",
+      "quote": "Windows Server operating system; Windows Azure; Microsoft SQL Server; SQL Azure",
+      "impact": "为微软日后打造年收入超 2,100 亿美元的 Microsoft Cloud 帝国埋下最重要的一颗种子。",
+      "source": {
+        "doc": "FY2010 Form 10-K",
+        "ref": "id 0001193125-10-171791"
+      },
+      "citations": [
+        {
+          "label": "FY2010 10-K Item 1（Windows Azure 与 SQL Azure 正式纳入核心产品线）",
+          "short_label": "FY2010 10-K",
+          "announcement_id": "0001193125-10-171791",
+          "start": "Windows Server operating system; Windows Azure; Microsoft SQL Server; SQL Azure",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2006-06-gates-day-to-day-exit",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2006-06-15",
+      "title": "Bill Gates 宣布 2008 年 7 月起退出微软日常运营管理",
+      "summary": "2006-06-15，微软董事长兼首席软件架构师 Bill Gates 宣布启动两年过渡期，自 2008 年 7 月起退出公司全职日常工作，专注于比尔及梅琳达·盖茨基金会慈善事业，保留非执行董事长职务。",
+      "quote": "On June 15, 2006, Microsoft Corporation (“Microsoft”) issued a press release to announce that effective July 2008, Bill Gates, Microsoft’s Chairman and Chief Software Architect, will transition out of a day-to-day role at the company.",
+      "impact": "标志微软日常经营全面进入鲍尔默独立掌舵期。",
+      "source": {
+        "doc": "2006-06-16 Form 8-K",
+        "ref": "id 0001193125-06-131072"
+      },
+      "citations": [
+        {
+          "label": "2006-06-16 8-K（Bill Gates 宣布 2008-07 退出微软日常角色）",
+          "short_label": "2006-06 8-K",
+          "announcement_id": "0001193125-06-131072",
+          "start": "effective July 2008, Bill Gates, Microsoft’s Chairman and Chief Software Architect, will transition out of a day-to-day role",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2004-12-special-dividend",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2004-12-02",
+      "title": "派发每股 $3.00 史诗级特别现金分红（合计 326.4 亿美元）",
+      "summary": "为回馈账面巨额冗余现金，微软于 2004-12-02 向股东派发每股 $3.00 的一次性特别股息，总金额高达 326.4 亿美元，叠加 FY2005 80 亿美元回购，创当时美股史上最大单次现金回馈纪录。",
+      "quote": "special dividend of $3.00 per share, or $32.64 billion, paid on December 2, 2004, and to common stock repurchases of 312 million shares for $8.0 billion during 2005.",
+      "impact": "正式确立微软从高成长无分红软件股向“强劲现金流 + 高股东回报”蓝筹科技巨头的资本定位切换。",
+      "source": {
+        "doc": "FY2005 Form 10-K",
+        "ref": "id 0001193125-05-174825"
+      },
+      "citations": [
+        {
+          "label": "FY2005 10-K（2004-12-02 派发每股 $3.00 特别股息合计 326.4 亿美元）",
+          "short_label": "FY2005 10-K",
+          "announcement_id": "0001193125-05-174825",
+          "start": "special dividend of $3.00 per share, or $32.64 billion, paid on December 2, 2004",
+          "end": "for $8.0 billion during 2005.",
+          "distance": 46
+        }
+      ]
+    },
+    {
+      "id": "msft-2004-03-eu-antitrust-fine",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2004-03-24",
+      "title": "欧盟委员会就 Windows 捆绑裁定反垄断违规并开出 4.97 亿欧元罚单",
+      "summary": "FY2004 Q3，欧盟委员会裁定微软在 Windows 媒体播放与服务器互操作性方面违反欧盟竞争法，处以 4.97 亿欧元（6.05 亿美元）罚款；微软于 2004-06-06 提起上诉，拉开长达十年的欧洲反垄断合规长跑。",
+      "quote": "The decision also imposed a fine of €497 million, which resulted in a charge of €497 million ($605 million). We filed an appeal of the decision to the Court of First Instance on June 6, 2004",
+      "impact": "创下当时欧盟反垄断罚款最高纪录，迫使微软在欧洲区长期接受严格的软件捆绑与互操作性监管约束。",
+      "source": {
+        "doc": "FY2004 Form 10-K",
+        "ref": "id 0001193125-04-150689"
+      },
+      "citations": [
+        {
+          "label": "FY2004 10-K（欧盟 4.97 亿欧元反垄断罚单及 2004-06 上诉）",
+          "short_label": "FY2004 10-K",
+          "announcement_id": "0001193125-04-150689",
+          "start": "imposed a fine of €497 million, which resulted in a charge of €497 million ($605 million).",
+          "end": "Court of First Instance on June 6, 2004",
+          "distance": 33
+        }
+      ]
+    },
+    {
+      "id": "msft-2003-02-split-and-first-dividend",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2003-02-18",
+      "title": "实施上市以来最后一次 1 拆 2 拆股并首次宣布派发现金股息",
+      "summary": "2003 年 1 月，微软董事会首次宣布派发年度普通股现金股息（每股 $0.08，2003 年 3 月派发）；同年 2 月完成 2-for-1 拆股（这是微软 1986 年上市后第九次、也是迄今最后一次拆股）。",
+      "quote": "restated to reflect a two-for-one stock split in February 2003... In January 2003, our Board of Directors declared our first annual common stock dividend, of $0.08 per share, which was paid in March 2003.",
+      "impact": "打破上市十七年不分红惯例，开启此后连续二十余年股息增长纪录。",
+      "source": {
+        "doc": "FY2003 Form 10-K",
+        "ref": "id 0001193125-03-045632"
+      },
+      "citations": [
+        {
+          "label": "FY2003 10-K（2003-02 实施 1 拆 2 拆股与首次宣布每股 $0.08 现金分红）",
+          "short_label": "FY2003 10-K",
+          "announcement_id": "0001193125-03-045632",
+          "start": "reflect a two-for-one stock split in February 2003.",
+          "end": "first annual common stock dividend, of $0.08 per share, which was paid in March 2003.",
+          "distance": 44
+        }
+      ]
+    },
+    {
+      "id": "msft-2002-11-doj-antitrust-settlement",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2002-11-01",
+      "title": "美国司法部（DOJ）反垄断拆分案闭环：联邦法院批准和解协议，免于一分为二",
+      "summary": "针对美国司法部与 18 州总检察长发起的世纪反垄断诉讼（2000-06-07 一审地院曾判决将微软拆分为操作系统与应用软件两家公司），上诉法院推翻拆分令后，联邦法院于 2002-11-01 正式批准微软与司法部达成的和解最终判决（Final Judgment），微软保住完整公司架构。",
+      "quote": "A Judgment was entered on June 7, 2000 ordering, among other things, the breakup of Microsoft into two companies... On November 1, 2002, the Court approved the settlement as being in the public interest",
+      "impact": "化解了微软史上最大的存亡级监管危机，但也导致公司在 2000s 长期处于行为监管下、战略趋于保守，一定程度上错失搜索与移动互联网先机。",
+      "source": {
+        "doc": "FY2002 10-K & FY2003 10-K",
+        "ref": "id 0001032210-02-001351 / 0001193125-03-045632"
+      },
+      "citations": [
+        {
+          "label": "FY2002 10-K（2000-06-07 一审判决拆分微软为两家公司）",
+          "short_label": "FY02 10-K拆分令",
+          "announcement_id": "0001032210-02-001351",
+          "start": "A Judgment was entered on June 7, 2000 ordering, among other things, the breakup of Microsoft into two companies.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2003 10-K（2002-11-01 联邦法院批准 DOJ 反垄断和解协议）",
+          "short_label": "FY03 10-K和解",
+          "announcement_id": "0001193125-03-045632",
+          "start": "On November 1, 2002, the Court approved the settlement as being in the public interest",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "msft-2000-01-ballmer-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2000-01-13",
+      "title": "首次 CEO 交接：Bill Gates 卸任 CEO 转任首席软件架构师，Steve Ballmer 接任 CEO",
+      "summary": "2000 年 1 月，自 1981 年起担任 CEO 的联合创始人 Bill Gates 卸任首席执行官、转任董事会主席兼首席软件架构师；原总裁 Steven A. Ballmer（时年 44 岁）接任 CEO 并进入董事会，开启十四年鲍尔默时代（2000–2014）。",
+      "quote": "resigned as Chief Executive Officer and took on the position of Chief Software Architect... Steven A. Ballmer, 44, has been a director of the Company since January 2000, at which time he was also named Chief Executive Officer of the Company.",
+      "impact": "鲍尔默任内微软营收与利润仍实现数倍增长（Windows/Office/Server 现金牛稳固），但在移动互联网浪潮中受制于 Windows 路径依赖，直至 2014 年交棒纳德拉完成云时代跃迁。",
+      "source": {
+        "doc": "2000 DEF 14A Proxy Statement",
+        "ref": "id 0000950109-00-500097"
+      },
+      "citations": [
+        {
+          "label": "2000 DEF 14A（2000-01 Gates 卸任 CEO 转任首席软件架构师，Ballmer 接任 CEO）",
+          "short_label": "2000 DEF 14A",
+          "announcement_id": "0000950109-00-500097",
+          "start": "resigned as Chief Executive Officer and took on the position of Chief Software Architect.",
+          "end": "named Chief Executive Officer of the Company.",
+          "distance": 205
+        }
+      ]
+    },
+    {
+      "id": "msft-2008-02-eu-899m-fine",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2008-02-27",
+      "title": "欧盟就 2004 年反垄断案合规争议再开 8.99 亿欧元（14 亿美元）巨额罚单",
+      "summary": "2008 年 2 月，欧盟委员会以微软在 2007-10-22 前未按合理条款履行 2004 年反垄断互操作性裁决为由，追加罚款 8.99 亿欧元（折合 14 亿美元）；微软于 2008 年 5 月向欧洲初审法院提起撤销上诉。",
+      "quote": "In February 2008, the Commission issued a fine of $1.4 billion (€899 million) related to the period prior to October 22, 2007. In May 2008, we filed an application with the European Court of First Instance to annul the fine.",
+      "impact": "刷新当时欧盟对单一企业追加罚款纪录，凸显欧洲对操作系统与协议标准垄断的长期高压执法。",
+      "source": {
+        "doc": "FY2008 Form 10-K",
+        "ref": "id 0001193125-08-162768"
+      },
+      "citations": [
+        {
+          "label": "FY2008 10-K（2008-02 欧盟追加 8.99 亿欧元 / 14 亿美元罚单）",
+          "short_label": "FY2008 10-K",
+          "announcement_id": "0001193125-08-162768",
+          "start": "issued a fine of $1.4 billion (€899 million) related to the period prior to October 22, 2007.",
+          "end": "European Court of First Instance to annul the fine.",
+          "distance": 37
+        }
+      ]
+    },
+    {
+      "id": "msft-2025-07-copilot-agents-fy25",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-07-30",
+      "title": "FY2025 全面推进 Microsoft 365 Copilot 与 AI Agents 商业化，年营收破 2,817 亿美元",
+      "summary": "FY2025（截至 2025-06-30）微软总营收升至 2,817.24 亿美元（同比 +14.9%），净利润首破千亿美元（1,018.32 亿美元），正式将 Microsoft 365 Copilot 与企业级 AI Agents 作为生产力软件核心增长引擎写入年报战略主线。",
+      "quote": "provide substantive productivity gains using Microsoft 365 Copilot and agents.",
+      "impact": "完成从“AI 模型演示”向“企业级 Copilot + Agents 订阅增收”的商业化跨越，并为 FY2026 Azure 增速重返 41% 铺垫基础。",
+      "source": {
+        "doc": "FY2025 Form 10-K",
+        "ref": "id 0000950170-25-100235"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（Microsoft 365 Copilot 与 AI Agents 企业级落地）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000950170-25-100235",
+          "start": "provide substantive productivity gains using Microsoft 365 Copilot and agents.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}
