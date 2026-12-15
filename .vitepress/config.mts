@@ -331,6 +331,10 @@ export default defineConfig({
               // keep rawHref
             }
             const relPath: string = env?.relativePath || ''
+            // 0) 静态 HTML 页面（如 时间轴.html）跳过 VitePress SPA 路由，避免被拦截成 404
+            if (/\.html(?:[?#]|$)/i.test(decoded)) {
+              token.attrSet('target', '_self')
+            }
             const companyMatch = relPath.match(/^公司\/([^/]+)\//)
             if (companyMatch) {
               const companyName = companyMatch[1]

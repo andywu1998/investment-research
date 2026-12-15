@@ -130,4 +130,17 @@ export default {
       'doc-after': () => h(DocFooterHook),
     })
   },
+  enhanceApp({ router }: { router: any }) {
+    if (typeof window !== 'undefined') {
+      const prev = router.onBeforeRouteChange
+      router.onBeforeRouteChange = async (to: string) => {
+        const cleanTo = to.split(/[?#]/)[0]
+        if (/\.html$/i.test(cleanTo)) {
+          window.location.href = to
+          return false
+        }
+        return prev ? prev(to) : true
+      }
+    }
+  },
 }
