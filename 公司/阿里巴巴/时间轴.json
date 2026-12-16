@@ -719,6 +719,447 @@
           "distance": 34
         }
       ]
+    },
+    {
+      "id": "baba-2028-380b-ai-capex-commit",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-02-24",
+      "ddl": "2028-02",
+      "title": "未来三年投入至少 3,800 亿元人民币建设 AI 与云基础设施（超此前十年总和）",
+      "summary": "2025-02-24 阿里巴巴通过 Form 6-K 宣布未来三年将投入 3,800 亿元人民币建设云与 AI 硬件基础设施，FY2025 20-F 进一步明确该三年投入规模将超过公司过去十年的总和，构成阿里重估 AI 云资产的核心资本开支承诺。",
+      "quote": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years... planned investment in cloud and AI infrastructure over the next three years will exceed the total investment made in the past decade.",
+      "impact": "直接重塑阿里资本配置结构（从高回购转向高 CapEx + 发债/配售补血），需持续跟踪阿里云季度增速、AI 相关收入占比与自由现金流折旧压力。",
+      "source": {
+        "doc": "2025-02-24 6-K & FY2025 20-F",
+        "ref": "id 0001104659-25-016348 / 0000950170-25-090161"
+      },
+      "citations": [
+        {
+          "label": "2025-02-24 6-K（宣布未来三年投资 3,800 亿元建设 AI 与云基础设施）",
+          "short_label": "2025-02 6-K",
+          "announcement_id": "0001104659-25-016348",
+          "start": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（确认未来三年云与 AI 基建投入将超过去十年总和）",
+          "short_label": "FY2025 20-F",
+          "announcement_id": "0000950170-25-090161",
+          "start": "investment in cloud and AI infrastructure over the next three years will exceed the total investment made in the past decade.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2027q1-buyback-program-expiry",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2024-02-07",
+      "ddl": "2027-03-31",
+      "title": "股票回购计划 2027 年 3 月底到期，截至 FY2026 末尚余 190.5 亿美元额度（已连续 7 个月零回购）",
+      "summary": "2024 年 2 月董事会将股票回购计划加码 250 亿美元并将有效期延至 2027 年 3 月底；但 FY2026 20-F Item 16E 披露，公司 FY2026 全年仅回购 10 亿美元（且自 2025 年 9 月至 2026 年 3 月连续 7 个月零回购），截至 2026-03-31 尚余 190.5 亿美元未使用额度。",
+      "quote": "In February 2024, our board of directors authorized a further increase of US$25.0 billion to our share repurchase program through the end of March 2027. During the year ended March 31, 2026... we repurchased a total of 73 million Shares on the NYSE for an aggregate consideration of US$1.0 billion.",
+      "impact": "距离 2027-03-31 到期日仅余数月，叠加 2026-08 800 亿港元配售融资，大概率不会打满剩余 190.5 亿美元额度——需重点关注到期前是否续期或下调股东回报优先级。",
+      "source": {
+        "doc": "FY2026 Form 20-F Item 16E",
+        "ref": "id 0001193125-26-231755"
+      },
+      "citations": [
+        {
+          "label": "FY2026 20-F Item 16E（回购计划延至 2027-03，FY2026 仅回购 10 亿美元）",
+          "short_label": "FY26 回购进度",
+          "announcement_id": "0001193125-26-231755",
+          "start": "authorized a further increase of US$25.0 billion to our share repurchase program through the end of March 2027.",
+          "end": "for an aggregate consideration of US$1.0 billion.",
+          "distance": 120
+        },
+        {
+          "label": "FY2026 20-F Item 16E 表格（2026-03 剩余可用额度 19,050 百万美元）",
+          "short_label": "FY26 剩余额度",
+          "announcement_id": "0001193125-26-231755",
+          "start": "February 2026 - - - 19,050 March 2026",
+          "end": "19,050",
+          "distance": 3
+        }
+      ]
+    },
+    {
+      "id": "baba-2027-thead-spinoff-commit",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-10",
+      "ddl": "2027",
+      "title": "平头哥半导体（T-Head）拟分拆赴港交所主板独立上市（待监管审批落地）",
+      "summary": "2026-11-10 阿里巴巴公告拟分拆旗下自研芯片公司平头哥半导体（T-Head）赴香港联交所主板独立上市，释放 AI 算力芯片资产独立估值与外部融资能力，后续需跟踪港交所审批及正式招股时间表。",
+      "quote": "Proposed Spin-off and Separate Listing of T-Head on the Main Board of The Stock Exchange of Hong Kong Limited",
+      "impact": "继 1+6+N 阶段云/菜鸟分拆受挫后，阿里重启硬科技核心资产分拆，平头哥独立估值与流片量产进展将成为 AI 叙事重要催化剂。",
+      "source": {
+        "doc": "2026-11-10 Form 6-K",
+        "ref": "id 0001104659-26-124859"
+      },
+      "citations": [
+        {
+          "label": "2026-11-10 6-K（拟分拆平头哥半导体赴港交所主板独立上市）",
+          "short_label": "2026-11 6-K",
+          "announcement_id": "0001104659-26-124859",
+          "start": "Proposed Spin-off and Separate Listing of T-Head",
+          "end": "Hong Kong Limited",
+          "distance": 34
+        }
+      ]
+    },
+    {
+      "id": "baba-2027-banma-spinoff-commit",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-08-21",
+      "ddl": "2027",
+      "title": "斑马智行（Banma）分拆赴港上市推进：2026-04 已获港交所分拆批准，待正式挂牌",
+      "summary": "2025-08-21 阿里巴巴宣布拟分拆智能座舱子公司斑马智行赴港交所主板独立上市；2026-04-27 公告拟分拆方案已获香港联交所批准，目前等待正式招股与挂牌落地。",
+      "quote": "Proposed Spin-off and Separate Listing of Banma Network Technology Co., Ltd. on the Main Board... Approval of the Proposed Spin-off by the Hong Kong Stock Exchange",
+      "impact": "若顺利落地，将成为阿里新管理层时期首单成功走通的科技子公司港股分拆案例，为平头哥等后续分拆提供定价范本。",
+      "source": {
+        "doc": "2025-08-21 & 2026-04-27 Form 6-K",
+        "ref": "id 0001104659-25-081052 / 0001104659-26-049424"
+      },
+      "citations": [
+        {
+          "label": "2025-08-21 6-K（宣布拟分拆斑马智行赴港主板独立上市）",
+          "short_label": "2025-08官宣",
+          "announcement_id": "0001104659-25-081052",
+          "start": "Proposed Spin-off and Separate Listing of Banma Network Technology",
+          "end": "Hong Kong Limited",
+          "distance": 42
+        },
+        {
+          "label": "2026-04-27 6-K（拟分拆方案获香港联交所批准）",
+          "short_label": "2026-04获批",
+          "announcement_id": "0001104659-26-049424",
+          "start": "Approval of the Proposed Spin-off by the Hong Kong Stock Exchange",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2025-fy25-shareholder-return-commit",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-05-14",
+      "ddl": "2025-06",
+      "title": "FY2024–FY2025 高强度股东现金回馈兑现：两年分红 86 亿美元 + FY2025 回购 119 亿净缩股本 5.1%",
+      "summary": "在转向重资本 AI 周期之前，阿里管理层兑现了高强度现金回馈承诺：FY2024 派发 40 亿美元年度及特别股息，FY2025 宣布派发 46 亿美元股息，并斥资 119 亿美元回购股份、实现总股本净减少 5.1%，显著增厚每股收益。",
+      "quote": "distributed US$4 billion in annual and special dividends for fiscal year 2024 and have announced a total of US$4.6 billion in dividends for fiscal year 2025. In addition, we repurchased US$11.9 billion of our shares, which resulted in 5.1% net reduction in total outstanding shares",
+      "impact": "证明管理层在低估值区间具备极强回购与分红兑现力，但也反衬出 FY2026 转向 AI 重投资后资本配置策略的剧烈切换。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "id 0000950170-25-090161"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（FY2024 派息 40 亿、FY2025 宣布派息 46 亿 + 回购 119 亿净减股本 5.1%）",
+          "short_label": "FY2025 20-F",
+          "announcement_id": "0000950170-25-090161",
+          "start": "distributed US$4 billion in annual and special dividends for fiscal year 2024",
+          "end": "5.1% net reduction in total outstanding shares",
+          "distance": 131
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-dual-primary-commit",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2022-07-26",
+      "original_ddl": "2022-12-31",
+      "ddl": "2024-08-28",
+      "title": "香港联交所自愿转为双重主要上市：2022 年申报后延期，终在 2024-08-28 完成并入港股通",
+      "summary": "2022-07-26 阿里巴巴首次宣布申请转为香港联交所双重主要上市（原预期 2022 年底完成）；后因业务与监管环境调整在 FY2023 20-F 公告时间表待定，历经两年推迟最终于 2024-08-28 正式生效，并于 2024-09-09 纳入沪深港通。",
+      "quote": "Alibaba Group to Pursue Primary Listing on the Stock Exchange of Hong Kong Limited... although the timetable of our primary conversion remains uncertain... On August 28, 2024, we completed the voluntary conversion",
+      "impact": "虽然耗时较原预期延长近 20 个月，但成功纳入港股通彻底打通南向资金定价权，成为此后港股估值修复与 800 亿港元配售的流动性底座。",
+      "revisions": [
+        {
+          "date": "2023-07-21",
+          "from": "2022-12-31",
+          "to": "2024-08-28",
+          "reason": "2022 年底未能如期完成转换，FY2023 20-F 披露时间表不确定，后重启推进并于 2024-08-28 正式完成"
+        }
+      ],
+      "source": {
+        "doc": "2022-07 6-K / FY2023 20-F / FY2026 20-F",
+        "ref": "id 0001104659-22-082563 / 0001193125-26-231755"
+      },
+      "citations": [
+        {
+          "label": "2022-07-26 6-K（首次宣布申请香港双重主要上市）",
+          "short_label": "2022-07申请",
+          "announcement_id": "0001104659-22-082563",
+          "start": "Alibaba Group to Pursue Primary Listing on the Stock Exchange of Hong Kong Limited",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2023 20-F（披露双重主要上市转换时间表不确定）",
+          "short_label": "FY23 延期披露",
+          "announcement_id": "0000950170-23-033752",
+          "start": "although the timetable of our primary conversion remains uncertain.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 20-F（2024-08-28 完成自愿转换为香港双重主要上市）",
+          "short_label": "FY26 完成确认",
+          "announcement_id": "0001193125-26-231755",
+          "start": "On August 28, 2024, we completed the voluntary conversion",
+          "end": "dual-primary listed company",
+          "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-cainiao-ipo-commit",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2023-05-18",
+      "ddl": "2024-11",
+      "title": "菜鸟智慧物流独立 IPO 计划（1+6+N）：递表半年后于 2024-03 主动撤回并回购少数股权",
+      "summary": "2023 年 5 月 1+6+N 架构重组时阿里明确推进菜鸟独立上市，并于 2023-09-26 正式向港交所主板提交分拆上市申请；但在吴泳铭接任后，集团于 2024-03-26 宣布撤回菜鸟 IPO 申请并提出要约收购少数股东全部股份，转而强化菜鸟与电商主业协同。",
+      "quote": "Cainiao Smart Logistics Network and Freshippo will seek independent public offerings, respectively... Withdrawal of Cainiao IPO Application and Proposal to Acquire All Outstanding Shares of Cainiao",
+      "impact": "标志“1+6+N 分拆解锁估值”路线实质终结，管理层回归“电商+云”一体化整合逻辑。",
+      "source": {
+        "doc": "FY2023 20-F & 2024-03-26 6-K",
+        "ref": "id 0000950170-23-033752 / 0001104659-24-038666"
+      },
+      "citations": [
+        {
+          "label": "FY2023 20-F（披露菜鸟与盒马拟分别寻求独立公开发行上市）",
+          "short_label": "FY23 20-F计划",
+          "announcement_id": "0000950170-23-033752",
+          "start": "Cainiao Smart Logistics Network and Freshippo will seek independent public offerings, respectively.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-03-26 6-K（宣布撤回菜鸟 IPO 申请并提出收购少数股东股份）",
+          "short_label": "2024-03撤回",
+          "announcement_id": "0001104659-24-038666",
+          "start": "Withdrawal of Cainiao IPO Application and Proposal to Acquire All Outstanding Shares",
+          "end": "Minority Shareholders",
+          "distance": 11
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-cloud-spinoff-commit",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2023-05-18",
+      "ddl": "2024-05",
+      "title": "云智能集团（Cloud Intelligence Group）完全分拆上市承诺：战略转向终止推进",
+      "summary": "2023 年 5 月董事会批准以股票股息分配方式推进云智能集团完全分拆成为独立上市公司（原定 12 个月内完成）；但面对美国先进计算芯片出口管制升级及大模型时代云与集团高度协同需求，2023 年 11 月新管理层果断叫停完全分拆，并将阿里云确立为集团两大核心主引擎之一。",
+      "quote": "Cloud Intelligence Group will pursue a full spin-off from Alibaba Group via a stock dividend distribution to our shareholders and become an independent publicly listed company.",
+      "impact": "虽然违背了 2023 年 5 月分拆承诺，但事后证明叫停分拆、保留 100% 阿里云权益并投入 3,800 亿 AI 算力，是阿里新管理层最具价值的战略纠偏。",
+      "source": {
+        "doc": "FY2023 Form 20-F",
+        "ref": "id 0000950170-23-033752"
+      },
+      "citations": [
+        {
+          "label": "FY2023 20-F（披露云智能集团拟以股票股息方式完全分拆独立上市）",
+          "short_label": "FY23 20-F计划",
+          "announcement_id": "0000950170-23-033752",
+          "start": "Cloud Intelligence Group will pursue a full spin-off from Alibaba Group via a stock dividend distribution",
+          "end": "independent publicly listed company.",
+          "distance": 28
+        }
+      ]
+    },
+    {
+      "id": "baba-2024-samr-3yr-rectification-commit",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2021-04-10",
+      "ddl": "2024-04",
+      "title": "市场监管总局三年反垄断全面整改及连续三年提交自查合规报告（已按期履行）",
+      "summary": "2021-04-10 市场监管总局在开出 182.28 亿元罚单同时下发《行政指导书》，要求阿里实施全面整改并连续三年提交自查合规报告；阿里按期完成三年整改与合规报告提交，系统性平台反垄断合规阴云出清。",
+      "quote": "The SAMR also issued an administrative guidance, instructing us to implement a comprehensive rectification program, and to file a self-assessment and compliance report to the SAMR for three consecutive years.",
+      "impact": "反垄断硬约束按期履约结案，标志国内平台经济进入常态化合规监管新阶段。",
+      "source": {
+        "doc": "FY2021 & FY2026 Form 20-F",
+        "ref": "id 0001104659-21-096092 / 0001193125-26-231755"
+      },
+      "citations": [
+        {
+          "label": "FY2026 20-F（SAMR 行政指导书要求全面整改并连续三年提交自查合规报告）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "The SAMR also issued an administrative guidance, instructing us to implement a comprehensive rectification program",
+          "end": "three consecutive years.",
+          "distance": 57
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-05-four-segments-instant-commerce",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-05-20",
+      "title": "FY2026 分部大收拢（告别 1+6+N）：整合淘天、饿了么（更名淘宝闪购）与飞猪为四大新分部",
+      "summary": "FY2026 阿里巴巴彻底告别 2023 年“1+6+N”六大业务集团架构，将淘天集团、饿了么（FY2026 正式更名为「淘宝闪购 / Taobao Instant Commerce」）与飞猪整合为「阿里中国电商事业群（Alibaba China E-Commerce Group）」，并将菜鸟、高德、虎鲸文娱重分类至「所有其他」，形成四大报告分部——中国电商、国际数字商业（AIDC）、云智能集团、所有其他。",
+      "quote": "In fiscal year 2026, we rebranded “Ele.me” to “Taobao Instant Commerce”... Following this strategic re-alignment, for fiscal year 2026, our business segments are (1) Alibaba China E-Commerce Group, (2) Alibaba International Digital Commerce Group, (3) Cloud Intelligence Group and (4) All others.",
+      "impact": "组织与财报口径全面聚焦“大消费平台（远场+即时零售）+ AI 与云”两大核心战场，彻底完成 1+6+N 分权到重新集权的战略闭环。",
+      "source": {
+        "doc": "FY2026 Form 20-F",
+        "ref": "id 0001193125-26-231755"
+      },
+      "citations": [
+        {
+          "label": "FY2026 20-F（FY2026 将饿了么更名为 Taobao Instant Commerce）",
+          "short_label": "FY26 淘宝闪购",
+          "announcement_id": "0001193125-26-231755",
+          "start": "In fiscal year 2026, we rebranded “Ele.me” to “Taobao Instant Commerce”",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 20-F（整合淘天/饿了么/飞猪，财报收拢为四大报告分部）",
+          "short_label": "FY26 四大分部",
+          "announcement_id": "0001193125-26-231755",
+          "start": "Following this strategic re-alignment, for fiscal year 2026, our business segments are",
+          "end": "(4) All others.",
+          "distance": 103
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-05-fy26-dividend-buyback-shift",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-05-13",
+      "title": "FY2026 宣布派发 25 亿美元常规股息（$1.05/ADS），全年回购骤降至 10 亿美元",
+      "summary": "2026-05-13 阿里巴巴宣布 FY2026 常规现金股息每股 $0.13125（每 ADS $1.05），总金额约 25 亿美元（较 FY2025 含特别股息的 46 亿美元收缩）；同期 FY2026 全年回购金额由 FY2025 的 119 亿美元骤降至 10 亿美元。",
+      "quote": "For fiscal year 2026, we declared a regular cash dividend in the amount of US$0.13125 per Share or US$1.05 per ADS for a total amount of US$2.5 billion.",
+      "impact": "清晰印证阿里已从“深度价值缩股派息”阶段切换至“重资本 AI 基础设施与即时零售扩张”阶段。",
+      "source": {
+        "doc": "2026-05-13 6-K & FY2026 20-F",
+        "ref": "id 0001104659-26-060229 / 0001193125-26-231755"
+      },
+      "citations": [
+        {
+          "label": "FY2026 20-F（宣布 FY2026 常规现金股息 $1.05/ADS 合计 25 亿美元）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "For fiscal year 2026, we declared a regular cash dividend in the amount of US$0.13125 per Share",
+          "end": "total amount of US$2.5 billion.",
+          "distance": 19
+        }
+      ]
+    },
+    {
+      "id": "baba-2026-04-banma-hkex-approval",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-04-27",
+      "title": "拟分拆斑马智行赴港独立上市方案获香港联交所批准",
+      "summary": "继 2025-08-21 官宣拟分拆斑马智行后，阿里巴巴于 2026-04-27 公告香港联交所已批准该拟分拆方案，迈出独立上市最关键的监管审批一步。",
+      "quote": "Approval of the Proposed Spin-off by the Hong Kong Stock Exchange",
+      "impact": "为阿里旗下硬科技与智能汽车软件资产的分拆估值重估打通实操路径。",
+      "source": {
+        "doc": "2026-04-27 Form 6-K",
+        "ref": "id 0001104659-26-049424"
+      },
+      "citations": [
+        {
+          "label": "2026-04-27 6-K（香港联交所批准拟分拆斑马智行方案）",
+          "short_label": "2026-04 6-K",
+          "announcement_id": "0001104659-26-049424",
+          "start": "Approval of the Proposed Spin-off by the Hong Kong Stock Exchange",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "baba-2025-07-zero-coupon-eb-cb",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-07-09",
+      "title": "零息债组合拳融资逾 47 亿美元：7 月发 120 亿港元零息可交换债、9 月发 32 亿美元零息可转债",
+      "summary": "为给 3,800 亿元 AI 与云基建及全球扩张备足低成本境外弹药，阿里巴巴于 2025 年 7 月完成发行 120.23 亿港元零息可交换债，并于 2025 年 9 月发行 32 亿美元零息无担保可转换优先票据，实现极低现金利息成本的大额再融资。",
+      "quote": "approximately HK$12 billion zero coupon exchangeable bonds issued in July 2025, an aggregate of US$3.2 billion zero coupon convertible unsecured senior notes issued in September 2025",
+      "impact": "与 2026 年 8 月 800 亿港元新股配售一脉相承，展现了阿里积极利用境外低息股债工具对冲巨额 AI CapEx 现金流消耗的资本运作能力。",
+      "source": {
+        "doc": "2025-07-09 6-K & FY2026 20-F",
+        "ref": "id 0001104659-25-066586 / 0001193125-26-231755"
+      },
+      "citations": [
+        {
+          "label": "2025-07-09 6-K（完成 120.23 亿港元零息可交换债发行）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001104659-25-066586",
+          "start": "Completion of Offering of HK$12.023 Billion of Zero Coupon Exchangeable Bonds",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 20-F（披露 2025-07 约 120 亿港元零息可交换债及 2025-09 32 亿美元零息可转债）",
+          "short_label": "FY2026 20-F",
+          "announcement_id": "0001193125-26-231755",
+          "start": "approximately HK$12 billion zero coupon exchangeable bonds issued in July 2025",
+          "end": "issued in September 2025",
+          "distance": 68
+        }
+      ]
+    },
+    {
+      "id": "baba-2025-02-380b-ai-cloud-plan",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-02-24",
+      "title": "官宣未来三年投入 3,800 亿元人民币建设 AI 与云基础设施，全面押注 AI 时代",
+      "summary": "2025-02-24，阿里巴巴正式对外宣布未来三年投入 3,800 亿元人民币用于建设云计算与 AI 硬件基础设施，创下中国民营企业在 AI 算力领域的最大单轮资本开支规划。",
+      "quote": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years",
+      "impact": "彻底扭转市场对阿里巴巴“纯传统存量电商”的估值定式，确立其中国头号全栈 AI 云基础设施运营商定位。",
+      "source": {
+        "doc": "2025-02-24 Form 6-K",
+        "ref": "id 0001104659-25-016348"
+      },
+      "citations": [
+        {
+          "label": "2025-02-24 6-K（官宣未来三年投资 3,800 亿元建设 AI 与云基础设施）",
+          "short_label": "2025-02 6-K",
+          "announcement_id": "0001104659-25-016348",
+          "start": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years",
+          "end": "",
+          "distance": 0
+        }
+      ]
     }
   ]
 }

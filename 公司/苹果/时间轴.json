@@ -1919,6 +1919,56 @@
       ]
     },
     {
+      "id": "aapl-1998-08-imac-revival",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "1998-08-15",
+      "title": "推出一体化消费级电脑 iMac，迅速占据 Mac 总销量 55% 带领苹果走出危机",
+      "summary": "乔布斯回归后于 FY1998 Q4 推出面向消费与教育市场的标志性一体化桌面电脑 iMac，旋即引爆市场需求，至 FY1999 Q1 单品出货达 51.9 万台、占苹果全部 Mac CPU 销量的 55%。",
+      "quote": "sales of iMac, the Company's moderately priced Macintosh system designed for education and consumer markets introduced during the fourth quarter of 1998, which represented 55% or 519,000 of the total Macintosh CPU units sales",
+      "impact": "苹果起死回生的第一款现象级工业设计爆款，迅速扭转连年亏损局面并为 2001 年 iPod 转型赢得现金流与品牌声誉。",
+      "source": {
+        "doc": "FY1999 Q1 Form 10-Q",
+        "ref": "id 0000320193-99-000002"
+      },
+      "citations": [
+        {
+          "label": "FY1999 Q1 10-Q（1998Q4 推出 iMac，迅速占全部 Mac 销量 55%/51.9 万台）",
+          "short_label": "FY99Q1 10-Q",
+          "announcement_id": "0000320193-99-000002",
+          "start": "sales of iMac, the Company's moderately priced Macintosh system designed for education and consumer markets",
+          "end": "total Macintosh CPU units sales",
+          "distance": 72
+        }
+      ]
+    },
+    {
+      "id": "aapl-1997-09-jobs-interim-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "1997-09-16",
+      "title": "Steve Jobs 出任临时 CEO（Interim CEO），正式重掌苹果大权",
+      "summary": "继 1997 年初收购 NeXT 迎回乔布斯、1997 年 7 月 CEO Gilbert Amelio 下台后，苹果于 1997-09-16 正式任命联合创始人 Steve Jobs 出任临时首席执行官（Interim CEO），大刀阔斧精简产品线并开启复兴。",
+      "quote": "naming of Steve Jobs as Interim Chief Executive Officer.",
+      "impact": "与 1997-02 收购 NeXT、2000 转正 CEO、2009/2011 休假及 2011-08 交棒库克构成乔布斯回归后完整权力闭环。",
+      "source": {
+        "doc": "FY1997 Form 10-K",
+        "ref": "id 0001047469-97-006960"
+      },
+      "citations": [
+        {
+          "label": "FY1997 10-K（1997-09-16 任命 Steve Jobs 为临时 CEO）",
+          "short_label": "FY1997 10-K",
+          "announcement_id": "0001047469-97-006960",
+          "start": "16, 1997 regarding the Registrant's naming of Steve Jobs as Interim Chief Executive Officer.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
       "id": "aapl-1997-08-microsoft-alliance",
       "type": "fact",
       "category": "客户与订单",
@@ -1973,6 +2023,39 @@
           "start": "STEVEN P. JOBS is one of the Company's co-founders and currently serves as its Chief Executive Officer.",
           "end": "until 1997 when NeXT was acquired by the Company.",
           "distance": 185
+        }
+      ]
+    },
+    {
+      "id": "aapl-1994-12-post-sculley-spindler",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "1994-12-13",
+      "title": "后斯考利（John Sculley）动荡期：Michael Spindler 任总裁兼 CEO，Gilbert Amelio 进入董事会",
+      "summary": "随着前 CEO John Sculley 于 1993 年离任（1994 年委托书与 10-K 披露其离任协议与 Section 16 申报），1980 年加入苹果的 Michael H. Spindler 执掌公司任总裁兼 CEO，未来继任者 Gilbert F. Amelio 同年位列董事会，开启苹果 1990 年代中期最艰难的转型低谷。",
+      "quote": "a former director and Chief Executive Officer, Mr. John Sculley... Michael H. Spindler*, President and Chief Executive Officer (age 52).",
+      "impact": "基于 EDGAR 电子化最早可考原件（1994 年）完整衔接起「斯考利 → 斯平德勒 → 阿梅里奥 → 乔布斯回归」的完整 CEO 谱系。",
+      "source": {
+        "doc": "1994 DEF 14A & FY1994 Form 10-K",
+        "ref": "id 0000891618-94-000258 / 0000320193-94-000016"
+      },
+      "citations": [
+        {
+          "label": "1994-12-12 DEF 14A（前 CEO John Sculley 离任后申报记录）",
+          "short_label": "1994 DEF 14A",
+          "announcement_id": "0000891618-94-000258",
+          "start": "a former director and Chief Executive Officer, Mr. John Sculley",
+          "end": "resigned as a director and officer of the Company",
+          "distance": 69
+        },
+        {
+          "label": "FY1994 10-K（Michael H. Spindler 任总裁兼 CEO）",
+          "short_label": "FY1994 10-K",
+          "announcement_id": "0000320193-94-000016",
+          "start": "Michael H. Spindler*, President and Chief Executive Officer (age 52).",
+          "end": "",
+          "distance": 0
         }
       ]
     }
