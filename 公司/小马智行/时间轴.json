@@ -1,0 +1,858 @@
+{
+  "company": {
+    "name": "小马智行",
+    "code": "PONY.US / 02026.HK",
+    "exchange": "NASDAQ / HKEX",
+    "industry": "L4 级自动驾驶 / Robotaxi / Robotruck"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "pony-2026-fleet-rev-target",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-11-25",
+      "ddl": "2026-12-31",
+      "original_ddl": "2026-12-31",
+      "title": "2026 年底 Robotaxi 车队扩张至 3,500+ 辆、覆盖 20+ 城，全年 Robotaxi 收入达 2025 年 3.5 倍以上",
+      "summary": "公司于 2025 年 11 月首次给出 2026 年底 3,000+ 辆车队目标；2026 年 3 月补充 20+ 城与收入 3 倍目标；2026 年 5 月（Q1 2026 业绩）将目标上修至 3,500+ 辆、20+ 城及 Robotaxi 收入超 2025 年 3.5 倍（即 >$58.1M）。截至 2026-09-30 车队已达 2,768 辆，9M 2026 Robotaxi 收入 $38.4M，Q3 业绩重申年底兑现。",
+      "quote": "Set to Surpass 2025 Fleet Target and Expand to 3,000+ Vehicles by End of Next Year... Targeting Deployment in 20+ Cities by Year-End.",
+      "impact": "2026 年底千台级迈向 3,500+ 辆是验证「轻资产联合部署模式 + 规模效应」的核心硬指标；截至 9 月底尚差约 732 辆、Q4 Robotaxi 收入需达约 $19.7M 方可兑现 3.5 倍承诺，需紧盯 2026Q4 交付节奏。",
+      "revisions": [
+        {
+          "date": "2025-11-25",
+          "note": "首次给出 2026 年底车队扩张至 3,000+ 辆目标"
+        },
+        {
+          "date": "2026-03-26",
+          "note": "Q4 & FY2025 业绩补充 2026 年底覆盖 20+ 城、Robotaxi 收入达 2025 年 3 倍目标"
+        },
+        {
+          "date": "2026-05-26",
+          "note": "Q1 2026 业绩上修全年目标：车队从 3,000+ 提至 3,500+ 辆，Robotaxi 收入从 3 倍提至 3.5 倍以上"
+        },
+        {
+          "date": "2026-11-18",
+          "note": "Q3 2026 业绩重申 3,500 辆 / 20 城 / 3.5 倍目标（截至 9 月底车队 2,768 辆）"
+        }
+      ],
+      "source": {
+        "doc": "FY2025 20-F & 2025-11 / 2026-03 / 2026-05 / 2026-11 6-K",
+        "ref": "多期业绩公告"
+      },
+      "citations": [
+        {
+          "label": "2025-11-25 6-K（首次给出 2026 年底 3,000+ 辆目标）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-115594",
+          "start": "Set to Surpass 2025 Fleet Target",
+          "end": "by End of Next Year",
+          "distance": 25
+        },
+        {
+          "label": "2026-03-26 Q4 2025 6-K（2026 年底覆盖 20+ 城）",
+          "short_label": "Q4 25 6-K",
+          "announcement_id": "0001104659-26-034888",
+          "start": "Targeting Deployment in 20+ Cities",
+          "end": "by Year-End",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（截至 2026-03-31 车队超 1,400 辆，目标 2026 年底超 3,000 辆）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "As of March 31, 2026, we operated a fleet of over 1,400 robotaxis",
+          "end": "on track to deploy over 3,000 Robotaxis",
+          "distance": 159
+        },
+        {
+          "label": "2026-11-18 Q3 2026 6-K（业绩快报与全年目标重申）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-129308",
+          "start": "Reports Third Quarter 2026 Financial Results",
+          "end": "Growing by 165.4% YoY",
+          "distance": 68
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-gen4-truck",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-11-19",
+      "ddl": "2026-12-31",
+      "title": "第四代（Gen-4）自动驾驶卡车于 2026 年实现量产与商业化部署",
+      "summary": "2025 年 11 月 19 日发布第四代（Gen-4）自动驾驶卡车平台，计划于 2026 年启动量产并投入商业运营，进一步降低重卡自动驾驶套件 BOM 成本并扩大与外运、三一等伙伴的车队规模。",
+      "quote": "PONY AI Inc. Announces Gen-4 Autonomous Trucks, Set for Mass Production and Deployment in 2026",
+      "impact": "Robotruck 在 2025 年贡献 $40.6M（占总营收 45.1%），仍是当前现金流与营收基本盘；Gen-4 能否在 2026 年按期量产决定重卡业务毛利率跃升空间。",
+      "source": {
+        "doc": "2025-11-19 Form 6-K",
+        "ref": "id 0001104659-25-113836"
+      },
+      "citations": [
+        {
+          "label": "2025-11-19 6-K（发布 Gen-4 自动驾驶卡车，定档 2026 量产部署）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-113836",
+          "start": "Announces Gen-4 Autonomous Trucks",
+          "end": "Mass Production and Deployment in 2026",
+          "distance": 7
+        }
+      ]
+    },
+    {
+      "id": "pony-uber-europe-2000",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-14",
+      "ddl": "2028",
+      "title": "与 Uber 扩大欧洲合作，计划在欧洲 5 个城市部署超 2,000 辆 Robotaxi",
+      "summary": "继 2025 年 5 月与 Uber 达成战略合作后，2026 年 8 月 14 日双方宣布扩大合作范围，计划在欧洲 5 个城市部署超过 2,000 辆小马智行 Robotaxi，推动公司海外高客单价市场商业化落地（全球在谈海外车队管线超 4,000 辆）。",
+      "quote": "PONY AI Inc. Expands Collaboration with Uber to Deploy Over 2,000 Robotaxis Across Five Cities in Europe",
+      "impact": "欧洲网约车客单价显著高于国内，若能借 Uber 流量入口在欧洲高票价城市落地千台级车队，将成为估值从中国市场向全球溢价的关键催化剂。",
+      "source": {
+        "doc": "2026-08-14 Form 6-K",
+        "ref": "id 0001104659-26-096218"
+      },
+      "citations": [
+        {
+          "label": "2026-08-14 6-K（与 Uber 扩大合作，欧洲 5 城部署超 2,000 辆 Robotaxi）",
+          "short_label": "2026-08 6-K",
+          "announcement_id": "0001104659-26-096218",
+          "start": "Expands Collaboration with Uber",
+          "end": "Across Five Cities in Europe",
+          "distance": 26
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-1000-fleet-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-08-12",
+      "ddl": "2025-12-31",
+      "title": "【已超额兑现】2025 年底前将 Robotaxi 车队扩张至 1,000 辆",
+      "summary": "2025 年 8 月 12 日宣布新增量产超 200 辆 Gen-7 Robotaxi，明确承诺 2025 年底前将车队扩至 1,000 辆。2025 年 10 月 24 日达成第 300 辆北汽 Gen-7 下线；2025 年 11 月 25 日宣布提前锁定超额完成 2025 年千台目标（至 2026 年 3 月底车队已超 1,400 辆）。",
+      "quote": "Accelerates Gen-7 Robotaxi Production with over 200 Newly Produced, On Track to Scale Up 1,000-Vehicle Fleet by Year End",
+      "impact": "千台车队目标如期且超额兑现，验证了公司与丰田/北汽/广汽三家主机厂的供应链协同与量产交付能力，建立了较强的管理层履约信誉。",
+      "source": {
+        "doc": "2025-08-12 / 2025-10-24 / 2025-11-25 Form 6-K",
+        "ref": "多期 6-K"
+      },
+      "citations": [
+        {
+          "label": "2025-08-12 6-K（承诺 2025 年底达成 1,000 辆车队）",
+          "short_label": "2025-08 6-K",
+          "announcement_id": "0001104659-25-076335",
+          "start": "Accelerates Gen-7 Robotaxi Production",
+          "end": "1,000-Vehicle Fleet by Year End",
+          "distance": 41
+        },
+        {
+          "label": "2025-10-24 6-K（第 300 辆北汽 Gen-7 下线）",
+          "short_label": "2025-10 6-K",
+          "announcement_id": "0001104659-25-101951",
+          "start": "Reaches 300th Gen-7 BAIC Robotaxi",
+          "end": "1,000-Vehicle Combined Fleet by Year-End",
+          "distance": 25
+        },
+        {
+          "label": "2025-11-25 6-K（确认将超额完成 2025 年车队目标）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-115594",
+          "start": "Set to Surpass 2025 Fleet Target",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-gen7-sop-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-04-23",
+      "ddl": "2025-07-31",
+      "title": "【已兑现】第七代（Gen-7）Robotaxi 家族于 2025 年年中启动量产",
+      "summary": "2025 年 4 月 23 日上海车展期间正式发布第七代（Gen-7）车规级 Robotaxi 家族（涵盖丰田、北汽、广汽三款平台，BOM 成本大幅下降），承诺 2025 年年中启动量产；2025 年 7 月 10 日正式宣布多款 Gen-7 车型开始量产与公开道路测试，按期兑现。",
+      "quote": "Unveils Seventh-Generation Robotaxi Lineup, Targets Mass Production in mid-2025",
+      "impact": "Gen-7 如期 SOP 是公司从工程改装车跨向车规级前装量产的分水岭，直接促成了 2025Q4 广州及 2026Q1 深圳的城市级 UE 盈亏平衡。",
+      "source": {
+        "doc": "2025-04-23 & 2025-07-10 Form 6-K",
+        "ref": "id 0001104659-25-037724 / 0001104659-25-066800"
+      },
+      "citations": [
+        {
+          "label": "2025-04-23 6-K（发布 Gen-7，定档 2025 年中量产）",
+          "short_label": "2025-04 6-K",
+          "announcement_id": "0001104659-25-037724",
+          "start": "Unveils Seventh-Generation Robotaxi Lineup",
+          "end": "Targets Mass Production in mid-2025",
+          "distance": 1
+        },
+        {
+          "label": "2025-07-10 6-K（多款 Gen-7 车型正式启动量产与路测）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001104659-25-066800",
+          "start": "Begins Mass Production and Road Testing",
+          "end": "Multiple Gen-7 Robotaxi Models",
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-q3-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-11-18",
+      "title": "2026Q3 业绩：总营收 $44.6M（+75.2% YoY），Robotaxi 收入 $17.8M（+165.4% YoY）占比达 40%",
+      "summary": "2026 年第三季度总营收 $44.6M（同比 +75.2%），其中 Robotaxi 服务收入 $17.8M（同比 +165.4%，占比约 40%，车费收入增近 400%），Robotruck 收入 $18.0M（同比 +76.3%）。9M 2026 累计营收达 $115.0M，已超过 2025 全年（$90.0M）；截至 9 月底 Robotaxi 车队达 2,768 辆，Gen-7 单车续保保费同比降 19%。",
+      "quote": "Reports Third Quarter 2026 Financial Results: Total Revenues Up 75.2% YoY to US$44.6 million with Robotaxi Services Revenues Growing by 165.4% YoY",
+      "impact": "Robotaxi 收入占比跃升至约 40% 且车险保费同比下降 19%，标志着规模化商业运营进入正向飞轮；但 Q3 GAAP 净亏损扩大至 $136.3M（Non-GAAP 净亏损 $48.9M），需持续跟踪投资公允价值波动与经营亏损收窄节奏。",
+      "source": {
+        "doc": "2026-11-18 Form 6-K (Q3 2026)",
+        "ref": "id 0001104659-26-129308"
+      },
+      "citations": [
+        {
+          "label": "2026-11-18 Q3 2026 业绩 6-K 封面",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-129308",
+          "start": "Total Revenues Up 75.2% YoY to US$44.6 million",
+          "end": "Growing by 165.4% YoY",
+          "distance": 28
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-08-cct",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-08-25",
+      "title": "修订持续关连交易（运输服务框架协议）年度上限",
+      "summary": "发布港股持续关连交易公告，修订《运输服务框架协议》年度上限（主要涉及与 Robotruck 合资伙伴中国外运 Sinotrans 等关联方的货运服务交易）。",
+      "impact": "中国外运是公司最大关联收入来源（2025 年贡献 $29.6M，占总营收 32.9%），上调年度上限反映 Robotruck 货运业务量扩张。",
+      "source": {
+        "doc": "2026-08-25 Form 6-K",
+        "ref": "id 0001104659-26-100791"
+      },
+      "citations": [
+        {
+          "label": "2026-08-25 6-K（持续关连交易及修订年度上限）",
+          "short_label": "2026-08 6-K",
+          "announcement_id": "0001104659-26-100791",
+          "start": "Continuing Connected Transactions and Revision",
+          "end": "Transportation Services Framework Agreement",
+          "distance": 14
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-q2-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-08-18",
+      "title": "2026Q2 业绩：总营收 $36.2M（+68.8% YoY），Robotaxi 收入飙升 691.2% 至 $12.1M",
+      "summary": "2026 年第二季度总营收 $36.2M（同比 +68.8%），毛利率提升至 17.5%（去年同期 16.1%）；Robotaxi 收入达 $12.1M（同比 +691.2%，其中车费收入大增 849.3%），全球车队增至 1,975 辆，联合部署模式收入占比环比提升。",
+      "quote": "Total Revenues Up 68.8% YoY to US$36.2 mm with Robotaxi Services Revenue Up 691.2% to US$12.1 mm",
+      "impact": "Robotaxi 成为拉动整体营收与毛利率改善的主引擎，证实 Gen-7 规模化投放后商业化变现弹性显著。",
+      "source": {
+        "doc": "2026-08-18 Form 6-K (Q2 2026)",
+        "ref": "id 0001104659-26-098113"
+      },
+      "citations": [
+        {
+          "label": "2026-08-18 Q2 2026 业绩 6-K 封面",
+          "short_label": "Q2 26 6-K",
+          "announcement_id": "0001104659-26-098113",
+          "start": "Total Revenues Up 68.8% YoY to US$36.2 mm",
+          "end": "Up 691.2% to US$12.1 mm",
+          "distance": 27
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-06-stock-connect",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-06-03",
+      "title": "港股 A 类普通股（02026.HK）正式纳入沪港通（港股通）",
+      "summary": "2026 年 6 月 3 日宣布，公司于香港联交所上市的 A 类普通股正式获纳入沪港通（Shanghai-Hong Kong Stock Connect）标的，内地合资格投资者可直接买卖。",
+      "quote": "Announces Inclusion of its Class A Ordinary Shares in the Shanghai-Hong Kong Stock Connect Program",
+      "impact": "港股双重主要上市仅 7 个月即获纳入港股通，显著拓宽南向资金流动性与估值定价权基础。",
+      "source": {
+        "doc": "2026-06-03 Form 6-K",
+        "ref": "id 0001104659-26-069822"
+      },
+      "citations": [
+        {
+          "label": "2026-06-03 6-K（纳入沪港通）",
+          "short_label": "2026-06 6-K",
+          "announcement_id": "0001104659-26-069822",
+          "start": "Announces Inclusion of its Class A Ordinary Shares",
+          "end": "Shanghai-Hong Kong Stock Connect Program",
+          "distance": 5
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-04-icfr-clean",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-04-22",
+      "title": "【内控闭环】FY2025 20-F 首次获德勤出具 SOX 404 内控有效无保留审计意见",
+      "summary": "2026 年 4 月 22 日提交 FY2025 20-F 年报，管理层评估及审计师德勤华永（Deloitte）首次依据 SOX 404 出具财务报告内部控制（ICFR）有效之无保留意见，彻底闭环 IPO 前曾存在的 U.S. GAAP 财报人员不足之重大缺陷。",
+      "quote": "In our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025",
+      "impact": "上市后首个完整 SOX 404 审计年度即实现无保留内控意见，消除了中概次新股常见的内控合规折价风险。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 15 & F-4)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 德勤 SOX 404 内控审计意见",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In our opinion, the Company maintained, in all material respects",
+          "end": "effective internal control over financial reporting as of December 31, 2025",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-04-egm",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-04-02",
+      "title": "特别股东大会及类别股东会通过章程修订与 2026 股权激励计划",
+      "summary": "2026 年 1 月 23 日提议修订组织章程大纲及细则、采纳 2026 股份计划并向董事授出 RSU；2026 年 4 月 2 日特别股东大会（EGM）、A 类及 B 类股东会表决通过相关议案。",
+      "impact": "完成港股双重主要上市后的公司治理章程适配及新阶段股权激励池搭建，需持续跟踪未来 RSU 授出对股本的摊薄节奏。",
+      "source": {
+        "doc": "2026-01-23 & 2026-04-02 Form 6-K",
+        "ref": "id 0001104659-26-006018 / 0001104659-26-038919"
+      },
+      "citations": [
+        {
+          "label": "2026-01-23 6-K（提议修订章程及采纳 2026 股份计划）",
+          "short_label": "2026-01 6-K",
+          "announcement_id": "0001104659-26-006018",
+          "start": "Proposed Adoption of the 2026 Share Scheme",
+          "end": "Proposed Grant of RSUs to Directors",
+          "distance": 7
+        },
+        {
+          "label": "2026-04-02 6-K（EGM 及类别股东会表决结果）",
+          "short_label": "2026-04 6-K",
+          "announcement_id": "0001104659-26-038919",
+          "start": "Poll Results of the Extraordinary General Meeting",
+          "end": "Held on April 2, 2026",
+          "distance": 16
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-03-fy25-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-26",
+      "title": "FY2025 业绩：营收 $90.0M（+20.0%），被投企业 IPO 致 Q4 首次 GAAP 盈利 $75.5M",
+      "summary": "继 2026 年 2 月 4 日发布正面盈利预告后，公司公布 FY2025 全年营收 $90.00M（同比 +20.0%），其中 Robotaxi 收入 $16.6M（+128.6%），毛利率 15.7%。因一家被投企业于 2025 年 12 月 IPO 带来 $136.9M 交易性证券公允价值变动收益，Q4 2025 首次录得 GAAP 净利润 $75.5M，全年 GAAP 净亏损大幅收窄至 $76.8M（但经营亏损仍为 $260.9M，Non-GAAP 净亏损 $174.0M）。",
+      "quote": "For the year ended December 31,2025, a total fair value gain of $136.9 million was recognized in changes in fair value of trading securities",
+      "impact": "需严格区分「主业经营亏损（-$260.9M）」与「非经营性投资浮盈（+$136.9M）」；主业拐点在于 Robotaxi 收入翻倍以上增长及毛利率企稳回升。",
+      "source": {
+        "doc": "2026-02-04 & 2026-03-26 6-K / FY2025 20-F",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2026-02-04 6-K（正面盈利预告）",
+          "short_label": "2026-02 6-K",
+          "announcement_id": "0001104659-26-009891",
+          "start": "Announcement - Positive Profit Alert",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（被投企业 2025 年 12 月 IPO 确认 $136.9M 公允价值收益）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Upon the investee’s IPO in December 2025",
+          "end": "total fair value gain of $136.9 million was recognized",
+          "distance": 327
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-11-ue-breakeven",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-11-25",
+      "title": "商业化里程碑：Gen-7 Robotaxi 率先在广州（2025-11）及深圳（2026-02）实现城市级 UE 盈亏平衡",
+      "summary": "2025 年 11 月 25 日宣布第七代（Gen-7）Robotaxi 在广州实现城市级单车经济效益（UE）盈亏平衡；随后于 2026 年 2 月在深圳亦实现城市级 UE 盈亏平衡（深圳 2026 年 1 月至 2 月中旬付费订单量已超 2025 全年）。",
+      "quote": "Our Robotaxi business reached city-wide unit economics breakeven in Shenzhen in February 2026, following the same milestone achieved in Guangzhou in November 2025.",
+      "impact": "广州与深圳连续实现城市级 UE 打平，证明 Gen-7 降本后单车运营不再是「每跑一单亏一单」，为轻资产车队扩张奠定商业模型基础。",
+      "source": {
+        "doc": "2025-11-25 6-K & FY2025 20-F (Item 4B)",
+        "ref": "id 0001104659-25-115594 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-11-25 6-K（宣布实现 Gen-7 城市级 UE 盈亏平衡）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-115594",
+          "start": "Realized Gen-7 Robotaxi city-wide UE Breakeven",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（广州 2025-11 与深圳 2026-02 相继实现城市级 UE 盈亏平衡）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Our Robotaxi business reached city-wide unit economics breakeven in Shenzhen in February 2026",
+          "end": "achieved in Guangzhou in November 2025.",
+          "distance": 26
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-11-hkex-listing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-11-06",
+      "title": "港交所主板双重主要上市（02026.HK），净募资约 HK$65.1 亿（约 $8.294 亿）",
+      "summary": "继 2025 年 10 月 14 日获中国证监会境外发行上市备案通知书后，公司于 2025 年 11 月 6 日正式登陆香港联交所主板（代码 2026），以每股 HK$139.0 发行 48,249,000 股 A 类普通股，扣除发行费用后净募资约 HK$6,509.7 million（约 US$829.4 million）。截至 2025 年底账面现金及短期投资升至 $11.66 亿。",
+      "quote": "On November 6, 2025, Hong Kong time, our Class A ordinary shares commenced trading on the Main Board of the Hong Kong Stock Exchange under the stock code “2026.”",
+      "impact": "港股双重主要上市一次性补充逾 8.29 亿美元弹药，极大缓解了 L4 研发与千台级车队扩张的资金焦虑，并有效对冲中概股潜在退市风险。",
+      "source": {
+        "doc": "2025-10-14 6-K & FY2025 20-F (Item 4A / Note 11)",
+        "ref": "id 0001104659-25-098937 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-10-14 6-K（获中国证监会港股上市备案通知书）",
+          "short_label": "2025-10 6-K",
+          "announcement_id": "0001104659-25-098937",
+          "start": "Announces Receipt of CSRC Notice of Filing",
+          "end": "Dual Primary Listing on the HKEX",
+          "distance": 28
+        },
+        {
+          "label": "FY2025 20-F Note 11（港股双重主要上市发行价 HK$139.0，净募资 $829.4M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In November 2025, the Group completed its Dual Primary Listing",
+          "end": "equivalent to $829.4 million",
+          "distance": 131
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-07-shanghai-permit",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-07-28",
+      "title": "首批获上海浦东全无人商业化牌照，成为中国唯一集齐北上广深全部 24 类牌照企业",
+      "summary": "2025 年 7 月 28 日首批获颁上海浦东新区全无人商业化 Robotaxi 运营牌照（此前于 3 月扩大深圳南山全无人商业化服务）。至此，公司成为中国唯一集齐北京、上海、广州、深圳四大一线城市全部 24 类 Robotaxi 监管牌照的自动驾驶企业。",
+      "quote": "As of December 31, 2025, we had obtained all 24 categories of robotaxi permits available in Tier-1 cities in China.",
+      "impact": "一线城市全无人收费牌照具有高准入门槛与先发壁垒，为后续核心城区高密度商业化运营扫清了最关键的政策障碍。",
+      "source": {
+        "doc": "2025-07-28 6-K & FY2025 20-F (Item 4B)",
+        "ref": "id 0001104659-25-070962 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-07-28 6-K（首批获上海浦东全无人商业化牌照）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001104659-25-070962",
+          "start": "Among the First to Receive Permit for Fully Driverless",
+          "end": "Shanghai's Pudong New Area",
+          "distance": 28
+        },
+        {
+          "label": "FY2025 20-F（截至 2025 年底集齐四大一线城市全部 24 类牌照）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "As of December 31, 2025, we had obtained all 24 categories",
+          "end": "Tier-1 cities in China.",
+          "distance": 28
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-05-lockup",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-05-14",
+      "title": "两位联合创始人（彭军、楼天城）宣布自愿延长股份锁定期",
+      "summary": "在美股 IPO 上市满半年解禁窗口前夕，CEO 彭军与 CTO 楼天城宣布自愿延长其所持股份的锁定期（二人合计持有全部 8,108.9 万股 B 类股，占总投票权约 69.7%）。",
+      "quote": "Pony AI Inc. Announces Voluntary Extended Lock-Ups by Founders",
+      "impact": "在 IPO 半年解禁敏感期释放创始人长期绑定信号，有效缓释二级市场对原始股抛压的担忧。",
+      "source": {
+        "doc": "2025-05-14 Form 6-K",
+        "ref": "id 0001104659-25-048169"
+      },
+      "citations": [
+        {
+          "label": "2025-05-14 6-K（创始人自愿延长锁定期）",
+          "short_label": "2025-05 6-K",
+          "announcement_id": "0001104659-25-048169",
+          "start": "Announces Voluntary Extended Lock-Ups by Founders",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-05-uber-tencent",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2025-05-06",
+      "title": "生态破局：先后与腾讯云（4 月）及 Uber（5 月）达成战略合作",
+      "summary": "2025 年 4 月 25 日与腾讯云达成战略合作，推进云端仿真及微信生态 Robotaxi 商业化接入；5 月 6 日与全球网约车巨头 Uber 达成战略合作，计划将小马智行 Robotaxi 接入 Uber 平台，开启中东及全球出海商业化通道。",
+      "quote": "In May 2025, we announced a strategic partnership with Uber to deploy our robotaxis onto the Uber platform",
+      "impact": "确立「自营 PonyPilot + 接入超级流量平台（微信/Uber）」双渠道获客策略，降低海外冷启动获客成本。",
+      "source": {
+        "doc": "2025-04-25 & 2025-05-06 6-K / FY2025 20-F",
+        "ref": "id 0001104659-25-039020 / 0001104659-25-044810"
+      },
+      "citations": [
+        {
+          "label": "2025-04-25 6-K（与腾讯云达成战略合作）",
+          "short_label": "2025-04 6-K",
+          "announcement_id": "0001104659-25-039020",
+          "start": "and Tencent Cloud Announce Strategic Partnership",
+          "end": "Robotaxi Commercial Deployment",
+          "distance": 39
+        },
+        {
+          "label": "2025-05-06 6-K（与 Uber 达成战略合作）",
+          "short_label": "2025-05 6-K",
+          "announcement_id": "0001104659-25-044810",
+          "start": "and Uber Announce Strategic Partnership",
+          "end": "Advance Autonomous Mobility",
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-04-luxembourg",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2025-04-03",
+      "title": "获卢森堡自动驾驶测试牌照，设立首个欧洲研发与测试中心",
+      "summary": "继 2024 年 9 月在卢森堡设立欧洲子公司（PONY.AI EUROPE S.à r.l.）后，2025 年 4 月 3 日正式获得卢森堡自动驾驶路测牌照并建立欧洲首个研发测试枢纽（2025 年 4-5 月同步设立阿联酋与沙特子公司，11 月设立日本子公司）。",
+      "quote": "Receives Luxembourg’s Autonomous Vehicle Testing Permit, Establishes Its First European Hub for Research and Testing",
+      "impact": "海外布局从单一市场向「欧洲 + 中东 + 东亚」多极展开，为 2026 年克罗地亚商业化及 Uber 欧洲 5 城合作打下合规基础。",
+      "source": {
+        "doc": "2025-04-03 6-K & FY2025 20-F",
+        "ref": "id 0001104659-25-031454"
+      },
+      "citations": [
+        {
+          "label": "2025-04-03 6-K（获卢森堡测试牌照，设欧洲研发枢纽）",
+          "short_label": "2025-04 6-K",
+          "announcement_id": "0001104659-25-031454",
+          "start": "Receives Luxembourg’s Autonomous Vehicle Testing Permit",
+          "end": "First European Hub for Research and Testing",
+          "distance": 15
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-03-fy24-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-03-25",
+      "title": "上市后首份年报（FY2024）：营收 $75.0M（+4.3%），IPO 股权激励致净亏损扩至 $275.0M",
+      "summary": "2024 年实现总营收 $75.03M（同比 +4.3%），其中 Robotruck $40.4M、技术授权与应用 $27.4M、Robotaxi $7.3M；毛利率 15.2%。因 IPO 触发 $127.0M 一次性股权激励费用确认，研发费用激增 95.7% 至 $240.2M，GAAP 净亏损扩大至 $275.0M（2023 年为 -$125.3M）。",
+      "quote": "Our research and development expenses increased by 95.7% from US$122.7 million in 2023 to US$240.2 million in 2024",
+      "impact": "上市首年表观亏损放大系 IPO 股权激励集中释放所致，剔除后核心关注点在于 2025 年 Gen-7 能否带动 Robotaxi 收入放量。",
+      "source": {
+        "doc": "2025-03-25 6-K & FY2025 20-F (F-6)",
+        "ref": "id 0001104659-25-027510 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-03-25 6-K（FY2024 业绩快报）",
+          "short_label": "FY24 6-K",
+          "announcement_id": "0001104659-25-027510",
+          "start": "Announces Unaudited Fourth Quarter and Full Year 2024 Financial Results",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（2024 年研发费用增至 $240.2M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Our research and development expenses increased by 95.7%",
+          "end": "US$240.2 million in 2024",
+          "distance": 27
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-01-nhtsa-close",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-01-16",
+      "title": "【监管闭环】美国 NHTSA 正式关闭对 2021 年加州弗里蒙特无人测试事故之审查",
+      "summary": "2025 年 1 月 16 日，美国国家公路交通安全管理局（NHTSA）正式关闭对小马智行 2021 年 10 月加州弗里蒙特（Fremont）无人测试车碰撞事故及软件召回事件的审查，且此后未再收到进一步质询或调查通知。",
+      "quote": "NHTSA closed its review on January 16, 2025 and we have not received any further inquiry, notice or investigation from the NHTSA",
+      "impact": "历时逾三年的美国联邦层面安全调查正式结案，消除了历史遗留的监管不确定性。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 3D Risk Factors)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F（2025-01-16 NHTSA 正式关闭审查）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "NHTSA closed its review on January 16, 2025",
+          "end": "further inquiry, notice or investigation from the NHTSA",
+          "distance": 23
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-01-bis-rule",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-01-14",
+      "title": "【外部风险跃升】美国商务部（BIS）发布网联车最终规则，限制中俄背景自动驾驶软硬件入美",
+      "summary": "2025 年 1 月 14 日，美国商务部发布针对网联车（Connected Vehicles）的最终规则，全面禁止与中国或俄罗斯实体相关的车联网系统（VCS）及自动驾驶系统（ADS）特定软硬件进入美国市场。公司披露目前美国业务仅聚焦研发、未在美运营车队，若监管进一步收紧可能被迫调整、中止或剥离美国研发业务。",
+      "quote": "On January 14, 2025, the U.S. Department of Commerce published a final rule to addressing perceived U.S. national security risks associated with connected vehicle technologies",
+      "impact": "彻底封死了中国背景 Robotaxi 在美国本土商业化落地的路径，公司海外重心战略性转向欧洲、中东与东亚市场。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 3D Risk Factors)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2025-01-14 美国商务部网联车最终规则及业务影响评估）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "On January 14, 2025, the U.S. Department of Commerce published a final rule",
+          "end": "terminate some or all of our U.S. operations.",
+          "distance": 1179
+        }
+      ]
+    },
+    {
+      "id": "pony-2024-11-nasdaq-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-11-27",
+      "title": "纳斯达克主板 IPO 上市（PONY.US），IPO + 同步私募合计净募资约 $4.084 亿",
+      "summary": "2024 年 11 月 27 日正式登陆纳斯达克全球精选市场（代码 PONY），发行价 $13.00/ADS。公开发行 2,000 万份 ADS 及超额配售 146.14 万份 ADS 净募资 $256.7M，同期以同等价格完成同步私募（CPP）发行 1,167.22 万股 A 类股净募资 $151.7M，合计净募资约 $408.4M；全部 2.027 亿股优先股转为 2.254 亿股 A 类普通股。",
+      "quote": "The ADSs representing our Class A ordinary shares have been listed on the Nasdaq Global Select Market since November 27, 2024",
+      "impact": "成为「全球 Robotaxi 第一股」之一，打通国际资本市场融资通道；上市后丰田持股约 9.8%、红杉中国（HongShan）持股约 5.2%，两位创始人通过 1:10 投票权 B 类股牢牢掌控约 70% 投票权。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 9 / Note 11)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2024-11-27 纳斯达克上市）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "listed on the Nasdaq Global Select Market since November 27, 2024",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F Note 11（IPO $13/ADS 净募资 $256.7M + CPP $151.7M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In November 2024, the Group completed its IPO",
+          "end": "approximately $151.7 million of net proceeds",
+          "distance": 672
+        }
+      ]
+    },
+    {
+      "id": "pony-2024-11-icfr-mw",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-11-27",
+      "title": "【内控起手】IPO 审计阶段披露存在财务报告内控重大缺陷（U.S. GAAP 人员不足）",
+      "summary": "在 2024 年 11 月 IPO 前的 FY2023 财务报表审计中，识别出一项财务报告内部控制重大缺陷（Material Weakness），原因系作为私营公司缺乏足够具备 U.S. GAAP 及 SEC 报告经验的专业财务人员。公司随即启动招聘与内控整改（已于 FY2025 20-F 获德勤无保留意见闭环）。",
+      "quote": "The material weakness identified relates to short of sufficient skilled staff with U.S. GAAP knowledge for the purpose of financial reporting",
+      "impact": "中概科技企业 IPO 常见初期治理短板，后续仅用一年即完成整改并通过 SOX 404 审计。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 15)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F Item 15（IPO 前识别财务内控重大缺陷）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "The material weakness identified relates to short of sufficient skilled staff",
+          "end": "comply with U.S. GAAP and SEC requirements.",
+          "distance": 89
+        }
+      ]
+    },
+    {
+      "id": "pony-2024-02-vie-termination",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-02-01",
+      "title": "终止 VIE 合约安排，原 VIE 实体（北京/广州小马）转为全资子公司",
+      "summary": "2024 年 2 月，公司正式终止原 WFOE 与原 VIE（北京/广州小马智行）及其名义股东之间的合约安排，并收购原 VIE 全部股权，使其成为公司全资附属公司，以纯股权直持架构赴美及赴港上市。",
+      "quote": "We terminated the contractual arrangements among our former WFOEs, the former VIEs and their respective nominee shareholders... have become wholly-owned subsidiaries of our company since February 2024.",
+      "impact": "彻底消除 VIE 架构法律不确定性，显著简化中概股监管合规结构（测绘业务则按中国法规外包给具备甲级资质的独立第三方）。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 4A)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F Item 4A（2024 年 2 月终止 VIE 并转为全资子公司）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "We terminated the contractual arrangements among our former WFOEs",
+          "end": "wholly-owned subsidiaries of our company since February 2024.",
+          "distance": 159
+        }
+      ]
+    },
+    {
+      "id": "pony-2022-05-sany",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-05-01",
+      "title": "与三一重卡（SANY）达成战略合作，共研 L4 智能重卡",
+      "summary": "2022 年 5 月与国内重卡龙头三一集团（SANY）达成战略合作，共同研发搭载小马智行「虚拟司机」技术的 L4 级智能重卡，与青骓物流（中国外运合资）共同构建「车厂 + 物流 + 算法」自动驾驶货运铁三角。",
+      "quote": "we entered into a strategic partnership with SANY, a leading truck manufacturer in China, in May 2022",
+      "impact": "补齐 Robotruck 整车前装制造环节，支撑 2023–2025 年 Robotruck 稳定贡献超 4,000 万美元年营收。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 4B)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F Item 4B（2022 年 5 月与三一达成战略合作）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "entered into a strategic partnership with SANY",
+          "end": "in May 2022",
+          "distance": 34
+        }
+      ]
+    },
+    {
+      "id": "pony-2022-02-cyantron",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2022-02-01",
+      "title": "与中国外运（Sinotrans）合资成立青骓物流（Cyantron），确立 Robotruck 营收基本盘",
+      "summary": "继 2021 年 12 月与中国最大货运物流企业中国外运达成战略合作后，双方于 2022 年 2 月合资成立青骓物流（Cyantron，小马持股 51% 并表、中国外运持股 49%），打造自动驾驶与传统运力混合运营车队。",
+      "quote": "In February 2022, Cyantron Logistics Technology Co., Ltd. was incorporated under the laws of the PRC. Shareholders of Cyantron Logistics Technology Co., Ltd. are Beijing (HX) Pony and Sinotrans, each holding 51.0%",
+      "impact": "青骓物流成为小马智行上市初期最核心的营收压舱石（2023–2025 年中国外运相关关联营收分别为 $22.5M / $30.7M / $29.6M）。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 3A / 4B)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2022 年 2 月与中国外运合资成立青骓物流，持股 51%）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In February 2022, Cyantron Logistics Technology Co., Ltd. was incorporated",
+          "end": "each holding 51.0%",
+          "distance": 101
+        }
+      ]
+    },
+    {
+      "id": "pony-2021-10-fremont-incident",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2021-10-28",
+      "title": "【监管起手】加州弗里蒙特无人测试车碰撞事故，触发 NHTSA 审查与加州 DMV 暂停牌照",
+      "summary": "2021 年 10 月，公司一辆在加州弗里蒙特（Fremont）持有无人驾驶牌照的测试车在变道时撞上道路中央隔离带和交通标志（无人员伤亡及第三方受损）。公司排查系软件故障并应 NHTSA 要求发起召回，NHTSA 随即启动审查且加州 DMV 暂停其无人测试牌照（该审查已于 2025-01-16 正式关闭）。",
+      "quote": "we experienced an accident in October 2021 where one of our vehicles operating under our driverless permit in Fremont, California hit a road center divider",
+      "impact": "暴露早期 L4 算法长尾边界风险，但最终以无伤亡、软件修复及 2025 年 NHTSA 结案告终。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 3D Risk Factors)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F（2021 年 10 月加州弗里蒙特无人测试事故及 DMV 暂停牌照）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "we experienced an accident in October 2021",
+          "end": "suspended our driverless testing permit.",
+          "distance": 506
+        }
+      ]
+    },
+    {
+      "id": "pony-2016-11-founding",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2016-11-04",
+      "title": "彭军（CEO）与楼天城（CTO）共同创立小马智行，中美两地同步启动 L4 研发",
+      "summary": "2016 年 11 月 4 日于开曼群岛注册成立 Pony AI Inc.，同月设立美国特拉华州子公司启动硅谷研发，并于 2017–2018 年陆续在北京、广州落地中国研发与运营实体；随后获丰田、红杉等战略与财务机构多轮注资，与丰田及广汽丰田（GTMC）建立深度合资合作（雉凤智能）。",
+      "quote": "Pony AI Inc. (the “Company”) was incorporated in November 2016 as an exempted company with limited liability in the Cayman Islands.",
+      "impact": "创始团队兼具硅谷与百度自动驾驶核心基因，并以丰田深度绑定形成差异化的主机厂量产联盟。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 4A / Note 11)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F Item 4A（2016 年 11 月成立及中美落地）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Pony AI Inc. (the “Company”) was incorporated in November 2016",
+          "end": "commenced our U.S. operations",
+          "distance": 127
+        },
+        {
+          "label": "FY2025 20-F Item 4B（与丰田、广汽丰田成立合资公司推进量产）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "We have formed a joint venture with Toyota and GTMC",
+          "end": "under the joint deployment model.",
+          "distance": 83
+        }
+      ]
+    }
+  ]
+}

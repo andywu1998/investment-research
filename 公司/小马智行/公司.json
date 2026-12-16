@@ -1,0 +1,22 @@
+{
+  "name_zh": "小马智行",
+  "name_hans": "小马智行",
+  "name_en": "Pony AI Inc.",
+  "code": "PONY",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001969302",
+  "listing_date": "2024-11-27",
+  "industry": "L4 级自动驾驶 / Robotaxi / Robotruck / 自动驾驶技术授权与应用",
+  "website": "https://www.pony.ai",
+  "ir_page": "https://ir.pony.ai",
+  "notes": "美股（PONY.US / NASDAQ Global Select Market，2024-11-27 上市；港股 02026.HK 于 2025-11-06 双重主要上市，2026-06 纳入沪港通，按最早上市市场选美股 PONY）。SEC EDGAR CIK=0001969302。收录 2024-10-17 至今的核心 SEC 申报文件（F-1/F-1/A/20-F/6-K），保留英文原文。",
+  "aliases": [
+    "小马智行",
+    "PONY",
+    "PONY.US",
+    "02026.HK",
+    "2026.HK",
+    "Pony AI Inc.",
+    "Pony.ai"
+  ]
+}

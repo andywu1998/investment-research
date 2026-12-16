@@ -1,0 +1,2745 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>小马智行 (PONY.US / 02026.HK) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "小马智行",
+    "code": "PONY.US / 02026.HK",
+    "exchange": "NASDAQ / HKEX",
+    "industry": "L4 级自动驾驶 / Robotaxi / Robotruck"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "pony-2026-fleet-rev-target",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-11-25",
+      "ddl": "2026-12-31",
+      "original_ddl": "2026-12-31",
+      "title": "2026 年底 Robotaxi 车队扩张至 3,500+ 辆、覆盖 20+ 城，全年 Robotaxi 收入达 2025 年 3.5 倍以上",
+      "summary": "公司于 2025 年 11 月首次给出 2026 年底 3,000+ 辆车队目标；2026 年 3 月补充 20+ 城与收入 3 倍目标；2026 年 5 月（Q1 2026 业绩）将目标上修至 3,500+ 辆、20+ 城及 Robotaxi 收入超 2025 年 3.5 倍（即 >$58.1M）。截至 2026-09-30 车队已达 2,768 辆，9M 2026 Robotaxi 收入 $38.4M，Q3 业绩重申年底兑现。",
+      "quote": "Set to Surpass 2025 Fleet Target and Expand to 3,000+ Vehicles by End of Next Year... Targeting Deployment in 20+ Cities by Year-End.",
+      "impact": "2026 年底千台级迈向 3,500+ 辆是验证「轻资产联合部署模式 + 规模效应」的核心硬指标；截至 9 月底尚差约 732 辆、Q4 Robotaxi 收入需达约 $19.7M 方可兑现 3.5 倍承诺，需紧盯 2026Q4 交付节奏。",
+      "revisions": [
+        {
+          "date": "2025-11-25",
+          "note": "首次给出 2026 年底车队扩张至 3,000+ 辆目标"
+        },
+        {
+          "date": "2026-03-26",
+          "note": "Q4 & FY2025 业绩补充 2026 年底覆盖 20+ 城、Robotaxi 收入达 2025 年 3 倍目标"
+        },
+        {
+          "date": "2026-05-26",
+          "note": "Q1 2026 业绩上修全年目标：车队从 3,000+ 提至 3,500+ 辆，Robotaxi 收入从 3 倍提至 3.5 倍以上"
+        },
+        {
+          "date": "2026-11-18",
+          "note": "Q3 2026 业绩重申 3,500 辆 / 20 城 / 3.5 倍目标（截至 9 月底车队 2,768 辆）"
+        }
+      ],
+      "source": {
+        "doc": "FY2025 20-F & 2025-11 / 2026-03 / 2026-05 / 2026-11 6-K",
+        "ref": "多期业绩公告"
+      },
+      "citations": [
+        {
+          "label": "2025-11-25 6-K（首次给出 2026 年底 3,000+ 辆目标）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-115594",
+          "start": "Set to Surpass 2025 Fleet Target",
+          "end": "by End of Next Year",
+          "distance": 25,
+          "file": "公司/小马智行/公告/markdown/2025/1125_0001104659-25-115594_6_K_6_K_FORM_6_K_((Period_2025_11_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925115594/tm2532036d1_6k.htm"
+        },
+        {
+          "label": "2026-03-26 Q4 2025 6-K（2026 年底覆盖 20+ 城）",
+          "short_label": "Q4 25 6-K",
+          "announcement_id": "0001104659-26-034888",
+          "start": "Targeting Deployment in 20+ Cities",
+          "end": "by Year-End",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2026/0326_0001104659-26-034888_6_K_6_K_FORM_6_K_((Period_2026_03_26)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926034888/tm269906d1_6k.htm"
+        },
+        {
+          "label": "FY2025 20-F（截至 2026-03-31 车队超 1,400 辆，目标 2026 年底超 3,000 辆）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "As of March 31, 2026, we operated a fleet of over 1,400 robotaxis",
+          "end": "on track to deploy over 3,000 Robotaxis",
+          "distance": 159,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        },
+        {
+          "label": "2026-11-18 Q3 2026 6-K（业绩快报与全年目标重申）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-129308",
+          "start": "Reports Third Quarter 2026 Financial Results",
+          "end": "Growing by 165.4% YoY",
+          "distance": 68,
+          "file": "公司/小马智行/公告/markdown/2026/1118_0001104659-26-129308_6_K_6_K_FORM_6_K_((Period_2026_11_18)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926129308/tm2629888d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-gen4-truck",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-11-19",
+      "ddl": "2026-12-31",
+      "title": "第四代（Gen-4）自动驾驶卡车于 2026 年实现量产与商业化部署",
+      "summary": "2025 年 11 月 19 日发布第四代（Gen-4）自动驾驶卡车平台，计划于 2026 年启动量产并投入商业运营，进一步降低重卡自动驾驶套件 BOM 成本并扩大与外运、三一等伙伴的车队规模。",
+      "quote": "PONY AI Inc. Announces Gen-4 Autonomous Trucks, Set for Mass Production and Deployment in 2026",
+      "impact": "Robotruck 在 2025 年贡献 $40.6M（占总营收 45.1%），仍是当前现金流与营收基本盘；Gen-4 能否在 2026 年按期量产决定重卡业务毛利率跃升空间。",
+      "source": {
+        "doc": "2025-11-19 Form 6-K",
+        "ref": "id 0001104659-25-113836"
+      },
+      "citations": [
+        {
+          "label": "2025-11-19 6-K（发布 Gen-4 自动驾驶卡车，定档 2026 量产部署）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-113836",
+          "start": "Announces Gen-4 Autonomous Trucks",
+          "end": "Mass Production and Deployment in 2026",
+          "distance": 7,
+          "file": "公司/小马智行/公告/markdown/2025/1119_0001104659-25-113836_6_K_6_K_FORM_6_K_((Period_2025_11_19)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925113836/tm2531673d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-uber-europe-2000",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-14",
+      "ddl": "2028",
+      "title": "与 Uber 扩大欧洲合作，计划在欧洲 5 个城市部署超 2,000 辆 Robotaxi",
+      "summary": "继 2025 年 5 月与 Uber 达成战略合作后，2026 年 8 月 14 日双方宣布扩大合作范围，计划在欧洲 5 个城市部署超过 2,000 辆小马智行 Robotaxi，推动公司海外高客单价市场商业化落地（全球在谈海外车队管线超 4,000 辆）。",
+      "quote": "PONY AI Inc. Expands Collaboration with Uber to Deploy Over 2,000 Robotaxis Across Five Cities in Europe",
+      "impact": "欧洲网约车客单价显著高于国内，若能借 Uber 流量入口在欧洲高票价城市落地千台级车队，将成为估值从中国市场向全球溢价的关键催化剂。",
+      "source": {
+        "doc": "2026-08-14 Form 6-K",
+        "ref": "id 0001104659-26-096218"
+      },
+      "citations": [
+        {
+          "label": "2026-08-14 6-K（与 Uber 扩大合作，欧洲 5 城部署超 2,000 辆 Robotaxi）",
+          "short_label": "2026-08 6-K",
+          "announcement_id": "0001104659-26-096218",
+          "start": "Expands Collaboration with Uber",
+          "end": "Across Five Cities in Europe",
+          "distance": 26,
+          "file": "公司/小马智行/公告/markdown/2026/0814_0001104659-26-096218_6_K_6_K_FORM_6_K_((Period_2026_08_14)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926096218/tm2623123d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-1000-fleet-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-08-12",
+      "ddl": "2025-12-31",
+      "title": "【已超额兑现】2025 年底前将 Robotaxi 车队扩张至 1,000 辆",
+      "summary": "2025 年 8 月 12 日宣布新增量产超 200 辆 Gen-7 Robotaxi，明确承诺 2025 年底前将车队扩至 1,000 辆。2025 年 10 月 24 日达成第 300 辆北汽 Gen-7 下线；2025 年 11 月 25 日宣布提前锁定超额完成 2025 年千台目标（至 2026 年 3 月底车队已超 1,400 辆）。",
+      "quote": "Accelerates Gen-7 Robotaxi Production with over 200 Newly Produced, On Track to Scale Up 1,000-Vehicle Fleet by Year End",
+      "impact": "千台车队目标如期且超额兑现，验证了公司与丰田/北汽/广汽三家主机厂的供应链协同与量产交付能力，建立了较强的管理层履约信誉。",
+      "source": {
+        "doc": "2025-08-12 / 2025-10-24 / 2025-11-25 Form 6-K",
+        "ref": "多期 6-K"
+      },
+      "citations": [
+        {
+          "label": "2025-08-12 6-K（承诺 2025 年底达成 1,000 辆车队）",
+          "short_label": "2025-08 6-K",
+          "announcement_id": "0001104659-25-076335",
+          "start": "Accelerates Gen-7 Robotaxi Production",
+          "end": "1,000-Vehicle Fleet by Year End",
+          "distance": 41,
+          "file": "公司/小马智行/公告/markdown/2025/0812_0001104659-25-076335_6_K_6_K_FORM_6_K_((Period_2025_08_12)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925076335/tm2523224d1_6k.htm"
+        },
+        {
+          "label": "2025-10-24 6-K（第 300 辆北汽 Gen-7 下线）",
+          "short_label": "2025-10 6-K",
+          "announcement_id": "0001104659-25-101951",
+          "start": "Reaches 300th Gen-7 BAIC Robotaxi",
+          "end": "1,000-Vehicle Combined Fleet by Year-End",
+          "distance": 25,
+          "file": "公司/小马智行/公告/markdown/2025/1024_0001104659-25-101951_6_K_6_K_FORM_6_K_((Period_2025_10_24)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925101951/tm2528864d1_6k.htm"
+        },
+        {
+          "label": "2025-11-25 6-K（确认将超额完成 2025 年车队目标）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-115594",
+          "start": "Set to Surpass 2025 Fleet Target",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2025/1125_0001104659-25-115594_6_K_6_K_FORM_6_K_((Period_2025_11_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925115594/tm2532036d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-gen7-sop-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-04-23",
+      "ddl": "2025-07-31",
+      "title": "【已兑现】第七代（Gen-7）Robotaxi 家族于 2025 年年中启动量产",
+      "summary": "2025 年 4 月 23 日上海车展期间正式发布第七代（Gen-7）车规级 Robotaxi 家族（涵盖丰田、北汽、广汽三款平台，BOM 成本大幅下降），承诺 2025 年年中启动量产；2025 年 7 月 10 日正式宣布多款 Gen-7 车型开始量产与公开道路测试，按期兑现。",
+      "quote": "Unveils Seventh-Generation Robotaxi Lineup, Targets Mass Production in mid-2025",
+      "impact": "Gen-7 如期 SOP 是公司从工程改装车跨向车规级前装量产的分水岭，直接促成了 2025Q4 广州及 2026Q1 深圳的城市级 UE 盈亏平衡。",
+      "source": {
+        "doc": "2025-04-23 & 2025-07-10 Form 6-K",
+        "ref": "id 0001104659-25-037724 / 0001104659-25-066800"
+      },
+      "citations": [
+        {
+          "label": "2025-04-23 6-K（发布 Gen-7，定档 2025 年中量产）",
+          "short_label": "2025-04 6-K",
+          "announcement_id": "0001104659-25-037724",
+          "start": "Unveils Seventh-Generation Robotaxi Lineup",
+          "end": "Targets Mass Production in mid-2025",
+          "distance": 1,
+          "file": "公司/小马智行/公告/markdown/2025/0423_0001104659-25-037724_6_K_6_K_FORM_6_K_((Period_2025_04_23)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925037724/tm2512980d1_6k.htm"
+        },
+        {
+          "label": "2025-07-10 6-K（多款 Gen-7 车型正式启动量产与路测）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001104659-25-066800",
+          "start": "Begins Mass Production and Road Testing",
+          "end": "Multiple Gen-7 Robotaxi Models",
+          "distance": 2,
+          "file": "公司/小马智行/公告/markdown/2025/0710_0001104659-25-066800_6_K_6_K_FORM_6_K_((Period_2025_07_10)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925066800/tm2520347d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-q3-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-11-18",
+      "title": "2026Q3 业绩：总营收 $44.6M（+75.2% YoY），Robotaxi 收入 $17.8M（+165.4% YoY）占比达 40%",
+      "summary": "2026 年第三季度总营收 $44.6M（同比 +75.2%），其中 Robotaxi 服务收入 $17.8M（同比 +165.4%，占比约 40%，车费收入增近 400%），Robotruck 收入 $18.0M（同比 +76.3%）。9M 2026 累计营收达 $115.0M，已超过 2025 全年（$90.0M）；截至 9 月底 Robotaxi 车队达 2,768 辆，Gen-7 单车续保保费同比降 19%。",
+      "quote": "Reports Third Quarter 2026 Financial Results: Total Revenues Up 75.2% YoY to US$44.6 million with Robotaxi Services Revenues Growing by 165.4% YoY",
+      "impact": "Robotaxi 收入占比跃升至约 40% 且车险保费同比下降 19%，标志着规模化商业运营进入正向飞轮；但 Q3 GAAP 净亏损扩大至 $136.3M（Non-GAAP 净亏损 $48.9M），需持续跟踪投资公允价值波动与经营亏损收窄节奏。",
+      "source": {
+        "doc": "2026-11-18 Form 6-K (Q3 2026)",
+        "ref": "id 0001104659-26-129308"
+      },
+      "citations": [
+        {
+          "label": "2026-11-18 Q3 2026 业绩 6-K 封面",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-129308",
+          "start": "Total Revenues Up 75.2% YoY to US$44.6 million",
+          "end": "Growing by 165.4% YoY",
+          "distance": 28,
+          "file": "公司/小马智行/公告/markdown/2026/1118_0001104659-26-129308_6_K_6_K_FORM_6_K_((Period_2026_11_18)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926129308/tm2629888d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-08-cct",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-08-25",
+      "title": "修订持续关连交易（运输服务框架协议）年度上限",
+      "summary": "发布港股持续关连交易公告，修订《运输服务框架协议》年度上限（主要涉及与 Robotruck 合资伙伴中国外运 Sinotrans 等关联方的货运服务交易）。",
+      "impact": "中国外运是公司最大关联收入来源（2025 年贡献 $29.6M，占总营收 32.9%），上调年度上限反映 Robotruck 货运业务量扩张。",
+      "source": {
+        "doc": "2026-08-25 Form 6-K",
+        "ref": "id 0001104659-26-100791"
+      },
+      "citations": [
+        {
+          "label": "2026-08-25 6-K（持续关连交易及修订年度上限）",
+          "short_label": "2026-08 6-K",
+          "announcement_id": "0001104659-26-100791",
+          "start": "Continuing Connected Transactions and Revision",
+          "end": "Transportation Services Framework Agreement",
+          "distance": 14,
+          "file": "公司/小马智行/公告/markdown/2026/0825_0001104659-26-100791_6_K_6_K_FORM_6_K_((Period_2026_08_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926100791/tm2623870d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-q2-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-08-18",
+      "title": "2026Q2 业绩：总营收 $36.2M（+68.8% YoY），Robotaxi 收入飙升 691.2% 至 $12.1M",
+      "summary": "2026 年第二季度总营收 $36.2M（同比 +68.8%），毛利率提升至 17.5%（去年同期 16.1%）；Robotaxi 收入达 $12.1M（同比 +691.2%，其中车费收入大增 849.3%），全球车队增至 1,975 辆，联合部署模式收入占比环比提升。",
+      "quote": "Total Revenues Up 68.8% YoY to US$36.2 mm with Robotaxi Services Revenue Up 691.2% to US$12.1 mm",
+      "impact": "Robotaxi 成为拉动整体营收与毛利率改善的主引擎，证实 Gen-7 规模化投放后商业化变现弹性显著。",
+      "source": {
+        "doc": "2026-08-18 Form 6-K (Q2 2026)",
+        "ref": "id 0001104659-26-098113"
+      },
+      "citations": [
+        {
+          "label": "2026-08-18 Q2 2026 业绩 6-K 封面",
+          "short_label": "Q2 26 6-K",
+          "announcement_id": "0001104659-26-098113",
+          "start": "Total Revenues Up 68.8% YoY to US$36.2 mm",
+          "end": "Up 691.2% to US$12.1 mm",
+          "distance": 27,
+          "file": "公司/小马智行/公告/markdown/2026/0818_0001104659-26-098113_6_K_6_K_FORM_6_K_((Period_2026_08_18)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926098113/tm2623382d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-06-stock-connect",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-06-03",
+      "title": "港股 A 类普通股（02026.HK）正式纳入沪港通（港股通）",
+      "summary": "2026 年 6 月 3 日宣布，公司于香港联交所上市的 A 类普通股正式获纳入沪港通（Shanghai-Hong Kong Stock Connect）标的，内地合资格投资者可直接买卖。",
+      "quote": "Announces Inclusion of its Class A Ordinary Shares in the Shanghai-Hong Kong Stock Connect Program",
+      "impact": "港股双重主要上市仅 7 个月即获纳入港股通，显著拓宽南向资金流动性与估值定价权基础。",
+      "source": {
+        "doc": "2026-06-03 Form 6-K",
+        "ref": "id 0001104659-26-069822"
+      },
+      "citations": [
+        {
+          "label": "2026-06-03 6-K（纳入沪港通）",
+          "short_label": "2026-06 6-K",
+          "announcement_id": "0001104659-26-069822",
+          "start": "Announces Inclusion of its Class A Ordinary Shares",
+          "end": "Shanghai-Hong Kong Stock Connect Program",
+          "distance": 5,
+          "file": "公司/小马智行/公告/markdown/2026/0603_0001104659-26-069822_6_K_6_K_FORM_6_K_((Period_2026_06_03)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926069822/tm2616773d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-04-icfr-clean",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-04-22",
+      "title": "【内控闭环】FY2025 20-F 首次获德勤出具 SOX 404 内控有效无保留审计意见",
+      "summary": "2026 年 4 月 22 日提交 FY2025 20-F 年报，管理层评估及审计师德勤华永（Deloitte）首次依据 SOX 404 出具财务报告内部控制（ICFR）有效之无保留意见，彻底闭环 IPO 前曾存在的 U.S. GAAP 财报人员不足之重大缺陷。",
+      "quote": "In our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2025",
+      "impact": "上市后首个完整 SOX 404 审计年度即实现无保留内控意见，消除了中概次新股常见的内控合规折价风险。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 15 & F-4)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 德勤 SOX 404 内控审计意见",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In our opinion, the Company maintained, in all material respects",
+          "end": "effective internal control over financial reporting as of December 31, 2025",
+          "distance": 1,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-04-egm",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-04-02",
+      "title": "特别股东大会及类别股东会通过章程修订与 2026 股权激励计划",
+      "summary": "2026 年 1 月 23 日提议修订组织章程大纲及细则、采纳 2026 股份计划并向董事授出 RSU；2026 年 4 月 2 日特别股东大会（EGM）、A 类及 B 类股东会表决通过相关议案。",
+      "impact": "完成港股双重主要上市后的公司治理章程适配及新阶段股权激励池搭建，需持续跟踪未来 RSU 授出对股本的摊薄节奏。",
+      "source": {
+        "doc": "2026-01-23 & 2026-04-02 Form 6-K",
+        "ref": "id 0001104659-26-006018 / 0001104659-26-038919"
+      },
+      "citations": [
+        {
+          "label": "2026-01-23 6-K（提议修订章程及采纳 2026 股份计划）",
+          "short_label": "2026-01 6-K",
+          "announcement_id": "0001104659-26-006018",
+          "start": "Proposed Adoption of the 2026 Share Scheme",
+          "end": "Proposed Grant of RSUs to Directors",
+          "distance": 7,
+          "file": "公司/小马智行/公告/markdown/2026/0123_0001104659-26-006018_6_K_6_K_FORM_6_K_((Period_2026_01_23)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926006018/tm263846d1_6k.htm"
+        },
+        {
+          "label": "2026-04-02 6-K（EGM 及类别股东会表决结果）",
+          "short_label": "2026-04 6-K",
+          "announcement_id": "0001104659-26-038919",
+          "start": "Poll Results of the Extraordinary General Meeting",
+          "end": "Held on April 2, 2026",
+          "distance": 16,
+          "file": "公司/小马智行/公告/markdown/2026/0402_0001104659-26-038919_6_K_6_K_FORM_6_K_((Period_2026_04_02)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926038919/tm2610570d2_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2026-03-fy25-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-26",
+      "title": "FY2025 业绩：营收 $90.0M（+20.0%），被投企业 IPO 致 Q4 首次 GAAP 盈利 $75.5M",
+      "summary": "继 2026 年 2 月 4 日发布正面盈利预告后，公司公布 FY2025 全年营收 $90.00M（同比 +20.0%），其中 Robotaxi 收入 $16.6M（+128.6%），毛利率 15.7%。因一家被投企业于 2025 年 12 月 IPO 带来 $136.9M 交易性证券公允价值变动收益，Q4 2025 首次录得 GAAP 净利润 $75.5M，全年 GAAP 净亏损大幅收窄至 $76.8M（但经营亏损仍为 $260.9M，Non-GAAP 净亏损 $174.0M）。",
+      "quote": "For the year ended December 31,2025, a total fair value gain of $136.9 million was recognized in changes in fair value of trading securities",
+      "impact": "需严格区分「主业经营亏损（-$260.9M）」与「非经营性投资浮盈（+$136.9M）」；主业拐点在于 Robotaxi 收入翻倍以上增长及毛利率企稳回升。",
+      "source": {
+        "doc": "2026-02-04 & 2026-03-26 6-K / FY2025 20-F",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2026-02-04 6-K（正面盈利预告）",
+          "short_label": "2026-02 6-K",
+          "announcement_id": "0001104659-26-009891",
+          "start": "Announcement - Positive Profit Alert",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2026/0204_0001104659-26-009891_6_K_6_K_FORM_6_K_((Period_2026_02_04)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926009891/tm264968d1_6k.htm"
+        },
+        {
+          "label": "FY2025 20-F（被投企业 2025 年 12 月 IPO 确认 $136.9M 公允价值收益）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Upon the investee’s IPO in December 2025",
+          "end": "total fair value gain of $136.9 million was recognized",
+          "distance": 327,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-11-ue-breakeven",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-11-25",
+      "title": "商业化里程碑：Gen-7 Robotaxi 率先在广州（2025-11）及深圳（2026-02）实现城市级 UE 盈亏平衡",
+      "summary": "2025 年 11 月 25 日宣布第七代（Gen-7）Robotaxi 在广州实现城市级单车经济效益（UE）盈亏平衡；随后于 2026 年 2 月在深圳亦实现城市级 UE 盈亏平衡（深圳 2026 年 1 月至 2 月中旬付费订单量已超 2025 全年）。",
+      "quote": "Our Robotaxi business reached city-wide unit economics breakeven in Shenzhen in February 2026, following the same milestone achieved in Guangzhou in November 2025.",
+      "impact": "广州与深圳连续实现城市级 UE 打平，证明 Gen-7 降本后单车运营不再是「每跑一单亏一单」，为轻资产车队扩张奠定商业模型基础。",
+      "source": {
+        "doc": "2025-11-25 6-K & FY2025 20-F (Item 4B)",
+        "ref": "id 0001104659-25-115594 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-11-25 6-K（宣布实现 Gen-7 城市级 UE 盈亏平衡）",
+          "short_label": "2025-11 6-K",
+          "announcement_id": "0001104659-25-115594",
+          "start": "Realized Gen-7 Robotaxi city-wide UE Breakeven",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2025/1125_0001104659-25-115594_6_K_6_K_FORM_6_K_((Period_2025_11_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925115594/tm2532036d1_6k.htm"
+        },
+        {
+          "label": "FY2025 20-F（广州 2025-11 与深圳 2026-02 相继实现城市级 UE 盈亏平衡）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Our Robotaxi business reached city-wide unit economics breakeven in Shenzhen in February 2026",
+          "end": "achieved in Guangzhou in November 2025.",
+          "distance": 26,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-11-hkex-listing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-11-06",
+      "title": "港交所主板双重主要上市（02026.HK），净募资约 HK$65.1 亿（约 $8.294 亿）",
+      "summary": "继 2025 年 10 月 14 日获中国证监会境外发行上市备案通知书后，公司于 2025 年 11 月 6 日正式登陆香港联交所主板（代码 2026），以每股 HK$139.0 发行 48,249,000 股 A 类普通股，扣除发行费用后净募资约 HK$6,509.7 million（约 US$829.4 million）。截至 2025 年底账面现金及短期投资升至 $11.66 亿。",
+      "quote": "On November 6, 2025, Hong Kong time, our Class A ordinary shares commenced trading on the Main Board of the Hong Kong Stock Exchange under the stock code “2026.”",
+      "impact": "港股双重主要上市一次性补充逾 8.29 亿美元弹药，极大缓解了 L4 研发与千台级车队扩张的资金焦虑，并有效对冲中概股潜在退市风险。",
+      "source": {
+        "doc": "2025-10-14 6-K & FY2025 20-F (Item 4A / Note 11)",
+        "ref": "id 0001104659-25-098937 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-10-14 6-K（获中国证监会港股上市备案通知书）",
+          "short_label": "2025-10 6-K",
+          "announcement_id": "0001104659-25-098937",
+          "start": "Announces Receipt of CSRC Notice of Filing",
+          "end": "Dual Primary Listing on the HKEX",
+          "distance": 28,
+          "file": "公司/小马智行/公告/markdown/2025/1014_0001104659-25-098937_6_K_6_K_FORM_6_K_((Period_2025_10_14)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925098937/tm2528610d1_6k.htm"
+        },
+        {
+          "label": "FY2025 20-F Note 11（港股双重主要上市发行价 HK$139.0，净募资 $829.4M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In November 2025, the Group completed its Dual Primary Listing",
+          "end": "equivalent to $829.4 million",
+          "distance": 131,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-07-shanghai-permit",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-07-28",
+      "title": "首批获上海浦东全无人商业化牌照，成为中国唯一集齐北上广深全部 24 类牌照企业",
+      "summary": "2025 年 7 月 28 日首批获颁上海浦东新区全无人商业化 Robotaxi 运营牌照（此前于 3 月扩大深圳南山全无人商业化服务）。至此，公司成为中国唯一集齐北京、上海、广州、深圳四大一线城市全部 24 类 Robotaxi 监管牌照的自动驾驶企业。",
+      "quote": "As of December 31, 2025, we had obtained all 24 categories of robotaxi permits available in Tier-1 cities in China.",
+      "impact": "一线城市全无人收费牌照具有高准入门槛与先发壁垒，为后续核心城区高密度商业化运营扫清了最关键的政策障碍。",
+      "source": {
+        "doc": "2025-07-28 6-K & FY2025 20-F (Item 4B)",
+        "ref": "id 0001104659-25-070962 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-07-28 6-K（首批获上海浦东全无人商业化牌照）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001104659-25-070962",
+          "start": "Among the First to Receive Permit for Fully Driverless",
+          "end": "Shanghai's Pudong New Area",
+          "distance": 28,
+          "file": "公司/小马智行/公告/markdown/2025/0728_0001104659-25-070962_6_K_6_K_FORM_6_K_((Period_2025_07_28)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925070962/tm2521840d1_6k.htm"
+        },
+        {
+          "label": "FY2025 20-F（截至 2025 年底集齐四大一线城市全部 24 类牌照）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "As of December 31, 2025, we had obtained all 24 categories",
+          "end": "Tier-1 cities in China.",
+          "distance": 28,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-05-lockup",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-05-14",
+      "title": "两位联合创始人（彭军、楼天城）宣布自愿延长股份锁定期",
+      "summary": "在美股 IPO 上市满半年解禁窗口前夕，CEO 彭军与 CTO 楼天城宣布自愿延长其所持股份的锁定期（二人合计持有全部 8,108.9 万股 B 类股，占总投票权约 69.7%）。",
+      "quote": "Pony AI Inc. Announces Voluntary Extended Lock-Ups by Founders",
+      "impact": "在 IPO 半年解禁敏感期释放创始人长期绑定信号，有效缓释二级市场对原始股抛压的担忧。",
+      "source": {
+        "doc": "2025-05-14 Form 6-K",
+        "ref": "id 0001104659-25-048169"
+      },
+      "citations": [
+        {
+          "label": "2025-05-14 6-K（创始人自愿延长锁定期）",
+          "short_label": "2025-05 6-K",
+          "announcement_id": "0001104659-25-048169",
+          "start": "Announces Voluntary Extended Lock-Ups by Founders",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2025/0514_0001104659-25-048169_6_K_6_K_FORM_6_K_((Period_2025_05_14)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925048169/tm2515068d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-05-uber-tencent",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2025-05-06",
+      "title": "生态破局：先后与腾讯云（4 月）及 Uber（5 月）达成战略合作",
+      "summary": "2025 年 4 月 25 日与腾讯云达成战略合作，推进云端仿真及微信生态 Robotaxi 商业化接入；5 月 6 日与全球网约车巨头 Uber 达成战略合作，计划将小马智行 Robotaxi 接入 Uber 平台，开启中东及全球出海商业化通道。",
+      "quote": "In May 2025, we announced a strategic partnership with Uber to deploy our robotaxis onto the Uber platform",
+      "impact": "确立「自营 PonyPilot + 接入超级流量平台（微信/Uber）」双渠道获客策略，降低海外冷启动获客成本。",
+      "source": {
+        "doc": "2025-04-25 & 2025-05-06 6-K / FY2025 20-F",
+        "ref": "id 0001104659-25-039020 / 0001104659-25-044810"
+      },
+      "citations": [
+        {
+          "label": "2025-04-25 6-K（与腾讯云达成战略合作）",
+          "short_label": "2025-04 6-K",
+          "announcement_id": "0001104659-25-039020",
+          "start": "and Tencent Cloud Announce Strategic Partnership",
+          "end": "Robotaxi Commercial Deployment",
+          "distance": 39,
+          "file": "公司/小马智行/公告/markdown/2025/0425_0001104659-25-039020_6_K_6_K_FORM_6_K_((Period_2025_04_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925039020/tm252022d2_6k.htm"
+        },
+        {
+          "label": "2025-05-06 6-K（与 Uber 达成战略合作）",
+          "short_label": "2025-05 6-K",
+          "announcement_id": "0001104659-25-044810",
+          "start": "and Uber Announce Strategic Partnership",
+          "end": "Advance Autonomous Mobility",
+          "distance": 2,
+          "file": "公司/小马智行/公告/markdown/2025/0506_0001104659-25-044810_6_K_6_K_FORM_6_K_((Period_2025_05_06)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925044810/tm2514132d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-04-luxembourg",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2025-04-03",
+      "title": "获卢森堡自动驾驶测试牌照，设立首个欧洲研发与测试中心",
+      "summary": "继 2024 年 9 月在卢森堡设立欧洲子公司（PONY.AI EUROPE S.à r.l.）后，2025 年 4 月 3 日正式获得卢森堡自动驾驶路测牌照并建立欧洲首个研发测试枢纽（2025 年 4-5 月同步设立阿联酋与沙特子公司，11 月设立日本子公司）。",
+      "quote": "Receives Luxembourg’s Autonomous Vehicle Testing Permit, Establishes Its First European Hub for Research and Testing",
+      "impact": "海外布局从单一市场向「欧洲 + 中东 + 东亚」多极展开，为 2026 年克罗地亚商业化及 Uber 欧洲 5 城合作打下合规基础。",
+      "source": {
+        "doc": "2025-04-03 6-K & FY2025 20-F",
+        "ref": "id 0001104659-25-031454"
+      },
+      "citations": [
+        {
+          "label": "2025-04-03 6-K（获卢森堡测试牌照，设欧洲研发枢纽）",
+          "short_label": "2025-04 6-K",
+          "announcement_id": "0001104659-25-031454",
+          "start": "Receives Luxembourg’s Autonomous Vehicle Testing Permit",
+          "end": "First European Hub for Research and Testing",
+          "distance": 15,
+          "file": "公司/小马智行/公告/markdown/2025/0403_0001104659-25-031454_6_K_6_K_FORM_6_K_((Period_2025_04_03)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925031454/tm2510668d1_6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-03-fy24-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-03-25",
+      "title": "上市后首份年报（FY2024）：营收 $75.0M（+4.3%），IPO 股权激励致净亏损扩至 $275.0M",
+      "summary": "2024 年实现总营收 $75.03M（同比 +4.3%），其中 Robotruck $40.4M、技术授权与应用 $27.4M、Robotaxi $7.3M；毛利率 15.2%。因 IPO 触发 $127.0M 一次性股权激励费用确认，研发费用激增 95.7% 至 $240.2M，GAAP 净亏损扩大至 $275.0M（2023 年为 -$125.3M）。",
+      "quote": "Our research and development expenses increased by 95.7% from US$122.7 million in 2023 to US$240.2 million in 2024",
+      "impact": "上市首年表观亏损放大系 IPO 股权激励集中释放所致，剔除后核心关注点在于 2025 年 Gen-7 能否带动 Robotaxi 收入放量。",
+      "source": {
+        "doc": "2025-03-25 6-K & FY2025 20-F (F-6)",
+        "ref": "id 0001104659-25-027510 / 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "2025-03-25 6-K（FY2024 业绩快报）",
+          "short_label": "FY24 6-K",
+          "announcement_id": "0001104659-25-027510",
+          "start": "Announces Unaudited Fourth Quarter and Full Year 2024 Financial Results",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2025/0325_0001104659-25-027510_6_K_6_K_FORM_6_K_((Period_2025_03_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465925027510/tm2510243d1_6k.htm"
+        },
+        {
+          "label": "FY2025 20-F（2024 年研发费用增至 $240.2M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Our research and development expenses increased by 95.7%",
+          "end": "US$240.2 million in 2024",
+          "distance": 27,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-01-nhtsa-close",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-01-16",
+      "title": "【监管闭环】美国 NHTSA 正式关闭对 2021 年加州弗里蒙特无人测试事故之审查",
+      "summary": "2025 年 1 月 16 日，美国国家公路交通安全管理局（NHTSA）正式关闭对小马智行 2021 年 10 月加州弗里蒙特（Fremont）无人测试车碰撞事故及软件召回事件的审查，且此后未再收到进一步质询或调查通知。",
+      "quote": "NHTSA closed its review on January 16, 2025 and we have not received any further inquiry, notice or investigation from the NHTSA",
+      "impact": "历时逾三年的美国联邦层面安全调查正式结案，消除了历史遗留的监管不确定性。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 3D Risk Factors)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F（2025-01-16 NHTSA 正式关闭审查）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "NHTSA closed its review on January 16, 2025",
+          "end": "further inquiry, notice or investigation from the NHTSA",
+          "distance": 23,
+          "file": "公司/小马智行/公告/markdown/2025/0425_0001410578-25-000895_20_F_20_F_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000141057825000895/pony-20241231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2025-01-bis-rule",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-01-14",
+      "title": "【外部风险跃升】美国商务部（BIS）发布网联车最终规则，限制中俄背景自动驾驶软硬件入美",
+      "summary": "2025 年 1 月 14 日，美国商务部发布针对网联车（Connected Vehicles）的最终规则，全面禁止与中国或俄罗斯实体相关的车联网系统（VCS）及自动驾驶系统（ADS）特定软硬件进入美国市场。公司披露目前美国业务仅聚焦研发、未在美运营车队，若监管进一步收紧可能被迫调整、中止或剥离美国研发业务。",
+      "quote": "On January 14, 2025, the U.S. Department of Commerce published a final rule to addressing perceived U.S. national security risks associated with connected vehicle technologies",
+      "impact": "彻底封死了中国背景 Robotaxi 在美国本土商业化落地的路径，公司海外重心战略性转向欧洲、中东与东亚市场。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 3D Risk Factors)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2025-01-14 美国商务部网联车最终规则及业务影响评估）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "On January 14, 2025, the U.S. Department of Commerce published a final rule",
+          "end": "terminate some or all of our U.S. operations.",
+          "distance": 1179,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2024-11-nasdaq-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-11-27",
+      "title": "纳斯达克主板 IPO 上市（PONY.US），IPO + 同步私募合计净募资约 $4.084 亿",
+      "summary": "2024 年 11 月 27 日正式登陆纳斯达克全球精选市场（代码 PONY），发行价 $13.00/ADS。公开发行 2,000 万份 ADS 及超额配售 146.14 万份 ADS 净募资 $256.7M，同期以同等价格完成同步私募（CPP）发行 1,167.22 万股 A 类股净募资 $151.7M，合计净募资约 $408.4M；全部 2.027 亿股优先股转为 2.254 亿股 A 类普通股。",
+      "quote": "The ADSs representing our Class A ordinary shares have been listed on the Nasdaq Global Select Market since November 27, 2024",
+      "impact": "成为「全球 Robotaxi 第一股」之一，打通国际资本市场融资通道；上市后丰田持股约 9.8%、红杉中国（HongShan）持股约 5.2%，两位创始人通过 1:10 投票权 B 类股牢牢掌控约 70% 投票权。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 9 / Note 11)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2024-11-27 纳斯达克上市）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "listed on the Nasdaq Global Select Market since November 27, 2024",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        },
+        {
+          "label": "FY2025 20-F Note 11（IPO $13/ADS 净募资 $256.7M + CPP $151.7M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In November 2024, the Group completed its IPO",
+          "end": "approximately $151.7 million of net proceeds",
+          "distance": 672,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2024-11-icfr-mw",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-11-27",
+      "title": "【内控起手】IPO 审计阶段披露存在财务报告内控重大缺陷（U.S. GAAP 人员不足）",
+      "summary": "在 2024 年 11 月 IPO 前的 FY2023 财务报表审计中，识别出一项财务报告内部控制重大缺陷（Material Weakness），原因系作为私营公司缺乏足够具备 U.S. GAAP 及 SEC 报告经验的专业财务人员。公司随即启动招聘与内控整改（已于 FY2025 20-F 获德勤无保留意见闭环）。",
+      "quote": "The material weakness identified relates to short of sufficient skilled staff with U.S. GAAP knowledge for the purpose of financial reporting",
+      "impact": "中概科技企业 IPO 常见初期治理短板，后续仅用一年即完成整改并通过 SOX 404 审计。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 15)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F Item 15（IPO 前识别财务内控重大缺陷）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "The material weakness identified relates to short of sufficient skilled staff",
+          "end": "comply with U.S. GAAP and SEC requirements.",
+          "distance": 89,
+          "file": "公司/小马智行/公告/markdown/2025/0425_0001410578-25-000895_20_F_20_F_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000141057825000895/pony-20241231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2024-02-vie-termination",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-02-01",
+      "title": "终止 VIE 合约安排，原 VIE 实体（北京/广州小马）转为全资子公司",
+      "summary": "2024 年 2 月，公司正式终止原 WFOE 与原 VIE（北京/广州小马智行）及其名义股东之间的合约安排，并收购原 VIE 全部股权，使其成为公司全资附属公司，以纯股权直持架构赴美及赴港上市。",
+      "quote": "We terminated the contractual arrangements among our former WFOEs, the former VIEs and their respective nominee shareholders... have become wholly-owned subsidiaries of our company since February 2024.",
+      "impact": "彻底消除 VIE 架构法律不确定性，显著简化中概股监管合规结构（测绘业务则按中国法规外包给具备甲级资质的独立第三方）。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 4A)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F Item 4A（2024 年 2 月终止 VIE 并转为全资子公司）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "We terminated the contractual arrangements among our former WFOEs",
+          "end": "wholly-owned subsidiaries of our company since February 2024.",
+          "distance": 159,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2022-05-sany",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-05-01",
+      "title": "与三一重卡（SANY）达成战略合作，共研 L4 智能重卡",
+      "summary": "2022 年 5 月与国内重卡龙头三一集团（SANY）达成战略合作，共同研发搭载小马智行「虚拟司机」技术的 L4 级智能重卡，与青骓物流（中国外运合资）共同构建「车厂 + 物流 + 算法」自动驾驶货运铁三角。",
+      "quote": "we entered into a strategic partnership with SANY, a leading truck manufacturer in China, in May 2022",
+      "impact": "补齐 Robotruck 整车前装制造环节，支撑 2023–2025 年 Robotruck 稳定贡献超 4,000 万美元年营收。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 4B)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F Item 4B（2022 年 5 月与三一达成战略合作）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "entered into a strategic partnership with SANY",
+          "end": "in May 2022",
+          "distance": 34,
+          "file": "公司/小马智行/公告/markdown/2025/0425_0001410578-25-000895_20_F_20_F_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000141057825000895/pony-20241231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2022-02-cyantron",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2022-02-01",
+      "title": "与中国外运（Sinotrans）合资成立青骓物流（Cyantron），确立 Robotruck 营收基本盘",
+      "summary": "继 2021 年 12 月与中国最大货运物流企业中国外运达成战略合作后，双方于 2022 年 2 月合资成立青骓物流（Cyantron，小马持股 51% 并表、中国外运持股 49%），打造自动驾驶与传统运力混合运营车队。",
+      "quote": "In February 2022, Cyantron Logistics Technology Co., Ltd. was incorporated under the laws of the PRC. Shareholders of Cyantron Logistics Technology Co., Ltd. are Beijing (HX) Pony and Sinotrans, each holding 51.0%",
+      "impact": "青骓物流成为小马智行上市初期最核心的营收压舱石（2023–2025 年中国外运相关关联营收分别为 $22.5M / $30.7M / $29.6M）。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 3A / 4B)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2022 年 2 月与中国外运合资成立青骓物流，持股 51%）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "In February 2022, Cyantron Logistics Technology Co., Ltd. was incorporated",
+          "end": "each holding 51.0%",
+          "distance": 101,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2021-10-fremont-incident",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2021-10-28",
+      "title": "【监管起手】加州弗里蒙特无人测试车碰撞事故，触发 NHTSA 审查与加州 DMV 暂停牌照",
+      "summary": "2021 年 10 月，公司一辆在加州弗里蒙特（Fremont）持有无人驾驶牌照的测试车在变道时撞上道路中央隔离带和交通标志（无人员伤亡及第三方受损）。公司排查系软件故障并应 NHTSA 要求发起召回，NHTSA 随即启动审查且加州 DMV 暂停其无人测试牌照（该审查已于 2025-01-16 正式关闭）。",
+      "quote": "we experienced an accident in October 2021 where one of our vehicles operating under our driverless permit in Fremont, California hit a road center divider",
+      "impact": "暴露早期 L4 算法长尾边界风险，但最终以无伤亡、软件修复及 2025 年 NHTSA 结案告终。",
+      "source": {
+        "doc": "FY2024 Form 20-F (Item 3D Risk Factors)",
+        "ref": "id 0001410578-25-000895"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F（2021 年 10 月加州弗里蒙特无人测试事故及 DMV 暂停牌照）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000895",
+          "start": "we experienced an accident in October 2021",
+          "end": "suspended our driverless testing permit.",
+          "distance": 506,
+          "file": "公司/小马智行/公告/markdown/2025/0425_0001410578-25-000895_20_F_20_F_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000141057825000895/pony-20241231x20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "pony-2016-11-founding",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2016-11-04",
+      "title": "彭军（CEO）与楼天城（CTO）共同创立小马智行，中美两地同步启动 L4 研发",
+      "summary": "2016 年 11 月 4 日于开曼群岛注册成立 Pony AI Inc.，同月设立美国特拉华州子公司启动硅谷研发，并于 2017–2018 年陆续在北京、广州落地中国研发与运营实体；随后获丰田、红杉等战略与财务机构多轮注资，与丰田及广汽丰田（GTMC）建立深度合资合作（雉凤智能）。",
+      "quote": "Pony AI Inc. (the “Company”) was incorporated in November 2016 as an exempted company with limited liability in the Cayman Islands.",
+      "impact": "创始团队兼具硅谷与百度自动驾驶核心基因，并以丰田深度绑定形成差异化的主机厂量产联盟。",
+      "source": {
+        "doc": "FY2025 Form 20-F (Item 4A / Note 11)",
+        "ref": "id 0001104659-26-046406"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F Item 4A（2016 年 11 月成立及中美落地）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "Pony AI Inc. (the “Company”) was incorporated in November 2016",
+          "end": "commenced our U.S. operations",
+          "distance": 127,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        },
+        {
+          "label": "FY2025 20-F Item 4B（与丰田、广汽丰田成立合资公司推进量产）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-046406",
+          "start": "We have formed a joint venture with Toyota and GTMC",
+          "end": "under the joint deployment model.",
+          "distance": 83,
+          "file": "公司/小马智行/公告/markdown/2026/0422_0001104659-26-046406_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1969302/000110465926046406/pony-20251231x20f.htm"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
