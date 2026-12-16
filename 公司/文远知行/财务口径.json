@@ -1,0 +1,61 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 20-F / 6-K（Exhibit 99.1），单位亿美元（USD 100M，采用各期官方便利折算美元数）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2024": 0.4948,
+    "FY2025": 0.9790,
+    "Q4 2025": 0.4490,
+    "Q1 2026": 0.1650,
+    "Q2 2026": 0.3420,
+    "Q3 2026": 0.4800
+  },
+  "ttm": {
+    "formula": "Q4 2025 + Q1 2026 + Q2 2026 + Q3 2026（四期官方 6-K 季报美元便利折算之和）",
+    "components": [
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+    ]
+  },
+  "sources": {
+    "FY2024": {
+      "value_million_rmb": 361.134,
+      "value_million_usd": 49.475,
+      "accession_number": "0001193125-25-062519",
+      "where": "FY2024 Form 20-F (Ended Dec 31, 2024) · Consolidated Statements of Profit or Loss"
+    },
+    "FY2025": {
+      "value_million_rmb": 684.587,
+      "value_million_usd": 97.895,
+      "accession_number": "0001104659-26-047323",
+      "where": "FY2025 Form 20-F (Ended Dec 31, 2025) · Consolidated Statements of Profit or Loss"
+    },
+    "Q4 2025": {
+      "value_million_rmb": 314.0,
+      "value_million_usd": 44.9,
+      "accession_number": "0001104659-26-033075",
+      "where": "Q4 & FY2025 Form 6-K (2026-03-23) · Exhibit 99.1 Unaudited Financial Results"
+    },
+    "Q1 2026": {
+      "value_million_rmb": 114.1,
+      "value_million_usd": 16.5,
+      "accession_number": "0001104659-26-059704",
+      "where": "Q1 2026 Form 6-K (2026-05-13) · Exhibit 99.1 Unaudited Financial Results"
+    },
+    "Q2 2026": {
+      "value_million_rmb": 231.7,
+      "value_million_usd": 34.2,
+      "accession_number": "0001104659-26-094571",
+      "where": "Q2 & 1H 2026 Form 6-K (2026-08-12) · Exhibit 99.1 Unaudited Financial Results"
+    },
+    "Q3 2026": {
+      "value_million_rmb": 321.5,
+      "value_million_usd": 48.0,
+      "accession_number": "0001104659-26-130438",
+      "where": "Q3 2026 Form 6-K (2026-11-20) · Exhibit 99.1 Unaudited Financial Results"
+    }
+  },
+  "comparability": "文远知行财年为自然年（12 月 31 日止），采用国际财务报告准则（IFRS），本位币为人民币（RMB）；TTM 人民币营收为 981.3 百万元（约 9.81 亿元），美元口径按各期 6-K 官方便利折算值汇总为 1.436 亿美元（143.6 百万美元）。"
+}

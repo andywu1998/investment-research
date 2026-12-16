@@ -1,0 +1,974 @@
+{
+  "company": {
+    "name": "文远知行",
+    "code": "WRD",
+    "exchange": "NASDAQ",
+    "industry": "L4 级自动驾驶 / Robotaxi / Robobus / Robovan / Robosweeper / 高阶辅助驾驶（ADAS）"
+  },
+  "updated_at": "2026-12-16",
+  "events": [
+    {
+      "id": "wrd-2017-founding",
+      "type": "fact",
+      "event_date": "2017-02",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "韩旭与李岩创立景驰科技（后更名文远知行），确立广州为全球总部",
+      "summary": "前百度自动驾驶事业部首席科学家韩旭（Tony Xu Han）与联合创始人李岩（Yan Li，CTO）于 2017 年 2 月启动业务，3 月设立开曼控股公司（原名 JingChi Inc.，后更名 WeRide Inc.），并于 2017 年 12 月正式确立广州为全球总部。",
+      "quote": "We commenced our business in February 2017. In March 2017, our Cayman Islands holding company, WeRide Inc., formerly known as JingChi Inc., was incorporated... In December 2017, we selected Guangzhou as our global headquarters.",
+      "impact": "奠定技术科学家主导的创始人治理底色，并依托广州生物岛与大湾区政策土壤开启国内最早一批 L4 自动驾驶商业化探索。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 4A 公司历史",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "We commenced our business in February 2017.",
+          "end": "our global headquarters.",
+          "distance": 434
+        }
+      ]
+    },
+    {
+      "id": "wrd-2019-robotaxi-jv",
+      "type": "fact",
+      "event_date": "2019-08",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "合资设立文远粤行，切入广州 Robotaxi 公开运营",
+      "summary": "2019 年 8 月，广州景骐、WeRide HK 与两家投资方合资设立文远粤行（Wenyuan Yuexing，广州景骐持股 69%）负责 Robotaxi 运营；2020 年起通过自有出行平台 WeRide Go 面向公众提供 Robotaxi 乘车服务。",
+      "quote": "In August 2019, for the operation of our robotaxi business, Guangzhou Jingqi, WeRide HK, and two investors jointly established Wenyuan Yuexing (Guangdong) Travel Technology Co., Ltd., or Wenyuan Yuexing, in which Guangzhou Jingqi currently holds 69% equity interests.",
+      "impact": "在国内率先跑通 Robotaxi 公开道路运营闭环，积累早期车队调度与安全运营里程。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 4A 公司历史",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "In August 2019, for the operation of our robotaxi business",
+          "end": "holds 69% equity interests.",
+          "distance": 157
+        }
+      ]
+    },
+    {
+      "id": "wrd-2020-jennifer-li-cfo",
+      "type": "fact",
+      "event_date": "2020",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "李璇（Jennifer Xuan Li）加入并出任 CFO 兼国际业务负责人",
+      "summary": "曾任商汤科技投资总监及百度战略投资总监的李璇于 2020 年加入文远知行，担任 CFO 兼国际业务负责人（Head of International），主导公司后续多轮战略融资、美港双重上市及中东/欧洲/东南亚出海布局。",
+      "quote": "Ms. Jennifer Xuan Li joined our company in 2020, and currently serves as our Chief Financial Officer and Head of International.",
+      "impact": "将资本运作与海外商业化绑定在同一核心高管名下，直接塑造了文远知行“海外轻资产+战略战投绑定”的差异化路径。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 6A 董事与高管",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Ms. Jennifer Xuan Li joined our company in 2020",
+          "end": "Head of International.",
+          "distance": 48
+        }
+      ]
+    },
+    {
+      "id": "wrd-2021-moonx-acq",
+      "type": "fact",
+      "event_date": "2021",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "收购自动驾驶货运公司牧月科技（MoonX.AI），拓展城配与研发版图",
+      "summary": "2021 年完成对自动驾驶货运初创公司 MoonX.AI（现深圳文远知行智能科技有限公司）的收购，原 MoonX.AI CEO 杨庆雄（Dr. Qingxiong Yang）加入出任文远知行副总裁。",
+      "quote": "Dr. Qingxiong Yang has served as our Vice President since 2021. Prior to joining our company, Dr. Yang served as the chief executive officer of MoonX.AI (currently known as Shenzhen Wenyuan Zhixing Intelligent Technology Co., Ltd.) from 2018 to 2021.",
+      "impact": "补强深圳研发中心及自动驾驶货运/物流能力，为后续 Robovan 产品线奠定技术与团队班底。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 6A 高管履历",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Dr. Qingxiong Yang has served as our Vice President since 2021.",
+          "end": "from 2018 to 2021.",
+          "distance": 143
+        }
+      ]
+    },
+    {
+      "id": "wrd-2022-bosch-adas",
+      "type": "fact",
+      "event_date": "2022",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "title": "携手博世切入 L2+ ADAS 赛道，同步在广州开启 Robosweeper 收费试点",
+      "summary": "2022 年与全球汽车 Tier-1 巨头博世（Bosch）建立战略合作，由文远作为 Tier-2 提供 ADAS 算法研发与技术支持、博世负责面向整车厂的量产与交付；同年起在广州启动 L4 无人环卫车 Robosweeper 大规模收费商业化试点。",
+      "quote": "we entered into a strategic partnership with Bosch in 2022 under which we, as a Tier 2 supplier, provide research and development services, key technologies and ecosystem support.",
+      "impact": "形成“L4 商业化（Robotaxi/Robobus/Robosweeper）+ L2+ 乘用车 ADAS”双轮驱动，既贡献早期研发服务收入，也为端到端数据闭环提供量产车源。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 3D 博世合作披露",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "we entered into a strategic partnership with Bosch in 2022",
+          "end": "ecosystem support.",
+          "distance": 86
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 4B 无人环卫车商业试点",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "rolled out fee-charging large-scale commercial pilots of robosweepers",
+          "end": "in Guangzhou since 2022.",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2023-vie-unwind",
+      "type": "fact",
+      "event_date": "2023-03",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "终止 VIE 协议控制并全资收购广州景骐，理顺上市架构",
+      "summary": "2023 年 3 月，公司终止自 2018 年 7 月起与广州景骐（Guangzhou Jingqi）之间的 VIE 合约安排，并将其收购为 WFOE 全资子公司，消除境外上市的 VIE 合规敞口。",
+      "quote": "In March 2023, we terminated such contractual arrangements and acquired Guangzhou Jingqi as a wholly-owned subsidiary of our company.",
+      "impact": "股权结构变为纯粹的直接持股控制，降低中美跨境监管对 VIE 架构的不确定性，为 2024 年美股与 2025 年港股上市扫清障碍。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 4A 架构重组",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "In March 2023, we terminated such contractual arrangements",
+          "end": "subsidiary of our company.",
+          "distance": 41
+        }
+      ]
+    },
+    {
+      "id": "wrd-2024-rev-trough",
+      "type": "fact",
+      "event_date": "2024-12-31",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "title": "FY2023–FY2024 营收连续两年下滑至 3.61 亿元，经历转型低谷",
+      "summary": "受博世等定制化 ADAS 研发服务收入阶段性回落及海外车队尚处导入期影响，公司总营收由 FY2022 的 5.275 亿元连续下滑至 FY2023 的 4.018 亿元及 FY2024 的 3.611 亿元（4,948 万美元），产品销售收入占比仅 24.3%。",
+      "quote": "Total revenues 527,543 401,844 361,134 49,475",
+      "impact": "连续两年营收负增长成为 IPO 前后市场最大的基本面担忧，也凸显公司必须向 Robotaxi/Robobus 规模化放量切换的紧迫性。",
+      "citations": [
+        {
+          "label": "FY2024 Form 20-F · 合并利润表",
+          "short_label": "2024年20-F",
+          "announcement_id": "0001193125-25-062519",
+          "start": "Total revenues",
+          "end": "361,134 49,475",
+          "distance": 24
+        }
+      ]
+    },
+    {
+      "id": "wrd-2024-gxr-launch",
+      "type": "fact",
+      "event_date": "2024-10",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "发布新一代量产 Robotaxi 车型 GXR 并投入商业运营",
+      "summary": "2024 年 10 月推出基于超 1,900 天公开运营经验打造的新一代前装量产 Robotaxi 平台 GXR，当年即进入商业生产并在中国及海外多城投入公开服务。",
+      "quote": "Our latest generation of robotaxi — GXR, introduced in October 2024, is a first-of-its-kind, next-generation robotaxi platform, leveraging over 1,900 days of robotaxi public operation experience.",
+      "impact": "GXR 成为 2025–2026 年文远在中东、欧洲及国内大规模扩张的主力车队载体。",
+      "citations": [
+        {
+          "label": "FY2024 Form 20-F · Item 4B 产品概览",
+          "short_label": "2024年20-F",
+          "announcement_id": "0001193125-25-062519",
+          "start": "Our latest generation of robotaxi — GXR, introduced in October 2024",
+          "end": "public operation experience.",
+          "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "wrd-2024-nasdaq-ipo",
+      "type": "fact",
+      "event_date": "2024-10-25",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "纳斯达克挂牌上市（WRD），IPO 与同步私募引入雷诺日产三菱联盟与广汽",
+      "summary": "2024 年 10 月 25 日 ADS（每份代表 3 股 A 类普通股）登陆纳斯达克全球精选市场（代码 WRD），IPO 含绿鞋净募资 1.255 亿美元；同步私募向 Alliance Ventures（9,700 万美元）及广汽关联方（2,000 万美元）等定向配售。上市初期采用 A/B 股结构，Class B 享有 40 票/股超级投票权。",
+      "quote": "On October 25, 2024, our ADSs commenced trading on Nasdaq under the symbol “WRD.” We raised an aggregate of US$125.5 million in net proceeds from our initial public offering",
+      "impact": "成为全球 Robotaxi 第一股（先于小马智行上市），打通美元资本市场融资通道并深度绑定产业战略股东。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 4A 纳斯达克上市",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "On October 25, 2024, our ADSs commenced trading on Nasdaq",
+          "end": "net proceeds from our initial public offering",
+          "distance": 58
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 7B IPO 同步私募",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "including (i) US$97 million by Alliance Ventures B.V.",
+          "end": "Gac Capital International Ltd.",
+          "distance": 131
+        },
+        {
+          "label": "FY2024 Form 20-F · Class B 40 票投票权",
+          "short_label": "2024年20-F",
+          "announcement_id": "0001193125-25-062519",
+          "start": "Class B ordinary shares will be entitled to 40 votes per share",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2024-ipo-lockup",
+      "type": "commitment",
+      "announced_date": "2024-10-24",
+      "ddl": "2025-04-22",
+      "status": "met",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "美股 IPO 上市前股东 180 天限售锁定期（95% 以上股本）",
+      "summary": "招股书日（2024-10-24）起，持有至少 95% 发行在外总股本的上市前股东签署 180 天限售协议（至 2025-04-22 解禁）；广汽同步私募认购股份锁定期为 12 个月（至 2025-10-24 解禁）。上述锁定期均已按期届满。",
+      "quote": "Pre-IPO shareholders holding at least 95% of our total outstanding share capital have agreed with the underwriters in our U.S. IPO not to, directly or indirectly, sell, transfer or dispose of any ADSs, ordinary shares or similar securities for a period of 180 days",
+      "impact": "美股 IPO 后首轮大额限售解禁顺利平稳过渡，未出现核心创始团队抛售。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 7B IPO 限售条款",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Pre-IPO shareholders holding at least 95% of our total outstanding share capital",
+          "end": "after October 24, 2024",
+          "distance": 257
+        }
+      ]
+    },
+    {
+      "id": "wrd-2024-abudhabi-launch",
+      "type": "fact",
+      "event_date": "2024-12",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "title": "在阿布扎比上线 Robotaxi 商业化出行服务，开启中东标杆市场",
+      "summary": "2024 年 12 月在阿联酋阿布扎比正式启动 Robotaxi 商业化运营，并于 2025 年 7 月将服务范围扩大至覆盖阿布扎比核心区域约一半面积，成为公司海外轻资产模式的核心样板。",
+      "quote": "WeRide launched robotaxis commercial service in Abu Dhabi in December 2024. The service further expanded in July 2025 to cover about half of Abu Dhabi’s core areas.",
+      "impact": "率先在中东高客单价市场验证 Robotaxi 商业化落地能力，为后续拿下全无人牌照和扩展至迪拜、沙特奠定先发优势。",
+      "citations": [
+        {
+          "label": "2025-10-31 Form 6-K · 阿联酋全无人牌照说明",
+          "short_label": "2025-10-31 6-K",
+          "announcement_id": "0001104659-25-104689",
+          "start": "WeRide launched robotaxis commercial service in Abu Dhabi in December 2024.",
+          "end": "half of Abu Dhabi’s core areas.",
+          "distance": 47
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-board-alliance",
+      "type": "fact",
+      "event_date": "2025-03-12",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "雷诺-日产-三菱联盟轮换董事会代表，2026 年 4 月日产高管 Futakawa 出任非执董",
+      "summary": "战略大股东 Alliance Ventures 于 2025 年 3 月 12 日提名 Jean-François Salles 接替 Grégoire de Franqueville、4 月 3 日/18 日提名 Kazuhiro Doi 接替 Takao Asami；随后于 2026 年 4 月 21 日董事会委任日产汽车高管 Ichijo Futakawa 出任非执行董事，完成产业股东席位接续。",
+      "quote": "Effective April 21, 2026, the Board of Directors (the “Board”) of WeRide Inc. (the “Company”) appointed Mr. Ichijo Futakawa to serve as a non-executive director of the Company",
+      "impact": "体现雷诺-日产-三菱联盟（持股 6.3%）作为长期产业股东的常规席位轮换，管理层核心控制权保持稳定。",
+      "citations": [
+        {
+          "label": "2025-03-12 Form 6-K · Alliance 董事变更",
+          "short_label": "2025-03-12 6-K",
+          "announcement_id": "0001193125-25-052914",
+          "start": "Mr. Jean-François Salles as a candidate to replace",
+          "end": "Grégoire de Franqueville",
+          "distance": 6
+        },
+        {
+          "label": "2025-04-18 Form 6-K · 委任 Kazuhiro Doi",
+          "short_label": "2025-04-18 6-K",
+          "announcement_id": "0001171843-25-002309",
+          "start": "Mr. Kazuhiro Doi as a candidate to replace",
+          "end": "Mr. Takao Asami",
+          "distance": 3
+        },
+        {
+          "label": "2026-04-21 Form 6-K · 委任 Ichijo Futakawa",
+          "short_label": "2026-04-21 6-K",
+          "announcement_id": "0001104659-26-045772",
+          "start": "Effective April 21, 2026, the Board of Directors",
+          "end": "Mr. Ichijo Futakawa to serve as a non-executive director",
+          "distance": 47
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-bis-rule",
+      "type": "fact",
+      "event_date": "2025-03-17",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "美国商务部 BIS 网联车软硬件禁令生效，实质封锁美国商业化准入",
+      "summary": "美国商务部工业与安全局（BIS）颁布的网联车最终规则（BIS Final Rule）于 2025 年 3 月 17 日正式生效，禁止中国关联的自动驾驶系统（ADS）软件与网联车硬件（VCS）进口或在美国销售整车。公司评估目前美国路测规模有限、即便终止亦无重大研发影响，但长期已实质退出美国商业化市场。",
+      "quote": "The U.S. Department of Commerce’s Bureau of Industry and Security, or BIS, has promulgated a final rule, the BIS Final Rule, which went into effect on March 17, 2025",
+      "impact": "地缘政治风险显性化，但同时倒逼文远知行将全部海外资源押注于监管友好、客单价高的中东、欧洲与新加坡市场，避开与 Waymo 在美国本土的正面政策冲突。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 3D BIS 网联车禁令风险",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "The U.S. Department of Commerce’s Bureau of Industry and Security",
+          "end": "went into effect on March 17, 2025",
+          "distance": 53
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-icfr-remediation",
+      "type": "commitment",
+      "announced_date": "2025-03-25",
+      "ddl": "2025-12-31",
+      "status": "met",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "财务报告内控重大缺陷（Material Weakness）整改闭环，2025 年底经 KPMG 审计确认有效",
+      "summary": "FY2024 20-F 披露截至 2024 年底存在一项财务报告内控重大缺陷（缺乏足够熟悉 IFRS 及 SEC 报告准则的会计人员）并制定整改措施；FY2025 20-F 确认截至 2025 年 12 月 31 日财务报告内控已全面有效，且获审计师毕马威华振（KPMG Huazhen LLP）出具标准无保留内控审计意见。",
+      "quote": "Based on this assessment, our management has concluded that our internal control over financial reporting was effective as of December 31, 2025.",
+      "impact": "上市首年即高标准完成 SOX 404 内控整改与审计师鉴证，消除机构投资者对财务合规的顾虑。",
+      "citations": [
+        {
+          "label": "FY2024 Form 20-F · Item 15 识别内控重大缺陷",
+          "short_label": "2024年20-F",
+          "announcement_id": "0001193125-25-062519",
+          "start": "identified one material weakness in our internal control over financial reporting as of December 31, 2024.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 15 内控修复及 KPMG 审计",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "concluded that our internal control over financial reporting was effective as of December 31, 2025.",
+          "end": "KPMG Huazhen LLP",
+          "distance": 97
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-dubai-rta-uber",
+      "type": "fact",
+      "event_date": "2025-04-02",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "title": "携手迪拜 RTA 与 Uber 将 Robotaxi 引入迪拜，6 月签署试点运营 MoU",
+      "summary": "2025 年 4 月 2 日宣布与迪拜道路与交通管理局（RTA）及 Uber 合作在迪拜部署 Robotaxi；6 月 16 日三方正式签署谅解备忘录（MoU）启动自动驾驶车辆试点运营，2026 年覆盖迪拜核心城区。",
+      "quote": "WeRide Brings Robotaxis to Dubai with Dubai's Road and Transport Authority and Uber",
+      "impact": "中东版图从阿布扎比迅速外溢至迪拜，依托 Uber 流量入口快速放大车队利用率。",
+      "citations": [
+        {
+          "label": "2025-04-02 Form 6-K · 进军迪拜",
+          "short_label": "2025-04-02 6-K",
+          "announcement_id": "0001171843-25-001951",
+          "start": "WeRide Brings Robotaxis to Dubai with Dubai's Road and Transport Authority and Uber",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2025-06-16 Form 6-K · 签署迪拜 RTA+Uber MoU",
+          "short_label": "2025-06-16 6-K",
+          "announcement_id": "0001171843-25-003889",
+          "start": "WeRide signs MoU with RTA and Uber to Launch Pilot Operations of Autonomous Vehicles",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-uber-100m",
+      "type": "fact",
+      "event_date": "2025-05-07",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "获 Uber 追加 1 亿美元股权投资承诺，Uber 成为持股 5.6% 核心战略股东",
+      "summary": "2025 年 5 月 7 日 6-K 披露，Uber 在现有持股基础上追加 1 亿美元股权投资承诺以绑定全球扩张合作。截至 2026 年 3 月 30 日，Uber 旗下 SMB Holding 合计持有文远知行 56,618,266 股 A 类普通股，占总股本 5.6%（投票权 3.8%）。",
+      "quote": "Uber Technologies, Inc. (“Uber”) has committed to an equity investment of US$100 million, in addition to its existing investment, in WeRide as part of the recently announced expanded cooperation.",
+      "impact": "以真金白银深度绑定全球最大网约车聚合平台，在欧美及中东形成“文远供技术车队 + Uber 供需求流量”的联盟壁垒。",
+      "citations": [
+        {
+          "label": "2025-05-07 Form 6-K · Uber 追加 1 亿美元投资",
+          "short_label": "2025-05-07 6-K",
+          "announcement_id": "0001171843-25-002847",
+          "start": "committed to an equity investment of US$100 million",
+          "end": "recently announced expanded cooperation.",
+          "distance": 54
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 6E Uber 持股 5.6%",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Uber Technologies, Inc(13)",
+          "end": "56,618,266",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-uber-15cities",
+      "type": "commitment",
+      "announced_date": "2025-05-07",
+      "ddl": "2030",
+      "status": "pending",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "title": "与 Uber 携手将商业化 Robotaxi 拓展至中东以外全球新增 15 座城市",
+      "summary": "2025 年 5 月随 Uber 1 亿美元追加投资官宣，双方计划将商业化 Robotaxi 合作从中东进一步拓展至欧洲等全球新增 15 座城市（后续已在利雅得、马德里、苏黎世等地推进落地）。",
+      "quote": "WeRide is expanding its cooperation with Uber from the Middle East to an additional 15 cities around the world including Europe and beyond.",
+      "impact": "中长期海外扩张的核心兑现指标，决定了公司能否将阿联酋的单点成功复制到欧洲等更大体量市场。",
+      "citations": [
+        {
+          "label": "2025-05-07 Form 6-K · 拓展全球 15 城",
+          "short_label": "2025-05-07 6-K",
+          "announcement_id": "0001171843-25-002847",
+          "start": "expanding its cooperation with Uber from the Middle East",
+          "end": "including Europe and beyond.",
+          "distance": 36
+        },
+        {
+          "label": "2025-05-21 Form 6-K · Q1 业绩与 15 城计划",
+          "short_label": "2025-05-21 6-K",
+          "announcement_id": "0001171843-25-003364",
+          "start": "Plan to Expand Commercial Robotaxi Services to 15 Additional Cities Globally",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-buyback-v1",
+      "type": "commitment",
+      "announced_date": "2025-05-21",
+      "ddl": "2026-05-21",
+      "status": "missed",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "首期 1 亿美元股票回购计划在 2025 年全年零执行（实际回购 0 股）",
+      "summary": "2025 年 5 月 21 日公司宣布最高 1 亿美元股票回购计划；然而 FY2025 20-F Item 16E 明确披露，2025 年全年公司未进行任何股份回购（During 2025, there was no share repurchase by our company），后于 2026 年 3 月 23 日重新授权新一期 12 个月 1 亿美元回购计划。",
+      "quote": "During 2025, there was no share repurchase by our company.",
+      "impact": "管理层首期回购承诺停留在纸面授权阶段，投资人须紧盯 2026 年新一期回购计划的实际真金白银落地进度。",
+      "citations": [
+        {
+          "label": "2025-05-21 Form 6-K · 宣布首期 1 亿美元回购",
+          "short_label": "2025-05-21 6-K",
+          "announcement_id": "0001171843-25-003364",
+          "start": "WeRide Inc. Announces US$100 Million Share Repurchase Program",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 16E 2025 全年零回购",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "During 2025, there was no share repurchase by our company.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-robovan-w5",
+      "type": "fact",
+      "event_date": "2025-07-02",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "推出无人城配物流车 Robovan W5，获广州黄埔区首张无人货车路测牌照",
+      "summary": "2025 年正式发布面向长距离与大宗城配的 L4 无人货车 Robovan W5（与江铃福特、易咖智车合作制造），并于 7 月 2 日取得广州黄埔区首张无人驾驶物流车路测牌照，在南沙与黄埔展开道路测试。",
+      "quote": "In 2025, we formally launched Robovan W5, and commenced on-road trials in Guangzhou’s Nansha and Huangpu Districts.",
+      "impact": "补齐 Robotaxi、Robobus、Robosweeper 之外的 L4 城配物流版图，复用 WeRide One 统一技术栈摊薄研发成本。",
+      "citations": [
+        {
+          "label": "2025-07-02 Form 6-K · 黄埔首张 Robovan W5 牌照",
+          "short_label": "2025-07-02 6-K",
+          "announcement_id": "0001171843-25-004293",
+          "start": "First Driverless Logistics Vehicle Test Permit in Guangzhou's Huangpu District for Robovan W5",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 4B Robovan W5 落地",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "In 2025, we formally launched Robovan W5",
+          "end": "Nansha and Huangpu Districts.",
+          "distance": 39
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-singapore-robobus",
+      "type": "fact",
+      "event_date": "2025-07-17",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "在新加坡圣淘沙名胜世界启动东南亚首个纯无人 Robobus 商业运营",
+      "summary": "2025 年 7 月 17 日，文远小巴（Robobus）在新加坡圣淘沙名胜世界正式开启去安全员的纯无人商业运营，成为东南亚首个纯无人驾驶小巴公开运营项目。",
+      "quote": "WeRide Launches Southeast Asia’s First Fully Driverless Robobus Operations at Resorts World Sentosa, Singapore",
+      "impact": "在以严苛监管著称的新加坡跑通去安全员商业化，直接撬动次月东南亚巨头 Grab 的战略投资。",
+      "citations": [
+        {
+          "label": "2025-07-17 Form 6-K · 新加坡圣淘沙纯无人小巴",
+          "short_label": "2025-07-17 6-K",
+          "announcement_id": "0001171843-25-004513",
+          "start": "Launches Southeast Asia’s First Fully Driverless Robobus Operations at Resorts World Sentosa, Singapore",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-hpc3-thor",
+      "type": "fact",
+      "event_date": "2025-07-21",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "联合联想推出基于英伟达 Thor 的 100% 车规级 HPC 3.0 平台，套件成本大降 50%",
+      "summary": "2025 年 7 月 21 日联合联想车计算发布基于 NVIDIA DRIVE AGX Thor 芯片的 100% 车规级 HPC 3.0 计算平台，算力高达 2,000 TOPS，率先搭载于升级版 GXR，将自动驾驶套件成本降低 50%、单车下线生产时间压至 10 分钟以内。",
+      "quote": "Delivering up to 2,000 TOPS of AI compute, HPC 3.0 represents the most powerful computing platform available to support L4 autonomy. Fully automotive-grade, HPC 3.0 reduces the cost of the autonomous driving suite by 50%",
+      "impact": "硬件 BOM 成本腰斩是 L4 Robotaxi 跨过单车盈利平衡点（UE 转正）最关键的工程拐点。",
+      "citations": [
+        {
+          "label": "2025-07-21 Form 6-K · 联合联想发布 HPC 3.0",
+          "short_label": "2025-07-21 6-K",
+          "announcement_id": "0001171843-25-004573",
+          "start": "Lenovo to Launch 100% Automotive-Grade HPC 3.0 Platform Powered by NVIDIA DRIVE AGX Thor Chips",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 4B HPC 3.0 降本 50%",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Delivering up to 2,000 TOPS of AI compute",
+          "end": "autonomous driving suite by 50%",
+          "distance": 125
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-saudi-permit-rides",
+      "type": "fact",
+      "event_date": "2025-07-28",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "获沙特自动驾驶牌照（持牌扩至 6 国），10 月携手 Uber 开启沙特载客服务",
+      "summary": "2025 年 7 月 28 日文远知行 Robotaxi 取得沙特阿拉伯自动驾驶牌照，全球持牌国家扩至 6 个；仅三个月后（10 月 27 日）即联合 Uber 在沙特正式开启 Robotaxi 乘客出行服务。",
+      "quote": "WeRide Robotaxi Secures Autonomous Driving Permit in Saudi Arabia, Products Now Licensed in Six Countries",
+      "impact": "从拿牌到上线载客仅耗时 3 个月，验证了公司在中东市场极高的监管通关与快速复制能力。",
+      "citations": [
+        {
+          "label": "2025-07-28 Form 6-K · 获沙特牌照",
+          "short_label": "2025-07-28 6-K",
+          "announcement_id": "0001171843-25-004731",
+          "start": "Robotaxi Secures Autonomous Driving Permit in Saudi Arabia",
+          "end": "Licensed in Six Countries",
+          "distance": 12
+        },
+        {
+          "label": "2025-10-27 Form 6-K · 沙特开启 Uber 载客",
+          "short_label": "2025-10-27 6-K",
+          "announcement_id": "0001104659-25-102273",
+          "start": "Uber and WeRide Begin Offering Autonomous Robotaxi Passenger Rides in Saudi Arabia",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-grab-invest",
+      "type": "fact",
+      "event_date": "2025-08-15",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "获东南亚巨头 Grab 战略股权投资，2026 年 3 月落地新加坡榜鹅 Ai.R 公众运营",
+      "summary": "2025 年 8 月 15 日宣布获得 Grab 战略股权投资并达成东南亚合作，计划部署 Robotaxi 与无人小巴；2026 年 3 月双方正式在新加坡榜鹅（Punggol）启动 Ai.R 公众出行运营，成为新加坡首个落地住宅区的自动驾驶载客服务。",
+      "quote": "In Southeast Asia, in March 2026, we officially commenced public operations of the Ai.R (Autonomously Intelligent Ride) service in Punggol with Grab",
+      "impact": "继 Uber 之后再获区域超级网约车平台股权绑定，形成“Uber（中东/欧洲）+ Grab（东南亚）”的双出海渠道格局。",
+      "citations": [
+        {
+          "label": "2025-08-15 Form 6-K · 获 Grab 战略投资",
+          "short_label": "2025-08-15 6-K",
+          "announcement_id": "0001171843-25-005434",
+          "start": "Secures Strategic Equity Investment from Grab",
+          "end": "Autonomous Shuttles in Southeast Asia",
+          "distance": 29
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 4B 新加坡榜鹅 Ai.R 运营",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "commenced public operations of the Ai.R",
+          "end": "in Punggol with Grab",
+          "distance": 36
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-wepilot-aidrive",
+      "type": "commitment",
+      "announced_date": "2025-08-21",
+      "ddl": "2025-12-31",
+      "status": "met",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "发布一段式端到端 ADAS 方案 WePilot AiDrive（WePilot 3.0），锚定 2025 年量产并已兑现",
+      "summary": "2025 年 8 月 21 日发布一段式端到端辅助驾驶方案 WePilot AiDrive，承诺 2025 年实现量产。FY2025 20-F 确认联合博世开发的 WePilot 3.0 已获奇瑞、广汽等多款量产车型采用，2026 Q3 累计交付已突破 10 万套。",
+      "quote": "WeRide Unveils WePilot AiDrive, A One-Stage End-to-End ADAS Targeted for Mass Production in 2025",
+      "impact": "证明文远知行不仅在 L4 领先，也成功在 L2++/L3 一段式端到端乘用车量产赛道实现规模化放量。",
+      "citations": [
+        {
+          "label": "2025-08-21 Form 6-K · 发布 WePilot AiDrive",
+          "short_label": "2025-08-21 6-K",
+          "announcement_id": "0001171843-25-005534",
+          "start": "Unveils WePilot AiDrive, A One-Stage End-to-End ADAS Targeted for Mass Production in 2025",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 4B WePilot 3.0 获奇瑞广汽博世采用",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Our L2+ ADAS, WePilot 3.0, has been adopted by OEMs",
+          "end": "including Chery, GAC, and Bosch",
+          "distance": 19
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-eu-permits",
+      "type": "fact",
+      "event_date": "2025-09-19",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "Robobus 获比利时首张 L4 牌照，全球自动驾驶持牌国先后扩至 7 国、8 国",
+      "summary": "2025 年 9 月 19 日文远小巴取得比利时首张 L4 自动驾驶牌照（持牌国增至 7 个）；11 月 24 日 Q3 2025 业绩公告披露公司自动驾驶产品已获 8 国牌照且单季营收同比大增 144.3%，2026 年初进一步拓展至 12 国超 40 城。",
+      "quote": "WeRide Robobus Receives Belgium's First Level 4 Permit, Leading AV Industry with Products Licensed in Seven Countries",
+      "impact": "以 Robobus 为敲门砖持续突破欧洲多国 L4 监管认证，构建全球最宽广的自动驾驶跨国牌照护城河。",
+      "citations": [
+        {
+          "label": "2025-09-19 Form 6-K · 比利时首张 L4 牌照",
+          "short_label": "2025-09-19 6-K",
+          "announcement_id": "0001171843-25-005968",
+          "start": "Robobus Receives Belgium's First Level 4 Permit",
+          "end": "Products Licensed in Seven Countries",
+          "distance": 22
+        },
+        {
+          "label": "2025-11-24 Form 6-K · 持牌扩至 8 国与 Q3 增长 144.3%",
+          "short_label": "2025-11-24 6-K",
+          "announcement_id": "0001171843-25-007506",
+          "start": "Autonomous Vehicles Licensed in Eight Countries",
+          "end": "Record YoY Revenue Growth of 144.3%",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-ceo-lockup",
+      "type": "commitment",
+      "announced_date": "2025-10-28",
+      "ddl": "2028-10-28",
+      "status": "pending",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "创始人兼 CEO 韩旭自愿承诺 3 年股份锁定期（至 2028 年 10 月 28 日）",
+      "summary": "在启动香港 IPO 招股之际，创始人、董事长兼 CEO 韩旭自愿签署为期 3 年的锁定期承诺（2025 年 10 月 28 日生效，至 2028 年 10 月 28 日止），期间不出售、转让、质押或处置其直接或间接持有的任何公司股份及可转证券。",
+      "quote": "Dr. Tony Xu Han, our chairman and chief executive officer, has voluntarily committed to a three-year lock-up, effective as of October 28, 2025, covering all shares of our share capital",
+      "impact": "在港股发行关键窗口期向二级市场释放强力信心信号，锁定创始人与中小股东的长期利益绑定。",
+      "citations": [
+        {
+          "label": "2025-10-28 Form 6-K · CEO 自愿锁定公告",
+          "short_label": "2025-10-28 6-K",
+          "announcement_id": "0001171843-25-006695",
+          "start": "Announces CEO’s Voluntary Lock-Up to Reinforce Long-Term Commitment",
+          "end": "Hong Kong IPO",
+          "distance": 17
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 6E 韩旭 3 年锁定期条款",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "In connection with the Hong Kong Listing, Dr. Tony Xu Han, our chairman and chief executive officer, has voluntarily committed to a three-year lock-up, effective as of October 28, 2025",
+          "end": "directly or indirectly owned or controlled by him.",
+          "distance": 118
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-uae-driverless-permit",
+      "type": "fact",
+      "event_date": "2025-10-31",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "title": "斩获阿联酋联邦级纯无人 Robotaxi 商业运营牌照（美国以外全球首张）",
+      "summary": "2025 年 10 月 31 日获阿联酋联邦政府 Regulations Lab 颁发的联邦级纯无人 Robotaxi 商业运营许可，成为美国以外全球首个获批城市级去安全员商业化运营的 Robotaxi 牌照。",
+      "quote": "This license approves the first city-level driverless robotaxi commercial operation outside the United States and permits WeRide’s robotaxis to operate commercially without an on-board safety driver in the UAE.",
+      "impact": "海外去安全员（Driverless）是海外 Robotaxi 盈利模型跑通的决定性门槛，确立文远在中东的绝对领跑地位。",
+      "citations": [
+        {
+          "label": "2025-10-31 Form 6-K · 阿联酋联邦级纯无人牌照",
+          "short_label": "2025-10-31 6-K",
+          "announcement_id": "0001104659-25-104689",
+          "start": "first city-level driverless robotaxi commercial operation outside the United States",
+          "end": "without an on-board safety driver in the UAE.",
+          "distance": 48
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-hkex-listing",
+      "type": "fact",
+      "event_date": "2025-11-06",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "香港联交所主板双重主要上市（0800.HK），净募资 23.15 亿港元且 Class B 投票权降至 10 票",
+      "summary": "继 2025 年 10 月 14 日披露获中国证监会境外发行上市备案通知后，公司 A 类普通股于 2025 年 11 月 6 日正式登陆港交所主板（股票代码 0800.HK），全球发售净募资约 23.146 亿港元。为符合港交所 8A 章 WVR 规则，Class B 普通股投票权由美股 IPO 时的 40 票/股下调至 10 票/股。",
+      "quote": "On November 6, 2025, Hong Kong time, our Class A ordinary shares commenced trading on the Main Board of the Hong Kong Stock Exchange under the stock code “0800.” We raised from our Global Offering in connection with the listing in Hong Kong approximately HK$2,314.6 million in net proceeds",
+      "impact": "大幅补充 23 亿港元现金弹药以支撑 2026 年车队倍增，同时构建美港双重主要上市平台对冲中概地缘退市风险。",
+      "citations": [
+        {
+          "label": "2025-10-14 Form 6-K · 获证监会港股上市备案",
+          "short_label": "2025-10-14 6-K",
+          "announcement_id": "0001104659-25-099009",
+          "start": "China Securities Regulatory Commission has issued a notice of filing",
+          "end": "dual primary listing",
+          "distance": 46
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 4A 港股上市与募资",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "On November 6, 2025, Hong Kong time",
+          "end": "HK$2,314.6 million in net proceeds",
+          "distance": 182
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 6E Class B 10 票投票权",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Each holder of our Class B ordinary shares is entitled to 10 votes per share.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2025-fy-inflection",
+      "type": "fact",
+      "event_date": "2025-12-31",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "title": "FY2025 营收强势反转暴增 89.6% 至 6.85 亿元，产品销售占比跃升至 52.6%",
+      "summary": "FY2025 全年总营收同比大增 89.6% 至 6.846 亿元人民币（9,790 万美元），彻底扭转 FY2023–FY2024 连续两年下滑态势。其中产品销售收入同比激增 310.3% 至 3.598 亿元（占比从 24.3% 跃升至 52.6%），服务收入 3.247 亿元；Q4 单季营收达 3.14 亿元（+123.0% YoY）。",
+      "quote": "Total revenues 401,844 100.0 361,134 100.0 684,587 97,895 100.0",
+      "impact": "确立从“项目制研发服务”向“L4 车队产品+海外运营”的商业模式质变拐点。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 5A 营收拆分表",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Total revenues 401,844 100.0 361,134 100.0",
+          "end": "684,587 97,895 100.0",
+          "distance": 0
+        },
+        {
+          "label": "2026-03-23 Form 6-K · Q4 及 FY2025 业绩公告",
+          "short_label": "2026-03-23 6-K",
+          "announcement_id": "0001104659-26-033075",
+          "start": "Announces Fourth Quarter and Full Year 2025 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-buyback-v2",
+      "type": "commitment",
+      "announced_date": "2026-03-23",
+      "ddl": "2027-03-23",
+      "status": "pending",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "董事会重新授权新一期 12 个月最高 1 亿美元股票回购计划",
+      "summary": "鉴于 2025 年全年未实施回购，董事会于 2026 年 3 月 23 日重新批准新一期 12 个月最高 1 亿美元 A 类普通股（含 ADS）回购计划，资金源自现有现金余额，须在股东大会回购授权范围内执行。",
+      "quote": "On March 23, 2026, our board of directors authorized a share repurchase program, effective as of March 23, 2026, under which we may repurchase up to US$100 million of our Class A ordinary shares (including in the form of ADSs) over the next 12 months",
+      "impact": "在公司当前约 9.9 亿美元市值下，1 亿美元回购额度相当于总市值的约 10%，实际回购执行力度将是关键股价催化剂。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 16E 2026 回购计划",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "On March 23, 2026, our board of directors authorized a share repurchase program",
+          "end": "over the next 12 months",
+          "distance": 120
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-fleet-2600",
+      "type": "commitment",
+      "announced_date": "2026-04-23",
+      "ddl": "2026-12-31",
+      "status": "pending",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "2026 年底全球 Robotaxi 车队规模冲刺 2,600 辆（临近年度大考）",
+      "summary": "FY2025 20-F 披露公司全球自动驾驶总车队已从 2024 年底的 1,089 辆增至 2026 年 3 月 23 日的 2,113 辆（其中 Robotaxi 1,125 辆），并给出明确指引：预计 2026 年底全球 Robotaxi 车队达到 2,600 辆。据 2026 Q2 财报，截至 2026 年 7 月 31 日总车队已达约 3,400 辆、Robotaxi 超 1,800 辆。",
+      "quote": "our global robotaxi fleet has reached 1,125 vehicles, and based on our current expansion pipeline, we project our global robotaxi fleet to reach 2,600 vehicles by the end of 2026",
+      "impact": "距 2026-12-31 考核日仅剩 15 天，能否按期跨过 2,600 辆 Robotaxi 大关将直接检验 GXR 产能与海外车队交付节奏。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 4B 2026 年底 2,600 辆 Robotaxi 指引",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "our global robotaxi fleet has reached 1,125 vehicles",
+          "end": "reach 2,600 vehicles by the end of 2026",
+          "distance": 72
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-fleet-2030",
+      "type": "commitment",
+      "announced_date": "2026-04-23",
+      "ddl": "2030",
+      "status": "pending",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "title": "长期战略目标：2030 年前全球部署数万辆 Robotaxi",
+      "summary": "FY2025 20-F 明确提出长期车队扩张愿景：以 2026 年底 2,600 辆 Robotaxi 为基座，力争在 2030 年前通过海外轻资产合作模式在全球部署数万辆（tens of thousands）Robotaxi。",
+      "quote": "laying the foundation for our long-term plan to deploy tens of thousands of robotaxis globally by 2030.",
+      "impact": "锚定未来四年 Robotaxi 车队数量级扩张（10x 以上）的中长期成长叙事。",
+      "citations": [
+        {
+          "label": "FY2025 Form 20-F · Item 4B 2030 数万辆 Robotaxi 目标",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "long-term plan to deploy tens of thousands of robotaxis globally by 2030.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-yuji-cct",
+      "type": "fact",
+      "event_date": "2026-04-23",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "修订与关联方广州宇吉（CEO 之兄控股测绘商）持续关联交易年度上限",
+      "summary": "2026 年 4 月 23 日公告修订《测绘及数据服务采购框架协议》持续关联交易年度上限。FY2025 20-F 披露，由 CEO 韩旭之兄韩明控股的广州宇吉（Guangzhou Yuji）2023–2025 年向公司提供测绘服务金额分别为 1.115 亿、0.901 亿及 0.668 亿元人民币。",
+      "quote": "Guangzhou Yuji is an enterprise in which a substantial interest in the voting power is owned by Mr. Ming Han, a sibling of Dr. Tony Xu Han, our chairman and chief executive officer.",
+      "impact": "受中国高精地图测绘资质监管要求形成的历史关联采购，尽管采购额逐年递减，仍属港股治理维度须持续跟踪的关联交易风险点。",
+      "citations": [
+        {
+          "label": "2026-04-23 Form 6-K · 修订测绘关联交易上限",
+          "short_label": "2026-04-23 6-K",
+          "announcement_id": "0001104659-26-047681",
+          "start": "Revision of Annual Cap of Continuing Connected Transactions Under The Mapping and Data Services Procurement Framework Agreement",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 Form 20-F · Item 7B 广州宇吉关联交易明细",
+          "short_label": "2025年20-F",
+          "announcement_id": "0001104659-26-047323",
+          "start": "Guangzhou Yuji is an enterprise in which a substantial interest",
+          "end": "RMB111.5 million, RMB90.1 million and RMB66.8 million",
+          "distance": 466
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-8a-waiver",
+      "type": "fact",
+      "event_date": "2026-07-13",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "title": "获香港联交所批准《上市规则》第 8A.18(1) 条（WVR 持股架构）豁免",
+      "summary": "2026 年 7 月 13 日公告，香港联交所已授予公司严格遵守《上市规则》第 8A.18(1) 条（涉及不同投票权受益人通过有限合伙/信托等实体持有 WVR 股份相关规定）的豁免。",
+      "quote": "Announcement - Grant of Waiver from Strict Compliance with Rule 8A.18(1) of the Listing Rules, dated July 13, 2026",
+      "impact": "明确港股双重主要上市后的 WVR 架构合规边界，确保创始人的不同投票权维持稳定。",
+      "citations": [
+        {
+          "label": "2026-07-13 Form 6-K · 获港交所 8A.18(1) 条豁免",
+          "short_label": "2026-07-13 6-K",
+          "announcement_id": "0001104659-26-082931",
+          "start": "Grant of Waiver from Strict Compliance with Rule 8A.18(1) of the Listing Rules, dated July 13, 2026",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-q2-h1",
+      "type": "fact",
+      "event_date": "2026-08-12",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "title": "2026 年 Q2 及上半年业绩高增：1H 营收 3.46 亿元（+73.3%），全球车队扩至 3,400 辆",
+      "summary": "2026 年 8 月 12 日发布 Q2 及上半年未经审计业绩：2Q2026 营收达 2.317 亿元（3,420 万美元，+82.2% YoY、+103.1% QoQ），海外营收同比暴增 164.4%；1H2026 营收 3.459 亿元（+73.3% YoY）。截至 2026 年 7 月 31 日全球 L4 车队扩至约 3,400 辆（含超 1,800 辆 Robotaxi）。",
+      "quote": "WeRide Inc. made the announcement dated August 12, 2026 with The Stock Exchange of Hong Kong Limited in relation to its unaudited financial results for the second quarter and first half ended June 30, 2026.",
+      "impact": "经历 Q1 季节性低点（1.14 亿元）后 Q2 营收环比翻倍，印证海外扩张与 L2++/L3 双引擎进入加速通道。",
+      "citations": [
+        {
+          "label": "2026-08-12 Form 6-K · Q2 及 1H2026 业绩公告",
+          "short_label": "2026-08-12 6-K",
+          "announcement_id": "0001104659-26-094571",
+          "start": "unaudited financial results for the second quarter and first half ended June 30, 2026.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-subsidiary-incentive",
+      "type": "fact",
+      "event_date": "2026-10-29",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "title": "披露子公司增资认购及股权激励计划，加速孵化 Physical AI 基础设施业务",
+      "summary": "2026 年 10 月 29 日公告须予披露交易（子公司认购及采纳子公司股权激励计划）及关连交易（向关连人士授出奖励）。结合 2026 Q3 业绩披露，公司旗下 Physical AI 基础设施子公司景烁科技（Jingshuo Technology）正加速对外输出具身智能与自动驾驶数据闭环服务，Q3 收入接近翻倍。",
+      "quote": "Discloseable Transactions in Relation to the Subscription and the Adoption of the Subsidiary Equity Incentive Scheme; and (2) Connected Transactions in Relation to the Grant of Awards to Connected Persons",
+      "impact": "将多年积累的自动驾驶仿真与数据闭环能力商业化外溢至具身智能/物理 AI 赛道，开辟 Robotaxi 之外的高毛利新曲线。",
+      "citations": [
+        {
+          "label": "2026-10-29 Form 6-K · 子公司增资与股权激励",
+          "short_label": "2026-10-29 6-K",
+          "announcement_id": "0001104659-26-119910",
+          "start": "Discloseable Transactions in Relation to the Subscription and the Adoption of the Subsidiary Equity Incentive Scheme",
+          "end": "Grant of Awards to Connected Persons",
+          "distance": 43
+        }
+      ]
+    },
+    {
+      "id": "wrd-2026-q3-record",
+      "type": "fact",
+      "event_date": "2026-11-20",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "title": "2026 Q3 营收创纪录达 3.22 亿元（+88%）、毛利率跃升至 43.0%，Robotaxi 首破亿元且广州单车 UE 转正",
+      "summary": "2026 年 11 月 20 日发布 Q3 2026 业绩：单季营收 3.215 亿元（4,800 万美元，+88.0% YoY、+38.8% QoQ），毛利率同比大增 10.1 个百分点至 43.0%；海外营收 1.469 亿元（+171.5% YoY，占比 45.7%）；Robotaxi 单季营收首次突破 1 亿元（+204.0% YoY，海外贡献超 90%）；广州 Robotaxi 实现单车正向 UE（日均 21 单、峰值 33 单）；WRD 3.0 辅助驾驶累计交付突破 10 万套，并获西班牙首张国家级 L4 牌照。",
+      "quote": "WeRide Inc. made the announcement dated November 20, 2026 with The Stock Exchange of Hong Kong Limited in relation to its unaudited financial results for the third quarter ended September 30, 2026.",
+      "impact": "TTM 营收逼近 10 亿元人民币（1.44 亿美元），叠加 43% 毛利率与广州单车 UE 转正，标志着文远知行正式迈入规模化高质量增长阶段。",
+      "citations": [
+        {
+          "label": "2026-11-20 Form 6-K · Q3 2026 业绩公告",
+          "short_label": "2026-11-20 6-K",
+          "announcement_id": "0001104659-26-130438",
+          "start": "unaudited financial results for the third quarter ended September 30, 2026.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name_zh": "文远知行",
+  "name_hans": "文远知行",
+  "name_en": "WeRide Inc.",
+  "code": "WRD",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001867729",
+  "listing_date": "2024-10-25",
+  "industry": "L4 级自动驾驶 / Robotaxi / Robobus / Robovan / Robosweeper / 高阶辅助驾驶（ADAS）",
+  "website": "https://www.weride.ai",
+  "ir_page": "https://ir.weride.ai",
+  "notes": "美股（WRD.US / NASDAQ，2024-10-25 上市；港股 00800.HK 于 2025-11-06 在香港联交所主板上市，按最早上市市场选美股 WRD）。SEC EDGAR CIK=0001867729。收录 2024-07-26 至今的核心 SEC 申报文件（F-1/F-1/A/20-F/6-K），保留英文原文。",
+  "aliases": [
+    "文远知行",
+    "WRD",
+    "WRD.US",
+    "00800.HK",
+    "0800.HK",
+    "WeRide",
+    "WeRide Inc."
+  ]
+}
