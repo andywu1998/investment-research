@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_829eefab7003
+title: 科大讯飞（002230.SZ）公告来源说明
+summary: "- 官方平台：巨潮资讯网（CNINFO，证监会指定信息披露网站）"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 科大讯飞（002230.SZ）公告来源说明
 
 - **官方平台**：巨潮资讯网（CNINFO，证监会指定信息披露网站）

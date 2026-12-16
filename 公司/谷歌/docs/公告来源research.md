@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_3a67fcdcbf92
+title: 谷歌（GOOGL.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 谷歌（GOOGL.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_e082a7f4ee1a
+title: 宁德时代（300750.SZ）公告来源说明
+summary: "- 官方平台：巨潮资讯网（CNINFO，证监会指定信息披露网站）"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 宁德时代（300750.SZ）公告来源说明
 
 - **官方平台**：巨潮资讯网（CNINFO，证监会指定信息披露网站）

@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_7a72a1ded3c8
+title: 比亚迪（002594.SZ）公告来源说明
+summary: "- 官方平台：巨潮资讯网（CNINFO，证监会指定信息披露网站）"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 比亚迪（002594.SZ）公告来源说明
 
 - **官方平台**：巨潮资讯网（CNINFO，证监会指定信息披露网站）

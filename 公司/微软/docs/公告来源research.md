@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_be0717a90a12
+title: 微软（MSFT.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 微软（MSFT.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

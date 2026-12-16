@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_4cae2fc4f216
+title: 阿里巴巴（BABA.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 阿里巴巴（BABA.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

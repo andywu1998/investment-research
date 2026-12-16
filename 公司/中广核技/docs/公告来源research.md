@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_9cb9d91d3d1f
+title: 中广核技（000881.SZ）公告来源说明
+summary: "- 官方平台：巨潮资讯网（CNINFO，证监会指定信息披露网站）"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 中广核技（000881.SZ）公告来源说明
 
 - **官方平台**：巨潮资讯网（CNINFO，证监会指定信息披露网站）
