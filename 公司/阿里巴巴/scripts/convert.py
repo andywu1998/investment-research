@@ -262,6 +262,43 @@ def fallback_extract_blocks(raw_html: str) -> list[str]:
     return blocks
 
 
+def extract_sgml_primary_blocks(raw_txt: str) -> tuple[list[str], str]:
+    """解析 1994-2001 早期 SEC EDGAR 整包 SGML .txt（提取主文件 <TEXT> 正文）。"""
+    m_doc = re.search(r"<DOCUMENT>(.*?)</DOCUMENT>", raw_txt, re.I | re.S)
+    doc_chunk = m_doc.group(1) if m_doc else raw_txt
+    m_txt = re.search(r"<TEXT>(.*?)</TEXT>", doc_chunk, re.I | re.S)
+    inner = m_txt.group(1) if m_txt else doc_chunk
+    # 如果内部实为 HTML，交给主 HTML 解析器
+    if re.search(r"<(?:html|body|div|p|table)\b", inner[:4000], re.I):
+        parser = SecHtmlToMarkdown()
+        parser.feed(inner)
+        parser.flush_buf()
+        if sum(len(b) for b in parser.blocks if b != "<<<PAGE_BREAK>>>") >= 200:
+            return parser.blocks, "sec-sgml-html"
+    # 纯文本 SGML：处理 <PAGE> 分页标记，剥离 <TABLE>/<CAPTION>/<S>/<C> 等排版标签
+    text = re.sub(r"<PAGE>", "\n<<<PAGE_BREAK>>>\n", inner, flags=re.I)
+    text = re.sub(r"</?(?:TABLE|CAPTION|S|C|FN|F\d+)\b[^>]*>", "", text, flags=re.I)
+    text = html.unescape(text).replace("\r\n", "\n").replace("\r", "\n")
+    blocks: list[str] = []
+    cur: list[str] = []
+    for ln in text.split("\n"):
+        s = ln.strip()
+        if s == "<<<PAGE_BREAK>>>":
+            if cur:
+                blocks.append("\n".join(cur))
+                cur = []
+            blocks.append("<<<PAGE_BREAK>>>")
+        elif not s:
+            if cur:
+                blocks.append("\n".join(cur))
+                cur = []
+        else:
+            cur.append(ln.rstrip())
+    if cur:
+        blocks.append("\n".join(cur))
+    return blocks, "sec-sgml-txt"
+
+
 def convert_row(row: dict) -> dict:
     local = row.get("local") or {}
     if local.get("unavailable") or not local.get("html"):
@@ -269,11 +306,14 @@ def convert_row(row: dict) -> dict:
 
     src = DATA / local["html"]
     raw_html = src.read_text(encoding="utf-8", errors="replace")
-    parser = SecHtmlToMarkdown()
-    parser.feed(raw_html)
-    parser.flush_buf()
-    blocks = parser.blocks
-    converter_name = "sec-html-stdlib"
+    if src.suffix.lower() == ".txt" or raw_html.lstrip().startswith(("<SEC-DOCUMENT>", "<IMS-DOCUMENT>")):
+        blocks, converter_name = extract_sgml_primary_blocks(raw_html)
+    else:
+        parser = SecHtmlToMarkdown()
+        parser.feed(raw_html)
+        parser.flush_buf()
+        blocks = parser.blocks
+        converter_name = "sec-html-stdlib"
 
     # 空壳自检：原件 >1KB 但解析结果 <200 字符时自动切换兜底纯文本提取
     extracted_chars = sum(len(b) for b in blocks if b != "<<<PAGE_BREAK>>>")

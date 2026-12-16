@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:56:43+08:00",
+  "generated_at": "2026-12-16T12:24:53+08:00",
   "stock": {
     "code": "NVDA.US",
     "name": "英伟达",
@@ -60,7 +60,7 @@
     "10-K/A": 2,
     "S-1": 1
   },
-  "bytes": 203015203,
-  "pages": 10764,
-  "markdown_converted": 410
+  "bytes": 208114491,
+  "pages": 11441,
+  "markdown_converted": 423
 }

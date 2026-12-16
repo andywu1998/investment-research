@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:15:50+08:00",
+  "generated_at": "2026-12-16T12:24:06+08:00",
   "stock": {
     "code": "MSFT.US",
     "name": "微软",
@@ -61,7 +61,7 @@
     "10-Q/A": 6,
     "8-K/A": 5
   },
-  "bytes": 327844842,
-  "pages": 10674,
-  "markdown_converted": 472
+  "bytes": 330873645,
+  "pages": 10871,
+  "markdown_converted": 508
 }

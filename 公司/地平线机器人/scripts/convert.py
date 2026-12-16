@@ -19,6 +19,7 @@
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import hashlib
 import os
 import json
@@ -37,7 +38,13 @@ DATA = ROOT / "公告"
 RAW = DATA / "raw"
 MD = DATA / "markdown"
 MANIFEST = DATA / "manifest.jsonl"
-VENV_PY = ROOT / ".venv" / "bin" / "python"
+VENV_CANDIDATES = [
+    ROOT / ".venv" / "bin" / "python",
+    ROOT / ".venv" / "Scripts" / "python.exe",
+    ROOT.parents[1] / ".venv" / "bin" / "python",
+    ROOT.parents[1] / ".venv" / "Scripts" / "python.exe",
+]
+VENV_PY = next((p for p in VENV_CANDIDATES if p.exists()), VENV_CANDIDATES[0])
 COMPANY = json.loads((ROOT / "公司.json").read_text(encoding="utf-8"))
 
 FORM_CATEGORIES = {"月報表", "翌日披露報表"}
@@ -169,18 +176,20 @@ def render_pages(pages: list[str], engine: str) -> str:
 def front_matter(row: dict, converter: str, pages: int) -> str:
     def q(v: str) -> str:
         return json.dumps(v, ensure_ascii=False)
+
+    title = row["title_en"] if (row.get("local") or {}).get("lang") == "en" else (row["title_zh"] or row["title_en"])
     return "\n".join([
         "---",
         f"id: {q(row['id'])}",
         f"date: {row['date']}",
         f"time: {q(row['time'])}",
-        f"title: {q(row['title_zh'] or row['title_en'])}",
-        f"title_hans: {q(t2s(row['title_zh'] or row['title_en']))}",
+        f"title: {q(title)}",
+        f"title_hans: {q(t2s(title))}",
         f"title_en: {q(row['title_en'])}",
         f"category: {q(row['category'])}",
         f"tags: {json.dumps(row['tags'], ensure_ascii=False)}",
         f"pages: {pages}",
-        f"source: {q(row['url_zh'] or row['url_en'])}",
+        f"source: {q((row.get('local') or {}).get('source_url') or row['url_zh'] or row['url_en'])}",
         f"converter: {q(converter)}",
         "---",
     ])
@@ -194,45 +203,112 @@ def pick_engine(row: dict, forced: str) -> str:
     return "pymupdf4llm" if have_pymupdf() else "poppler"
 
 
+def ocr_pdf_pages(pdf_path: Path) -> list[str] | None:
+    """扫描件 PDF 兜底 OCR：按可用环境优先调用 RapidOCR，其次 tesseract CLI；均不可用则返回 None。"""
+    import tempfile
+    # 1. 尝试 rapidocr_onnxruntime + pdftoppm / fitz
+    try:
+        from rapidocr_onnxruntime import RapidOCR  # type: ignore
+        ocr = RapidOCR()
+        with tempfile.TemporaryDirectory() as td:
+            if shutil.which("pdftoppm"):
+                subprocess.run(["pdftoppm", "-png", "-r", "180", str(pdf_path), f"{td}/p"], check=True, capture_output=True)
+                imgs = sorted(Path(td).glob("p-*.png"))
+                out_pages = []
+                for im in imgs:
+                    res, _ = ocr(str(im))
+                    out_pages.append("\n".join(line[1] for line in (res or [])))
+                if out_pages:
+                    return out_pages
+    except Exception:
+        pass
+    # 2. 尝试 tesseract CLI + pdftoppm
+    if shutil.which("tesseract") and shutil.which("pdftoppm"):
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                subprocess.run(["pdftoppm", "-png", "-r", "200", str(pdf_path), f"{td}/p"], check=True, capture_output=True)
+                imgs = sorted(Path(td).glob("p-*.png"))
+                out_pages = []
+                for im in imgs:
+                    r = subprocess.run(["tesseract", str(im), "stdout", "-l", "chi_sim+eng"], capture_output=True, text=True)
+                    out_pages.append((r.stdout or "").strip())
+                if out_pages:
+                    return out_pages
+        except Exception:
+            pass
+    return None
+
+
+def _avg_non_ws_chars(pages: list[str]) -> float:
+    if not pages:
+        return 0.0
+    return sum(len(re.sub(r"\s+", "", p)) for p in pages) / len(pages)
+
+
 def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
     local = row.get("local") or {}
     if local.get("unavailable"):
         return {"skipped": local.get("note", "无附件")}
 
     engine = pick_engine(row, forced_engine)
-    title = row["title_zh"] or row["title_en"]
+    title = row["title_en"] if local.get("lang") == "en" else (row["title_zh"] or row["title_en"])
     # 多檔案公告落在「年/日期_id_标题/」，取目录名，否则会撞成 index.md
     stem = (Path(local["index"]).parent.name if local.get("parts")
             else Path(local.get("pdf", "x")).stem)
     out = MD / row["date"][:4] / (stem + ".md")
     out.parent.mkdir(parents=True, exist_ok=True)
+    needs_ocr = False
 
     if local.get("parts"):
         sections, total = [], 0
         for i, part in enumerate(local["parts"], 1):
-            pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(DATA / part["pdf"])
+            pdf_p = DATA / part["pdf"]
+            pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(pdf_p)
+            if _avg_non_ws_chars(pages) < 30:
+                ocr_p = ocr_pdf_pages(pdf_p)
+                if ocr_p and _avg_non_ws_chars(ocr_p) > _avg_non_ws_chars(pages):
+                    pages = ocr_p
+                else:
+                    needs_ocr = True
             total += len(pages)
             sections.append(f"## 第 {i} 部分：{part['label']}\n\n"
                             f"> 原件：`{part['pdf']}`\n\n" + render_pages(pages, engine))
         body = "\n\n".join(sections)
         converter = f"{engine}（多檔案按章节拼接）"
     else:
-        pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(DATA / local["pdf"])
+        pdf_p = DATA / local["pdf"]
+        pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(pdf_p)
+        converter = "pymupdf4llm" if engine == "pymupdf4llm" else "poppler/pdftotext -layout"
+        # 空壳检测：单页平均有效字数 <30 判定为扫描版图片 PDF，自动尝试 OCR 兜底
+        if pages and _avg_non_ws_chars(pages) < 30:
+            ocr_p = ocr_pdf_pages(pdf_p)
+            if ocr_p and _avg_non_ws_chars(ocr_p) > _avg_non_ws_chars(pages):
+                pages = ocr_p
+                converter = f"{converter}+ocr"
+                print(f"  [OCR] {row['id']} 扫描件 PDF 已通过 OCR 补提正文", file=sys.stderr)
+            else:
+                needs_ocr = True
+                print(f"  [NEEDS_OCR] {row['id']} 疑似扫描件空壳（均页 <30 字）且未检测到本地 OCR 引擎", file=sys.stderr)
         total = len(pages)
         body = render_pages(pages, engine)
-        converter = "pymupdf4llm" if engine == "pymupdf4llm" else "poppler/pdftotext -layout"
 
     tags = f" - [{'; '.join(row['tags'])}]" if row["tags"] else ""
+    ex_map = {"SSE": "SH", "SH": "SH", "SZSE": "SZ", "SZ": "SZ", "BSE": "BJ", "BJ": "BJ", "HKEX": "HK", "HK": "HK"}
+    suffix = ex_map.get(str(COMPANY.get("exchange", "SSE")).upper(), "SH")
+    source_name = "港交所披露易" if suffix == "HK" else "巨潮资讯网（CNINFO）"
     md = (front_matter(row, converter, total)
           + f"\n\n# {title}\n\n"
-          + f"> 港交所披露易 · {COMPANY['code']}.HK · {row['date']} {row['time']} · {row['category']}{tags}"
-          + f" · 共 {total} 頁\n>\n> 原文：<{row['url_zh'] or row['url_en']}>\n\n"
+          + f"> {source_name} · {COMPANY['code']}.{suffix} · {row['date']} {row['time']} · {row['category']}{tags}"
+          + f" · 共 {total} 页\n>\n> 原文：<{local.get('source_url') or row['url_zh'] or row['url_en']}>\n\n"
           + body + "\n")
     tmp = out.with_suffix(".md.part")
     tmp.write_text(md, encoding="utf-8")
     tmp.replace(out)
-    return {"path": str(out.relative_to(DATA)), "chars": len(md), "pages": total,
-            "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(), "converter": converter}
+    res = {"path": str(out.relative_to(DATA)), "chars": len(md), "pages": total,
+           "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(), "converter": converter}
+    if needs_ocr:
+        res["needs_ocr"] = True
+    return res
 
 
 def main() -> int:
@@ -248,6 +324,8 @@ def main() -> int:
                     help="只处理表单类（月報表 / 翌日披露報表），用于修排版后重刷")
     ap.add_argument("--relink", action="store_true",
                     help="不转换，只按磁盘上的 Markdown 回填 manifest 元数据")
+    ap.add_argument("--workers", type=int, default=1,
+                    help="并行转换进程数（默认 1；大批量首次转换可开 4–8）")
     args = ap.parse_args()
     maybe_reexec_in_venv()
 
@@ -292,24 +370,41 @@ def main() -> int:
     print(f"待转换 {len(todo)} / {len(rows)} 条（engine={args.engine}, "
           f"pymupdf4llm={'可用' if have_pymupdf() else '不可用'}）")
     ok = skip = fail = 0
-    for n, row in enumerate(todo, 1):
-        try:
-            info = convert_row(row, args.engine)
-        except Exception as e:
-            print(f"[{n}/{len(todo)}] {row['id']} 转换失败：{e}", file=sys.stderr)
+
+    def consume(n: int, row: dict, info: dict | None, err: Exception | None) -> None:
+        nonlocal ok, skip, fail
+        if err is not None:
+            print(f"[{n}/{len(todo)}] {row['id']} 转换失败：{err}", file=sys.stderr)
             fail += 1
-            continue
+            return
         if not info or "skipped" in info:
             row["markdown"] = {"skipped": (info or {}).get("skipped")}
             skip += 1
-            continue
+            return
         if not args.force and (row.get("markdown") or {}).get("sha256") == info["sha256"]:
             skip += 1
-            continue
+            return
         row["markdown"] = info
         ok += 1
         print(f"[{n}/{len(todo)}] {row['date']} {row['id']} {info['pages']:>4}p "
-              f"{info['chars']:>8}c {info['converter'][:14]:<14} {row['title_zh'][:30]}")
+              f"{info['chars']:>8}c {info['converter'][:14]:<14} {row['title_zh'][:30]}", flush=True)
+
+    if args.workers > 1:
+        with concurrent.futures.ProcessPoolExecutor(max_workers=args.workers) as ex:
+            futures = {ex.submit(convert_row, row, args.engine): (n, row)
+                       for n, row in enumerate(todo, 1)}
+            for fut in concurrent.futures.as_completed(futures):
+                n, row = futures[fut]
+                try:
+                    consume(n, row, fut.result(), None)
+                except Exception as e:
+                    consume(n, row, None, e)
+    else:
+        for n, row in enumerate(todo, 1):
+            try:
+                consume(n, row, convert_row(row, args.engine), None)
+            except Exception as e:
+                consume(n, row, None, e)
 
     if not args.no_manifest:
         tmp = MANIFEST.with_suffix(".jsonl.tmp")

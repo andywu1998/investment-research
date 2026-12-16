@@ -203,6 +203,48 @@ def pick_engine(row: dict, forced: str) -> str:
     return "pymupdf4llm" if have_pymupdf() else "poppler"
 
 
+def ocr_pdf_pages(pdf_path: Path) -> list[str] | None:
+    """扫描件 PDF 兜底 OCR：按可用环境优先调用 RapidOCR，其次 tesseract CLI；均不可用则返回 None。"""
+    import tempfile
+    # 1. 尝试 rapidocr_onnxruntime + pdftoppm / fitz
+    try:
+        from rapidocr_onnxruntime import RapidOCR  # type: ignore
+        ocr = RapidOCR()
+        with tempfile.TemporaryDirectory() as td:
+            if shutil.which("pdftoppm"):
+                subprocess.run(["pdftoppm", "-png", "-r", "180", str(pdf_path), f"{td}/p"], check=True, capture_output=True)
+                imgs = sorted(Path(td).glob("p-*.png"))
+                out_pages = []
+                for im in imgs:
+                    res, _ = ocr(str(im))
+                    out_pages.append("\n".join(line[1] for line in (res or [])))
+                if out_pages:
+                    return out_pages
+    except Exception:
+        pass
+    # 2. 尝试 tesseract CLI + pdftoppm
+    if shutil.which("tesseract") and shutil.which("pdftoppm"):
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                subprocess.run(["pdftoppm", "-png", "-r", "200", str(pdf_path), f"{td}/p"], check=True, capture_output=True)
+                imgs = sorted(Path(td).glob("p-*.png"))
+                out_pages = []
+                for im in imgs:
+                    r = subprocess.run(["tesseract", str(im), "stdout", "-l", "chi_sim+eng"], capture_output=True, text=True)
+                    out_pages.append((r.stdout or "").strip())
+                if out_pages:
+                    return out_pages
+        except Exception:
+            pass
+    return None
+
+
+def _avg_non_ws_chars(pages: list[str]) -> float:
+    if not pages:
+        return 0.0
+    return sum(len(re.sub(r"\s+", "", p)) for p in pages) / len(pages)
+
+
 def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
     local = row.get("local") or {}
     if local.get("unavailable"):
@@ -215,21 +257,40 @@ def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
             else Path(local.get("pdf", "x")).stem)
     out = MD / row["date"][:4] / (stem + ".md")
     out.parent.mkdir(parents=True, exist_ok=True)
+    needs_ocr = False
 
     if local.get("parts"):
         sections, total = [], 0
         for i, part in enumerate(local["parts"], 1):
-            pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(DATA / part["pdf"])
+            pdf_p = DATA / part["pdf"]
+            pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(pdf_p)
+            if _avg_non_ws_chars(pages) < 30:
+                ocr_p = ocr_pdf_pages(pdf_p)
+                if ocr_p and _avg_non_ws_chars(ocr_p) > _avg_non_ws_chars(pages):
+                    pages = ocr_p
+                else:
+                    needs_ocr = True
             total += len(pages)
             sections.append(f"## 第 {i} 部分：{part['label']}\n\n"
                             f"> 原件：`{part['pdf']}`\n\n" + render_pages(pages, engine))
         body = "\n\n".join(sections)
         converter = f"{engine}（多檔案按章节拼接）"
     else:
-        pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(DATA / local["pdf"])
+        pdf_p = DATA / local["pdf"]
+        pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(pdf_p)
+        converter = "pymupdf4llm" if engine == "pymupdf4llm" else "poppler/pdftotext -layout"
+        # 空壳检测：单页平均有效字数 <30 判定为扫描版图片 PDF，自动尝试 OCR 兜底
+        if pages and _avg_non_ws_chars(pages) < 30:
+            ocr_p = ocr_pdf_pages(pdf_p)
+            if ocr_p and _avg_non_ws_chars(ocr_p) > _avg_non_ws_chars(pages):
+                pages = ocr_p
+                converter = f"{converter}+ocr"
+                print(f"  [OCR] {row['id']} 扫描件 PDF 已通过 OCR 补提正文", file=sys.stderr)
+            else:
+                needs_ocr = True
+                print(f"  [NEEDS_OCR] {row['id']} 疑似扫描件空壳（均页 <30 字）且未检测到本地 OCR 引擎", file=sys.stderr)
         total = len(pages)
         body = render_pages(pages, engine)
-        converter = "pymupdf4llm" if engine == "pymupdf4llm" else "poppler/pdftotext -layout"
 
     tags = f" - [{'; '.join(row['tags'])}]" if row["tags"] else ""
     ex_map = {"SSE": "SH", "SH": "SH", "SZSE": "SZ", "SZ": "SZ", "BSE": "BJ", "BJ": "BJ", "HKEX": "HK", "HK": "HK"}
@@ -243,8 +304,11 @@ def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
     tmp = out.with_suffix(".md.part")
     tmp.write_text(md, encoding="utf-8")
     tmp.replace(out)
-    return {"path": str(out.relative_to(DATA)), "chars": len(md), "pages": total,
-            "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(), "converter": converter}
+    res = {"path": str(out.relative_to(DATA)), "chars": len(md), "pages": total,
+           "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(), "converter": converter}
+    if needs_ocr:
+        res["needs_ocr"] = True
+    return res
 
 
 def main() -> int:

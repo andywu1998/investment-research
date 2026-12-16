@@ -3,7 +3,7 @@
 > 自动生成，请勿手改：`python3 scripts/build_index.py`。保留 SEC 英文原文，不做翻译。
 
 - 覆盖区间：**1998-03-06 ~ 2026-12-09**（共 **428** 条核心 SEC 申报记录）
-- 原件 HTML 428 份 / 193.6MB；Markdown **410** 篇 / 10764 节
+- 原件 HTML 428 份 / 198.5MB；Markdown **423** 篇 / 11441 节
 - 按年份：1998 年 6 条、1999 年 6 条、2000 年 6 条、2001 年 6 条、2002 年 10 条、2003 年 13 条、2004 年 14 条、2005 年 16 条、2006 年 20 条、2007 年 25 条、2008 年 19 条、2009 年 15 条、2010 年 14 条、2011 年 17 条、2012 年 12 条、2013 年 18 条、2014 年 15 条、2015 年 14 条、2016 年 19 条、2017 年 16 条、2018 年 12 条、2019 年 16 条、2020 年 19 条、2021 年 17 条、2022 年 17 条、2023 年 15 条、2024 年 14 条、2025 年 15 条、2026 年 22 条
 - 数据源：美国 SEC EDGAR（CIK `0001045810`）· 详见 `docs/公告来源research.md`
 
@@ -134,9 +134,9 @@ _Annual and quarterly SEC filings: 10-K, 10-Q, 20-F and amendments_（113 条）
 | 2000-12-08 | `10-Q` | 10-Q - PERIOD ENDING OCT. 29, 2000 ((Period 2000-10-29)) |  | [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000101287000006127/0001.txt) | — |
 | 2000-09-13 | `10-Q` | 10-Q - FORM 10-Q ((Period 2000-07-30)) |  | [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000101287000004766/0001.txt) | — |
 | 2000-06-14 | `10-Q` | 10-Q - QUARTERLY REPORT ((Period 2000-04-30)) |  | [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000101287000003358/0001.txt) | — |
-| 1999-12-10 | `10-Q` | 10-Q - FORM 10-Q ((Period 1999-10-31)) |  | — | — |
-| 1999-09-10 | `10-Q` | 10-Q - FORM 10-Q ((Period 1999-08-01)) |  | — | — |
-| 1999-06-15 | `10-Q` | 10-Q - FORM 10-Q ((Period 1999-05-02)) |  | — | — |
+| 1999-12-10 | `10-Q` | 10-Q - FORM 10-Q ((Period 1999-10-31)) | 3 | [SEC](公告/raw/1999/1210_0001012870-99-004592_10_Q_10_Q_FORM_10_Q_((Period_1999_10_31)).txt) | [md](公告/markdown/1999/1210_0001012870-99-004592_10_Q_10_Q_FORM_10_Q_((Period_1999_10_31)).md) |
+| 1999-09-10 | `10-Q` | 10-Q - FORM 10-Q ((Period 1999-08-01)) | 3 | [SEC](公告/raw/1999/0910_0000898430-99-003541_10_Q_10_Q_FORM_10_Q_((Period_1999_08_01)).txt) | [md](公告/markdown/1999/0910_0000898430-99-003541_10_Q_10_Q_FORM_10_Q_((Period_1999_08_01)).md) |
+| 1999-06-15 | `10-Q` | 10-Q - FORM 10-Q ((Period 1999-05-02)) | 3 | [SEC](公告/raw/1999/0615_0001012870-99-001954_10_Q_10_Q_FORM_10_Q_((Period_1999_05_02)).txt) | [md](公告/markdown/1999/0615_0001012870-99-001954_10_Q_10_Q_FORM_10_Q_((Period_1999_05_02)).md) |
 
 ### 重大事项与业绩快讯 (8-K / 6-K)
 
@@ -456,8 +456,8 @@ _Definitive proxy statements, board elections, executive compensation_（55 条�
 | 2003-05-20 | `DEF 14A` | DEF 14A - (Period 2003-07-10) | 41 | [SEC](公告/raw/2003/0520_0001145443-03-000741_DEF_14A_DEF_14A_(Period_2003_07_10).htm) | [md](公告/markdown/2003/0520_0001145443-03-000741_DEF_14A_DEF_14A_(Period_2003_07_10).md) |
 | 2002-05-28 | `DEF 14A` | DEF 14A - NOTICE AND PROXY STATEMENT ((Period 2002-07-11)) | 52 | [SEC](公告/raw/2002/0528_0001012870-02-002524_DEF_14A_DEF_14A_NOTICE_AND_PROXY_STATEMENT_(.htm) | [md](公告/markdown/2002/0528_0001012870-02-002524_DEF_14A_DEF_14A_NOTICE_AND_PROXY_STATEMENT_(.md) |
 | 2001-06-25 | `DEF 14A` | DEF 14A - DEFINITIVE PROXY STATEMENT ((Period 2001-08-15)) | 4 | [SEC](公告/raw/2001/0625_0001012870-01-501315_DEF_14A_DEF_14A_DEFINITIVE_PROXY_STATEMENT_(.txt) | [md](公告/markdown/2001/0625_0001012870-01-501315_DEF_14A_DEF_14A_DEFINITIVE_PROXY_STATEMENT_(.md) |
-| 2000-05-26 | `DEF 14A` | DEF 14A - DEFINITIVE PROXY STATEMENT ((Period 2000-07-12)) |  | — | — |
-| 1999-05-17 | `DEF 14A` | DEF 14A - DEFINITIVE PROXY MATERIALS ((Period 1999-06-17)) |  | — | — |
+| 2000-05-26 | `DEF 14A` | DEF 14A - DEFINITIVE PROXY STATEMENT ((Period 2000-07-12)) | 21 | [SEC](公告/raw/2000/0526_0001012870-00-003122_DEF_14A_DEF_14A_DEFINITIVE_PROXY_STATEMENT_(.txt) | [md](公告/markdown/2000/0526_0001012870-00-003122_DEF_14A_DEF_14A_DEFINITIVE_PROXY_STATEMENT_(.md) |
+| 1999-05-17 | `DEF 14A` | DEF 14A - DEFINITIVE PROXY MATERIALS ((Period 1999-06-17)) | 27 | [SEC](公告/raw/1999/0517_0001012870-99-001632_DEF_14A_DEF_14A_DEFINITIVE_PROXY_MATERIALS_(.txt) | [md](公告/markdown/1999/0517_0001012870-99-001632_DEF_14A_DEF_14A_DEFINITIVE_PROXY_MATERIALS_(.md) |
 
 ### 其他 SEC 申报文件
 
@@ -465,12 +465,12 @@ _Registration statements and other SEC filings_（8 条）
 
 | 日期 | Form | 标题（英文原文） | 节数 | 原文 | MD |
 | --- | --- | --- | --- | --- | --- |
-| 1999-01-20 | `S-1/A` | S-1/A - AMENDMENT #7 TO FORM S-1 |  | — | — |
-| 1999-01-13 | `S-1/A` | S-1/A - AMENDMENT NO. 6 TO FORM S-1 |  | — | — |
-| 1998-12-23 | `S-1/A` | S-1/A - AMENDMENT NO. 5 TO FORM S-1 |  | — | — |
-| 1998-11-20 | `S-1/A` | S-1/A - AMENDMENT #4 TO FORM S-1 - FILE #333-47495 |  | — | — |
-| 1998-07-27 | `S-1/A` | S-1/A - AMENDMENT NO. 3 TO FORM S-1 - FILE #333-47495 |  | — | — |
-| 1998-06-08 | `S-1/A` | S-1/A - AMENDMENT #2 TO FORM S-1 |  | — | — |
-| 1998-04-24 | `S-1/A` | S-1/A - FORM S-1/A |  | — | — |
-| 1998-03-06 | `S-1` | S-1 - FORM S-1 |  | — | — |
+| 1999-01-20 | `S-1/A` | S-1/A - AMENDMENT #7 TO FORM S-1 | 102 | [SEC](公告/raw/1999/0120_0000898430-99-000180_S_1A_S_1A_AMENDMENT_#7_TO_FORM_S_1.txt) | [md](公告/markdown/1999/0120_0000898430-99-000180_S_1A_S_1A_AMENDMENT_#7_TO_FORM_S_1.md) |
+| 1999-01-13 | `S-1/A` | S-1/A - AMENDMENT NO. 6 TO FORM S-1 | 102 | [SEC](公告/raw/1999/0113_0001012870-99-000100_S_1A_S_1A_AMENDMENT_NO._6_TO_FORM_S_1.txt) | [md](公告/markdown/1999/0113_0001012870-99-000100_S_1A_S_1A_AMENDMENT_NO._6_TO_FORM_S_1.md) |
+| 1998-12-23 | `S-1/A` | S-1/A - AMENDMENT NO. 5 TO FORM S-1 | 100 | [SEC](公告/raw/1998/1223_0001012870-98-003234_S_1A_S_1A_AMENDMENT_NO._5_TO_FORM_S_1.txt) | [md](公告/markdown/1998/1223_0001012870-98-003234_S_1A_S_1A_AMENDMENT_NO._5_TO_FORM_S_1.md) |
+| 1998-11-20 | `S-1/A` | S-1/A - AMENDMENT #4 TO FORM S-1 - FILE #333-47495 | 101 | [SEC](公告/raw/1998/1120_0001012870-98-003021_S_1A_S_1A_AMENDMENT_#4_TO_FORM_S_1_FILE_#333.txt) | [md](公告/markdown/1998/1120_0001012870-98-003021_S_1A_S_1A_AMENDMENT_#4_TO_FORM_S_1_FILE_#333.md) |
+| 1998-07-27 | `S-1/A` | S-1/A - AMENDMENT NO. 3 TO FORM S-1 - FILE #333-47495 | 92 | [SEC](公告/raw/1998/0727_0000929624-98-001285_S_1A_S_1A_AMENDMENT_NO._3_TO_FORM_S_1_FILE_#.txt) | [md](公告/markdown/1998/0727_0000929624-98-001285_S_1A_S_1A_AMENDMENT_NO._3_TO_FORM_S_1_FILE_#.md) |
+| 1998-06-08 | `S-1/A` | S-1/A - AMENDMENT #2 TO FORM S-1 | 92 | [SEC](公告/raw/1998/0608_0001012870-98-001519_S_1A_S_1A_AMENDMENT_#2_TO_FORM_S_1.txt) | [md](公告/markdown/1998/0608_0001012870-98-001519_S_1A_S_1A_AMENDMENT_#2_TO_FORM_S_1.md) |
+| 1998-04-24 | `S-1/A` | S-1/A - FORM S-1/A | 15 | [SEC](公告/raw/1998/0424_0001012870-98-001089_S_1A_S_1A_FORM_S_1A.txt) | [md](公告/markdown/1998/0424_0001012870-98-001089_S_1A_S_1A_FORM_S_1A.md) |
+| 1998-03-06 | `S-1` | S-1 - FORM S-1 | 16 | [SEC](公告/raw/1998/0306_0001012870-98-000618_S_1_S_1_FORM_S_1.txt) | [md](公告/markdown/1998/0306_0001012870-98-000618_S_1_S_1_FORM_S_1.md) |
 

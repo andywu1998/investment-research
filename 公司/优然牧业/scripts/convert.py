@@ -38,7 +38,13 @@ DATA = ROOT / "公告"
 RAW = DATA / "raw"
 MD = DATA / "markdown"
 MANIFEST = DATA / "manifest.jsonl"
-VENV_PY = ROOT / ".venv" / "bin" / "python"
+VENV_CANDIDATES = [
+    ROOT / ".venv" / "bin" / "python",
+    ROOT / ".venv" / "Scripts" / "python.exe",
+    ROOT.parents[1] / ".venv" / "bin" / "python",
+    ROOT.parents[1] / ".venv" / "Scripts" / "python.exe",
+]
+VENV_PY = next((p for p in VENV_CANDIDATES if p.exists()), VENV_CANDIDATES[0])
 COMPANY = json.loads((ROOT / "公司.json").read_text(encoding="utf-8"))
 
 FORM_CATEGORIES = {"月報表", "翌日披露報表"}
@@ -148,12 +154,6 @@ def poppler_pages(pdf: Path) -> list[str]:
     return pages
 
 
-def fitz_fast_pages(pdf: Path) -> list[str]:
-    import fitz
-    with fitz.open(str(pdf)) as doc:
-        return [page.get_text("text") for page in doc]
-
-
 def pymupdf_pages(pdf: Path) -> list[str]:
     import pymupdf4llm
     chunks = pymupdf4llm.to_markdown(str(pdf), page_chunks=True, show_progress=False,
@@ -168,7 +168,7 @@ def render_pages(pages: list[str], engine: str) -> str:
         if engine == "poppler":
             body = fence_tables(body)
         body = cleanup(body, tables=(engine == "pymupdf4llm"),
-                       squeeze_cjk=(engine in ("pymupdf4llm", "fitz_fast")))
+                       squeeze_cjk=(engine == "pymupdf4llm"))
         parts.append(f"<!-- page: {i} -->\n\n{body}" if body.strip() else f"<!-- page: {i} -->")
     return "\n\n".join(parts)
 
@@ -195,30 +195,54 @@ def front_matter(row: dict, converter: str, pages: int) -> str:
     ])
 
 
-CORE_CATEGORIES = {"定期报告", "財務報表/環境、社會及管治資料", "上市文件", "業績公告"}
-CORE_TITLE_KW = ("年度报告", "年度報告", "半年度报告", "中期報告", "中期業績", "年度業績", "季度报告", "招股", "上市文件", "重大资产重组", "重大資產重組")
-ROUTINE_TITLE_KW = ("更正", "提示性", "董事会", "董事會", "监事会", "監事會", "股东大会", "股東週年大會", "独立董事", "獨立董事", "核查意见", "法律意见书")
-
-
-def is_core_report(row: dict) -> bool:
-    title = (row.get("title_zh") or row.get("title_en") or "")
-    if any(k in title for k in ROUTINE_TITLE_KW):
-        return False
-    if row.get("category") in CORE_CATEGORIES:
-        return True
-    return any(k in title for k in CORE_TITLE_KW)
-
-
 def pick_engine(row: dict, forced: str) -> str:
     if forced != "auto":
         return forced
     if row["category"] in FORM_CATEGORIES:
-        return "poppler" if shutil.which("pdftotext") else "fitz_fast"
-    if str(row.get("date", ""))[:4] < "2025":
-        return "fitz_fast" if have_pymupdf() else "poppler"
-    if is_core_report(row):
-        return "pymupdf4llm" if have_pymupdf() else "fitz_fast"
-    return "fitz_fast" if have_pymupdf() else "poppler"
+        return "poppler"
+    return "pymupdf4llm" if have_pymupdf() else "poppler"
+
+
+def ocr_pdf_pages(pdf_path: Path) -> list[str] | None:
+    """扫描件 PDF 兜底 OCR：按可用环境优先调用 RapidOCR，其次 tesseract CLI；均不可用则返回 None。"""
+    import tempfile
+    # 1. 尝试 rapidocr_onnxruntime + pdftoppm / fitz
+    try:
+        from rapidocr_onnxruntime import RapidOCR  # type: ignore
+        ocr = RapidOCR()
+        with tempfile.TemporaryDirectory() as td:
+            if shutil.which("pdftoppm"):
+                subprocess.run(["pdftoppm", "-png", "-r", "180", str(pdf_path), f"{td}/p"], check=True, capture_output=True)
+                imgs = sorted(Path(td).glob("p-*.png"))
+                out_pages = []
+                for im in imgs:
+                    res, _ = ocr(str(im))
+                    out_pages.append("\n".join(line[1] for line in (res or [])))
+                if out_pages:
+                    return out_pages
+    except Exception:
+        pass
+    # 2. 尝试 tesseract CLI + pdftoppm
+    if shutil.which("tesseract") and shutil.which("pdftoppm"):
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                subprocess.run(["pdftoppm", "-png", "-r", "200", str(pdf_path), f"{td}/p"], check=True, capture_output=True)
+                imgs = sorted(Path(td).glob("p-*.png"))
+                out_pages = []
+                for im in imgs:
+                    r = subprocess.run(["tesseract", str(im), "stdout", "-l", "chi_sim+eng"], capture_output=True, text=True)
+                    out_pages.append((r.stdout or "").strip())
+                if out_pages:
+                    return out_pages
+        except Exception:
+            pass
+    return None
+
+
+def _avg_non_ws_chars(pages: list[str]) -> float:
+    if not pages:
+        return 0.0
+    return sum(len(re.sub(r"\s+", "", p)) for p in pages) / len(pages)
 
 
 def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
@@ -233,40 +257,65 @@ def convert_row(row: dict, forced_engine: str = "auto") -> dict | None:
             else Path(local.get("pdf", "x")).stem)
     out = MD / row["date"][:4] / (stem + ".md")
     out.parent.mkdir(parents=True, exist_ok=True)
+    needs_ocr = False
 
     if local.get("parts"):
         sections, total = [], 0
         for i, part in enumerate(local["parts"], 1):
-            pages = (poppler_pages if engine == "poppler" else (fitz_fast_pages if engine == "fitz_fast" else pymupdf_pages))(DATA / part["pdf"])
+            pdf_p = DATA / part["pdf"]
+            pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(pdf_p)
+            if _avg_non_ws_chars(pages) < 30:
+                ocr_p = ocr_pdf_pages(pdf_p)
+                if ocr_p and _avg_non_ws_chars(ocr_p) > _avg_non_ws_chars(pages):
+                    pages = ocr_p
+                else:
+                    needs_ocr = True
             total += len(pages)
             sections.append(f"## 第 {i} 部分：{part['label']}\n\n"
                             f"> 原件：`{part['pdf']}`\n\n" + render_pages(pages, engine))
         body = "\n\n".join(sections)
         converter = f"{engine}（多檔案按章节拼接）"
     else:
-        pages = (poppler_pages if engine == "poppler" else (fitz_fast_pages if engine == "fitz_fast" else pymupdf_pages))(DATA / local["pdf"])
+        pdf_p = DATA / local["pdf"]
+        pages = (poppler_pages if engine == "poppler" else pymupdf_pages)(pdf_p)
+        converter = "pymupdf4llm" if engine == "pymupdf4llm" else "poppler/pdftotext -layout"
+        # 空壳检测：单页平均有效字数 <30 判定为扫描版图片 PDF，自动尝试 OCR 兜底
+        if pages and _avg_non_ws_chars(pages) < 30:
+            ocr_p = ocr_pdf_pages(pdf_p)
+            if ocr_p and _avg_non_ws_chars(ocr_p) > _avg_non_ws_chars(pages):
+                pages = ocr_p
+                converter = f"{converter}+ocr"
+                print(f"  [OCR] {row['id']} 扫描件 PDF 已通过 OCR 补提正文", file=sys.stderr)
+            else:
+                needs_ocr = True
+                print(f"  [NEEDS_OCR] {row['id']} 疑似扫描件空壳（均页 <30 字）且未检测到本地 OCR 引擎", file=sys.stderr)
         total = len(pages)
         body = render_pages(pages, engine)
-        converter = "pymupdf4llm" if engine == "pymupdf4llm" else ("fitz-fast" if engine == "fitz_fast" else "poppler/pdftotext -layout")
 
     tags = f" - [{'; '.join(row['tags'])}]" if row["tags"] else ""
+    ex_map = {"SSE": "SH", "SH": "SH", "SZSE": "SZ", "SZ": "SZ", "BSE": "BJ", "BJ": "BJ", "HKEX": "HK", "HK": "HK"}
+    suffix = ex_map.get(str(COMPANY.get("exchange", "SSE")).upper(), "SH")
+    source_name = "港交所披露易" if suffix == "HK" else "巨潮资讯网（CNINFO）"
     md = (front_matter(row, converter, total)
           + f"\n\n# {title}\n\n"
-          + f"> 港交所披露易 · {COMPANY['code']}.HK · {row['date']} {row['time']} · {row['category']}{tags}"
-          + f" · 共 {total} 頁\n>\n> 原文：<{local.get('source_url') or row['url_zh'] or row['url_en']}>\n\n"
+          + f"> {source_name} · {COMPANY['code']}.{suffix} · {row['date']} {row['time']} · {row['category']}{tags}"
+          + f" · 共 {total} 页\n>\n> 原文：<{local.get('source_url') or row['url_zh'] or row['url_en']}>\n\n"
           + body + "\n")
     tmp = out.with_suffix(".md.part")
     tmp.write_text(md, encoding="utf-8")
     tmp.replace(out)
-    return {"path": str(out.relative_to(DATA)), "chars": len(md), "pages": total,
-            "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(), "converter": converter}
+    res = {"path": str(out.relative_to(DATA)), "chars": len(md), "pages": total,
+           "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(), "converter": converter}
+    if needs_ocr:
+        res["needs_ocr"] = True
+    return res
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--engine", default="auto", choices=["auto", "poppler", "pymupdf4llm", "fitz_fast"])
+    ap.add_argument("--engine", default="auto", choices=["auto", "poppler", "pymupdf4llm"])
     # 分片：#页数区间，方便多个进程并行（pymupdf4llm 约 0.6s/页，单进程跑 5000 页要一小时）
     ap.add_argument("--min-pages", type=int, default=0)
     ap.add_argument("--max-pages", type=int, default=10 ** 9)

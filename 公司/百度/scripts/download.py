@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "公告"
 RAW = DATA / "raw"
 MANIFEST = DATA / "manifest.jsonl"
+COMPANY = json.loads((ROOT / "公司.json").read_text(encoding="utf-8"))
 SEC_UA = "AndyWuResearch andywu1998@gmail.com"
 BAD = re.compile(r'[\\/:*?"<>|\r\n\t]+')
 
@@ -53,15 +54,27 @@ def save(path: Path, blob: bytes) -> str:
     return hashlib.sha256(blob).hexdigest()
 
 
+def sgml_fallback_url(acc_id: str) -> str:
+    cik = str(COMPANY.get("sec_cik") or COMPANY.get("cik") or "").lstrip("0")
+    if not cik or not acc_id:
+        return ""
+    acc_nodash = acc_id.replace("-", "")
+    return f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc_nodash}/{acc_id}.txt"
+
+
 def download_one(row: dict, force: bool = False) -> dict:
     year = row["date"][:4]
     mmdd = row["date"][5:7] + row["date"][8:10]
     url = row.get("url_en") or row.get("url_zh") or ""
-    if not url:
-        return {"parts": [], "bytes": 0, "pages": None,
-                "unavailable": True, "note": "SEC primaryDocument URL missing"}
-
     ext = (row.get("ext") or "htm").lower()
+    if not url:
+        # 1994-2001 早期 SEC 申报常缺失 primaryDocument，回退拉取整包 SGML .txt
+        url = sgml_fallback_url(row["id"])
+        ext = "txt"
+        if not url:
+            return {"parts": [], "bytes": 0, "pages": None,
+                    "unavailable": True, "note": "SEC primaryDocument URL missing"}
+
     if ext not in ("htm", "html", "txt"):
         return {"source_url": url, "parts": [], "bytes": 0, "pages": None,
                 "unavailable": True, "note": f"Non-HTML filing ({ext})"}
