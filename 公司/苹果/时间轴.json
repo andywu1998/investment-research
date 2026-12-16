@@ -35,6 +35,33 @@
       ]
     },
     {
+      "id": "aapl-2027-scotus-epic",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-03",
+      "ddl": "2027Q2",
+      "title": "美国最高法院审理 Epic Games 案民事藐视法庭法律标准复审",
+      "summary": "在加州地院 2025-04-30 裁定苹果违反 2021 禁令、第九巡回法院 2025-12-11 部分改判后，苹果于 2026-05-21 申请最高法院复审，美国最高法院已于 2026-06-30 正式受理，预计在 2026–2027 司法年度作出终审裁决。",
+      "quote": "On May 21, 2026, the Company filed a petition seeking Supreme Court review of the Ninth Circuit Court’s opinion. On June 30, 2026, the Supreme Court granted the Company’s petition to review the applicable legal standard for civil contempt.",
+      "impact": "直接决定 App Store 美国区外部链接抽成边界与合规成本，是 Services（年营收 1,233 亿美元、毛利率 76.2%）最关键的法律风向标之一。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Item 3（美国最高法院 2026-06-30 受理 Epic Games 案复审）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "On May 21, 2026, the Company filed a petition seeking Supreme Court review",
+          "end": "review the applicable legal standard for civil contempt.",
+          "distance": 90
+        }
+      ]
+    },
+    {
       "id": "aapl-2027-buyback-exec",
       "type": "commitment",
       "category": "资本与股本",
@@ -89,29 +116,102 @@
       ]
     },
     {
-      "id": "aapl-2027-scotus-epic",
+      "id": "aapl-2024-03-eu-dma-deadline",
       "type": "commitment",
       "category": "竞争与外部",
       "source_trust": "official",
-      "status": "pending",
-      "announced_date": "2026-11-03",
-      "ddl": "2027Q2",
-      "title": "美国最高法院审理 Epic Games 案民事藐视法庭法律标准复审",
-      "summary": "在加州地院 2025-04-30 裁定苹果违反 2021 禁令、第九巡回法院 2025-12-11 部分改判后，苹果于 2026-05-21 申请最高法院复审，美国最高法院已于 2026-06-30 正式受理，预计在 2026–2027 司法年度作出终审裁决。",
-      "quote": "On May 21, 2026, the Company filed a petition seeking Supreme Court review of the Ninth Circuit Court’s opinion. On June 30, 2026, the Supreme Court granted the Company’s petition to review the applicable legal standard for civil contempt.",
-      "impact": "直接决定 App Store 美国区外部链接抽成边界与合规成本，是 Services（年营收 1,233 亿美元、毛利率 76.2%）最关键的法律风向标之一。",
+      "status": "missed",
+      "announced_date": "2023-11-03",
+      "ddl": "2024-03",
+      "actual_date": "2025-04-23",
+      "title": "欧盟《数字市场法案》（DMA）2024 年 3 月强制合规截止日（后续被裁定违规并罚 5 亿欧元）",
+      "summary": "苹果在 FY2023 10-K 中披露须于 2024 年 3 月前完成欧盟 DMA 合规整改；尽管苹果按期推出欧洲区新规，欧盟委员会旋即于 2024-03-25 启动 Article 5(4) 不合规调查，并于 2025-04-23 正式裁定违规、处以 5 亿欧元罚款并下达停止令。",
+      "quote": "European Union (“EU”) Digital Markets Act, which the Company is required to comply with by March 2024... On April 23, 2025, the Commission fined the Company €500 million in the Article 5(4) Investigation",
+      "impact": "表明欧盟监管对“象征性开放”容忍度极低，苹果欧洲区 App Store 抽成与侧载条款仍面临持续博弈。",
       "source": {
-        "doc": "FY2026 Form 10-K",
-        "ref": "id 0000320193-26-000026"
+        "doc": "FY2023 Form 10-K & FY2026 Form 10-K",
+        "ref": "id 0000320193-23-000106 / 0000320193-26-000026"
       },
       "citations": [
         {
-          "label": "FY2026 10-K Item 3（美国最高法院 2026-06-30 受理 Epic Games 案复审）",
-          "short_label": "FY2026 10-K",
+          "label": "FY2023 10-K（披露须于 2024 年 3 月前完成欧盟 DMA 合规）",
+          "short_label": "FY2023 10-K DDL",
+          "announcement_id": "0000320193-23-000106",
+          "start": "Digital Markets Act, which the Company is required to comply with by March 2024.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 10-K Item 3（2025-04-23 欧盟就 DMA Article 5(4) 裁定违规并罚款 5 亿欧元）",
+          "short_label": "FY2026 10-K裁定",
           "announcement_id": "0000320193-26-000026",
-          "start": "On May 21, 2026, the Company filed a petition seeking Supreme Court review",
-          "end": "review the applicable legal standard for civil contempt.",
-          "distance": 90
+          "start": "On April 23, 2025, the Commission fined the Company €500 million in the Article 5(4) Investigation",
+          "end": "alternative distribution channels outside the App Store.",
+          "distance": 130
+        }
+      ]
+    },
+    {
+      "id": "aapl-2019-01-q1-guidance-cut",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2018-11-01",
+      "ddl": "2019-01-02",
+      "actual_date": "2019-01-02",
+      "title": "罕见发布致投资者信下调 FY2019 Q1 业绩指引（2002 年以来首次下修季度指引）",
+      "summary": "2019-01-02 苹果通过 8-K 披露致投资者公开信，正式下修截至 2018-12-29 的 FY2019 Q1 业绩指引（主要受大中华区等新兴市场宏观承压与 iPhone 换机放缓拖累），引发次日股价大跌并强化市场对硬件见顶的担忧。",
+      "quote": "On January 2, 2019, Apple Inc. (“Apple”) issued a public letter to investors revising its guidance for its first fiscal quarter ending December 29, 2018.",
+      "impact": "苹果近二十年最罕见的一次季度指引失守，也成为同年财报重构（淡化硬件销量、突出 Services 毛利）与估值体系切换的重要催化剂。",
+      "source": {
+        "doc": "2019-01-02 Form 8-K",
+        "ref": "id 0000320193-19-000002"
+      },
+      "citations": [
+        {
+          "label": "2019-01-02 8-K Item 2.02（发布致投资者信下修 FY2019 Q1 业绩指引）",
+          "short_label": "2019-01 8-K",
+          "announcement_id": "0000320193-19-000002",
+          "start": "On January 2, 2019, Apple Inc. (“Apple”) issued a public letter to investors",
+          "end": "first fiscal quarter ending December 29, 2018.",
+          "distance": 25
+        }
+      ]
+    },
+    {
+      "id": "aapl-2007-intel-transition-beat",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2005-06-06",
+      "ddl": "2007",
+      "actual_date": "2006-08-07",
+      "title": "Mac 全线从 PowerPC 转向 Intel 处理器（原定 2007 年底前完成，2006 年提前收官）",
+      "summary": "2005 年 6 月苹果宣布计划在 2007 日历年底前完成全线 Macintosh 电脑向 Intel 处理器切换；实际在 FY2006 内即推出 Intel 版 MacBook Pro、MacBook、Mac Pro、iMac 与 Mac mini 全线机型，较原定截止日提前逾一年完成切换。",
+      "quote": "complete the transition of all of its Macintosh computers to Intel microprocessors by the end of calendar year 2007... During 2006, the Company introduced new Intel-based models of the MacBook™ Pro, MacBook, Mac® Pro, iMac®, and Mac mini computers.",
+      "impact": "苹果史上最经典的超预期工程交付案例，印证其跨底层架构迁移的极强执行力。",
+      "source": {
+        "doc": "FY2005 Form 10-K & FY2006 Form 10-K",
+        "ref": "id 0001104659-05-058421 / 0001104659-06-084288"
+      },
+      "citations": [
+        {
+          "label": "FY2005 10-K（承诺 2007 年底前完成全线 Mac 转向 Intel）",
+          "short_label": "FY2005 10-K承诺",
+          "announcement_id": "0001104659-05-058421",
+          "start": "complete the transition of all of its Macintosh computers to Intel microprocessors",
+          "end": "by the end of calendar year 2007.",
+          "distance": 0
+        },
+        {
+          "label": "FY2006 10-K Item 1（2006 年内提前推出全线 Intel 版 Mac 机型）",
+          "short_label": "FY2006 10-K兑现",
+          "announcement_id": "0001104659-06-084288",
+          "start": "During 2006, the Company introduced new Intel-based models of the MacBook™ Pro",
+          "end": "iMac®, and Mac mini computers.",
+          "distance": 17
         }
       ]
     },
@@ -224,6 +324,64 @@
       ]
     },
     {
+      "id": "aapl-2025-10-fy25-400b-services-100b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-10-31",
+      "title": "FY2025 总营收首破 4,000 亿美元（4,161.61 亿）、Services 首破千亿（1,091.58 亿）",
+      "summary": "FY2025（截至 2025-09-27）总营收跃升至 4,161.61 亿美元（Products 3,070.03 亿、Services 1,091.58 亿），双双创下历史性整数关口；同年 5 月董事会再批 1,000 亿美元股票回购计划。",
+      "quote": "Products $307,003 ... Services 109,158 ... Total net sales 416,161",
+      "impact": "Services 单独体量已跻身全球顶级软件服务巨头行列，为 FY2026 冲刺 4,788 亿美元总营收奠定双轮底座。",
+      "source": {
+        "doc": "FY2025 Form 10-K",
+        "ref": "id 0000320193-25-000079"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K 合并利润表（总营收首破 4,000 亿达 4,161.61 亿、Services 首破千亿达 1,091.58 亿）",
+          "short_label": "FY2025 10-K利润表",
+          "announcement_id": "0000320193-25-000079",
+          "start": "Products $307,003",
+          "end": "Total net sales 416,161",
+          "distance": 43
+        },
+        {
+          "label": "FY2025 10-K（2025 年 5 月批准 1,000 亿美元回购计划）",
+          "short_label": "FY2025 10-K回购",
+          "announcement_id": "0000320193-25-000079",
+          "start": "announced an additional program to repurchase up to $100 billion of the Company’s common stock.",
+          "end": "May 2025 program had been utilized.",
+          "distance": 37
+        }
+      ]
+    },
+    {
+      "id": "aapl-2025-09-google-antitrust-remedies",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-09-02",
+      "title": "谷歌搜索反垄断案救济令落地且双方上诉，直接牵动苹果搜索分成（ISA）收入风险",
+      "summary": "继 2024-08-05 谷歌被裁定违反美国反垄断法后，华盛顿特区联邦地院于 2025-09-02 颁布救济措施；DOJ 与谷歌均已提起上诉。苹果在 FY2026 10-K 中明确提示，若上诉改判采纳 DOJ 最初主张禁止谷歌向苹果提供搜索分发商业条款，将对苹果高毛利授权分成收入产生重大不利影响。",
+      "quote": "On August 5, 2024, Google was found to have violated U.S. antitrust laws. In connection with this finding, on September 2, 2025, the U.S. District Court for the District of Columbia (“D.C. District Court”) ordered certain remedies... A reversal of the order on appeal could result in the imposition of certain remedies initially proposed by the DOJ, such as those prohibiting Google from offering the Company commercial terms for search distribution.",
+      "impact": "苹果与谷歌的默认搜索分成协议是 Services 利润表中最核心的高毛利来源之一，该案二审走向是 Services 估值最重要的外部变量。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Item 1A（2024-08 谷歌败诉 → 2025-09 救济令 → 双方上诉及对苹果搜索分成影响）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "On August 5, 2024, Google was found to have violated U.S. antitrust laws.",
+          "end": "commercial terms for search distribution.",
+          "distance": 553
+        }
+      ]
+    },
+    {
       "id": "aapl-2025-07-coo-transition",
       "type": "fact",
       "category": "治理与关联",
@@ -257,6 +415,31 @@
       ]
     },
     {
+      "id": "aapl-2025-04-epic-injunction",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-04-30",
+      "title": "Epic Games 案演进：地院裁定藐视禁令禁止外链抽成，第九巡回法院年底部分改判",
+      "summary": "2025-04-30 加州地院裁定苹果违反 2021 年反引导禁令，禁止对应用外跳转消费收取任何佣金（2025 Injunction）；苹果上诉后，第九巡回法院于 2025-12-11 部分改判，允许苹果要求外链按钮样式对等并对跳转消费收取一定佣金，发回地院重审（苹果随后于 2026-05-21 上诉至最高法院）。",
+      "quote": "On April 30, 2025, the California District Court found the Company to be in violation of the 2021 Injunction and enjoined the Company from imposing any commission or any fee on purchases that consumers make outside an app... On December 11, 2025, the Ninth Circuit Court issued an order upholding the 2025 Injunction in part... also held that the Company can charge some commission on link-out purchases",
+      "impact": "2025 年地院禁令一度威胁苹果美国区 App Store 抽成体系，第九巡回法院确认可收取一定外链佣金大幅缓和了最坏情景。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000320193-26-000026"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Item 3（2025-04-30 地院禁令与 2025-12-11 第九巡回法院部分改判）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0000320193-26-000026",
+          "start": "On April 30, 2025, the California District Court found the Company to be in violation of the 2021 Injunction",
+          "end": "can charge some commission on link-out purchases",
+          "distance": 657
+        }
+      ]
+    },
+    {
       "id": "aapl-2025-04-eu-dma-fine",
       "type": "fact",
       "category": "竞争与外部",
@@ -282,27 +465,27 @@
       ]
     },
     {
-      "id": "aapl-2025-04-epic-injunction",
+      "id": "aapl-2025-04-us-tariffs-shock",
       "type": "fact",
       "category": "竞争与外部",
       "source_trust": "official",
-      "event_date": "2025-04-30",
-      "title": "Epic Games 案演进：地院裁定藐视禁令禁止外链抽成，第九巡回法院年底部分改判",
-      "summary": "2025-04-30 加州地院裁定苹果违反 2021 年反引导禁令，禁止对应用外跳转消费收取任何佣金（2025 Injunction）；苹果上诉后，第九巡回法院于 2025-12-11 部分改判，允许苹果要求外链按钮样式对等并对跳转消费收取一定佣金，发回地院重审（苹果随后于 2026-05-21 上诉至最高法院）。",
-      "quote": "On April 30, 2025, the California District Court found the Company to be in violation of the 2021 Injunction and enjoined the Company from imposing any commission or any fee on purchases that consumers make outside an app... On December 11, 2025, the Ninth Circuit Court issued an order upholding the 2025 Injunction in part... also held that the Company can charge some commission on link-out purchases",
-      "impact": "2025 年地院禁令一度威胁苹果美国区 App Store 抽成体系，第九巡回法院确认可收取一定外链佣金大幅缓和了最坏情景。",
+      "event_date": "2025-04-02",
+      "title": "美国新一轮全球关税冲击纳入 10-K 核心风险因素（覆盖中国大陆/印度/越南/台湾/欧盟供应链）",
+      "summary": "自 2025 年二季度起，美国宣布对来自中国大陆、印度、日本、韩国、台湾、越南及欧盟等苹果核心制造与供应地的进口商品加征新一轮关税（U.S. Tariffs），并引发多国对等反制；苹果在 FY2025 与 FY2026 10-K Item 1A 中将其升级为独立重点风险。",
+      "quote": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union (“EU”), among others.",
+      "impact": "直接考验苹果全球制造布局与毛利率韧性，即便产能从中国大陆向印度/越南多元化分散，仍面临广谱关税与行业专项关税的不确定性。",
       "source": {
         "doc": "FY2026 Form 10-K",
         "ref": "id 0000320193-26-000026"
       },
       "citations": [
         {
-          "label": "FY2026 10-K Item 3（2025-04-30 地院禁令与 2025-12-11 第九巡回法院部分改判）",
-          "short_label": "FY2026 10-K",
+          "label": "FY2026 10-K Item 1A（2025Q2 起美国加征多国进口关税及各国反制风险）",
+          "short_label": "FY2026 10-K风险",
           "announcement_id": "0000320193-26-000026",
-          "start": "On April 30, 2025, the California District Court found the Company to be in violation of the 2021 Injunction",
-          "end": "can charge some commission on link-out purchases",
-          "distance": 657
+          "start": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S.",
+          "end": "reciprocal tariffs on imports from the U.S. and other retaliatory measures.",
+          "distance": 172
         }
       ]
     },
@@ -361,6 +544,31 @@
           "start": "On September 10, 2024, the ECJ announced that it had set aside the 2020 judgment",
           "end": "$15.8 billion payable to Ireland via release of the escrow",
           "distance": 179
+        }
+      ]
+    },
+    {
+      "id": "aapl-2024-06-apple-intelligence",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2024-06-10",
+      "title": "发布个人端侧生成式 AI 系统 Apple Intelligence，开启全终端 AI 换机叙事",
+      "summary": "苹果在 FY2024 Q3（2024 年 6 月 WWDC）正式发布基于生成式大模型的个人智能系统 Apple Intelligence，深度集成至 iOS / iPadOS / macOS，并与随后推出的 iPhone 16 系列共同构成端侧 AI 升级主线。",
+      "quote": "Apple Intelligence™, a personal intelligence system that uses generative models.",
+      "impact": "确立苹果“隐私优先 + 端云协同 + 硬件入口”的差异化 AI 战略，成为推动 FY2025–FY2026 换机与研发提速的核心催化。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0000320193-24-000123"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K Item 7（发布基于生成式模型的 Apple Intelligence 个人智能系统）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000320193-24-000123",
+          "start": "Apple Intelligence™, a personal intelligence system that uses generative models.",
+          "end": "",
+          "distance": 0
         }
       ]
     },
@@ -440,6 +648,64 @@
       ]
     },
     {
+      "id": "aapl-2023-05-90b-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2023-05-04",
+      "title": "批准 900 亿美元股票回购授权（延续年度高强度资本回报）",
+      "summary": "董事会于 2023-05-04 批准最高 900 亿美元的普通股回购计划（衔接 2022 年 4 月计划），在消费电子周期放缓阶段稳定每股收益与股东回报。",
+      "quote": "authorized by the Board of Directors to purchase up to $90 billion of the Company’s common stock under a share repurchase program announced on May 4, 2023",
+      "impact": "印证即便在硬件需求平台期，苹果充沛自由现金流仍足以维持近千亿美元级年度回购。",
+      "source": {
+        "doc": "FY2023 Form 10-K",
+        "ref": "id 0000320193-23-000106"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（2023-05-04 批准 900 亿美元股票回购计划）",
+          "short_label": "FY2023 10-K",
+          "announcement_id": "0000320193-23-000106",
+          "start": "authorized by the Board of Directors to purchase up to $90 billion of the Company’s common stock",
+          "end": "announced on May 4, 2023",
+          "distance": 28
+        }
+      ]
+    },
+    {
+      "id": "aapl-2022-04-m2-90b-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-04-28",
+      "title": "批准 900 亿美元回购并推出第二代自研芯片 M2 与 Mac Studio",
+      "summary": "2022-04-28 董事会宣布新一轮 900 亿美元股票回购授权；同期产品端推出搭载 M1 Max/Ultra 的全新桌面工作站 Mac Studio，并于 FY2022 Q3 首发第二代自研芯片 M2 搭载于新款 MacBook Air/Pro。",
+      "quote": "Mac Studio, powered by the Apple M1 Max or M1 Ultra chip... Updated MacBook Air and MacBook Pro 13”, both powered by the Apple M2 chip",
+      "impact": "巩固 Apple silicon 迭代节奏与高端桌面产品线，并在高通胀加息周期维持千亿美元级年度股东回报。",
+      "source": {
+        "doc": "FY2022 Form 10-K",
+        "ref": "id 0000320193-22-000108"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（2022-04-28 回购计划更新）",
+          "short_label": "FY2022 10-K回购",
+          "announcement_id": "0000320193-22-000108",
+          "start": "most recently announced on April 28, 2022 (the “Program”)",
+          "end": "$344.3 billion had been utilized.",
+          "distance": 8
+        },
+        {
+          "label": "FY2022 10-K Item 7（推出 Mac Studio 与第二代自研芯片 M2）",
+          "short_label": "FY2022 10-K M2",
+          "announcement_id": "0000320193-22-000108",
+          "start": "All-new Mac Studio, powered by the Apple M1 Max or M1 Ultra chip",
+          "end": "both powered by the Apple M2 chip",
+          "distance": 135
+        }
+      ]
+    },
+    {
       "id": "aapl-2021-10-apple-silicon-m1",
       "type": "fact",
       "category": "产品与量产",
@@ -461,6 +727,56 @@
           "start": "all powered by the Apple M1 chip. In October 2021, the Company released a redesigned MacBook Pro",
           "end": "powered by the Apple M1 Pro or M1 Max chip.",
           "distance": 34
+        }
+      ]
+    },
+    {
+      "id": "aapl-2021-09-epic-2021-injunction",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2021-09-10",
+      "title": "Epic Games 案加州地院一审宣判：苹果胜诉 9/10 项诉求，但被颁布「2021 禁令」",
+      "summary": "针对 Epic Games 提起的 App Store 反垄断诉讼，加州北区联邦地院于 2021-09-10 裁定苹果在 10 项诉求中胜诉 9 项且违约反诉胜诉，但认定 App Store 反引导条款违反加州反不正当竞争法并颁布「2021 禁令」（成为 2025 年藐视禁令纠纷与 2026 年最高法院复审的法律起点）。",
+      "quote": "On September 10, 2021, the Northern California District Court ruled in favor of the Company with respect to nine out of the ten counts included in Epic’s claim... found that certain provisions of the Company’s App Store Review Guidelines violate California’s unfair competition law and issued an injunction.",
+      "impact": "保住了 iOS 非垄断者认定，但撕开了 App Store 外部支付链接的合规缺口，与 2025/2026 后续演进构成完整闭环。",
+      "source": {
+        "doc": "FY2021 Form 10-K",
+        "ref": "id 0000320193-21-000105"
+      },
+      "citations": [
+        {
+          "label": "FY2021 10-K Item 3（2021-09-10 加州地院 Epic 案一审判决与 2021 禁令）",
+          "short_label": "FY2021 10-K",
+          "announcement_id": "0000320193-21-000105",
+          "start": "On September 10, 2021, the Northern California District Court ruled in favor of the Company",
+          "end": "violate California’s unfair competition law and issued an injunction.",
+          "distance": 227
+        }
+      ]
+    },
+    {
+      "id": "aapl-2020-10-iphone12-5g",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2020-10-13",
+      "title": "发布首批 5G 手机 iPhone 12 全系四款机型，引爆 5G 超级换机周期",
+      "summary": "2020 年 10 月苹果正式推出支持 5G 通信技术的 iPhone 12、12 Pro、12 Pro Max 与 12 mini 四款机型，叠加疫情后宅经济与 5G 升级需求，推动 FY2021 营收激增 33%。",
+      "quote": "In October 2020, the Company announced four new iPhone models with 5G technology: iPhone 12 and iPhone 12 Pro were available starting in October 2020, and iPhone 12 Pro Max and iPhone 12 mini are both expected to be available in November 2020.",
+      "impact": "承接 2019 年与高通达成 5G 基带和解，开启苹果自 2014 年 iPhone 6 以来最强劲的一轮硬件换机周期。",
+      "source": {
+        "doc": "FY2020 Form 10-K",
+        "ref": "id 0000320193-20-000096"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K Item 1（2020 年 10 月发布首批 5G iPhone 12 全系四款机型）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0000320193-20-000096",
+          "start": "In October 2020, the Company announced four new iPhone models with 5G technology",
+          "end": "expected to be available in November 2020.",
+          "distance": 97
         }
       ]
     },
@@ -490,6 +806,31 @@
       ]
     },
     {
+      "id": "aapl-2020-07-ireland-tax-annulled",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2020-07-15",
+      "title": "欧盟普通法院撤销 2016 年爱尔兰税务裁定，欧盟委员会 9 月上诉至欧洲法院",
+      "summary": "2020-07-15 欧盟普通法院（General Court）一审判决撤销欧盟委员会 2016 年对苹果作出的爱尔兰非法国家援助裁定；2020-09-25 欧盟委员会向欧洲法院（ECJ）提起终审上诉（最终于 2024-09-10 被 ECJ 推翻）。",
+      "quote": "On July 15, 2020, the General Court annulled the State Aid Decision. On September 25, 2020, the European Commission appealed the General Court’s decision to the European Court of Justice.",
+      "impact": "补齐爱尔兰税务案「2016 裁定 → 2020 普通法院撤销 → 2024 欧洲法院终审推翻」三段式完整司法闭环。",
+      "source": {
+        "doc": "FY2020 Form 10-K",
+        "ref": "id 0000320193-20-000096"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（2020-07-15 欧盟普通法院撤销裁定及 2020-09-25 欧盟委员会上诉）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0000320193-20-000096",
+          "start": "On July 15, 2020, the General Court annulled the State Aid Decision.",
+          "end": "appealed the General Court’s decision to the European Court of Justice.",
+          "distance": 40
+        }
+      ]
+    },
+    {
       "id": "aapl-2019-10-services-gm-disclosure",
       "type": "fact",
       "category": "业绩与指引",
@@ -511,6 +852,39 @@
           "start": "Products and Services gross margin and gross margin percentage for 2019, 2018 and 2017",
           "end": "Services 29,505",
           "distance": 86
+        }
+      ]
+    },
+    {
+      "id": "aapl-2019-09-services-expansion-iger",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-09-10",
+      "title": "迪士尼 CEO Bob Iger 辞任苹果董事；Apple TV+ / Arcade / Card / News+ 全面上线",
+      "summary": "随着苹果于 2019 年集中推出 Apple TV+ 原创视频、Apple Arcade 游戏订阅、Apple Card 联名信用卡与 Apple News+，直接进军流媒体影视赛道，自 2011-11 起任职的迪士尼 CEO Bob Iger 于 2019-09-10 辞去苹果董事职务（与 2009 年 Google CEO Eric Schmidt 辞任高度呼应）。",
+      "quote": "On September 10, 2019, Bob Iger resigned from the Board of Directors of Apple Inc.",
+      "impact": "与 2011-11 加入董事会形成闭环，标志着苹果 Services 从应用商店抽成全面外延至视频、游戏、金融与新闻订阅矩阵。",
+      "source": {
+        "doc": "2019-09-13 8-K & FY2019 Form 10-K",
+        "ref": "id 0000320193-19-000093 / 0000320193-19-000119"
+      },
+      "citations": [
+        {
+          "label": "2019-09-13 8-K Item 5.02（Bob Iger 于 2019-09-10 辞任苹果董事）",
+          "short_label": "2019-09 8-K",
+          "announcement_id": "0000320193-19-000093",
+          "start": "On September 10, 2019, Bob Iger resigned from the Board of Directors of Apple Inc.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2019 10-K Item 1（推出 Apple Arcade、Apple Card、Apple News+ 与 Apple TV+）",
+          "short_label": "FY2019 10-K",
+          "announcement_id": "0000320193-19-000119",
+          "start": "including Apple Arcade™, a game subscription service; Apple Card™",
+          "end": "Apple Pay, a cashless payment service.",
+          "distance": 73
         }
       ]
     },
@@ -540,6 +914,31 @@
       ]
     },
     {
+      "id": "aapl-2019-02-retail-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-02-05",
+      "title": "零售掌门人交接：Angela Ahrendts 离任，Deirdre O'Brien 兼管零售与人力",
+      "summary": "苹果于 2019-02-05 宣布零售高级副总裁 Angela Ahrendts 将于 2019-04-15 离任，由资深高管 Deirdre O'Brien 即日出任零售与人力高级副总裁（SVP, Retail + People）。",
+      "quote": "On February 5, 2019, Apple Inc. announced that Angela Ahrendts, Senior Vice President, Retail, would depart Apple, effective April 15, 2019. Ms. Ahrendts is succeeded by Deirdre O’Brien",
+      "impact": "全球线下直营零售与组织人力回归内部老将统筹，强化线上线下融合与门店效率。",
+      "source": {
+        "doc": "2019-02-06 Form 8-K",
+        "ref": "id 0000320193-19-000026"
+      },
+      "citations": [
+        {
+          "label": "2019-02-06 8-K Item 5.02（Angela Ahrendts 离任、Deirdre O'Brien 接任零售与人力 SVP）",
+          "short_label": "2019-02 8-K",
+          "announcement_id": "0000320193-19-000026",
+          "start": "On February 5, 2019, Apple Inc. announced that Angela Ahrendts",
+          "end": "Senior Vice President, Retail + People, effective February 5, 2019.",
+          "distance": 125
+        }
+      ]
+    },
+    {
       "id": "aapl-2018-05-100b-buyback",
       "type": "fact",
       "category": "资本与股本",
@@ -561,6 +960,231 @@
           "start": "authorized a program to repurchase up to $100 billion of the Company’s common stock",
           "end": "utilized as of September 29, 2018.",
           "distance": 27
+        }
+      ]
+    },
+    {
+      "id": "aapl-2017-12-tcja-tax-reform",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2017-12-22",
+      "title": "美国税改法案（TCJA）落地：法定税率降至 21%、确认视同汇回税，打通海外现金回流",
+      "summary": "2017-12-22 美国颁布《减税与就业法案》（TCJA），自 2018-01-01 起将联邦企业所得税率由 35% 降至 21%，并对历史未汇回海外利润征收一次性视同汇回税（截至 FY2018 末应付余额 335.89 亿美元，分八年缴纳）。",
+      "quote": "On December 22, 2017, the U.S. enacted the Tax Cuts and Jobs Act (the “Act”), which significantly changed U.S. tax law. The Act lowered the Company’s U.S. statutory federal income tax rate from 35% to 21% effective January 1, 2018, while also imposing a deemed repatriation tax on previously deferred foreign income.",
+      "impact": "直接释放苹果滞留海外的超两千亿美元现金储备，成为次年 5 月启动首个 1,000 亿美元回购与“净现金中性”战略的制度前提。",
+      "source": {
+        "doc": "FY2018 Form 10-K",
+        "ref": "id 0000320193-18-000145"
+      },
+      "citations": [
+        {
+          "label": "FY2018 10-K（2017-12-22 TCJA 税改生效，税率降至 21% 并计提视同汇回税）",
+          "short_label": "FY2018 10-K",
+          "announcement_id": "0000320193-18-000145",
+          "start": "On December 22, 2017, the U.S. enacted the Tax Cuts and Jobs Act",
+          "end": "deemed repatriation tax on previously deferred foreign income.",
+          "distance": 158
+        }
+      ]
+    },
+    {
+      "id": "aapl-2017-10-gc-kate-adams",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2017-10-06",
+      "title": "总法律顾问交接：Bruce Sewell 退休，Katherine Adams 接任总法律顾问",
+      "summary": "苹果于 2017-10-06 宣布总法律顾问 Bruce Sewell 年底退休，由 Katherine (Kate) Adams 接任高级副总裁兼总法律顾问（随后主导应对高通、Epic、欧盟 DMA 与美国 DOJ 诉讼直至 2026-03 交棒 Jennifer Newstead）。",
+      "quote": "On October 6, 2017, Apple Inc. announced that Bruce Sewell, Apple’s Senior Vice President, General Counsel and Secretary, would retire from the company, effective at the end of the year. Mr. Sewell will be succeeded by Katherine Adams",
+      "impact": "与 2025-12 交棒 Jennifer Newstead 节点形成完整高管任期闭环。",
+      "source": {
+        "doc": "2017-10-12 Form 8-K",
+        "ref": "id 0001193125-17-308859"
+      },
+      "citations": [
+        {
+          "label": "2017-10-12 8-K Item 5.02（Bruce Sewell 退休、Katherine Adams 接任总法律顾问）",
+          "short_label": "2017-10 8-K",
+          "announcement_id": "0001193125-17-308859",
+          "start": "On October 6, 2017, Apple Inc. announced that Bruce Sewell",
+          "end": "succeeded by Katherine Adams",
+          "distance": 123
+        }
+      ]
+    },
+    {
+      "id": "aapl-2017-09-iphone-x",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2017-09-12",
+      "title": "发布十周年旗舰 iPhone X（OLED 全面屏 + Face ID），重塑高端机 ASP 中枢",
+      "summary": "2017 年 9 月苹果发布十周年纪念机型 iPhone X（11 月发售），首次引入全玻璃机身、Super Retina OLED 全面屏与 Face ID 人脸识别，重新定义智能手机交互形态。",
+      "quote": "in September 2017, the Company announced iPhone X, featuring an all-glass design with a Super Retina™ OLED display and facial recognition.",
+      "impact": "成功将旗舰 iPhone 价格带推升至 999 美元以上，在智能手机出货增速放缓期以 ASP 提升驱动营收与毛利扩张。",
+      "source": {
+        "doc": "FY2017 Form 10-K",
+        "ref": "id 0000320193-17-000070"
+      },
+      "citations": [
+        {
+          "label": "FY2017 10-K Item 1（2017 年 9 月发布 iPhone X，搭载 OLED 全面屏与人脸识别）",
+          "short_label": "FY2017 10-K",
+          "announcement_id": "0000320193-17-000070",
+          "start": "in September 2017, the Company announced iPhone X",
+          "end": "OLED display and facial recognition.",
+          "distance": 44
+        }
+      ]
+    },
+    {
+      "id": "aapl-2017-01-qualcomm-lawsuit",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2017-01-20",
+      "title": "起诉高通（Qualcomm）专利授权费率过高，打响全球通信专利拉锯战",
+      "summary": "2017-01-20 苹果在加州南区联邦地院起诉高通，寻求禁止高通按整机比例收取高额专利许可费，由此引发双方跨越两年多、波及全球多地的反诉与禁售博弈（直至 2019-04-16 全面和解）。",
+      "quote": "On January 20, 2017, the Company filed a lawsuit against Qualcomm Incorporated and affiliated parties (“Qualcomm”) in the U.S. District Court for the Southern District of California seeking, among other things, to enjoin Qualcomm from requiring the Company to pay royalties at the rate demanded by Qualcomm.",
+      "impact": "与 2019-04-16 全球和解节点形成完整诉讼闭环，并倒逼苹果确立自研基带芯片的长期战略。",
+      "source": {
+        "doc": "FY2018 Form 10-K",
+        "ref": "id 0000320193-18-000145"
+      },
+      "citations": [
+        {
+          "label": "FY2018 10-K（2017-01-20 苹果起诉高通专利许可费率过高）",
+          "short_label": "FY2018 10-K",
+          "announcement_id": "0000320193-18-000145",
+          "start": "On January 20, 2017, the Company filed a lawsuit against Qualcomm Incorporated",
+          "end": "pay royalties at the rate demanded by Qualcomm.",
+          "distance": 154
+        }
+      ]
+    },
+    {
+      "id": "aapl-2016-12-airpods",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2016-12-13",
+      "title": "发售无线耳机 AirPods，开创 TWS 真无线耳机爆款赛道",
+      "summary": "2016 年 12 月，苹果正式发售支持 Siri 交互的真无线耳机 AirPods，凭借无缝配对体验迅速成长为现象级穿戴单品。",
+      "quote": "In December 2016, the Company released AirPods®, new wireless headphones that interact with Siri.",
+      "impact": "与 Apple Watch 组成双核心穿戴引擎，将 Wearables, Home and Accessories 推升为数百亿美元级大品类。",
+      "source": {
+        "doc": "FY2017 Form 10-K",
+        "ref": "id 0000320193-17-000070"
+      },
+      "citations": [
+        {
+          "label": "FY2017 10-K Item 1（2016 年 12 月正式发售 AirPods 无线耳机）",
+          "short_label": "FY2017 10-K",
+          "announcement_id": "0000320193-17-000070",
+          "start": "In December 2016, the Company released AirPods®",
+          "end": "wireless headphones that interact with Siri.",
+          "distance": 4
+        }
+      ]
+    },
+    {
+      "id": "aapl-2016-10-fy16-first-decline",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2016-10-26",
+      "title": "FY2016 营收同比下滑 8%（2,156 亿 vs 2,337 亿），iPhone 时代首次年度负增长",
+      "summary": "继 FY2015 iPhone 6 大屏超级周期将营收推至 2,337.15 亿美元高点后，FY2016 苹果总营收回落至 2,156.39 亿美元（同比 -8%），其中 iPhone 营收下滑 12%（1,367.00 亿）、销量下滑 8%（2.12 亿部），为 2001 年以来首次年度营收萎缩。",
+      "quote": "Total net sales $215,639 (8)% $233,715 ... iPhone $136,700 (12)% $155,041",
+      "impact": "标志智能手机进入存量换机时代，直接倒逼苹果将战略重心转向高毛利 Services 订阅与可穿戴配件（Watch/AirPods）以平滑硬件周期。",
+      "source": {
+        "doc": "FY2016 Form 10-K",
+        "ref": "id 0001628280-16-020309"
+      },
+      "citations": [
+        {
+          "label": "FY2016 10-K MD&A（FY2016 总营收降至 2,156.39 亿美元、同比 -8%，iPhone 营收 -12%）",
+          "short_label": "FY2016 10-K",
+          "announcement_id": "0001628280-16-020309",
+          "start": "Total net sales $215,639 (8)% $233,715",
+          "end": "iPhone (1) $136,700 (12)% $155,041",
+          "distance": 29
+        }
+      ]
+    },
+    {
+      "id": "aapl-2016-08-ireland-state-aid-ruling",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2016-08-30",
+      "title": "欧盟裁定爱尔兰给予苹果非法国家援助（State Aid），启动长达八年税务诉讼",
+      "summary": "2016-08-30 欧盟委员会裁定爱尔兰 1991 年与 2007 年税务意见构成对苹果两家爱尔兰子公司的非法国家援助，责令爱尔兰追缴巨额税款（后演进至 2024-09-10 欧洲法院终审确认、苹果计提 102 亿美元净税负闭环）。",
+      "quote": "On August 30, 2016, the European Commission announced its decision that Ireland granted state aid to the Company by providing tax opinions in 1991 and 2007",
+      "impact": "开启跨国科技巨头在欧盟面临系统性税务与监管审查的新阶段。",
+      "source": {
+        "doc": "FY2016 Form 10-K",
+        "ref": "id 0001628280-16-020309"
+      },
+      "citations": [
+        {
+          "label": "FY2016 10-K（2016-08-30 欧盟委员会爱尔兰国家援助税务裁定）",
+          "short_label": "FY2016 10-K",
+          "announcement_id": "0001628280-16-020309",
+          "start": "On August 30, 2016, the European Commission announced its decision that Ireland granted state aid",
+          "end": "State Aid Decision",
+          "distance": 134
+        }
+      ]
+    },
+    {
+      "id": "aapl-2015-12-williams-coo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2015-12-16",
+      "title": "任命 Jeff Williams 为首席运营官（COO）（库克出任 CEO 后首任 COO）",
+      "summary": "2015-12-16 苹果正式任命运营高级副总裁 Jeff Williams 出任首席运营官（COO），填补库克 2011 年升任 CEO 后空缺四年的 COO 职位（Williams 随后履职近十年至 2025-07-25 交棒 Sabih Khan）。",
+      "quote": "On December 16, 2015, Apple Inc. appointed Jeff Williams, Senior Vice President, Operations, to the role of Chief Operating Officer.",
+      "impact": "与 2025-07-25 卸任退休节点形成完整高管任期闭环，期间主导全球供应链与 Apple Watch/健康业务扩张。",
+      "source": {
+        "doc": "2015-12-17 Form 8-K",
+        "ref": "id 0001193125-15-406279"
+      },
+      "citations": [
+        {
+          "label": "2015-12-17 8-K Item 5.02（任命 Jeff Williams 为 COO）",
+          "short_label": "2015-12 8-K",
+          "announcement_id": "0001193125-15-406279",
+          "start": "On December 16, 2015, Apple Inc. appointed Jeff Williams",
+          "end": "to the role of Chief Operating Officer.",
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "id": "aapl-2015-06-apple-music",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-06-30",
+      "title": "上线流媒体音乐订阅服务 Apple Music，打响 Services 订阅化转型第一枪",
+      "summary": "承接 2014 年收购 Beats 的曲库与团队积淀，苹果在 FY2015 推出流媒体订阅服务 Apple Music，从单曲买断制（iTunes Store）正式迈入按月订阅（SaaS/内容订阅）商业模式。",
+      "quote": "Apple Music offers users a curated listening experience with on-demand radio stations that evolve based on a user’s play or download activity and a subscription-based internet streaming service",
+      "impact": "成功验证苹果在硬件装机量之上叠加自有月费订阅服务的变现路径，为后续 Apple TV+/Arcade/One 铺路。",
+      "source": {
+        "doc": "FY2015 Form 10-K",
+        "ref": "id 0001193125-15-356351"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K Item 1（Apple Music 订阅制流媒体服务正式纳入核心服务矩阵）",
+          "short_label": "FY2015 10-K",
+          "announcement_id": "0001193125-15-356351",
+          "start": "Apple Music offers users a curated listening experience",
+          "end": "subscription-based internet streaming service",
+          "distance": 76
         }
       ]
     },
@@ -665,6 +1289,89 @@
       ]
     },
     {
+      "id": "aapl-2013-05-first-bond-17b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2013-05-03",
+      "title": "首次大规模发行 170 亿美元企业债，开启“低息发债 + 回购分红”资本结构革命",
+      "summary": "为在不触发海外现金高额汇回税的前提下扩大股东回报，苹果于 2013 年 5 月首次发行 170 亿美元长期债券（含 30 亿浮息债与多档固息债，期限最长至 2043 年），打破此前近二十年无长期有息负债的历史。",
+      "quote": "in May 2013 the Company issued $17.0 billion of notes with varying maturities through 2043.",
+      "impact": "确立苹果此后十余年“利用超低信用利差发债融资 + 持续高强度回购”的经典资本配置范式。",
+      "source": {
+        "doc": "FY2013 Form 10-K & 2013-05-03 8-K",
+        "ref": "id 0001193125-13-416534 / 0001193125-13-199324"
+      },
+      "citations": [
+        {
+          "label": "FY2013 10-K（2013 年 5 月发行 170 亿美元长期债券至 2043 年）",
+          "short_label": "FY2013 10-K",
+          "announcement_id": "0001193125-13-416534",
+          "start": "in May 2013 the Company issued $17.0 billion of notes",
+          "end": "varying maturities through 2043.",
+          "distance": 4
+        }
+      ]
+    },
+    {
+      "id": "aapl-2013-04-greater-china-segment",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2013-04-24",
+      "title": "分部口径变更：将「大中华区（Greater China）」拆出为独立可报告经营分部",
+      "summary": "苹果自 FY2013 起重组地区报告分部，将原并入亚太区的中国大陆、香港及台湾单独拆出设立「Greater China」可报告经营分部（与 Americas、Europe、Japan、Rest of Asia Pacific、Retail 并列）。",
+      "quote": "established a new reportable operating segment, Greater China, which was previously included in the Asia-Pacific segment. As a result of this change, the Company now has the following reportable operating segments: Americas, Europe, Greater China, Japan, Rest of Asia Pacific, and Retail.",
+      "impact": "反映中国市场跃升为苹果全球核心增长引擎，使投资者得以直接按季追踪大中华区收入周期与地缘风险敞口。",
+      "source": {
+        "doc": "2013-04-24 Form 8-K",
+        "ref": "id 0001193125-13-170623"
+      },
+      "citations": [
+        {
+          "label": "2013-04-24 8-K（新增 Greater China 为独立可报告经营分部）",
+          "short_label": "2013-04 8-K",
+          "announcement_id": "0001193125-13-170623",
+          "start": "new reportable operating segment, Greater China, which was previously included in the Asia-Pacific segment.",
+          "end": "Rest of Asia Pacific, and Retail.",
+          "distance": 113
+        }
+      ]
+    },
+    {
+      "id": "aapl-2012-04-doj-ebooks",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2012-04-11",
+      "title": "美国司法部电子书反垄断诉讼（2013 败诉颁禁令 → 2014 和解 → 2015 结束合规监管）",
+      "summary": "2012-04-11 美国司法部起诉苹果及五大出版商合谋操纵电子书定价；2013-07-10 纽约南区联邦地院裁定苹果违反《谢尔曼法》并颁布五年永久禁令（2013-10-06 生效）；2014-06 达成附条件赔偿和解协议，2015-10 法院终止为期两年的反垄断合规监管。",
+      "quote": "On April 11, 2012, the U.S. Department of Justice filed a civil antitrust action against the Company and five major book publishers... On July 10, 2013, the District Court found, following a bench trial, that the Company conspired to restrain trade... Pursuant to a settlement agreement reached in June 2014",
+      "impact": "苹果历史上首起重大美国联邦反垄断败诉案，成为 2024 年 DOJ 智能手机反垄断诉讼的早期监管先声。",
+      "source": {
+        "doc": "FY2015 Form 10-K",
+        "ref": "id 0001193125-15-356351"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K Item 3（2012-04 DOJ 起诉与 2013-07 地院败诉裁定）",
+          "short_label": "FY2015 10-K立案裁定",
+          "announcement_id": "0001193125-15-356351",
+          "start": "On April 11, 2012, the U.S. Department of Justice filed a civil antitrust action",
+          "end": "conspired to restrain trade in violation of §1 of the Sherman Act",
+          "distance": 446
+        },
+        {
+          "label": "FY2015 10-K Item 3（2014-06 达成和解协议与 2015-10 结束两年合规监管）",
+          "short_label": "FY2015 10-K和解闭环",
+          "announcement_id": "0001193125-15-356351",
+          "start": "whose appointment the District Court ended in October 2015.",
+          "end": "following exhaustion of all appeals.",
+          "distance": 182
+        }
+      ]
+    },
+    {
       "id": "aapl-2012-03-capital-return",
       "type": "fact",
       "category": "资本与股本",
@@ -694,6 +1401,72 @@
           "start": "authorized a program to repurchase up to $10 billion of the Company’s common stock beginning in 2013.",
           "end": "over a three-year period",
           "distance": 42
+        }
+      ]
+    },
+    {
+      "id": "aapl-2011-10-icloud-siri",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2011-10-12",
+      "title": "推出 iCloud 云服务与 Siri 语音助手，构建跨设备云端与智能交互底座",
+      "summary": "苹果在 FY2011 末至 FY2012 初同步推出 iCloud 云存储同步服务与搭载于新款 iPhone 的语音智能助手 Siri，强化“多终端数据无缝流转 + 账号锁定”的生态粘性。",
+      "quote": "iPhone, which includes Siri™, a voice activated intelligent assistant... iOS and Mac OS® X operating systems, iCloud®, and a variety of accessory, service and support offerings.",
+      "impact": "iCloud 成为高毛利订阅服务的稳定现金牛，Siri 则开启了苹果长达十余年的端侧语音与 AI 交互演进主线。",
+      "source": {
+        "doc": "FY2011 Form 10-K",
+        "ref": "id 0001193125-11-282113"
+      },
+      "citations": [
+        {
+          "label": "FY2011 10-K Item 1（推出 iCloud 云服务）",
+          "short_label": "FY2011 10-K iCloud",
+          "announcement_id": "0001193125-11-282113",
+          "start": "the iOS and Mac OS® X operating systems, iCloud®",
+          "end": "accessory, service and support offerings.",
+          "distance": 14
+        },
+        {
+          "label": "FY2011 10-K Item 1（新款 iPhone 首发搭载 Siri 语音智能助手）",
+          "short_label": "FY2011 10-K Siri",
+          "announcement_id": "0001193125-11-282113",
+          "start": "latest version of iPhone, which includes Siri™",
+          "end": "voice activated intelligent assistant.",
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "id": "aapl-2011-10-jobs-passing-board",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2011-10-05",
+      "title": "Steve Jobs 逝世；Arthur Levinson 接任董事长，迪士尼 CEO Bob Iger 加入董事会",
+      "summary": "2011-08-24 辞去 CEO 转任董事长后，联合创始人 Steve Jobs 于 2011-10-05 逝世；董事会随后推选 Arthur D. Levinson 担任非执行董事长（直至 2026-09 转任首席独立董事），并于 2011-11-15 任命迪士尼 CEO Robert A. Iger 加入董事会。",
+      "quote": "Former Chairman of the Board and Chief Executive Officer Steve Jobs passed away on October 5, 2011. The Board appointed Timothy D. Cook and Robert A. Iger to the Board on August 24, 2011 and November 15, 2011, respectively.",
+      "impact": "完成乔布斯离世后的最高治理架构重建，与 2011-08 Cook 任 CEO、2019-09 Iger 辞任及 2026-09 Levinson 转岗全面闭环。",
+      "source": {
+        "doc": "2012 DEF 14A Proxy Statement",
+        "ref": "id 0001193125-12-006704"
+      },
+      "citations": [
+        {
+          "label": "2012 DEF 14A（Steve Jobs 2011-10-05 逝世及 Cook / Bob Iger 获任董事）",
+          "short_label": "2012 DEF 14A",
+          "announcement_id": "0001193125-12-006704",
+          "start": "Former Chairman of the Board and Chief Executive Officer Steve Jobs passed away on October 5, 2011.",
+          "end": "August 24, 2011 and November 15, 2011, respectively.",
+          "distance": 57
+        },
+        {
+          "label": "2012 DEF 14A（Arthur D. Levinson 出任董事会主席）",
+          "short_label": "2012 DEF 14A董事表",
+          "announcement_id": "0001193125-12-006704",
+          "start": "Arthur D. Levinson",
+          "end": "Chairman of the Board",
+          "distance": 0
         }
       ]
     },
@@ -806,6 +1579,31 @@
       ]
     },
     {
+      "id": "aapl-2008-07-app-store-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2008-07-10",
+      "title": "上线 iTunes App Store，开启移动应用生态与高毛利抽成帝国",
+      "summary": "2008 年 7 月，苹果正式推出 iTunes App Store，允许用户直接通过无线网络向 iPhone 与 iPod touch 搜索、购买并下载第三方应用，彻底引爆全球移动互联网软件生态。",
+      "quote": "In July 2008, the Company launched the iTunes App Store that allows a user to browse, search for, or purchase third-party applications through either a Mac or Windows-based computer or wirelessly download them directly onto an iPhone or iPod touch.",
+      "impact": "苹果从“硬件制造商”跃升为“数字平台抽成巨头”的核心转折点，奠定今日千亿美元级、76% 毛利率 Services 业务护城河。",
+      "source": {
+        "doc": "FY2008 Form 10-K",
+        "ref": "id 0001193125-08-224958"
+      },
+      "citations": [
+        {
+          "label": "FY2008 10-K Item 1（2008 年 7 月正式推出 iTunes App Store）",
+          "short_label": "FY2008 10-K",
+          "announcement_id": "0001193125-08-224958",
+          "start": "In July 2008, the Company launched the iTunes App Store",
+          "end": "directly onto an iPhone or iPod touch.",
+          "distance": 131
+        }
+      ]
+    },
+    {
       "id": "aapl-2007-01-iphone-launch",
       "type": "fact",
       "category": "产品与量产",
@@ -827,6 +1625,39 @@
           "start": "In January 2007, the Company announced iPhone™, a handheld device that combines",
           "end": "control the device with a touchscreen.",
           "distance": 163
+        }
+      ]
+    },
+    {
+      "id": "aapl-2006-10-options-backdating",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2006-10-04",
+      "title": "期权回溯调查落地：前 CFO Fred Anderson 辞任董事并重述 FY2002–FY2005 财报",
+      "summary": "历经三个月董事会特别委员会对历史股票期权授予行为的内部调查，苹果于 2006-10-04 公布调查结论（前 CFO Fred D. Anderson 于 2006-09-30 辞任董事），并在 FY2006 10-K 中正式重述 FY2002–FY2005 合并财务报表。",
+      "quote": "On September 30, 2006, Fred D. Anderson resigned from the Board of Directors of Apple Computer, Inc. ... On October 4, 2006, the Company announced that the special committee of its Board of Directors has reported its findings after a three month investigation into the Company’s stock option practices.",
+      "impact": "苹果现代史上最严峻的一次公司治理与会计内控危机，通过主动重述财报与完善治理机制平稳渡过，未伤及次年初初代 iPhone 发布节奏。",
+      "source": {
+        "doc": "2006-10-04 8-K & FY2006 Form 10-K",
+        "ref": "id 0001104659-06-064935 / 0001104659-06-084288"
+      },
+      "citations": [
+        {
+          "label": "2006-10-04 8-K（Fred Anderson 辞任董事及特别委员会公布期权回溯调查结论）",
+          "short_label": "2006-10 8-K",
+          "announcement_id": "0001104659-06-064935",
+          "start": "On September 30, 2006, Fred D. Anderson resigned from the Board of Directors",
+          "end": "investigation into the Company’s stock option practices.",
+          "distance": 172
+        },
+        {
+          "label": "FY2006 10-K Explanatory Note（重述 FY2002–FY2005 合并财务报表）",
+          "short_label": "FY2006 10-K",
+          "announcement_id": "0001104659-06-084288",
+          "start": "is restating its consolidated balance sheet as of September 24, 2005",
+          "end": "fiscal years ended September 2005, 2004, 2003, and 2002",
+          "distance": 270
         }
       ]
     },
@@ -889,77 +1720,27 @@
       ]
     },
     {
-      "id": "aapl-2001-10-ipod-launch",
+      "id": "aapl-2004-06-cfo-oppenheimer",
       "type": "fact",
-      "category": "产品与量产",
+      "category": "治理与关联",
       "source_trust": "official",
-      "event_date": "2001-10-23",
-      "title": "推出初代 iPod，开启“硬件 + iTunes 数字内容”消费电子转型",
-      "summary": "2001 年 10 月苹果发布配备 5GB 硬盘、可存储 1,000 首歌曲、与 iTunes 无缝同步的初代 iPod 便携数字音乐播放器，成为苹果走出纯 PC 制造商定位的第一个消费电子爆款。",
-      "quote": "Introduced in October 2001, the original iPod portable digital music player utilized a 5GB hard disk drive allowing it to hold up to 1,000 CD-quality songs in a 6.5 ounce design.",
-      "impact": "首次跑通“爆款消费硬件 + 软件生态（iTunes）”商业模式，为 2007 年 iPhone 爆发积累了供应链、品牌势能与数千万用户。",
+      "event_date": "2004-06-01",
+      "title": "CFO 交接：Peter Oppenheimer 接任苹果高级副总裁兼 CFO",
+      "summary": "1996 年加入苹果、历任美洲区财务总监与公司主计长的 Peter Oppenheimer（时年 41 岁）于 FY2004 正式出任高级副总裁兼 CFO，随后执掌苹果财务十年直至 2014 年交棒 Luca Maestri。",
+      "quote": "Peter Oppenheimer, Senior Vice President and Chief Financial Officer (age 41), joined the Company in July 1996.",
+      "impact": "与 2014-03 退休节点形成任期闭环，陪伴苹果完成 iPod、iPhone、iPad 黄金十年的高速扩张与现金积累。",
       "source": {
-        "doc": "FY2002 Form 10-K",
-        "ref": "id 0001047469-02-007674"
+        "doc": "FY2004 Form 10-K",
+        "ref": "id 0001047469-04-035975"
       },
       "citations": [
         {
-          "label": "FY2002 10-K Item 1（2001-10 推出初代 iPod 数字音乐播放器）",
-          "short_label": "FY2002 10-K",
-          "announcement_id": "0001047469-02-007674",
-          "start": "Introduced in October 2001, the original iPod portable digital music player",
-          "end": "1,000 CD-quality songs in a 6.5 ounce design.",
-          "distance": 45
-        }
-      ]
-    },
-    {
-      "id": "aapl-2023-05-90b-buyback",
-      "type": "fact",
-      "category": "资本与股本",
-      "source_trust": "official",
-      "event_date": "2023-05-04",
-      "title": "批准 900 亿美元股票回购授权（延续年度高强度资本回报）",
-      "summary": "董事会于 2023-05-04 批准最高 900 亿美元的普通股回购计划（衔接 2022 年 4 月计划），在消费电子周期放缓阶段稳定每股收益与股东回报。",
-      "quote": "authorized by the Board of Directors to purchase up to $90 billion of the Company’s common stock under a share repurchase program announced on May 4, 2023",
-      "impact": "印证即便在硬件需求平台期，苹果充沛自由现金流仍足以维持近千亿美元级年度回购。",
-      "source": {
-        "doc": "FY2023 Form 10-K",
-        "ref": "id 0000320193-23-000106"
-      },
-      "citations": [
-        {
-          "label": "FY2023 10-K（2023-05-04 批准 900 亿美元股票回购计划）",
-          "short_label": "FY2023 10-K",
-          "announcement_id": "0000320193-23-000106",
-          "start": "authorized by the Board of Directors to purchase up to $90 billion of the Company’s common stock",
-          "end": "announced on May 4, 2023",
-          "distance": 28
-        }
-      ]
-    },
-    {
-      "id": "aapl-2016-08-ireland-state-aid-ruling",
-      "type": "fact",
-      "category": "竞争与外部",
-      "source_trust": "official",
-      "event_date": "2016-08-30",
-      "title": "欧盟裁定爱尔兰给予苹果非法国家援助（State Aid），启动长达八年税务诉讼",
-      "summary": "2016-08-30 欧盟委员会裁定爱尔兰 1991 年与 2007 年税务意见构成对苹果两家爱尔兰子公司的非法国家援助，责令爱尔兰追缴巨额税款（后演进至 2024-09-10 欧洲法院终审确认、苹果计提 102 亿美元净税负闭环）。",
-      "quote": "On August 30, 2016, the European Commission announced its decision that Ireland granted state aid to the Company by providing tax opinions in 1991 and 2007",
-      "impact": "开启跨国科技巨头在欧盟面临系统性税务与监管审查的新阶段。",
-      "source": {
-        "doc": "FY2016 Form 10-K",
-        "ref": "id 0001628280-16-020309"
-      },
-      "citations": [
-        {
-          "label": "FY2016 10-K（2016-08-30 欧盟委员会爱尔兰国家援助税务裁定）",
-          "short_label": "FY2016 10-K",
-          "announcement_id": "0001628280-16-020309",
-          "start": "On August 30, 2016, the European Commission announced its decision that Ireland granted state aid",
-          "end": "State Aid Decision",
-          "distance": 134
+          "label": "FY2004 10-K（Peter Oppenheimer 出任高级副总裁兼 CFO）",
+          "short_label": "FY2004 10-K",
+          "announcement_id": "0001047469-04-035975",
+          "start": "Peter Oppenheimer, Senior Vice President and Chief Financial Officer (age 41)",
+          "end": "Vice President and Corporate Controller",
+          "distance": 81
         }
       ]
     },
@@ -985,6 +1766,139 @@
           "start": "iTunes® digital music management software and the iTunes Music Store",
           "end": "purchase music over the Internet.",
           "distance": 30
+        }
+      ]
+    },
+    {
+      "id": "aapl-2001-10-ipod-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2001-10-23",
+      "title": "推出初代 iPod，开启“硬件 + iTunes 数字内容”消费电子转型",
+      "summary": "2001 年 10 月苹果发布配备 5GB 硬盘、可存储 1,000 首歌曲、与 iTunes 无缝同步的初代 iPod 便携数字音乐播放器，成为苹果走出纯 PC 制造商定位的第一个消费电子爆款。",
+      "quote": "Introduced in October 2001, the original iPod portable digital music player utilized a 5GB hard disk drive allowing it to hold up to 1,000 CD-quality songs in a 6.5 ounce design.",
+      "impact": "首次跑通“爆款消费硬件 + 软件生态（iTunes）”商业模式，为 2007 年 iPhone 爆发积累了供应链、品牌势能与数千万用户。",
+      "source": {
+        "doc": "FY2002 Form 10-K",
+        "ref": "id 0001047469-02-007674"
+      },
+      "citations": [
+        {
+          "label": "FY2002 10-K Item 1（2001-10 推出初代 iPod 数字音乐播放器）",
+          "short_label": "FY2002 10-K",
+          "announcement_id": "0001047469-02-007674",
+          "start": "Introduced in October 2001, the original iPod portable digital music player",
+          "end": "1,000 CD-quality songs in a 6.5 ounce design.",
+          "distance": 45
+        }
+      ]
+    },
+    {
+      "id": "aapl-2001-05-retail-stores",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2001-05-19",
+      "title": "启动 Apple Store 自营零售店战略，重塑高端消费电子直达渠道",
+      "summary": "苹果自 2001 年启动直营零售计划，选址核心商圈与高流量购物中心，至 FY2002 末已在美国开设 51 家自营零售店并单设 Retail 经营分部。",
+      "quote": "Since inception of its retail initiative in 2001, the Company has opened 51 retail stores in the United States.",
+      "impact": "打破传统 PC 厂商依赖第三方分销的模式，建立起全球坪效最高的高端品牌体验与转化阵地。",
+      "source": {
+        "doc": "FY2002 Form 10-K",
+        "ref": "id 0001047469-02-007674"
+      },
+      "citations": [
+        {
+          "label": "FY2002 10-K Item 1（2001 年启动直营零售战略，至 FY2002 末在美开店 51 家）",
+          "short_label": "FY2002 10-K",
+          "announcement_id": "0001047469-02-007674",
+          "start": "Since inception of its retail initiative in 2001, the Company has opened 51 retail stores",
+          "end": "shopping malls and urban shopping districts.",
+          "distance": 78
+        }
+      ]
+    },
+    {
+      "id": "aapl-2000-06-stock-split-2for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2000-06-21",
+      "title": "实施 1 拆 2 股票拆细（乔布斯转正 CEO 后首次拆股）",
+      "summary": "随着 iMac 扭亏为盈与乔布斯出任正式 CEO，苹果于 2000-06-21 向 2000-05-19 登记在册股东以派发股票股利形式完成 2-for-1 拆股。",
+      "quote": "On June 21, 2000, the Company effected a two-for-one stock split in the form of a Common Stock dividend to shareholders of record as of May 19, 2000.",
+      "impact": "标志着苹果走出 1990 年代末生存危机、重新步入成长轨道（与 2005/2014/2020 拆股构成完整历史序列）。",
+      "source": {
+        "doc": "FY2000 Form 10-K",
+        "ref": "id 0000912057-00-053623"
+      },
+      "citations": [
+        {
+          "label": "FY2000 10-K（2000-06-21 实施 1 拆 2 拆股）",
+          "short_label": "FY2000 10-K",
+          "announcement_id": "0000912057-00-053623",
+          "start": "On June 21, 2000, the Company effected a two-for-one stock split",
+          "end": "shareholders of record as of May 19, 2000.",
+          "distance": 33
+        }
+      ]
+    },
+    {
+      "id": "aapl-1997-08-microsoft-alliance",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "1997-08-06",
+      "title": "与微软达成专利交叉许可及 5 年期 Office / IE 合作协议",
+      "summary": "1997 年 8 月，苹果与微软签署专利交叉许可与技术合作协议，微软承诺未来 5 年继续为 Mac OS 开发 Microsoft Office 与 Internet Explorer，稳住苹果濒危期的核心生产力软件生态。",
+      "quote": "In August 1997, the Company and Microsoft Corporation entered into patent cross licensing and technology agreements. In addition, for a period of five years from August 1997... Microsoft will make future versions of its Microsoft Office and Internet Explorer products for the Mac OS.",
+      "impact": "在苹果现金流承压与市场信心谷底时化解与微软的宿怨，为 iMac 翻身赢得宝贵喘息窗口。",
+      "source": {
+        "doc": "FY2000 Form 10-K",
+        "ref": "id 0000912057-00-053623"
+      },
+      "citations": [
+        {
+          "label": "FY2000 10-K（1997-08 与微软签署专利交叉许可与 5 年期 Office/IE 协议）",
+          "short_label": "FY2000 10-K",
+          "announcement_id": "0000912057-00-053623",
+          "start": "In August 1997, the Company and Microsoft Corporation entered into patent cross licensing",
+          "end": "Microsoft Office and Internet Explorer products for the Mac OS.",
+          "distance": 192
+        }
+      ]
+    },
+    {
+      "id": "aapl-1997-02-next-acquisition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "1997-02-04",
+      "title": "收购 NeXT Software，迎回创始人 Steve Jobs 并奠定 Mac OS X / iOS 底座",
+      "summary": "苹果于 1997 年完成对 Steve Jobs 创办的 NeXT Software, Inc. 收购（计提 3.75 亿美元在研技术费用），迎回乔布斯重掌公司，并将 NeXTSTEP 操作系统演进为 Mac OS X 与后续 iOS 的底层架构。",
+      "quote": "In 1997, the Company acquired NeXT Software, Inc., resulting in the allocation to in-process research and development of a charge of $375 million for acquired in-process technologies with no alternative future use.",
+      "impact": "苹果现代史的真正起点：不仅迎回灵魂创始人，更一举奠定未来三十年全终端操作系统的技术内核。",
+      "source": {
+        "doc": "FY2000 Form 10-K & 2001 DEF 14A",
+        "ref": "id 0000912057-00-053623 / 0000912057-01-007512"
+      },
+      "citations": [
+        {
+          "label": "FY2000 10-K（1997 年收购 NeXT Software 并计提 3.75 亿美元在研技术费用）",
+          "short_label": "FY2000 10-K",
+          "announcement_id": "0000912057-00-053623",
+          "start": "In 1997, the Company acquired NeXT Software, Inc.",
+          "end": "charge of $375 million for acquired in-process technologies",
+          "distance": 62
+        },
+        {
+          "label": "2001 DEF 14A（Steve Jobs 联合创立 NeXT 并于 1997 年被苹果收购、出任苹果 CEO）",
+          "short_label": "2001 DEF 14A",
+          "announcement_id": "0000912057-01-007512",
+          "start": "STEVEN P. JOBS is one of the Company's co-founders and currently serves as its Chief Executive Officer.",
+          "end": "until 1997 when NeXT was acquired by the Company.",
+          "distance": 185
         }
       ]
     }
