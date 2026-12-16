@@ -5,35 +5,8 @@
     "exchange": "NASDAQ",
     "industry": "AI 芯片 / GPU / 数据中心加速计算平台"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "events": [
-    {
-      "id": "nvda-2029-supply-commitments",
-      "type": "commitment",
-      "category": "资本与股本",
-      "source_trust": "official",
-      "status": "pending",
-      "announced_date": "2026-12-09",
-      "ddl": "2029",
-      "title": "3,900 亿美元供应链与产能锁单（FY28 单年达 2,030 亿，总承诺 5,180 亿）",
-      "summary": "截至 2026-10-25，英伟达面向晶圆、基板、先进封装与组件的供应链及产能采购承诺高达 3,900 亿美元（FY27 剩余 690 亿、FY28 达 2,030 亿、FY29 为 920 亿），叠加上云、数据中心租赁与股权投资，未来总承诺达 5,180 亿美元。",
-      "quote": "Future commitments by fiscal year as of October 25, 2026... Supply and capacity: $390 billion... Total: $518 billion.",
-      "impact": "FY28 单年超 2,000 亿美元的供应链锁单既彰显客户需求极度旺盛，也意味着若下游 AI CapEx 周期出现消化波动，库存与违约风险敞口将显著放大。",
-      "source": {
-        "doc": "FY27 Q3 10-Q",
-        "ref": "id 0001045810-26-000101"
-      },
-      "citations": [
-        {
-          "label": "FY27 Q3 10-Q（5,180 亿美元未来年度承诺明细表）",
-          "short_label": "FY27Q3 10-Q",
-          "announcement_id": "0001045810-26-000101",
-          "start": "Future commitments by fiscal year as of October 25, 2026, were as follows:",
-          "end": "Total $82 $222 $103 $22 $16 $73 $518",
-          "distance": 222
-        }
-      ]
-    },
     {
       "id": "nvda-2033-dc-leases",
       "type": "commitment",
@@ -62,29 +35,29 @@
       ]
     },
     {
-      "id": "nvda-2027-poolside-payment",
+      "id": "nvda-2029-supply-commitments",
       "type": "commitment",
       "category": "资本与股本",
       "source_trust": "official",
       "status": "pending",
       "announced_date": "2026-12-09",
-      "ddl": "2027-11",
-      "title": "66 亿美元 Poolside 非独家授权协议余款 40 亿美元于 2027-11 前付清",
-      "summary": "2026 年 8 月与 AI 编程模型公司 Poolside 达成总对价 66 亿美元的非独家技术授权与人才引进协议，其中 40 亿美元须在 2027 年 11 月前分期支付。",
-      "quote": "In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc. and hired certain employees. Total consideration was $6.6 billion, of which $4.0 billion is payable through November 2027",
-      "impact": "与 Groq 授权交易类似，英伟达采用“非独家授权+核心团队引进”结构规避传统并购反垄断审查，快速补强推理与代码生成软硬件生态。",
+      "ddl": "2029",
+      "title": "3,900 亿美元供应链与产能锁单（FY28 单年达 2,030 亿，总承诺 5,180 亿）",
+      "summary": "截至 2026-10-25，英伟达面向晶圆、基板、先进封装与组件的供应链及产能采购承诺高达 3,900 亿美元（FY27 剩余 690 亿、FY28 达 2,030 亿、FY29 为 920 亿），叠加上云、数据中心租赁与股权投资，未来总承诺达 5,180 亿美元。",
+      "quote": "Future commitments by fiscal year as of October 25, 2026... Supply and capacity: $390 billion... Total: $518 billion.",
+      "impact": "FY28 单年超 2,000 亿美元的供应链锁单既彰显客户需求极度旺盛，也意味着若下游 AI CapEx 周期出现消化波动，库存与违约风险敞口将显著放大。",
       "source": {
         "doc": "FY27 Q3 10-Q",
         "ref": "id 0001045810-26-000101"
       },
       "citations": [
         {
-          "label": "FY27 Q3 10-Q（Note 15 Poolside 66 亿美元协议与 2027-11 付款期限）",
+          "label": "FY27 Q3 10-Q（5,180 亿美元未来年度承诺明细表）",
           "short_label": "FY27Q3 10-Q",
           "announcement_id": "0001045810-26-000101",
-          "start": "In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc.",
-          "end": "$4.0 billion is payable through November 2027",
-          "distance": 65
+          "start": "Future commitments by fiscal year as of October 25, 2026, were as follows:",
+          "end": "Total $82 $222 $103 $22 $16 $73 $518",
+          "distance": 222
         }
       ]
     },
@@ -112,6 +85,33 @@
           "start": "Cloud service agreements – These commitments provide the cloud infrastructure",
           "end": "and our autonomous vehicle software.",
           "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "nvda-2027-poolside-payment",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-09",
+      "ddl": "2027-11",
+      "title": "66 亿美元 Poolside 非独家授权协议余款 40 亿美元于 2027-11 前付清",
+      "summary": "2026 年 8 月与 AI 编程模型公司 Poolside 达成总对价 66 亿美元的非独家技术授权与人才引进协议，其中 40 亿美元须在 2027 年 11 月前分期支付。",
+      "quote": "In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc. and hired certain employees. Total consideration was $6.6 billion, of which $4.0 billion is payable through November 2027",
+      "impact": "与 Groq 授权交易类似，英伟达采用“非独家授权+核心团队引进”结构规避传统并购反垄断审查，快速补强推理与代码生成软硬件生态。",
+      "source": {
+        "doc": "FY27 Q3 10-Q",
+        "ref": "id 0001045810-26-000101"
+      },
+      "citations": [
+        {
+          "label": "FY27 Q3 10-Q（Note 15 Poolside 66 亿美元协议与 2027-11 付款期限）",
+          "short_label": "FY27Q3 10-Q",
+          "announcement_id": "0001045810-26-000101",
+          "start": "In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc.",
+          "end": "$4.0 billion is payable through November 2027",
+          "distance": 65
         }
       ]
     },
@@ -151,6 +151,78 @@
       ]
     },
     {
+      "id": "nvda-2022-08-fy23-slump-guidance-miss",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2022-05-25",
+      "ddl": "2022-08-08",
+      "actual_date": "2022-08-08",
+      "title": "游戏去库存与加密寒冬触发 FY23Q2 罕见业绩预警；FY23 净利润暴跌 55%、毛利率骤降至 56.9%",
+      "summary": "2022-08-08 罕见发布 8-K 提前披露 FY23Q2 初步业绩大幅不及原指引；整个 FY2023 营收停滞于 269.74 亿美元（同比 0%），毛利率骤降 8 个百分点至 56.9%，净利润暴跌 55% 至 43.68 亿美元（成为生成式 AI 爆发前的最后一次深度周期谷底）。",
+      "quote": "On August 8, 2022, NVIDIA Corporation, or the Company, issued a press release announcing selected preliminary financial results for the second quarter ended July 31, 2022... Gross margin 56.9% 64.9% Down 8.0 pts... Net income $4,368 $9,752 Down 55%",
+      "impact": "刻画出英伟达在 ChatGPT 引爆前的极端周期低谷，与次年 FY24 营收 +126%、净利 +581% 形成震撼反差。",
+      "source": {
+        "doc": "2022-08-08 8-K & FY23 Form 10-K",
+        "ref": "id 0001045810-22-000133 / 0001045810-23-000017"
+      },
+      "citations": [
+        {
+          "label": "2022-08-08 8-K（罕见提前发布 FY23Q2 初步业绩预警）",
+          "short_label": "2022-08 8-K预警",
+          "announcement_id": "0001045810-22-000133",
+          "start": "On August 8, 2022, NVIDIA Corporation, or the Company, issued a press release announcing selected preliminary financial results",
+          "end": "second quarter ended July 31, 2022.",
+          "distance": 6
+        },
+        {
+          "label": "FY23 10-K（FY23 毛利率骤降 8pct 至 56.9%、净利润暴跌 55% 至 43.68 亿美元）",
+          "short_label": "FY23 10-K业绩",
+          "announcement_id": "0001045810-23-000017",
+          "start": "Gross margin 56.9% 64.9% Down 8.0 pts",
+          "end": "Net income $4,368 $9,752 Down 55%",
+          "distance": 75
+        }
+      ]
+    },
+    {
+      "id": "nvda-2020-09-arm-acquisition-missed",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2020-09-13",
+      "ddl": "2022-03",
+      "actual_date": "2022-02-08",
+      "title": "签约 400 亿美元收购 Arm Limited（受全球反垄断阻力于 2022-02 终止并计提 13.6 亿解约费）",
+      "summary": "2020-09-13 英伟达与软银签署股权购买协议，拟以约 400 亿美元（现金+股权）收购 Arm Limited；因美欧英多地反垄断监管重大阻力，双方于 2022-02-08 宣布终止交易并计提 13.6 亿美元解约成本。",
+      "quote": "On September 13, 2020, we entered into a Share Purchase Agreement, or the Purchase Agreement, with Arm Limited, or Arm, and SoftBank... On February 8, 2022, NVIDIA and SoftBank Group Corp., or SoftBank, announced the termination",
+      "impact": "与 2022-02 终止节点构成完整并购闭环及历史承诺复盘；虽并购失败，但凭 20 年期架构授权自研出 Grace / Vera CPU。",
+      "source": {
+        "doc": "FY21 Form 10-K & FY22 Form 10-K",
+        "ref": "id 0001045810-21-000010 / 0001045810-22-000036"
+      },
+      "citations": [
+        {
+          "label": "FY21 10-K（2020-09-13 签署收购 Arm Limited 股权购买协议）",
+          "short_label": "FY21 10-K签约",
+          "announcement_id": "0001045810-21-000010",
+          "start": "On September 13, 2020, we entered into a Share Purchase Agreement",
+          "end": "all allotted and issued ordinary shares",
+          "distance": 147
+        },
+        {
+          "label": "FY22 10-K（2022-02-08 终止收购 Arm 并计提 13.6 亿美元解约费）",
+          "short_label": "FY22 10-K终止",
+          "announcement_id": "0001045810-22-000036",
+          "start": "On February 8, 2022, NVIDIA and SoftBank Group Corp., or SoftBank, announced the termination",
+          "end": "a $1.36 billion charge in the first quarter of fiscal year 2023",
+          "distance": 229
+        }
+      ]
+    },
+    {
       "id": "nvda-2026-fy27q3-rubin-surge",
       "type": "fact",
       "category": "业绩与指引",
@@ -184,6 +256,64 @@
       ]
     },
     {
+      "id": "nvda-2026-11-huang-resign-reinstated",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-11-22",
+      "title": "治理剧震闭环：黄仁勋 11-11 辞任总裁/CEO/董事（Colette Kress 任临时 CEO），11 天后 11-22 正式复职",
+      "summary": "2026-11-11 英伟达董事会宣布接受创始人黄仁勋（Jen-Hsun Huang）辞去总裁、CEO 及董事职务（立即生效），任命 CFO Colette Kress 兼任临时 CEO、1993 年起任职的资深董事 Harvey C. Jones 出任董事长；仅 11 天后的 2026-11-22，董事会宣布立即恢复黄仁勋总裁、CEO 及董事职务，Colette Kress 回归专任 CFO。",
+      "quote": "On November 11, 2026, the Board of Directors, or the Board, of NVIDIA Corporation accepted the resignation of Jen-Hsun Huang... On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang as NVIDIA’s President, Chief Executive Officer and member of the Board of Directors, effective immediately.",
+      "impact": "英伟达上市近三十年来最具戏剧性的最高治理风波，虽在 11 天内迅速闭环恢复原班底，但已将创始人继任规划与董事会治理机制推至资本市场聚光灯下。",
+      "source": {
+        "doc": "2026-11-12 8-K & 2026-11-23 8-K",
+        "ref": "id 0001045810-26-000082 / 0001045810-26-000090"
+      },
+      "citations": [
+        {
+          "label": "2026-11-12 8-K Item 5.02（黄仁勋辞任、Colette Kress 任临时 CEO、Harvey Jones 任董事长）",
+          "short_label": "2026-11-12 8-K",
+          "announcement_id": "0001045810-26-000082",
+          "start": "On November 11, 2026, the Board of Directors, or the Board, of NVIDIA Corporation accepted the resignation of Jen-Hsun Huang",
+          "end": "serve as interim Chief Executive Officer",
+          "distance": 208
+        },
+        {
+          "label": "2026-11-23 8-K Item 5.02（2026-11-22 董事会立即恢复黄仁勋总裁、CEO 及董事职务）",
+          "short_label": "2026-11-23 8-K",
+          "announcement_id": "0001045810-26-000090",
+          "start": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang",
+          "end": "member of the Board of Directors, effective immediately.",
+          "distance": 44
+        }
+      ]
+    },
+    {
+      "id": "nvda-2026-06-field-ops-puri-parker",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-06-28",
+      "title": "全球销售掌门人交接：21 年老将 Ajay Puri 退休，前微软 26 年高管 Nicholas Parker 接任",
+      "summary": "2026-06-28 在英伟达效力 21 年的全球现场运营执行副总裁（EVP, Worldwide Field Operations）Ajay K. Puri 宣布退休并转任高级顾问；2026-07-01 公司任命在微软任职 26 年的 Nicholas Parker（55 岁）接任该职（预计 2026-08-24 履新）。",
+      "quote": "On June 28, 2026, Ajay K. Puri, Executive Vice President, Worldwide Field Operations of NVIDIA Corporation... notified the Company of his intention to retire... On July 1, 2026, the Company appointed Nicholas Parker, age 55",
+      "impact": "英伟达全球超大规模云厂与企业级商业化核心掌舵人完成代际交接，引入微软生态背景高管强化全球 AI 基础设施扩张。",
+      "source": {
+        "doc": "2026-07-02 Form 8-K",
+        "ref": "id 0001045810-26-000060"
+      },
+      "citations": [
+        {
+          "label": "2026-07-02 8-K Item 5.02（Ajay K. Puri 退休与 Nicholas Parker 接任全球现场运营 EVP）",
+          "short_label": "2026-07 8-K",
+          "announcement_id": "0001045810-26-000060",
+          "start": "On June 28, 2026, Ajay K. Puri, Executive Vice President, Worldwide Field Operations",
+          "end": "appointed Nicholas Parker, age 55",
+          "distance": 296
+        }
+      ]
+    },
+    {
       "id": "nvda-2026-dividend-25x-buyback",
       "type": "fact",
       "category": "资本与股本",
@@ -205,6 +335,31 @@
           "start": "$227.3 billion of share repurchase authorization remaining for our common stock.",
           "end": "increased our quarterly cash dividend from $0.01 per share to $0.25 per share.",
           "distance": 192
+        }
+      ]
+    },
+    {
+      "id": "nvda-2026-04-cao-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-04-24",
+      "title": "首席会计官交接：Donald Robertson 退休，前 Intel CAO Scott Gawel 接任",
+      "summary": "2026-04-24 副总裁兼首席会计官（CAO）Donald Robertson 宣布自 2026-05-04 起退休；公司同步任命曾在 Intel 担任企业副总裁兼 CAO（2022–2026）及 Oracle 主计长的 Scott Gawel（55 岁）于 2026-05-04 接任首席会计官。",
+      "quote": "On April 24, 2026, Donald Robertson, Vice President, or VP, and Chief Accounting Officer, or CAO, of NVIDIA Corporation... notified the Company of his intention to retire... appointed Scott Gawel, age 55, as VP and CAO",
+      "impact": "在公司体量迈向数千亿美元营收与五千亿美元供应链承诺的关键期引入资深半导体大厂主计高管。",
+      "source": {
+        "doc": "2026-04-27 Form 8-K",
+        "ref": "id 0001045810-26-000026"
+      },
+      "citations": [
+        {
+          "label": "2026-04-27 8-K Item 5.02（Donald Robertson 退休与 Scott Gawel 接任 CAO）",
+          "short_label": "2026-04 8-K",
+          "announcement_id": "0001045810-26-000026",
+          "start": "On April 24, 2026, Donald Robertson, Vice President",
+          "end": "appointed Scott Gawel, age 55, as VP and CAO",
+          "distance": 276
         }
       ]
     },
@@ -238,6 +393,31 @@
           "start": "We began shipping production units of our new Blackwell Ultra platforms including GB300",
           "end": "second quarter of fiscal year 2026.",
           "distance": 5
+        }
+      ]
+    },
+    {
+      "id": "nvda-2025-12-groq-16900m-license",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-12-15",
+      "title": "与 Groq 达成重磅非独家 LPU 技术授权与团队引进协议（确认 144 亿商誉 + 25 亿无形资产）",
+      "summary": "2025 年 12 月英伟达与低延迟推理芯片公司 Groq, Inc. 签署语言处理单元（LPU）非独家技术授权协议并引进核心团队（未收购股权或客户合同），财务上确认高达 144 亿美元商誉与 25 亿美元已开发技术无形资产（合计 169 亿美元，创公司史上最大单笔技术交易）。",
+      "quote": "In December 2025, we entered into a non‑exclusive license agreement with Groq, Inc., or Groq, for its language processing unit technology and hired certain Groq employees... We recorded $14.4 billion of goodwill and a $2.5 billion developed technology intangible asset",
+      "impact": "采用“非独家授权+核心团队引进”结构规避反垄断并购审查，直击超低延迟 AI 推理（LPU）赛道，与 2026-08 66 亿美元 Poolside 协议形成组合拳。",
+      "source": {
+        "doc": "FY26 Form 10-K",
+        "ref": "id 0001045810-26-000021"
+      },
+      "citations": [
+        {
+          "label": "FY26 10-K Note 2（2025-12 Groq LPU 非独家授权及 144 亿商誉 + 25 亿无形资产）",
+          "short_label": "FY26 10-K Groq",
+          "announcement_id": "0001045810-26-000021",
+          "start": "In December 2025, we entered into a non‑exclusive license agreement with Groq, Inc.",
+          "end": "$2.5 billion developed technology intangible asset",
+          "distance": 179
         }
       ]
     },
@@ -349,6 +529,81 @@
       ]
     },
     {
+      "id": "nvda-2023-10-us-export-control-upgrade",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2023-10-17",
+      "title": "美国对华出口管制第二轮升级：封堵特供版并扩大至中东/越南等 D1/D4/D5 国家组",
+      "summary": "2023 年 10 月美国政府宣布更新并扩大出口许可要求（于 FY24Q4 生效），将对华特供算力芯片及销往中国及 D1/D4/D5 国家组（含沙特、阿联酋、越南等）的高端加速卡全面纳入许可管制。",
+      "quote": "In October 2023, the USG announced new and updated licensing requirements that became effective in our fourth quarter of fiscal year 2024 for exports to China and Country Groups D1, D4, and D5",
+      "impact": "直接迫使英伟达再度降规推出 H20 特供中国市场（随后于 2025-04 亦被无限期管制），并引发中东主权 AI 审批风险。",
+      "source": {
+        "doc": "FY24 Form 10-K",
+        "ref": "id 0001045810-24-000029"
+      },
+      "citations": [
+        {
+          "label": "FY24 10-K（2023 年 10 月美国政府升级对中国及 D1/D4/D5 国家组出口管制）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001045810-24-000029",
+          "start": "In October 2023, the USG announced new and updated licensing requirements",
+          "end": "Country Groups D1, D4, and D5",
+          "distance": 73
+        }
+      ]
+    },
+    {
+      "id": "nvda-2022-08-us-export-control-a100-h100",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2022-08-26",
+      "title": "美国首次对华出口管制落地：立即限制 A100 与 H100 对华（含香港）及俄罗斯出口",
+      "summary": "2022-08-26 美国政府通知英伟达立即生效新出口许可要求，禁止未经许可向中国（含香港）及俄罗斯出口 A100 与即将推出的 H100 芯片（开启 2022 A100/H100 → 2023 A800/H800 → 2025 H20 三轮持续收紧的出口管制周期）。",
+      "quote": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of the Company’s A100 and forthcoming H100 integrated circuits.",
+      "impact": "与 2023-10 管制升级及 2025-04 H20 无限期管制形成完整三段式地缘监管闭环。",
+      "source": {
+        "doc": "2022-08-31 Form 8-K",
+        "ref": "id 0001045810-22-000146"
+      },
+      "citations": [
+        {
+          "label": "2022-08-31 8-K Item 8.01（2022-08-26 美国政府对 A100/H100 实施立即生效的对华出口许可要求）",
+          "short_label": "2022-08 8-K",
+          "announcement_id": "0001045810-22-000146",
+          "start": "On August 26, 2022, the U.S. government, or USG, informed NVIDIA Corporation",
+          "end": "A100 and forthcoming H100 integrated circuits.",
+          "distance": 145
+        }
+      ]
+    },
+    {
+      "id": "nvda-2022-03-hopper-h100",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-03-22",
+      "title": "发布 Hopper 架构与旗舰 H100（内置 Transformer Engine），奠定大模型训练核心底座",
+      "summary": "FY2023 发布全新数据中心 GPU 架构 Hopper 并启动旗舰 H100 Tensor Core GPU 出货，首次内置专攻大模型训练的 Transformer Engine，较上代实现数量级提速。",
+      "quote": "we introduced the Hopper architecture of data center GPUs, and started shipping the first Hopper-based GPU – the flagship H100. Hopper includes a Transformer Engine, designed to accelerate the training of AI transformer models by an order of magnitude",
+      "impact": "在 ChatGPT 引爆全球大模型军备竞赛前夜精准卡位，成为 FY24–FY25 营收暴增数倍的头号功臣芯片。",
+      "source": {
+        "doc": "FY23 Form 10-K",
+        "ref": "id 0001045810-23-000017"
+      },
+      "citations": [
+        {
+          "label": "FY23 10-K（发布 Hopper 架构、Transformer Engine 与旗舰 H100 出货）",
+          "short_label": "FY23 10-K",
+          "announcement_id": "0001045810-23-000017",
+          "start": "we introduced the Hopper architecture of data center GPUs, and started shipping the first Hopper-based GPU",
+          "end": "order of magnitude over the prior generation.",
+          "distance": 106
+        }
+      ]
+    },
+    {
       "id": "nvda-2022-arm-termination",
       "type": "fact",
       "category": "资本与股本",
@@ -370,6 +625,56 @@
           "start": "On February 8, 2022, NVIDIA and SoftBank Group Corp., or SoftBank, announced the termination",
           "end": "a $1.36 billion charge in the first quarter of fiscal year 2023",
           "distance": 229
+        }
+      ]
+    },
+    {
+      "id": "nvda-2021-07-stock-split-4for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2021-07-19",
+      "title": "实施 4-for-1 股票拆细",
+      "summary": "2021-07-19 向 2021-06-21 登记在册股东实施 1 拆 4 拆股（每 1 股获派 3 股额外普通股），为 2024 年 1 拆 10 拆股前的上一轮大拆股。",
+      "quote": "On July 19, 2021, we executed a four-for-one stock split of our common stock, such that each stockholder of record at the close of business on June 21, 2021 received a dividend of three additional shares of common stock for every share held on the record date",
+      "impact": "与 2024-06 1 拆 10 拆股共同见证英伟达市值从数千亿美元向数万亿美元的指数级跃升。",
+      "source": {
+        "doc": "FY22 Form 10-K",
+        "ref": "id 0001045810-22-000036"
+      },
+      "citations": [
+        {
+          "label": "FY22 10-K（2021-07-19 实施 4-for-1 拆股）",
+          "short_label": "FY22 10-K",
+          "announcement_id": "0001045810-22-000036",
+          "start": "July 19, 2021, we executed a four-for-one stock split of our common stock",
+          "end": "every share held on the record date",
+          "distance": 121
+        }
+      ]
+    },
+    {
+      "id": "nvda-2020-05-segment-realignment",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2020-05-21",
+      "title": "分部口径重大重构：自 FY21 起重组为「Compute & Networking」与「Graphics」两大经营分部",
+      "summary": "伴随 Mellanox 交割与数据中心跃升为核心引擎，英伟达自 FY2021 Q1 起放弃沿用多年的 GPU / Tegra 分部划分，正式重组为「Compute & Networking」（数据中心 AI/HPC、Mellanox 网络、自动驾驶与机器人）与「Graphics」（GeForce 游戏与 RTX 工作站）两大可报告分部。",
+      "quote": "segments to \"Graphics\" and \"Compute & Networking\" starting with the first quarter of fiscal year 2021.",
+      "impact": "标志着英伟达从“显卡公司”在会计报告层面正式完成向“数据中心加速计算与网络平台”的身份切换。",
+      "source": {
+        "doc": "FY21 Form 10-K",
+        "ref": "id 0001045810-21-000010"
+      },
+      "citations": [
+        {
+          "label": "FY21 10-K（自 FY21 Q1 起重组为 Graphics 与 Compute & Networking 两大经营分部）",
+          "short_label": "FY21 10-K",
+          "announcement_id": "0001045810-21-000010",
+          "start": "segments to \"Graphics\" and \"Compute & Networking\" starting with the first quarter of fiscal year 2021.",
+          "end": "Mellanox networking and interconnect solutions",
+          "distance": 391
         }
       ]
     },
@@ -399,6 +704,64 @@
       ]
     },
     {
+      "id": "nvda-2019-03-mellanox-announce-fy20-decline",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2019-03-11",
+      "title": "宣布约 69 亿美元收购 Mellanox；FY20 受矿潮退潮拖累营收同比下滑 7%",
+      "summary": "2019 年 3 月宣布以约 69 亿美元收购以色列高速网络厂商 Mellanox（最终于 2020-04-27 以 71.3 亿美元交割闭环）；同期 FY2020 因游戏显卡去库存与矿潮退潮，总营收由 117.16 亿美元回落 7% 至 109.18 亿美元，净利润下滑 32%。",
+      "quote": "announced our agreement to acquire Mellanox for approximately $6.9 billion... Revenue $10,918 $11,716 Down 7%",
+      "impact": "在行业逆风低谷期逆势出手并购 Mellanox，成为英伟达日后称霸 AI 超大规模集群互联的神来之笔。",
+      "source": {
+        "doc": "FY20 Form 10-K",
+        "ref": "id 0001045810-20-000010"
+      },
+      "citations": [
+        {
+          "label": "FY20 10-K（宣布约 69 亿美元收购 Mellanox 协议）",
+          "short_label": "FY20 10-K并购",
+          "announcement_id": "0001045810-20-000010",
+          "start": "announced our agreement to acquire Mellanox for approximately $6.9 billion.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY20 10-K（FY20 营收回落 7% 至 109.18 亿美元）",
+          "short_label": "FY20 10-K业绩",
+          "announcement_id": "0001045810-20-000010",
+          "start": "Revenue $10,918 $11,716 Down 7%",
+          "end": "Net income $2,796 $4,141",
+          "distance": 101
+        }
+      ]
+    },
+    {
+      "id": "nvda-2018-08-turing-rtx-crypto-volatility",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2018-08-20",
+      "title": "推出 Turing 架构（实时光线追踪 RTX + Tensor Cores），同期遭遇加密货币挖矿需求剧烈波动",
+      "summary": "FY2019 推出集成实时光线追踪与 AI Tensor Core 的 Turing 架构 GPU 巩固游戏护城河；但同期桌面游戏显卡遭遇加密货币挖矿退潮引发的渠道剧烈波动（并直接拖累次年 FY2020 营收下滑 7%）。",
+      "quote": "Gaming GPU growth was fueled by Turing-based GPUs for desktops and by gaming notebooks based on our Max-Q technology. We experienced significant volatility in our Gaming revenue during fiscal year 2019.",
+      "impact": "技术上确立 RTX 实时光追代差优势，经营上首次暴露加密矿潮对游戏显卡周期的剧烈扰动。",
+      "source": {
+        "doc": "FY19 Form 10-K",
+        "ref": "id 0001045810-19-000023"
+      },
+      "citations": [
+        {
+          "label": "FY19 10-K（推出 Turing 架构 GPU 与加密挖矿引发的游戏业务剧烈波动）",
+          "short_label": "FY19 10-K",
+          "announcement_id": "0001045810-19-000023",
+          "start": "Gaming GPU growth was fueled by Turing-based GPUs for desktops",
+          "end": "used by end users for cryptocurrency",
+          "distance": 164
+        }
+      ]
+    },
+    {
       "id": "nvda-2016-deep-learning-pivot",
       "type": "fact",
       "category": "产品与量产",
@@ -420,6 +783,247 @@
           "start": "GPU-powered deep learning is being rapidly adopted by thousands of enterprises",
           "end": "impossible with traditional coding.",
           "distance": 45
+        }
+      ]
+    },
+    {
+      "id": "nvda-2015-05-icera-winddown",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-05-05",
+      "title": "战略关停 Icera 移动基带业务（计提 1.31 亿美元重组费用），彻底退出手机主芯片混战",
+      "summary": "2015 年 5 月英伟达宣布关闭 2011 年收购的 Icera 移动基带业务（未能寻得合适买家后于 FY16Q2 启动关停），FY2016 计提 1.31 亿美元重组及其他费用，全面收缩消费级手机基带战线。",
+      "quote": "In May 2015, we announced our intent to wind down our Icera modem operations... Our operating expenses for fiscal year 2016 included $131 million of restructuring and other charges.",
+      "impact": "完成 Icera「2011 收购→2015 关停」闭环，腾出宝贵研发资源全面转向数据中心 AI、深度学习与自动驾驶。",
+      "source": {
+        "doc": "FY16 Form 10-K",
+        "ref": "id 0001045810-16-000205"
+      },
+      "citations": [
+        {
+          "label": "FY16 10-K Note 17（2015-05 宣布关停 Icera 移动基带业务并计提 1.31 亿美元重组费用）",
+          "short_label": "FY16 10-K",
+          "announcement_id": "0001045810-16-000205",
+          "start": "In May 2015, we announced our intent to wind down our Icera modem operations",
+          "end": "wind-down of Icera modem operations in the second quarter of fiscal year 2016.",
+          "distance": 175
+        }
+      ]
+    },
+    {
+      "id": "nvda-2013-09-cfo-colette-kress",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2013-09-11",
+      "title": "任命 Colette Kress 为执行副总裁兼 CFO（开启逾十三年财务与资本掌舵时代）",
+      "summary": "2013-09-11 董事会任命前思科与微软财务高管 Colette Kress 出任执行副总裁兼 CFO，结束长达两年的 CFO 空缺期；Kress 随后陪伴英伟达市值增长数百倍，并于 2026-11 临危出任临时 CEO。",
+      "quote": "On September 11, 2013 the Board of Directors of NVIDIA Corporation (“NVIDIA”) appointed Colette Kress as executive vice president and chief financial officer of NVIDIA",
+      "impact": "黄仁勋身旁最核心的治理与资本配置搭档，与 2026-11 临时 CEO 事件直接衔接。",
+      "source": {
+        "doc": "2013-09-16 Form 8-K",
+        "ref": "id 0001045810-13-000080"
+      },
+      "citations": [
+        {
+          "label": "2013-09-16 8-K Item 5.02（任命 Colette Kress 为执行副总裁兼 CFO）",
+          "short_label": "2013-09 8-K",
+          "announcement_id": "0001045810-13-000080",
+          "start": "On September 11, 2013 the Board of Directors of NVIDIA Corporation",
+          "end": "chief financial officer of NVIDIA",
+          "distance": 58
+        }
+      ]
+    },
+    {
+      "id": "nvda-2012-11-first-dividend",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2012-11-08",
+      "title": "史上首次启动季度现金分红（每股 $0.075，拆股前）",
+      "summary": "上市 13 年来从未派息的英伟达于 2012-11-08 宣布启动常态化季度现金分红计划，初始季度股息为每股 $0.075（年化 $0.30/股），开启长期股东现金回报。",
+      "quote": "Prior to fiscal year 2013, we had never declared or paid any dividend on shares of our common stock. On November 8, 2012, we announced the initiation of a quarterly cash dividend program.",
+      "impact": "与 2026-05 季度股息暴增 25 倍至 $0.25/股呼应，勾勒英伟达从成长型显卡厂走向全球现金奶牛的资本回报演进史。",
+      "source": {
+        "doc": "FY13 Form 10-K",
+        "ref": "id 0001045810-13-000008"
+      },
+      "citations": [
+        {
+          "label": "FY13 10-K（2012-11-08 史上首次启动季度现金分红计划）",
+          "short_label": "FY13 10-K",
+          "announcement_id": "0001045810-13-000008",
+          "start": "Prior to fiscal year 2013, we had never declared or paid any dividend",
+          "end": "quarterly dividend of $0.075 per share",
+          "distance": 102
+        }
+      ]
+    },
+    {
+      "id": "nvda-2011-06-icera-acquisition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2011-06-09",
+      "title": "收购 3G/4G 移动基带芯片商 Icera，发力手机 SoC 赛道（2015 年战略关停）",
+      "summary": "FY2012 英伟达完成对软件基带芯片厂商 Icera 的收购，试图与 Tegra 处理器整合切入智能手机主芯片市场（后因移动基带格局固化于 2015-05 宣布战略关停退出）。",
+      "quote": "we completed the acquisition of Icera, an innovator of baseband processors for 3G and 4G cellular phones and tablets.",
+      "impact": "与 2015 年关停 Icera 节点构成完整“并购→退出”战略复盘闭环，印证英伟达果断舍弃低胜率消费手机市场、押注数据中心与汽车的战略定力。",
+      "source": {
+        "doc": "FY12 Form 10-K",
+        "ref": "id 0001045810-12-000013"
+      },
+      "citations": [
+        {
+          "label": "FY12 10-K（完成收购 3G/4G 移动基带芯片商 Icera）",
+          "short_label": "FY12 10-K",
+          "announcement_id": "0001045810-12-000013",
+          "start": "we completed the acquisition of Icera, an innovator of baseband processors",
+          "end": "3G and 4G cellular phones and tablets.",
+          "distance": 3
+        }
+      ]
+    },
+    {
+      "id": "nvda-2011-01-intel-1500m-settlement",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2011-01-10",
+      "title": "与 Intel 达成 15 亿美元专利交叉许可与全面诉讼和解协议",
+      "summary": "2011-01-10 英伟达与 Intel 签署 6 年期专利交叉许可协议并撤销特拉华州芯片组诉讼，Intel 分六年（2011–2016）向英伟达支付总计 15 亿美元授权费（前三年每年 3 亿、后三年每年 2 亿）。",
+      "quote": "on January 10, 2011, NVIDIA and Intel entered into a patent cross license agreement... will pay NVIDIA an aggregate amount of $1.5 billion, payable in annual installments",
+      "impact": "不仅终结与 x86 霸主的长期专利战，更为英伟达 2011–2016 年持续投入 CUDA 与 AI 研发提供了充沛的高毛利现金弹药。",
+      "source": {
+        "doc": "FY11 Form 10-K",
+        "ref": "id 0001045810-11-000015"
+      },
+      "citations": [
+        {
+          "label": "FY11 10-K（2011-01-10 与 Intel 签署专利交叉许可并撤诉）",
+          "short_label": "FY11 10-K和解",
+          "announcement_id": "0001045810-11-000015",
+          "start": "on January 10, 2011, NVIDIA and Intel entered into a patent cross license agreement.",
+          "end": "dismiss the Delaware litigation",
+          "distance": 68
+        },
+        {
+          "label": "FY11 10-K（Intel 分六年支付总计 15 亿美元授权费）",
+          "short_label": "FY11 10-K 15亿",
+          "announcement_id": "0001045810-11-000015",
+          "start": "will pay NVIDIA an aggregate amount of $1.5 billion",
+          "end": "2014, 2015 and 2016.",
+          "distance": 152
+        }
+      ]
+    },
+    {
+      "id": "nvda-2008-07-packaging-defect-196m",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2008-07-02",
+      "title": "笔记本芯片封装材料缺陷危机：一次性计提 1.96 亿美元保修与退换成本",
+      "summary": "2008 年 7 月因上一代笔记本 MCP/GPU 芯片封装材料组存在可靠性缺陷，英伟达一次性计提 1.96 亿美元主营成本以覆盖客户保修、维修与退换费用，叠加 2008 金融危机重创当年盈利。",
+      "quote": "in July 2008, we recorded a $196.0 million charge against cost of revenue to cover anticipated customer warranty, repair, return, replacement and other associated costs arising from a weak die/packaging material set",
+      "impact": "英伟达历史上最严重的硬件质量危机，倒逼其大幅强化先进封装测试与晶圆厂品控标准。",
+      "source": {
+        "doc": "FY09 Form 10-K",
+        "ref": "id 0001045810-09-000013"
+      },
+      "citations": [
+        {
+          "label": "FY09 10-K（2008 年 7 月因封装材料缺陷一次性计提 1.96 亿美元保修费用）",
+          "short_label": "FY09 10-K",
+          "announcement_id": "0001045810-09-000013",
+          "start": "in July 2008, we recorded a $196.0 million charge against cost of revenue",
+          "end": "weak die/packaging material set",
+          "distance": 95
+        }
+      ]
+    },
+    {
+      "id": "nvda-2008-03-cfo-burkett-white",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2008-03-21",
+      "title": "CFO 过渡期：Marvin Burkett 退休，David White 继任并于 2011 年辞职",
+      "summary": "长期 CFO Marvin D. Burkett 于 2008-03-21 通知退休；2009-02-27 任命 David L. White 接任 EVP 兼 CFO，White 于 2011-03-09 辞职（此后由 Karen Burns 代理直至 2013-09 Colette Kress 正式出任 CFO）。",
+      "quote": "Marvin D. Burkett, Chief Financial Officer of NVIDIA Corporation, informed us on March 21, 2008... effective February 27, 2009, David L. White had been appointed... On March 9, 2011, David L. White advised us of his intention to resign",
+      "impact": "补齐 2013 年 Colette Kress 长期稳定执掌财务之前的完整 CFO 交接链。",
+      "source": {
+        "doc": "2008-03 / 2009-02 / 2011-03 Form 8-K",
+        "ref": "id 0001193125-08-066644 / 0001193125-09-040147 / 0001193125-11-067233"
+      },
+      "citations": [
+        {
+          "label": "2008-03-27 8-K（Marvin Burkett 宣布退休）",
+          "short_label": "2008-03 8-K",
+          "announcement_id": "0001193125-08-066644",
+          "start": "Marvin D. Burkett, Chief Financial Officer of NVIDIA Corporation, informed us on March 21, 2008",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2011-03-15 8-K（David L. White 辞任 CFO）",
+          "short_label": "2011-03 8-K",
+          "announcement_id": "0001193125-11-067233",
+          "start": "On March 9, 2011, David L. White advised us of his intention to resign",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "nvda-2007-09-shoquist-ops",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2007-09-17",
+      "title": "任命 Debora Shoquist 为运营高级副总裁（奠定长期供应链与制造核心班底）",
+      "summary": "2007-09-17 任命 Debora Shoquist 出任运营高级副总裁（后升任执行副总裁），长期统筹英伟达全球供应链、晶圆代工与封测运营体系。",
+      "quote": "On September 17, 2007, NVIDIA Corporation, or the Company, appointed Debora Shoquist, 52, as the Company’s new Senior Vice President of Operations",
+      "impact": "确立英伟达长达十余年的顶级无晶圆厂（Fabless）供应链管理核心人物。",
+      "source": {
+        "doc": "2007-09-21 Form 8-K",
+        "ref": "id 0001045810-07-000048"
+      },
+      "citations": [
+        {
+          "label": "2007-09-21 8-K Item 5.02（任命 Debora Shoquist 为运营高级副总裁）",
+          "short_label": "2007-09 8-K",
+          "announcement_id": "0001045810-07-000048",
+          "start": "On September 17, 2007, NVIDIA Corporation",
+          "end": "appointed Debora Shoquist, 52",
+          "distance": 14
+        }
+      ]
+    },
+    {
+      "id": "nvda-2006-11-options-restatement",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2006-11-01",
+      "title": "股票期权会计自查触发财报重述（重述 FY2004–FY2006 财务报表）",
+      "summary": "2006-11-01 英伟达发布 8-K Item 4.02 公告，宣布因历史期权授予日期复核重述 FY2004–FY2006 财务报表，并于 2006-11-29 提交 FY2006 10-K/A 完成修正。",
+      "quote": "On November 1, 2006, NVIDIA Corporation, (“NVIDIA” or the “Company”) announced that it expects to restate its previously-issued financial statements for the fiscal years 2004 through 2006",
+      "impact": "早期公司治理与内控合规阵痛，快速自查重述后未影响核心产品迭代。",
+      "source": {
+        "doc": "2006-11-06 Form 8-K",
+        "ref": "id 0001193125-06-223958"
+      },
+      "citations": [
+        {
+          "label": "2006-11-06 8-K Item 4.02（宣布重述 FY2004–FY2006 财报）",
+          "short_label": "2006-11 8-K",
+          "announcement_id": "0001193125-06-223958",
+          "start": "On November 1, 2006, NVIDIA Corporation",
+          "end": "fiscal years 2004 through 2006",
+          "distance": 101
         }
       ]
     },
@@ -453,6 +1057,31 @@
           "start": "With our introduction of the CUDA programming model in 2006",
           "end": "emergence of modern AI.",
           "distance": 113
+        }
+      ]
+    },
+    {
+      "id": "nvda-2000-03-xbox-microsoft",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2000-03-05",
+      "title": "与微软签署 Xbox 主机芯片大单，确立早期规模化增长引擎",
+      "summary": "2000-03-05 与微软签署协议，为初代 Xbox 游戏主机研发并供应集成图形处理器（IGP）与媒体通信处理器（MCP），并于 2001-02 交付台积电（TSMC）流片。",
+      "quote": "On March 5, 2000, we entered into an agreement with Microsoft in which we agreed, under certain terms and conditions, to develop and sell processors for use in the Xbox video game console.",
+      "impact": "在独立显卡竞争白热化期拿下微软核心主机大单，奠定英伟达与台积电深度绑定及早期体量跃升基础。",
+      "source": {
+        "doc": "FY02 Form 10-K",
+        "ref": "id 0001012870-02-002262"
+      },
+      "citations": [
+        {
+          "label": "FY02 10-K（2000-03-05 签约微软 Xbox 主机处理器并交付台积电流片）",
+          "short_label": "FY02 10-K",
+          "announcement_id": "0001012870-02-002262",
+          "start": "On March 5, 2000, we entered into an agreement with Microsoft",
+          "end": "Xbox video game console.",
+          "distance": 84
         }
       ]
     },
