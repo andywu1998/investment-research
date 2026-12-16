@@ -25,10 +25,16 @@ MANIFEST = DATA / "manifest.jsonl"
 COMPANY = json.loads((ROOT / "公司.json").read_text(encoding="utf-8"))
 
 SKIP_TAGS = {"script", "style", "head", "title", "noscript", "ix:header", "ix:hidden", "ix:resources"}
+VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 BLOCK_TAGS = {"p", "div", "section", "article", "header", "footer", "blockquote", "li", "h1", "h2", "h3", "h4", "h5", "h6"}
 HEADING_MAP = {"h1": "# ", "h2": "## ", "h3": "### ", "h4": "#### ", "h5": "##### ", "h6": "###### "}
 HIDDEN_RE = re.compile(r"display\s*:\s*none", re.I)
 PAGE_BREAK_RE = re.compile(r"page-break-(?:before|after)\s*:\s*always", re.I)
+FALLBACK_STRIP_BLOCKS_RE = re.compile(
+    r"<(script|style|head|title|noscript|ix:header|ix:hidden|ix:resources)\b[^>]*>.*?</\1>",
+    re.I | re.S,
+)
+FALLBACK_TAG_RE = re.compile(r"<[^>]+>")
 
 
 def clean_ws(s: str) -> str:
@@ -86,7 +92,7 @@ class SecHtmlToMarkdown(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.skip_depth = 0
-        self.hidden_stack: list[bool] = []
+        self.hidden_stack: list[tuple[str, bool]] = []
         self.blocks: list[str] = []
         self.buf: list[str] = []
         self.in_table = 0
@@ -113,11 +119,18 @@ class SecHtmlToMarkdown(HTMLParser):
         t = tag.lower()
         attr_map = {k.lower(): (v or "") for k, v in attrs}
         style = attr_map.get("style", "")
-        is_hidden = t in SKIP_TAGS or bool(HIDDEN_RE.search(style))
-        self.hidden_stack.append(is_hidden)
-        if is_hidden:
-            self.skip_depth += 1
-            return
+
+        # 进入 <body> 时强制清理未闭合 <head>/<meta> 导致的残留 skip_depth
+        if t == "body":
+            self.hidden_stack.clear()
+            self.skip_depth = 0
+
+        if t not in VOID_TAGS:
+            is_hidden = t in SKIP_TAGS or bool(HIDDEN_RE.search(style))
+            self.hidden_stack.append((t, is_hidden))
+            if is_hidden:
+                self.skip_depth += 1
+                return
         if self.skip_depth > 0:
             return
 
@@ -154,11 +167,19 @@ class SecHtmlToMarkdown(HTMLParser):
 
     def handle_endtag(self, tag: str) -> None:
         t = tag.lower()
-        if self.hidden_stack:
-            was_hidden = self.hidden_stack.pop()
-            if was_hidden:
-                self.skip_depth = max(0, self.skip_depth - 1)
-                return
+        if t in VOID_TAGS:
+            return
+        # 按标签名匹配回退，避免未闭合旧式 HTML 标签造成 skip_depth 永久错位
+        for idx in range(len(self.hidden_stack) - 1, -1, -1):
+            if self.hidden_stack[idx][0] == t:
+                popped = self.hidden_stack[idx:]
+                del self.hidden_stack[idx:]
+                for _, was_hidden in popped:
+                    if was_hidden:
+                        self.skip_depth = max(0, self.skip_depth - 1)
+                if popped[0][1]:
+                    return
+                break
         if self.skip_depth > 0:
             return
 
@@ -228,6 +249,19 @@ def q(v: str) -> str:
     return json.dumps(v or "", ensure_ascii=False)
 
 
+def fallback_extract_blocks(raw_html: str) -> list[str]:
+    """空壳兜底提取：当 HTMLParser 因畸形嵌套导致正文丢失时，直接剥离隐藏块与标签。"""
+    cleaned = FALLBACK_STRIP_BLOCKS_RE.sub("\n", raw_html)
+    cleaned = re.sub(r"</?(?:p|div|tr|li|br|h[1-6]|hr)\b[^>]*>", "\n", cleaned, flags=re.I)
+    cleaned = FALLBACK_TAG_RE.sub(" ", cleaned)
+    blocks = []
+    for line in cleaned.splitlines():
+        t = clean_ws(line)
+        if t:
+            blocks.append(t)
+    return blocks
+
+
 def convert_row(row: dict) -> dict:
     local = row.get("local") or {}
     if local.get("unavailable") or not local.get("html"):
@@ -238,7 +272,20 @@ def convert_row(row: dict) -> dict:
     parser = SecHtmlToMarkdown()
     parser.feed(raw_html)
     parser.flush_buf()
-    body, total_pages = paginate_blocks(parser.blocks)
+    blocks = parser.blocks
+    converter_name = "sec-html-stdlib"
+
+    # 空壳自检：原件 >1KB 但解析结果 <200 字符时自动切换兜底纯文本提取
+    extracted_chars = sum(len(b) for b in blocks if b != "<<<PAGE_BREAK>>>")
+    if len(raw_html) > 1000 and extracted_chars < 200:
+        fb_blocks = fallback_extract_blocks(raw_html)
+        fb_chars = sum(len(b) for b in fb_blocks)
+        if fb_chars > extracted_chars:
+            blocks = fb_blocks
+            converter_name = "sec-html-fallback"
+            print(f"  [FALLBACK] {row['id']} 主解析仅 {extracted_chars}c，兜底提取恢复 {fb_chars}c", file=sys.stderr)
+
+    body, total_pages = paginate_blocks(blocks)
 
     title = row["title_en"] or row["title_zh"]
     stem = src.stem
@@ -257,7 +304,7 @@ def convert_row(row: dict) -> dict:
         f"tags: {json.dumps(row.get('tags') or [], ensure_ascii=False)}",
         f"pages: {total_pages}",
         f"source: {q(local.get('source_url') or row.get('url_en') or '')}",
-        'converter: "sec-html-stdlib"',
+        f'converter: "{converter_name}"',
         "---",
     ])
     tags = f" - [{'; '.join(row['tags'])}]" if row.get("tags") else ""
@@ -277,7 +324,7 @@ def convert_row(row: dict) -> dict:
         "chars": len(md),
         "pages": total_pages,
         "sha256": hashlib.sha256(md.encode("utf-8")).hexdigest(),
-        "converter": "sec-html-stdlib",
+        "converter": converter_name,
     }
 
 
