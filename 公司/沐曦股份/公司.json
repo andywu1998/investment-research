@@ -1,0 +1,20 @@
+{
+  "name_zh": "沐曦股份",
+  "name_hans": "沐曦股份",
+  "name_en": "MetaX Integrated Circuits (Shanghai) Co., Ltd.",
+  "code": "688802",
+  "exchange": "SSE",
+  "cninfo_org_id": "9900063219",
+  "cninfo_column": "sse",
+  "listing_date": "2025-12-17",
+  "industry": "高性能通用 GPU（AI 训练/推理与图形渲染）",
+  "website": "https://www.metax-tech.com",
+  "ir_page": "https://www.metax-tech.com",
+  "notes": "A 股（688802.SH）。巨潮资讯网内部 orgId=9900063219，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "沐曦股份",
+    "688802",
+    "688802.SH",
+    "MetaX Integrated Circuits (Shanghai) Co., Ltd."
+  ]
+}
