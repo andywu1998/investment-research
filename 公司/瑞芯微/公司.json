@@ -1,0 +1,20 @@
+{
+  "name_zh": "瑞芯微",
+  "name_hans": "瑞芯微",
+  "name_en": "Rockchip Electronics Co., Ltd.",
+  "code": "603893",
+  "exchange": "SSE",
+  "cninfo_org_id": "9900033186",
+  "cninfo_column": "sse",
+  "listing_date": "2020-02-07",
+  "industry": "AIoT 与端侧/边缘算力芯片（RK3588/RK3688 系列）",
+  "website": "https://www.rock-chips.com",
+  "ir_page": "https://www.rock-chips.com",
+  "notes": "A 股（603893.SH）。巨潮资讯网内部 orgId=9900033186，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2019-01-01 至今的全部官方公告。",
+  "aliases": [
+    "瑞芯微",
+    "603893",
+    "603893.SH",
+    "Rockchip Electronics Co., Ltd."
+  ]
+}
