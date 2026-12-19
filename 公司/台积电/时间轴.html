@@ -1,0 +1,3131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>台积电 (TSM.US) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "台积电",
+    "code": "TSM.US",
+    "exchange": "NYSE / TWSE: 2330",
+    "industry": "全球先进制程晶圆代工龙头（FinFET / GAA / CoWoS）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "tsm-2026-texas-2nm-fab",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-17",
+      "original_ddl": "2030-12-31",
+      "ddl": "2030-12-31",
+      "title": "最新重磅：宣布德州布拉索斯县新建 2nm 先进晶圆厂（预估资本开支 $226 亿）",
+      "summary": "2026 年 12 月 17 日宣布在德克萨斯州布拉索斯县（Brazos County）投资新建并运营先进 2nm 晶圆厂（成为继华盛顿州 Camas、亚利桑那凤凰城之后的美国第三制造基地）。已启动购地及长周期设备/厂务订单，预估该项目总资本开支达约 US$22.6B，直接创造逾 2,000 个高科技岗位。",
+      "quote": "utilize TSMC's 2-nanometer technology... TSMC's total capital expenditure on this project is estimated to reach approximately US$22.6 billion.",
+      "impact": "进一步分散美国境内单一州（亚利桑那）水电与工程集中度风险，直接承接 AI 浪潮下北美大客户的 2nm 本土化结构性需求。",
+      "source": {
+        "doc": "Form 6-K (2026-12-17)",
+        "ref": "id 0001046179-26-000878"
+      },
+      "citations": [
+        {
+          "label": "2026-12-17 德州 2nm 厂公告（6-K）",
+          "short_label": "德州2nm",
+          "announcement_id": "0001046179-26-000878",
+          "start": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+          "end": "approximately US$22.6 billion.",
+          "distance": 693,
+          "file": "公司/台积电/公告/markdown/2026/1217_0001046179-26-000878_6_K_6_K_(Period_2026_12_17).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-q4-rev-guidance",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-15",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "2026Q4 营收指引跃升至 $523–543 亿；1–11 月营收已达 NT$5.05 万亿（+45.3% YoY）",
+      "summary": "2026-10-15 Q3 业绩新闻稿（Ex 99.1）给出重磅 Q4 2026 指引：营收 US$52.3B–$54.3B（较 Q3 实绩 $46.72B 再增 12%–16%），毛利率 65%–67%、营业利润率 56.5%–58.5%（按 US$1=NT$31.8）。截至 12 月 10 日已公告 10 月营收 NT$586.89B、11 月 NT$561.91B（+63.5% YoY），合计 NT$1,148.80B（约 $36.1B），距 Q4 指引下限仅差约 NT$514B。",
+      "quote": "Revenue is expected to be between US$52.3 billion and US$54.3 billion; Gross profit margin 65%–67%; Operating profit margin 56.5%–58.5%.",
+      "impact": "验证 2nm 陡峭爬坡与 AI 算力爆发驱动下，台积电单季营收首次跨过 $500 亿关口。",
+      "revisions": [
+        {
+          "date": "2026-10-15",
+          "note": "发布 Q4 2026 营收指引 $52.3B–$54.3B、GM 65%–67%"
+        },
+        {
+          "date": "2026-12-10",
+          "note": "公布 11 月营收 NT$561.91B（+63.5% YoY），1–11 月累计 NT$5,047.52B（+45.3% YoY）"
+        }
+      ],
+      "source": {
+        "doc": "Q3 2026 Form 6-K (Ex 99.1) & 2026-12-10 月营收 6-K",
+        "ref": "id 0001046179-26-000726 / 0001046179-26-000870"
+      },
+      "citations": [
+        {
+          "label": "2026-10-15 Q3 2026 6-K（Ex 99.1 含 Q4 指引）",
+          "short_label": "Q3业绩",
+          "announcement_id": "0001046179-26-000726",
+          "start": "Press release issued by TSMC on October 15, 2026.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/1015_0001046179-26-000726_6_K_6_K_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm"
+        },
+        {
+          "label": "2026-12-10 11月营收报告（NT$561.91B, +63.5%）",
+          "short_label": "11月营收",
+          "announcement_id": "0001046179-26-000870",
+          "start": "561,907",
+          "end": "5,047,524",
+          "distance": 23,
+          "file": "公司/台积电/公告/markdown/2026/1210_0001046179-26-000870_6_K_6_K_(Period_2026_11_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-sony-cis-jv",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-11",
+      "original_ddl": "2029-12-31",
+      "ddl": "2029-12-31",
+      "title": "与索尼签署熊本先进图像传感器合资协议（台积电出资 ¥2,820 亿），目标 2029 年量产",
+      "summary": "继 2026 年 5 月 8 日签署初步协议后，8 月 11 日台积电与索尼半导体签署约束性最终协议，在熊本县合志市设立合资公司 Advanced Vision Semiconductor Manufacturing Corp.（索尼控股并表，出资约 4,650 亿日元；台积电现金出资约 2,820 亿日元），瞄准智能手机先进制程图像传感器，预计 2029 年量产。",
+      "quote": "TSMC plans to make cash contributions of approximately 282 billion yen... expected to commence volume production in 2029.",
+      "impact": "以轻资产参股模式加深与全球 CIS 绝对龙头索尼的长期绑定，锁定 2029 年后的 AI 传感/高端手机需求。",
+      "source": {
+        "doc": "Form 6-K (2026-05-08 / 2026-08-11)",
+        "ref": "id 0001046179-26-000215 / 0001046179-26-000539"
+      },
+      "citations": [
+        {
+          "label": "2026-08-11 索尼合资最终协议（6-K）",
+          "short_label": "索尼JV",
+          "announcement_id": "0001046179-26-000539",
+          "start": "execution of a legally binding definitive agreement",
+          "end": "volume production in 2029.",
+          "distance": 328,
+          "file": "公司/台积电/公告/markdown/2026/0811_0001046179-26-000539_6_K_6_K_(Period_2026_08_11).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000539/sonysemiconductorsolutions.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-sell-vis-8pct",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-05-15",
+      "title": "拟大宗减持世界先进（VIS）最多 8.1% 股份，持股降至约 19%",
+      "summary": "2026 年 5 月 15 日宣布计划通过大宗交易向机构投资者出售最多 1.52 亿股世界先进（VIS）普通股（约占完全摊薄总股本 8.1%），完成后持股比例由约 27.1% 降至约 19%（此前已于 2024 年 6 月退出 VIS 董事会）。公司强调不影响中介层外包与 GaN 授权等战略合作。",
+      "quote": "execution of the sale of up to 152.0 million common shares of Vanguard International Semiconductor Corporation (“VIS”), or approximately 8.1%... reduce its shareholding in VIS to approximately 19%.",
+      "impact": "进一步精简非核心转投资并回笼现金，聚焦先进逻辑与先进封装主业。",
+      "source": {
+        "doc": "Form 6-K (2026-05-15)",
+        "ref": "id 0001046179-26-000280"
+      },
+      "citations": [
+        {
+          "label": "2026-05-15 减持世界先进 8.1% 公告（6-K）",
+          "short_label": "减持VIS",
+          "announcement_id": "0001046179-26-000280",
+          "start": "TSMC to Sell 8.1% of Vanguard International Semiconductor",
+          "end": "approximately 19%.",
+          "distance": 696,
+          "file": "公司/台积电/公告/markdown/2026/0515_0001046179-26-000280_6_K_6_K_(Period_2026_05_15).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000280/tsmctosell81ofvanguardinte.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-section-232-and-ear",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2026-04-16",
+      "title": "美国 232 调查落地 25% 芯片关税令、台美 15% 协议及 EAR 先进芯片管制风险",
+      "summary": "FY2025 Form 20-F 披露三重地缘贸易变量：（1）2025 年 1 月美国再出先进计算 IC 出口管制新规，部分出货或需申请许可；（2）2025 年 4 月启动的半导体 232 调查于 12 月收官，发布公告对特定先进计算芯片征收 25% 从价关税；（3）台美达成贸易框架将台湾商品对等关税上限降至 15% 并给予赴美建厂半导体商 232 优惠，但叠加美国最高法院推翻 IEEPA 关税裁决后细则仍存不确定性。",
+      "quote": "imposing a 25% ad valorem tariff on the import of certain advanced computing chips... agreement also grants preferential Section 232 treatment for Taiwanese semiconductor producers investing in U.S. manufacturing capacity.",
+      "impact": "直接构成台积电 2025–2026 年在美扩产至 $1,650 亿并新增德州 2nm 厂的核心外部政策背景。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "id 0001628280-26-025362 · Item 3.D Risk Factors"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 232调查与25%关税披露",
+          "short_label": "232关税",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Section 232 investigation related to imports of Semiconductor Items",
+          "end": "preferential Section 232 treatment",
+          "distance": 633,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        },
+        {
+          "label": "FY2025 20-F 2025年1月EAR新规",
+          "short_label": "EAR新规",
+          "announcement_id": "0001628280-26-025362",
+          "start": "In January 2025, the U.S. further issued new rules to reinforce controls",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-a16-risk-production",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-16",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "A16（16 埃米）制程推进顺利，预期 2026 年内进入风险试产",
+      "summary": "FY2025 Form 20-F 披露：面向 AI/HPC 超高功耗需求的下一代 16 埃米（A16，背面供电架构）研发进展顺利，预计于 2026 年内进入风险试产（risk production）。",
+      "quote": "Also, the development of our 16-angstrom technology is on track, and its risk production is expected in 2026.",
+      "impact": "决定 2027–2028 年 AI GPU/ASIC 客户是否延续台积电独占优势的核心技术节点检验。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "id 0001628280-26-025362 · Item 4"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F A16 2026 风险试产预期",
+          "short_label": "A16节点",
+          "announcement_id": "0001628280-26-025362",
+          "start": "development of our 16-angstrom technology is on track, and its risk production is expected in 2026.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-capex-budget",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-01-15",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "FY2026 资本开支预算跳升至 $520–560 亿（11 月董事会单次核准 $409.3 亿）",
+      "summary": "继 FY2023–FY2025 资本开支分别为 NT$949.8B、NT$956.0B 与 NT$1,272.4B（US$40.90B）后，2026 年 1 月 Q4 业绩发布及 FY2025 Form 20-F 明确 2026 年全年资本预算进一步拉升至 US$52B–$56B。2026 年 5 月/8 月/11 月董事会亦分别核准 $31.28B、$29.44B、$40.93B 长期产能资本拨款，加码 2nm/3nm 及先进封装。",
+      "quote": "Our capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market conditions, may be adjusted later.",
+      "impact": "预示 2027–2028 年先进制程与 CoWoS 产能进入新一轮超大周期投放。",
+      "revisions": [
+        {
+          "date": "2026-01-15",
+          "note": "Q4 2025 业绩发布首次给出 2026 资本预算 $52B–$56B"
+        },
+        {
+          "date": "2026-04-16",
+          "note": "FY2025 20-F 重申 $52B–$56B 预算区间"
+        },
+        {
+          "date": "2026-11-10",
+          "note": "董事会单次核准 $40,926.70M 长期资本拨款（含先进制程、封装及建厂）"
+        }
+      ],
+      "source": {
+        "doc": "FY2025 Form 20-F & 2026-11-10 Board 6-K",
+        "ref": "id 0001628280-26-025362 / 0001046179-26-000797"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 2026 资本预算 $52B–$56B",
+          "short_label": "预算指引",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Our capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        },
+        {
+          "label": "2026-11-10 董事会核准 $40.93B 资本拨款（6-K）",
+          "short_label": "11月拨款",
+          "announcement_id": "0001046179-26-000797",
+          "start": "approved capital appropriations of approximately US$40,926.70 million",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/1110_0001046179-26-000797_6_K_6_K_(Period_2026_11_10).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2025-n2-volume-production",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-04-17",
+      "ddl": "2025-12-31",
+      "original_ddl": "2025-12-31",
+      "title": "2nm（N2）按期于 2025 年进入量产，2026Q3 已贡献 8% 晶圆营收",
+      "summary": "FY2025 Form 20-F 确认 2nm 制程已于 2025 年顺利进入量产；据 2026Q2 与 Q3 Form 6-K Exhibit 99.1 业绩新闻稿，2nm 占晶圆总营收比重已迅速爬坡至 3%（Q2 2026）与 8%（Q3 2026），叠加 3nm 33%、5nm 28%、7nm 10%，7nm 及以下先进制程合计占比高达 79%。",
+      "quote": "Our 2-nanometer technology entered volume production in 2025.",
+      "impact": "GAA 纳米片架构顺利商业化量产，进一步拉大与竞争对手的良率与客户锁定优势。",
+      "source": {
+        "doc": "FY2025 Form 20-F & Q3 2026 Form 6-K",
+        "ref": "id 0001628280-26-025362 / 0001046179-26-000726"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 确认 2nm 于 2025 年量产",
+          "short_label": "N2量产",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Our 2-nanometer technology entered volume production in 2025.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        },
+        {
+          "label": "Q3 2026 6-K 封面索引（Ex 99.1 披露 N2 占 8%）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001046179-26-000726",
+          "start": "2026 Third Quarter Earnings Conference Presentation Material.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/1015_0001046179-26-000726_6_K_6_K_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2025-us-165b-and-fab3",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-03-03",
+      "original_ddl": "2030-12-31",
+      "ddl": "2030-12-31",
+      "title": "在美总投资加码至 $1,650 亿（追加 $1,000 亿建三厂+封装+研发），三厂 2025 年已动工",
+      "summary": "2024 年 4 月宣布亚利桑那三厂（总投 $65B，目标本世纪末投产）；2025 年 3 月 3 日宣布再追加 $1,000 亿（新建 3 座晶圆厂、2 座先进封装设施及大型研发中心），在美总投资规模升至史无前例的 $1,650 亿。FY2025 Form 20-F 确认亚利桑那三厂已于 2025 年动工，且 2026 年增购土地储备。",
+      "quote": "total investment in the U.S. is expected to reach US$165 billion... plans for three new fabrication plants, two advanced packaging facilities and a major R&D team center.",
+      "impact": "美国成为台积电继台湾之外规模最大的先进制程与封装制造基地，但也意味着未来 5–10 年资本开支与折旧结构将显著全球化。",
+      "revisions": [
+        {
+          "date": "2024-04-08",
+          "note": "公布亚利桑那三厂（总投升至 $65B，目标本世纪末投产）"
+        },
+        {
+          "date": "2025-03-03",
+          "note": "宣布追加 $1,000 亿，在美总投资扩至 $1,650 亿"
+        },
+        {
+          "date": "2026-04-16",
+          "note": "FY2025 20-F 确认三厂 2025 年动工，2026 年追加购地"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2025-03-03) & FY2025 Form 20-F",
+        "ref": "id 0001046179-25-000024 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2025-03-03 追加 $1,000 亿至 $1,650 亿（6-K）",
+          "short_label": "$165B扩产",
+          "announcement_id": "0001046179-25-000024",
+          "start": "Expand Its Investment in the United States to US$165 Billion",
+          "end": "major R&D team center",
+          "distance": 629,
+          "file": "公司/台积电/公告/markdown/2025/0303_0001046179-25-000024_6_K_6_K_(Period_2025_03_04).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000024/tsmcexpandinvestmentintheu.htm"
+        },
+        {
+          "label": "FY2025 20-F 确认三厂 2025 动工及 2026 购地",
+          "short_label": "三厂动工",
+          "announcement_id": "0001628280-26-025362",
+          "start": "construction of our third facility commenced in 2025.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-chips-act-funding",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2024-11-15",
+      "announced_date": "2024-04-08",
+      "title": "签署美国《芯片法案》正式资助协议：最高 $66 亿补助 + $50 亿贷款（闭环 PMT）",
+      "summary": "2024 年 4 月 8 日与美国商务部签署非约束性初步条款备忘录（PMT）；2024 年 11 月正式签署《直接资助协议》（Direct Funding Agreement）及贷款担保协议，明确最高 US$6.6B 直接拨款及最高 US$5.0B 政府贷款（需满足里程碑及合规条件，由母公司提供无条件不可撤销担保）。",
+      "quote": "Under this agreement, the DOC agrees to award TSMC Arizona up to US$6.6 billion in direct funding... entitled to draw down up to US$5 billion in government loans.",
+      "impact": "以法定契约形式锁定美国政府对亚利桑那项目的资本补助，部分抵消海外建厂的高额折旧与人力成本溢价。",
+      "source": {
+        "doc": "Form 6-K (2024-04-08) & FY2025 Form 20-F",
+        "ref": "id 0001046179-24-000040 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2024-04-08 CHIPS Act 初步备忘录（6-K）",
+          "short_label": "PMT备忘录",
+          "announcement_id": "0001046179-24-000040",
+          "start": "signed a non-binding preliminary memorandum of terms (PMT) for up to US$6.6 billion",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0408_0001046179-24-000040_6_K_6_K_(Period_2024_04_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000040/a20240408.htm"
+        },
+        {
+          "label": "FY2025 20-F 正式资助及贷款协议确认",
+          "short_label": "正式协议",
+          "announcement_id": "0001628280-26-025362",
+          "start": "entered into a direct funding agreement",
+          "end": "up to US$5 billion in government loans",
+          "distance": 452,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-buyback-3-25m",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2024-06-05",
+      "title": "时隔 16 年重启股票回购：回购 324.9 万股对冲员工限制性股票摊薄",
+      "summary": "2024 年 6 月 5 日董事会批准在台交所回购 3,249,000 股普通股（FY2025 20-F 现金流量表显示实际支出 NT$3,089.2M），为继 2008 年回购后时隔 16 年首次启动库藏股回购，专门用于对冲员工限制性股票奖励（RSA）带来的股本摊薄。同场董事会亦核准约 $17.36B 资本预算。",
+      "quote": "In order to offset the dilution from the increase of outstanding shares due to Employee Restricted Stock Awards (RSAs) issuance, the Board approved a share buyback program for TSMC to buy back 3,249,000 common shares",
+      "impact": "向市场释放极强的股本纪律信号：即便在员工股权激励扩容下仍维持总股本零摊薄。",
+      "source": {
+        "doc": "Form 6-K (2024-06-05) & FY2025 Form 20-F",
+        "ref": "id 0001046179-24-000072 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2024-06-05 回购 324.9 万股公告（6-K）",
+          "short_label": "回购公告",
+          "announcement_id": "0001046179-24-000072",
+          "start": "buy back 3,249,000 common shares on Taiwan Stock Exchange.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0605_0001046179-24-000072_6_K_6_K_(Period_2024_06_05).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000072/tsm-boardx20240605x6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-cc-wei-chairman-ceo",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2024-06-04",
+      "title": "魏哲家全票当选董事长兼 CEO，回归一元领导体制（闭环）",
+      "summary": "2024 年 6 月 4 日股东常会改选董事后，新一届董事会全票推举魏哲家（C.C. Wei）出任董事长兼首席执行官。双首长制顺利收官，魏哲家全面统领 AI 时代先进制程扩产、对美 $1,650 亿与德州 2nm 工厂战略决策。",
+      "quote": "Board of Directors Unanimously Elects Dr. C.C. Wei as Chairman and CEO",
+      "impact": "决策链条进一步缩短，以应对 AI 算力爆发、地缘关税谈判及千亿美元级全球资本开支。",
+      "source": {
+        "doc": "Form 6-K (2024-06-04)",
+        "ref": "id 0001046179-24-000070"
+      },
+      "citations": [
+        {
+          "label": "2024-06-04 魏哲家全票当选董事长兼 CEO（6-K）",
+          "short_label": "董事长就任",
+          "announcement_id": "0001046179-24-000070",
+          "start": "Board of Directors Unanimously Elects Dr. C.C. Wei as Chairman and CEO",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0604_0001046179-24-000070_6_K_6_K_(Period_2024_06_04).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000070/tsm-agmx20240604x6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-hualien-earthquake",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2024-04-18",
+      "announced_date": "2024-04-03",
+      "title": "花莲 7.2 级强震考验产能韧性：10 小时机台复原超 70%、第 3 天全面恢复",
+      "summary": "2024 年 4 月 3 日台湾发生 25 年来最大 7.2 级地震（新竹/龙潭/竹南震度 5 级，台中/台南 4 级）。得益于长期防震演练与工程冗余，台积电全厂机台 10 小时内复原超 70%（Fab 18 等新厂超 80%），并于第 3 天底实现全面恢复。",
+      "quote": "overall tool recovery of our fabs reached more than 70% within 10 hours of the April 3 earthquake, with new fabs such as the Fab 18 facility reaching more than 80%... fully recovered by the end of the third day.",
+      "impact": "向全球客户验证了台湾本土晶圆厂极强的灾备与工程韧性，但亦进一步强化了海外分散产能（美日德）的长期战略诉求。",
+      "source": {
+        "doc": "Form 6-K (2024-04-03 / 2024-04-18)",
+        "ref": "id 0001046179-24-000034 / 0001046179-24-000050"
+      },
+      "citations": [
+        {
+          "label": "2024-04-03 地震首发声明（6-K）",
+          "short_label": "强震声明",
+          "announcement_id": "0001046179-24-000034",
+          "start": "reaching as high as magnitude level 7.2",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0403_0001046179-24-000034_6_K_6_K_(Period_2024_04_03).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000034/a20240403.htm"
+        },
+        {
+          "label": "2024-04-18 震后全面恢复评估（6-K）",
+          "short_label": "复原评估",
+          "announcement_id": "0001046179-24-000050",
+          "start": "overall tool recovery of our fabs reached more than 70%",
+          "end": "end of the third day.",
+          "distance": 183,
+          "file": "公司/台积电/公告/markdown/2024/0418_0001046179-24-000050_6_K_6_K_(Period_2024_04_18).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000050/a20240418.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2023-cycle-trough-to-ai-boom",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "date": "2024-04-18",
+      "title": "FY2023 周期低谷（-4.5%）后迎 AI 爆发，FY2025 营收破 $1,214 亿、毛利率跃至 59.9%",
+      "summary": "经历消费电子去库存低谷后，FY2023 合并营收微降 4.5% 至 NT$2,161.7B（毛利率 54.4%）；随后在 AI 与 3nm 驱动下，FY2024 营收反弹 +33.9% 至 NT$2,894.3B（毛利率 56.1%），FY2025 营收再跃 +31.6% 至 NT$3,809.1B（US$121.4B，毛利率 59.9%、归母净利润 NT$1,697.6B）。2026Q1–Q3 毛利率进一步跃升至 66.2%–67.7% 历史高位。",
+      "quote": "NET REVENUE | 2,161,735.8 | 2,894,307.7 | 3,809,054.3 | $121,423.5",
+      "impact": "盈利能力与定价权在 3nm/2nm 独霸格局下实现代际跃升。",
+      "source": {
+        "doc": "FY2023 & FY2025 Form 20-F",
+        "ref": "id 0001193125-24-099840 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 2023–2025 营收及毛利率对比",
+          "short_label": "三年跃迁",
+          "announcement_id": "0001628280-26-025362",
+          "start": "$2,161,735.8",
+          "end": "$121,423.5",
+          "distance": 24,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-jasm-fab2-delayed",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2024-02-06",
+      "original_ddl": "2024-12-31",
+      "ddl": "2027-12-31",
+      "title": "JASM 熊本二厂：动工由原定 2024 年底延至 2025 年 10 月，仍瞄准 2027 年底运营",
+      "summary": "2024 年 2 月台积电联合索尼、电装与新入股的丰田宣布扩建 JASM 二厂（两厂总投超 $20B，月产能超 10 万片，制程延伸至 6/7nm），原计划 2024 年底前动工、2027 年底前投入运营。FY2025 Form 20-F 披露二厂实际于 2025 年 10 月方正式动工，较原动工计划延后约 10 个月。",
+      "quote": "plans to commence construction of its second fab by the end of 2024... Construction on the second site commenced in October 2025.",
+      "impact": "动工顺延使 2027 年底投产节点面临较紧的建设周期检验，需持续跟踪 2026–2027 年设备迁入进展。",
+      "revisions": [
+        {
+          "date": "2024-02-06",
+          "note": "宣布二厂投资（丰田入股），计划 2024 年底前动工、2027 年底前投产"
+        },
+        {
+          "date": "2025-10",
+          "note": "实际动工启动（见 FY2025 20-F），较原计划晚约 10 个月"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2024-02-06) & FY2025 Form 20-F",
+        "ref": "id 0001046179-24-000012 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2024-02-06 JASM 二厂原计划（6-K）",
+          "short_label": "原计划",
+          "announcement_id": "0001046179-24-000012",
+          "start": "commence construction of its second fab by the end of 2024.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0206_0001046179-24-000012_6_K_6_K_(Period_2024_02_06).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000012/tsm-boardx20240206x6kx2.htm"
+        },
+        {
+          "label": "FY2025 20-F 实际 2025-10 动工",
+          "short_label": "实动工",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Construction on the second site commenced in October 2025.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2023-mark-liu-retire-plan",
+      "type": "commitment",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2023-12-19",
+      "ddl": "2024-06-04",
+      "original_ddl": "2024-06-04",
+      "title": "董事长刘德音宣布不参选下届董事，并将于 2024 年股东会后退休",
+      "summary": "2023 年 12 月 19 日宣布董事长刘德音决定不参与下届董事提名并将于 2024 年股东常会后退休，提名暨公司治理委员会推荐副董事长兼 CEO 魏哲家接任下届董事长。",
+      "quote": "Chairman Dr. Mark Liu has decided not to seek the nomination of TSMC board membership for the next term and will retire from the Company...",
+      "impact": "再次以提前半年透明公告完成高层换届，避免战略空窗期。",
+      "source": {
+        "doc": "Form 6-K (2023-12-19)",
+        "ref": "id 0001046179-23-000033"
+      },
+      "citations": [
+        {
+          "label": "2023-12-19 刘德音宣布退休（6-K）",
+          "short_label": "刘退休预告",
+          "announcement_id": "0001046179-23-000033",
+          "start": "Mark Liu has decided not to seek the nomination of TSMC board membership for the next term",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2023/1219_0001046179-23-000033_6_K_6_K_(Period_2023_12_19).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617923000033/tsmcannouncesdrmarkliunott.htm"
+        },
+        {
+          "label": "2024-06-04 魏哲家接任确认（6-K）",
+          "short_label": "魏接任",
+          "announcement_id": "0001046179-24-000070",
+          "start": "Unanimously Elects Dr. C.C. Wei as Chairman and CEO",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0604_0001046179-24-000070_6_K_6_K_(Period_2024_06_04).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000070/tsm-agmx20240604x6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2023-esmc-dresden-jv",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2023-08-08",
+      "original_ddl": "2027-12-31",
+      "ddl": "2027-12-31",
+      "title": "德累斯顿 ESMC 欧洲合资厂（总投超 €10B、德国补贴 €5B），目标 2027 年底投产",
+      "summary": "2023 年 8 月携手博世、英飞凌、恩智浦成立德国 ESMC 合资厂（台积电持股 70%，三家各 10%），规划月产 4 万片 28/22nm 及 16/12nm FinFET 晶圆；2024 年 8 月破土动工，2024 年 12 月签署《欧洲芯片法案》最高 €5B 国家援助协议，目标 2027 年底投产。",
+      "quote": "ESMC aims to begin construction of the fab in the second half of 2024 with production targeted to begin by the end of 2027.",
+      "impact": "填补台积电欧洲本土先进车规/工业制造空白，显著分散单区域供应链风险。",
+      "revisions": [
+        {
+          "date": "2023-08-08",
+          "note": "公告合资设立 ESMC，目标 2H24 动工、2027 年底投产"
+        },
+        {
+          "date": "2024-08-20",
+          "note": "德累斯顿如期破土动工（欧盟主席与德国总理出席）"
+        },
+        {
+          "date": "2024-12",
+          "note": "与德国联邦政府签署最高 €50 亿国家补贴协议（见 FY2025 20-F）"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2023-08-08 / 2024-08-20) & FY2025 Form 20-F",
+        "ref": "id 0001628280-23-027976 / 0001046179-24-000097"
+      },
+      "citations": [
+        {
+          "label": "2023-08-08 ESMC 合资与 2027 目标（6-K）",
+          "short_label": "ESMC立项",
+          "announcement_id": "0001628280-23-027976",
+          "start": "production targeted to begin by the end of 2027.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2023/0808_0001628280-23-027976_6_K_6_K_(Period_2023_08_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828023027976/tsm-boardx20230808x6kx2.htm"
+        },
+        {
+          "label": "2024-08-20 破土动工（6-K）",
+          "short_label": "如期动工",
+          "announcement_id": "0001046179-24-000097",
+          "start": "ESMC Breaks Ground on Dresden Fab",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0820_0001046179-24-000097_6_K_6_K_(Period_2024_08_20).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000097/esmcbreaksgroundondresdenf.htm"
+        },
+        {
+          "label": "FY2025 20-F 获德国最高 €5B 补助",
+          "short_label": "€5B补贴",
+          "announcement_id": "0001628280-26-025362",
+          "start": "receipt of up to EUR5 billion state aid under the European Chips Act",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2022-hpc-overtakes-smartphone",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "date": "2022-12-31",
+      "title": "历史性收入结构拐点：HPC 占比 41% 首超智能手机（39%），2025 年拉大至 58% vs 29%",
+      "summary": "FY2022 Form 20-F 证实台积电第一大平台易主：高性能计算（HPC）营收同比激增 59% 至 NT$932.4B（占比由 37% 升至 41%），首次超过智能手机（NT$888.9B，39%）。至 FY2025，HPC 营收已飙升至 NT$2,192.9B（占比 58%），而智能手机降至 29%；北美客户占比同步升至 75%，第二大客户占比由 11%（2023）升至 17%（2025）。",
+      "quote": "High Performance Computing | 932,384 | 41% | Smartphone | 888,879 | 39%",
+      "impact": "驱动台积电从“苹果手机周期股”彻底跃迁为“全球 AI 算力基础设施卖水人”。",
+      "source": {
+        "doc": "FY2022 & FY2025 Form 20-F",
+        "ref": "id 0001193125-23-107214 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "FY2022 20-F HPC 首超智能手机（41% vs 39%）",
+          "short_label": "FY22结构",
+          "announcement_id": "0001193125-23-107214",
+          "start": "932,384",
+          "end": "888,879",
+          "distance": 33,
+          "file": "公司/台积电/公告/markdown/2023/0420_0001193125-23-107214_20_F_20_F_FORM_20_F_((Period_2022_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312523107214/d428519d20f.htm"
+        },
+        {
+          "label": "FY2025 20-F HPC 升至 58% vs 手机 29%",
+          "short_label": "FY25结构",
+          "announcement_id": "0001628280-26-025362",
+          "start": "2,192,931 58%",
+          "end": "1,110,816 29%",
+          "distance": 32,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2022-arizona-fab2-delayed",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2022-12-06",
+      "original_ddl": "2026-12-31",
+      "ddl": "2028-12-31",
+      "title": "亚利桑那二厂：原定 2026 年投产 3nm，升级至含 2nm 后顺延两年至 2028 年",
+      "summary": "2022 年 12 月宣布动工兴建亚利桑那二厂（两厂总投升至约 $40B），原承诺二厂 2026 年量产 3nm；2024 年 4 月将二厂技术路线升级为叠加下一代 2nm nanosheet 制程，并将量产时间推迟两年至 2028 年。FY2025 20-F 显示二厂仍在建设中。",
+      "quote": "second fab which is scheduled to begin production of 3nm process technology in 2026... revised: 2nm process technology with next-generation nanosheet transistors in addition to the previously announced 3nm technology, with production beginning in 2028.",
+      "impact": "反映海外先进制程厂在人力、设备与技术升级权衡下的实际爬坡节奏慢于早期政治时间表。",
+      "revisions": [
+        {
+          "date": "2022-12-06",
+          "note": "动工二厂，原定 2026 年投产 3nm（两厂总投 $40B）"
+        },
+        {
+          "date": "2024-04-08",
+          "note": "升级叠加 2nm nanosheet 制程，投产 DDL 顺延两年至 2028 年"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2022-12-06 / 2024-04-08)",
+        "ref": "id 0001564590-22-039051 / 0001046179-24-000040"
+      },
+      "citations": [
+        {
+          "label": "2022-12-06 原承诺 2026 投产 3nm（6-K）",
+          "short_label": "原定2026",
+          "announcement_id": "0001564590-22-039051",
+          "start": "started the construction of a second fab which is scheduled to begin production of 3nm process technology in 2026.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2022/1206_0001564590-22-039051_6_K_6_K_(Period_2022_12_06).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022039051/tsm-6k_20221206.htm"
+        },
+        {
+          "label": "2024-04-08 升级含 2nm 顺延至 2028（6-K）",
+          "short_label": "延至2028",
+          "announcement_id": "0001046179-24-000040",
+          "start": "2nm process technology with next-generation nanosheet transistors",
+          "end": "beginning in 2028.",
+          "distance": 62,
+          "file": "公司/台积电/公告/markdown/2024/0408_0001046179-24-000040_6_K_6_K_(Period_2024_04_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000040/a20240408.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2022-arizona-bonds-8b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2022-04-22",
+      "announced_date": "2021-10-25",
+      "title": "TSMC Arizona 两轮发行无担保美元优先债合计 $80 亿，锁定低息长期资金",
+      "summary": "在美联储加息周期前夕，全资子公司 TSMC Arizona 于 2021 年 10 月 25 日完成发行 US$4.5B 无担保美元优先债，随后于 2022 年 4 月 22 日再次完成 US$3.5B 美元债发行，两轮合计募资 US$8.0B。",
+      "quote": "Completion of Offering of US$4.5 Billion of Senior Unsecured Notes... Completion of Offering of US$3.5 Billion of Senior Unsecured Notes.",
+      "impact": "在利率历史低位窗口锁定长期美元债务资金，匹配美国厂长期资本开支久期。",
+      "source": {
+        "doc": "Form 6-K (2021-10-25 / 2022-04-22)",
+        "ref": "id 0001193125-21-306139 / 0001193125-22-114126"
+      },
+      "citations": [
+        {
+          "label": "2021-10-25 完成 $4.5B 美元债（6-K）",
+          "short_label": "$4.5B债",
+          "announcement_id": "0001193125-21-306139",
+          "start": "Completion of Offering of US$4.5 Billion of Senior Unsecured Notes",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2021/1025_0001193125-21-306139_6_K_6_K_FORM_6_K_((Period_2021_10_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312521306139/d199969d6k.htm"
+        },
+        {
+          "label": "2022-04-22 完成 $3.5B 美元债（6-K）",
+          "short_label": "$3.5B债",
+          "announcement_id": "0001193125-22-114126",
+          "start": "Completion of Offering of US$3.5 Billion of Senior Unsecured Notes",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2022/0422_0001193125-22-114126_6_K_6_K_FORM_6_K_((Period_2022_04_22)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312522114126/d336046d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2021-jasm-kumamoto-fab1",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2021-11-09",
+      "ddl": "2024-12-31",
+      "original_ddl": "2024-12-31",
+      "title": "携手索尼/电装设日本熊本 JASM 一厂，2024 年 12 月按期实现量产",
+      "summary": "2021 年 11 月联合索尼半导体宣布设立日本熊本晶圆厂（JASM / Fab 23）；2022 年 2 月电装（DENSO）入股。2022 年 4 月动工，2024 年 12 月如期进入量产（FY2025 Form 20-F 确认），成为台积电海外执行速度最快的标杆厂区。",
+      "quote": "Construction on the site commenced in April 2022 and volume production commenced in December 2024.",
+      "impact": "强化日本车用与图像传感器供应链绑定，并奠定后续 JASM 二厂及索尼新 CIS 合资厂基础。",
+      "source": {
+        "doc": "Form 6-K (2021-11-09 / 2022-02-15) & FY2025 Form 20-F",
+        "ref": "id 0001564590-21-055424 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2021-11-09 熊本厂与索尼合作（6-K）",
+          "short_label": "JASM首宣",
+          "announcement_id": "0001564590-21-055424",
+          "start": "TSMC to Build Specialty Technology Fab in Japan with Sony Semiconductor Solutions",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2021/1109_0001564590-21-055424_6_K_6_K_(Period_2021_11_09).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000156459021055424/tsm-6k_20211109.htm"
+        },
+        {
+          "label": "2022-02-15 电装入股 JASM（6-K）",
+          "short_label": "DENSO入股",
+          "announcement_id": "0001564590-22-005084",
+          "start": "DENSO to Take Minority Stake in JASM",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2022/0215_0001564590-22-005084_6_K_6_K_(Period_2022_02_15).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000156459022005084/tsm-6k_20220215.htm"
+        },
+        {
+          "label": "FY2025 20-F 确认 2024-12 量产",
+          "short_label": "按期量产",
+          "announcement_id": "0001628280-26-025362",
+          "start": "commenced in April 2022 and volume production commenced in December 2024.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2020-huawei-export-controls",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2020-09-15",
+      "title": "美国升级对华为出口管制，台积电自 2020-09-15 起停止向华为出货",
+      "summary": "FY2020 Form 20-F 披露：2020 年美国政府收紧对华为及其关联方的出口管制措施（扩大受美国出口管制管辖物项的许可要求）。为遵循相关法规，台积电自 2020 年 9 月 15 日起停止向华为出货产品。虽然短期损失核心大客户订单，但随后被苹果、AMD、英伟达等北美客户迅速填补。",
+      "quote": "To comply with relevant laws and regulations, we have discontinued shipment of products to Huawei since September 15, 2020.",
+      "impact": "地缘出口管制首次实质性重塑台积电客户结构：中国大陆营收占比随后降至约 9%–12%，北美占比升至 2025 年的 75%。",
+      "source": {
+        "doc": "FY2020 Form 20-F",
+        "ref": "id 0001193125-21-118512 · Risk Factors"
+      },
+      "citations": [
+        {
+          "label": "FY2020 20-F 华为出口管制与停供披露",
+          "short_label": "FY20 20-F",
+          "announcement_id": "0001193125-21-118512",
+          "start": "tightened its export control measures against Huawei Technology",
+          "end": "since September 15, 2020.",
+          "distance": 236,
+          "file": "公司/台积电/公告/markdown/2021/0416_0001193125-21-118512_20_F_20_F_FORM_20_F_((Period_2020_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312521118512/d94821d20f.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2020-arizona-fab1",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2020-05-15",
+      "ddl": "2024-12-31",
+      "original_ddl": "2024-12-31",
+      "title": "亚利桑那 Fab 21 一厂公布并实现 2024 年底高量产（期间一度下修至 1H25）",
+      "summary": "2020 年 5 月宣布拟投 $12B 在美建 5nm 厂（月产能 2 万片），目标 2024 年投产；2022 年 12 月升级为 N4 并维持 2024 年预期；2024 年 4 月一度将量产口径调整至 2025 年上半年；最终 FY2025 Form 20-F 确认一厂已于 2024 年底成功进入高量产，兑现原承诺且优于修订指引。",
+      "quote": "Our first facility successfully entered high volume production at the end of 2024.",
+      "impact": "里程碑式打破“美国无法量产先进制程晶圆”的质疑，为后续扩产至 $1,650 亿与德州建厂建立样板。",
+      "revisions": [
+        {
+          "date": "2020-05-15",
+          "note": "首宣亚利桑那 5nm 一厂（$12B），目标 2024 年投产"
+        },
+        {
+          "date": "2022-12-06",
+          "note": "制程升级至 N4，维持 2024 年投产预期"
+        },
+        {
+          "date": "2024-04-08",
+          "note": "受施工进度调整影响，修订为 2025 年上半年投产"
+        },
+        {
+          "date": "2026-04-16",
+          "note": "FY2025 20-F 确认已于 2024 年底成功实现高量产（达标且优于 1H25 修订指引）"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2020-05-15 / 2024-04-08) & FY2025 Form 20-F",
+        "ref": "id 0001564590-20-025607 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2020-05-15 亚利桑那 $12B 计划（6-K）",
+          "short_label": "AZ首宣",
+          "announcement_id": "0001564590-20-025607",
+          "start": "Construction is planned to start in 2021 with production targeted to begin in 2024.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2020/0515_0001564590-20-025607_6_K_6_K_(Period_2020_05_15).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000156459020025607/tsm-6k_20200514.htm"
+        },
+        {
+          "label": "2024-04-08 修订为 1H25（6-K）",
+          "short_label": "修1H25",
+          "announcement_id": "0001046179-24-000040",
+          "start": "first fab is on track to begin production leveraging 4nm technology in first half of 2025.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2024/0408_0001046179-24-000040_6_K_6_K_(Period_2024_04_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000040/a20240408.htm"
+        },
+        {
+          "label": "FY2025 20-F 确认 2024 年底高量产",
+          "short_label": "如期量产",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Our first facility successfully entered high volume production at the end of 2024.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2019-globalfoundries-settlement",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2019-10-29",
+      "announced_date": "2019-10-01",
+      "title": "美德新三地起诉格芯 25 项专利侵权后，28 天火速达成全球交互授权和解",
+      "summary": "继格芯（GlobalFoundries）发起专利战后，2019 年 10 月 1 日台积电在美国、德国、新加坡同步起诉格芯侵犯 25 项专利以捍卫技术领导地位；仅 28 天后的 10 月 29 日，双方宣布撤销所有涉己及涉客户诉讼，签署覆盖现有及未来十年新申请半导体专利的终身交互授权协议。",
+      "quote": "dismissing all litigation between them as well as those that involve any of their customers. The companies have agreed to a broad life-of-patents cross-license...",
+      "impact": "迅速消除客户供应链诉讼顾虑，巩固先进制程生态稳定性与专利自由运营权。",
+      "source": {
+        "doc": "Form 6-K (2019-10-01 / 2019-10-29)",
+        "ref": "id 0001564590-19-035985 / 0001564590-19-038179"
+      },
+      "citations": [
+        {
+          "label": "2019-10-01 起诉格芯 25 项专利（6-K）",
+          "short_label": "GF起诉",
+          "announcement_id": "0001564590-19-035985",
+          "start": "TSMC Files Complaints Against GlobalFoundries in U.S., Germany and Singapore",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2019/1001_0001564590-19-035985_6_K_6_K_(Period_2019_10_01).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000156459019035985/tsm-6k_20191001.htm"
+        },
+        {
+          "label": "2019-10-29 全球交互授权和解（6-K）",
+          "short_label": "GF和解",
+          "announcement_id": "0001564590-19-038179",
+          "start": "agreed to a broad life-of-patents cross-license",
+          "end": "freedom to operate",
+          "distance": 221,
+          "file": "公司/台积电/公告/markdown/2019/1029_0001564590-19-038179_6_K_6_K_(Period_2019_10_29).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000156459019038179/tsm-6k_20191028.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2019-cfo-wendell-huang",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2019-07-02",
+      "title": "财务长交替：黄仁昭（Wendell Huang）接任 CFO 暨发言人",
+      "summary": "2019 年 7 月 2 日宣布完成 8 月正式任命程序后，副财务长黄仁昭（Wendell Huang）接替何丽梅担任公司首席财务官（CFO）暨发言人，直至 2026 年仍作为核心高管主持季度法说、资本配置及全球发债与资本注入。",
+      "quote": "TSMC Deputy Chief Financial Officer Wendell Huang will be appointed Chief Financial Officer and Spokesperson",
+      "impact": "保障了过去七年跨美日德多地建厂、大规模美元债发行及按季派息政策的财务连续性。",
+      "source": {
+        "doc": "Form 6-K (2019-07-02)",
+        "ref": "id 0001193125-19-187592"
+      },
+      "citations": [
+        {
+          "label": "2019-07-02 更换 CFO 公告（6-K）",
+          "short_label": "CFO变更",
+          "announcement_id": "0001193125-19-187592",
+          "start": "Deputy Chief Financial Officer Wendell Huang will be appointed Chief Financial Officer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2019/0702_0001193125-19-187592_6_K_6_K_FORM_6_K_((Period_2019_07_01)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312519187592/d754192d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2019-quarterly-dividend-start",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2019-06-05",
+      "title": "开启按季现金分红制度：由起跳 NT$2.0/季攀升至 2026Q3 的 NT$9.0/季",
+      "summary": "2019 年 6 月 5 日董事会首次批准 2019Q1 按季现金股息 NT$2.0/股，标志着台积电从年度派息正式步入稳定递增的季度派息时代。FY2025 现金股息流出达 NT$466.8B（US$14.88B）；2026Q1–Q2 为 NT$7.0/股，2026 年 11 月董事会已将 Q3 2026 季度股息上调至 NT$9.0/股（年化 NT$36，较 2019 年起跳翻 4.5 倍），并新增外资可选美元领息。",
+      "quote": "Board of Directors Approve NT$2 Cash Dividend for 2019 Q1... Approved the distribution of a NT$9.0 per share cash dividend for the third quarter of 2026.",
+      "impact": "构建全球科技股中最稀缺的“高成长+高自由现金流+持续递增股息”股东回报模型。",
+      "source": {
+        "doc": "Form 6-K (2019-06-05 / 2026-11-10)",
+        "ref": "id 0001193125-19-165499 / 0001046179-26-000797"
+      },
+      "citations": [
+        {
+          "label": "2019-06-05 首次季度派息 NT$2（6-K）",
+          "short_label": "首季派息",
+          "announcement_id": "0001193125-19-165499",
+          "start": "Board of Directors Approve NT$2 Cash Dividend for 2019 Q1",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2019/0605_0001193125-19-165499_6_K_6_K_FORM_6_K_((Period_2019_06_05)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312519165499/d573049d6k.htm"
+        },
+        {
+          "label": "2026-11-10 2026Q3 派息上调至 NT$9（6-K）",
+          "short_label": "升至NT$9",
+          "announcement_id": "0001046179-26-000797",
+          "start": "Approved the distribution of a NT$9.0 per share cash dividend for the third quarter of 2026",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/1110_0001046179-26-000797_6_K_6_K_(Period_2026_11_10).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2018-computer-virus-incident",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2018-08-06",
+      "title": "机台电脑病毒停摆事件：预估影响 2018Q3 营收约 3%、毛利率 1 个百分点",
+      "summary": "2018 年 8 月 3 日晚间台积电台湾厂区部分电脑系统与晶圆厂机台感染病毒导致产线停摆。8 月 5 日公告约 80% 受影响机台已恢复、预计 8 月 6 日全面复工，预估导致 2018Q3 出货延误、营收影响约 3%、毛利率影响约 1 个百分点，但延误订单预计可于 Q4 补回。",
+      "quote": "We estimate the impact to third quarter revenue to be about three percent, and impact to gross margin to be about one percentage point.",
+      "impact": "凸显先进晶圆厂高度自动化下的网络安全单点风险，促使公司大幅升级产线内网隔离与资安防护体系。",
+      "source": {
+        "doc": "Form 6-K (2018-08-06)",
+        "ref": "id 0001193125-18-238914"
+      },
+      "citations": [
+        {
+          "label": "2018-08-06 病毒事件影响公告（6-K）",
+          "short_label": "病毒公告",
+          "announcement_id": "0001193125-18-238914",
+          "start": "estimate the impact to third quarter revenue to be about three percent",
+          "end": "one percentage point.",
+          "distance": 32,
+          "file": "公司/台积电/公告/markdown/2018/0806_0001193125-18-238914_6_K_6_K_FORM_6_K_((Period_2018_08_05)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312518238914/d590392d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2018-dual-leadership-transition",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2018-06-05",
+      "title": "刘德音当选董事长、魏哲家当选 CEO 兼副董事长，创始人交接闭环",
+      "summary": "2018 年 6 月 5 日股东常会通过每股 NT$8 现金股息并改选董事，随后董事会选举刘德音担任董事长、魏哲家担任总裁/CEO 兼副董事长。自此进入持续 6 年的“刘魏双首长制”时期，台积电成功跨越 7nm/5nm/3nm 代际并建立全球制造版图。",
+      "quote": "Board of Directors Elect Mark Liu as Chairman and C.C. Wei as CEO and Vice Chairman",
+      "impact": "完成对 2017-10-02 接班承诺的治理闭环，机构化管理体系经受住周期与地缘考验。",
+      "source": {
+        "doc": "Form 6-K (2018-06-05)",
+        "ref": "id 0001193125-18-183880"
+      },
+      "citations": [
+        {
+          "label": "2018-06-05 刘德音与魏哲家当选公告（6-K）",
+          "short_label": "双首长就任",
+          "announcement_id": "0001193125-18-183880",
+          "start": "Elect Mark Liu as Chairman and C.C. Wei as CEO and Vice Chairman",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2018/0605_0001193125-18-183880_6_K_6_K_FORM_6_K_((Period_2018_06_05)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312518183880/d591724d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2017-morris-chang-retire-plan",
+      "type": "commitment",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2017-10-02",
+      "ddl": "2018-06-05",
+      "original_ddl": "2018-06-05",
+      "title": "创始人张忠谋宣布 2018 年 6 月退休，确立“双首长制”接班方案",
+      "summary": "2017 年 10 月 2 日董事长张忠谋宣布将在 2018 年股东常会后正式退休、不再参选董事；未来由刘德音（Mark Liu）出任董事长领导董事会，魏哲家（C.C. Wei）出任 CEO 负责经营，开启双首长平行领导架构。",
+      "quote": "I will retire from the Company immediately after the Annual Shareholders Meeting in early June, 2018... Future dual leadership will be Mark Liu as Chairman and C.C. Wei as CEO.",
+      "impact": "提前 8 个月透明预告接班蓝图，实现跨国半导体巨头最平稳的创始人退场。",
+      "source": {
+        "doc": "Form 6-K (2017-10-02)",
+        "ref": "id 0001193125-17-300211"
+      },
+      "citations": [
+        {
+          "label": "2017-10-02 张忠谋退休公告（6-K）",
+          "short_label": "退休预告",
+          "announcement_id": "0001193125-17-300211",
+          "start": "Dr. Morris Chang announces retirement in June 2018.",
+          "end": "C.C. Wei as CEO.",
+          "distance": 46,
+          "file": "公司/台积电/公告/markdown/2017/1002_0001193125-17-300211_6_K_6_K_FORM_6_K_((Period_2017_10_02)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312517300211/d465173d6k.htm"
+        },
+        {
+          "label": "2018-06-05 股东会及董事会确认交接（6-K）",
+          "short_label": "如期交接",
+          "announcement_id": "0001193125-18-183880",
+          "start": "Elect Mark Liu as Chairman and C.C. Wei as CEO and Vice Chairman",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2018/0605_0001193125-18-183880_6_K_6_K_FORM_6_K_((Period_2018_06_05)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312518183880/d591724d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2016-nanjing-fab16",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2016-03-28",
+      "ddl": "2018-12-31",
+      "original_ddl": "2018-12-31",
+      "title": "签约投建南京 12 吋晶圆厂（Fab 16），2018 年 4 月顺利实现商转量产",
+      "summary": "2016 年 3 月 28 日与南京市政府签署 12 吋晶圆厂投资协议，随后于 2018 年 4 月实现商业量产（FY2025 Form 20-F 确认），服务中国大陆及全球成熟/FinFET 客户需求。",
+      "quote": "the Company and the municipal government of Nanjing, China have signed an investment agreement... commenced commercial production in April 2018.",
+      "impact": "构建了台积电在中国大陆唯一一座 12 吋先进/成熟逻辑厂基地。",
+      "source": {
+        "doc": "Form 6-K (2016-03-28) & FY2025 Form 20-F",
+        "ref": "id 0001193125-16-518746 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2016-03-28 南京厂投资协议（6-K）",
+          "short_label": "南京签约",
+          "announcement_id": "0001193125-16-518746",
+          "start": "TSMC and Nanjing Sign 12-inch Fab Investment Agreement",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2016/0328_0001193125-16-518746_6_K_6_K_FORM_6_K_((Period_2016_03_28)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312516518746/d165261d6k.htm"
+        },
+        {
+          "label": "FY2025 20-F 确认 2018-04 商转",
+          "short_label": "商转确认",
+          "announcement_id": "0001628280-26-025362",
+          "start": "commenced commercial production in April 2018.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2026/0416_0001628280-26-025362_20_F_20_F_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2015-exit-led-solar",
+      "type": "fact",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "date": "2015-08-25",
+      "announced_date": "2015-01-09",
+      "title": "剥离固态照明并关停太阳能业务，彻底聚焦纯晶圆代工主业",
+      "summary": "2015 年 1 月同意将台积电固态照明（TSMC SSL）94% 股权出售给晶元光电（Epistar）；2015 年 8 月 25 日宣布全资子公司台积电太阳能（TSMC Solar）于月底停止制造运营，果断结束非核心多元化尝试。",
+      "quote": "TSMC Solar, its 100% owned subsidiary, will cease manufacturing operations at the end of August 2015",
+      "impact": "及时止损并集中全部资本与工程资源投入先进逻辑制程与 CoWoS 先进封装。",
+      "source": {
+        "doc": "Form 6-K (2015-01-09 / 2015-08-25)",
+        "ref": "id 0001193125-15-005611 / 0001193125-15-300778"
+      },
+      "citations": [
+        {
+          "label": "2015-01-09 出售 TSMC SSL 94% 股权（6-K）",
+          "short_label": "售LED",
+          "announcement_id": "0001193125-15-005611",
+          "start": "Epistar to Buy 94% of TSMC SSL from TSMC and Subsidiary",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2015/0109_0001193125-15-005611_6_K_6_K_FORM_6_K_((Period_2015_01_09)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312515005611/d849811d6k.htm"
+        },
+        {
+          "label": "2015-08-25 关停太阳能制造（6-K）",
+          "short_label": "停光伏",
+          "announcement_id": "0001193125-15-300778",
+          "start": "TSMC to Cease Solar Manufacturing Operations",
+          "end": "end of August 2015",
+          "distance": 138,
+          "file": "公司/台积电/公告/markdown/2015/0825_0001193125-15-300778_6_K_6_K_FORM_6_K_((Period_2015_08_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312515300778/d53668d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2012-asml-euv-co-investment",
+      "type": "fact",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "date": "2012-08-06",
+      "title": "加入 ASML 共同投资计划：€8.38 亿入股 5% + €2.76 亿联合研发 EUV",
+      "summary": "2012 年 8 月台积电宣布加入 ASML 客户共同投资计划，斥资 €8.38 亿认购 ASML 5% 股权，并在五年内另投入 €2.76 亿用于极紫外光刻（EUV）及 450mm 光刻技术研发。",
+      "quote": "an investment amount of €838 million in ASML to acquire a 5% of its equity; and to commit €276 million, spread over 5 years, to ASML's research and development programs.",
+      "impact": "前瞻性锁定了全球 EUV 光刻机核心供应生态，是台积电随后在 7nm+/5nm/3nm/2nm 全面领跑英特尔与三星的技术原点。",
+      "source": {
+        "doc": "Form 6-K (2012-08-06)",
+        "ref": "id 0001193125-12-336109"
+      },
+      "citations": [
+        {
+          "label": "2012-08-06 ASML 共同投资公告（6-K）",
+          "short_label": "ASML合作",
+          "announcement_id": "0001193125-12-336109",
+          "start": "joined ASML Holding N.V. Customer Co-Investment Program",
+          "end": "5% of its equity",
+          "distance": 270,
+          "file": "公司/台积电/公告/markdown/2012/0806_0001193125-12-336109_6_K_6_K_FORM_6_K_((Period_2012_08_06)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000119312512336109/d392437d6k.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2009-smic-litigation-resolved",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2009-11-09",
+      "announced_date": "2004-08-20",
+      "title": "中芯国际专利与商业秘密五年诉讼终局胜诉和解（获赔 $3.35 亿现金 + 约 8% 股权）",
+      "summary": "2004 年 8 月台积电起诉中芯国际（SMIC）侵犯专利及窃取商业秘密；2005 年 1 月首次达成 $1.75 亿现金及交互授权和解。2006 年 8 月台积电再诉中芯国际违反和解协议及窃密；2009 年 11 月加州陪审团裁定中芯国际违约且窃密后达成终局和解，除此前已付 $1.35 亿外，中芯国际另付现金 $2 亿并拟增发 1,789,493,218 股（约 8% 股权）予台积电。",
+      "quote": "SMIC has agreed to make cash payments to TSMC totaling US$200 million, which are in addition to the US$135 million previously paid to TSMC under the 2005 settlement agreement, and... issue to TSMC a total of 1,789,493,218 common shares of SMIC (representing about 8% of SMIC's total shares).",
+      "impact": "确立了台积电在全球晶圆代工行业的知识产权护城河与威慑力，完成长达五年的重大跨国诉讼闭环。",
+      "source": {
+        "doc": "Form 6-K (2004–2006) & FY2009 Form 20-F",
+        "ref": "id 0001145549-04-001104 / 0000950123-10-034985"
+      },
+      "citations": [
+        {
+          "label": "2004-08-20 起诉中芯国际（6-K）",
+          "short_label": "04起诉",
+          "announcement_id": "0001145549-04-001104",
+          "start": "TSMC Filed a Complaint Against SMIC for Patent Infringement",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2004/0820_0001145549-04-001104_6_K_6_K_TAIWAN_SEMICONDUCTOR_MANUFACTURING_C.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000114554904001104/u99216e6vk.htm"
+        },
+        {
+          "label": "2005-01-31 首次和解 $175M（6-K）",
+          "short_label": "05和解",
+          "announcement_id": "0001145549-05-000134",
+          "start": "Terms Include US$175 Million Cash Payment and Patent Cross License",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2005/0131_0001145549-05-000134_6_K_6_K_TSMC_FORM_6_K_((Period_2005_01_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000114554905000134/u99511e6vk.htm"
+        },
+        {
+          "label": "2006-08-28 再诉违约（6-K）",
+          "short_label": "06再诉",
+          "announcement_id": "0001145549-06-001236",
+          "start": "against SMIC for Breach of Settlement Agreement and Trade Secret Misappropriation",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2006/0828_0001145549-06-001236_6_K_6_K_TAIWAN_SEMICONDUCTOR_MANUFACTURING_C.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000114554906001236/h00730e6vk.htm"
+        },
+        {
+          "label": "FY2009 20-F 终局和解条款",
+          "short_label": "09终局",
+          "announcement_id": "0000950123-10-034985",
+          "start": "ruled in favor of TSMC and dismissed SMIC’s lawsuit. On November 4, 2009",
+          "end": "1,789,493,218 common shares of SMIC",
+          "distance": 673,
+          "file": "公司/台积电/公告/markdown/2010/0415_0000950123-10-034985_20_F_20_F_FORM_20_F_((Period_2009_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000095012310034985/h04138e20vf.htm"
+        }
+      ]
+    },
+    {
+      "id": "tsm-2009-morris-chang-returns-ceo",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2009-06-12",
+      "title": "金融危机后创始人张忠谋重返出任 CEO",
+      "summary": "据 FY2009 Form 20-F 记载，台积电创始人兼董事长张忠谋（Morris Chang）于 2009 年 6 月 12 日正式重新兼任公司首席执行官（CEO）。回归后大幅加码 28nm 资本开支并重塑研发与客户关系，奠定了后续十年击败竞争对手、独揽苹果及先进制程订单的战略格局。",
+      "quote": "had re-assumed his role as our Chief Executive Officer effective June 12, 2009.",
+      "impact": "台积电史上最关键的一次领导力纠偏与战略加速转折点。",
+      "source": {
+        "doc": "FY2009 Form 20-F",
+        "ref": "id 0000950123-10-034985 · Directors & Senior Management"
+      },
+      "citations": [
+        {
+          "label": "FY2009 20-F 张忠谋 2009-06-12 回任 CEO",
+          "short_label": "FY09 20-F",
+          "announcement_id": "0000950123-10-034985",
+          "start": "re-assumed his role as our Chief Executive Officer effective June 12, 2009.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/台积电/公告/markdown/2010/0415_0000950123-10-034985_20_F_20_F_FORM_20_F_((Period_2009_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1046179/000095012310034985/h04138e20vf.htm"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name_zh": "台积电",
+  "name_hans": "台积电",
+  "name_en": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "code": "TSM",
+  "exchange": "NYSE",
+  "sec_cik": "0001046179",
+  "industry": "全球先进制程晶圆代工龙头（FinFET/GAA/CoWoS）",
+  "website": "https://www.tsmc.com",
+  "ir_page": "https://www.tsmc.com",
+  "notes": "美股外国私人发行人（FPI，TSM.US / NYSE；台股 TWSE: 2330）。SEC EDGAR CIK=0001046179。本仓收录 2002-01-25 至今的 1,376 份 SEC 申报文件（Form 20-F / 6-K / 6-K/A），保留英文原文。",
+  "aliases": [
+    "台积电",
+    "TSM",
+    "TSM.US",
+    "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+  ]
+}

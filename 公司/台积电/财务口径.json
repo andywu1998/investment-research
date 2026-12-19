@@ -1,0 +1,95 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 Form 20-F 与 Form 6-K（Exhibit 99.1），单位亿美元（USD 100M，采用各期官方便利折算或季度美元口径）。台积电本位币为新台币（NT$），各期原始新台币金额与折算汇率均列于 sources 与 comparability 中。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2020": 476.943,
+    "FY2021": 572.248,
+    "FY2022": 736.704,
+    "FY2023": 705.988,
+    "FY2024": 882.68,
+    "FY2025": 1214.235,
+    "Q4 2025": 337.3,
+    "Q1 2026": 359.0,
+    "Q2 2026": 402.0,
+    "Q3 2026": 467.2
+  },
+  "ttm": {
+    "formula": "Q4 2025 + Q1 2026 + Q2 2026 + Q3 2026（四期官方 6-K Exhibit 99.1 季报美元营收之和）",
+    "components": [
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+    ]
+  },
+  "sources": {
+    "FY2020": {
+      "value_million_ntd": 1339254.8,
+      "value_million_usd": 47694.3,
+      "fx_rate": 28.08,
+      "accession_number": "0001193125-21-118512",
+      "where": "FY2020 Form 20-F (2021-04-16) · Consolidated Statements of Profit or Loss (Note 3: US$1=NT$28.08 as of Dec 31, 2020)"
+    },
+    "FY2021": {
+      "value_million_ntd": 1587415.0,
+      "value_million_usd": 57224.8,
+      "fx_rate": 27.74,
+      "accession_number": "0001193125-22-104891",
+      "where": "FY2021 Form 20-F (2022-04-14) · Consolidated Statements of Profit or Loss (Note 3: US$1=NT$27.74 as of Dec 30, 2021)"
+    },
+    "FY2022": {
+      "value_million_ntd": 2263891.3,
+      "value_million_usd": 73670.4,
+      "fx_rate": 30.73,
+      "accession_number": "0001193125-23-107214",
+      "where": "FY2022 Form 20-F (2023-04-20) · Consolidated Statements of Profit or Loss (Note 3: US$1=NT$30.73 as of Dec 30, 2022)"
+    },
+    "FY2023": {
+      "value_million_ntd": 2161735.8,
+      "value_million_usd": 70598.8,
+      "fx_rate": 30.62,
+      "accession_number": "0001193125-24-099840",
+      "where": "FY2023 Form 20-F (2024-04-18) · Consolidated Statements of Profit or Loss (Note 3: US$1=NT$30.62 as of Dec 29, 2023)"
+    },
+    "FY2024": {
+      "value_million_ntd": 2894307.7,
+      "value_million_usd": 88268.0,
+      "fx_rate": 32.79,
+      "accession_number": "0001193125-25-083423",
+      "where": "FY2024 Form 20-F (2025-04-17) · Consolidated Statements of Profit or Loss (Note 3: US$1=NT$32.79 as of Dec 31, 2024)"
+    },
+    "FY2025": {
+      "value_million_ntd": 3809054.3,
+      "value_million_usd": 121423.5,
+      "fx_rate": 31.37,
+      "accession_number": "0001628280-26-025362",
+      "where": "FY2025 Form 20-F (2026-04-16) · Consolidated Statements of Profit or Loss (Note 3: US$1=NT$31.37 as of Dec 31, 2025)"
+    },
+    "Q4 2025": {
+      "value_million_ntd": 1046090,
+      "value_billion_usd": 33.73,
+      "accession_number": "0001046179-26-000008",
+      "where": "Q4 2025 Form 6-K (2026-01-15) · Exhibit 99.1 (a4q25e_withguidancexfinal.htm)"
+    },
+    "Q1 2026": {
+      "value_million_ntd": 1134103,
+      "value_billion_usd": 35.9,
+      "accession_number": "0001046179-26-000199",
+      "where": "Q1 2026 Form 6-K (2026-04-16) · Exhibit 99.1 (a1q26e_withguidancexfinal.htm)"
+    },
+    "Q2 2026": {
+      "value_million_ntd": 1270381,
+      "value_billion_usd": 40.2,
+      "accession_number": "0001046179-26-000451",
+      "where": "Q2 2026 Form 6-K (2026-07-16) · Exhibit 99.1 (a2q26e_withguidancexfinal.htm)"
+    },
+    "Q3 2026": {
+      "value_million_ntd": 1494243,
+      "value_billion_usd": 46.72,
+      "accession_number": "0001046179-26-000726",
+      "where": "Q3 2026 Form 6-K (2026-10-15) · Exhibit 99.1 (a3q26e_withguidancexfinal.htm)"
+    }
+  },
+  "comparability": "台积电财年为自然年（12月31日止），Form 20-F 按 IASB 颁布的 IFRS 会计准则编制，季度业绩新闻稿（Form 6-K Exhibit 99.1）按 Taiwan-IFRSs 编制；两者对合并营收口径完全一致，主要差异仅在于未分配盈余税的确认时点（2025 年 IASB IFRS 归母净利润 NT$1,697,604M / EPS NT$65.47，Taiwan-IFRSs 归母净利润 NT$1,717,883M / 稀释 EPS NT$66.25，详见 2026-04-16 6-K id 0001046179-26-000201）。TTM 新台币营收核对：FY2025 (NT$3,809,054M) − 9M 2025 (839,254 + 933,792 + 989,918 = NT$2,762,964M) + 9M 2026 (1,134,103 + 1,270,381 + 1,494,243 = NT$3,898,727M) = NT$4,944,817M，与 Q4 2025 + Q1–Q3 2026 之和（1,046,090 + 1,134,103 + 1,270,381 + 1,494,243 = NT$4,944,817M）完全一致（0 误差）。美元口径按本仓美股 FPI 统一规则汇总各期 6-K Exhibit 99.1 官方美元营收：TTM = $33.73B + $35.90B + $40.20B + $46.72B = $156.55B（1,565.50 亿美元）；若按 Q4 2026 指引汇率假设（US$1=NT$31.8）折算 NT$ TTM 约为 $155.50B（差异 -0.67%）。最新月度营收追踪（6-K id 0001046179-26-000870）：2026 年 10 月 NT$586,890M、11 月 NT$561,907M（同比 +63.5%），2026 年 1–11 月累计营收 NT$5,047,524M（同比 +45.3%），已大幅超越过去 12 个月（截至 Q3 2026）TTM 基数，且公司给出 Q4 2026 营收指引 US$52.3B–$54.3B（毛利率 65%–67%、营业利润率 56.5%–58.5%）。"
+}

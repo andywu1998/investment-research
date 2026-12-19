@@ -1,0 +1,1210 @@
+{
+  "company": {
+    "name": "台积电",
+    "code": "TSM.US",
+    "exchange": "NYSE / TWSE: 2330",
+    "industry": "全球先进制程晶圆代工龙头（FinFET / GAA / CoWoS）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "tsm-2026-texas-2nm-fab",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-17",
+      "original_ddl": "2030-12-31",
+      "ddl": "2030-12-31",
+      "title": "最新重磅：宣布德州布拉索斯县新建 2nm 先进晶圆厂（预估资本开支 $226 亿）",
+      "summary": "2026 年 12 月 17 日宣布在德克萨斯州布拉索斯县（Brazos County）投资新建并运营先进 2nm 晶圆厂（成为继华盛顿州 Camas、亚利桑那凤凰城之后的美国第三制造基地）。已启动购地及长周期设备/厂务订单，预估该项目总资本开支达约 US$22.6B，直接创造逾 2,000 个高科技岗位。",
+      "quote": "utilize TSMC's 2-nanometer technology... TSMC's total capital expenditure on this project is estimated to reach approximately US$22.6 billion.",
+      "impact": "进一步分散美国境内单一州（亚利桑那）水电与工程集中度风险，直接承接 AI 浪潮下北美大客户的 2nm 本土化结构性需求。",
+      "source": {
+        "doc": "Form 6-K (2026-12-17)",
+        "ref": "id 0001046179-26-000878"
+      },
+      "citations": [
+        {
+          "label": "2026-12-17 德州 2nm 厂公告（6-K）",
+          "short_label": "德州2nm",
+          "announcement_id": "0001046179-26-000878",
+          "start": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+          "end": "approximately US$22.6 billion.",
+          "distance": 693
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-q4-rev-guidance",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-15",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "2026Q4 营收指引跃升至 $523–543 亿；1–11 月营收已达 NT$5.05 万亿（+45.3% YoY）",
+      "summary": "2026-10-15 Q3 业绩新闻稿（Ex 99.1）给出重磅 Q4 2026 指引：营收 US$52.3B–$54.3B（较 Q3 实绩 $46.72B 再增 12%–16%），毛利率 65%–67%、营业利润率 56.5%–58.5%（按 US$1=NT$31.8）。截至 12 月 10 日已公告 10 月营收 NT$586.89B、11 月 NT$561.91B（+63.5% YoY），合计 NT$1,148.80B（约 $36.1B），距 Q4 指引下限仅差约 NT$514B。",
+      "quote": "Revenue is expected to be between US$52.3 billion and US$54.3 billion; Gross profit margin 65%–67%; Operating profit margin 56.5%–58.5%.",
+      "impact": "验证 2nm 陡峭爬坡与 AI 算力爆发驱动下，台积电单季营收首次跨过 $500 亿关口。",
+      "revisions": [
+        {
+          "date": "2026-10-15",
+          "note": "发布 Q4 2026 营收指引 $52.3B–$54.3B、GM 65%–67%"
+        },
+        {
+          "date": "2026-12-10",
+          "note": "公布 11 月营收 NT$561.91B（+63.5% YoY），1–11 月累计 NT$5,047.52B（+45.3% YoY）"
+        }
+      ],
+      "source": {
+        "doc": "Q3 2026 Form 6-K (Ex 99.1) & 2026-12-10 月营收 6-K",
+        "ref": "id 0001046179-26-000726 / 0001046179-26-000870"
+      },
+      "citations": [
+        {
+          "label": "2026-10-15 Q3 2026 6-K（Ex 99.1 含 Q4 指引）",
+          "short_label": "Q3业绩",
+          "announcement_id": "0001046179-26-000726",
+          "start": "Press release issued by TSMC on October 15, 2026.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2026-12-10 11月营收报告（NT$561.91B, +63.5%）",
+          "short_label": "11月营收",
+          "announcement_id": "0001046179-26-000870",
+          "start": "561,907",
+          "end": "5,047,524",
+          "distance": 23
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-sony-cis-jv",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-11",
+      "original_ddl": "2029-12-31",
+      "ddl": "2029-12-31",
+      "title": "与索尼签署熊本先进图像传感器合资协议（台积电出资 ¥2,820 亿），目标 2029 年量产",
+      "summary": "继 2026 年 5 月 8 日签署初步协议后，8 月 11 日台积电与索尼半导体签署约束性最终协议，在熊本县合志市设立合资公司 Advanced Vision Semiconductor Manufacturing Corp.（索尼控股并表，出资约 4,650 亿日元；台积电现金出资约 2,820 亿日元），瞄准智能手机先进制程图像传感器，预计 2029 年量产。",
+      "quote": "TSMC plans to make cash contributions of approximately 282 billion yen... expected to commence volume production in 2029.",
+      "impact": "以轻资产参股模式加深与全球 CIS 绝对龙头索尼的长期绑定，锁定 2029 年后的 AI 传感/高端手机需求。",
+      "source": {
+        "doc": "Form 6-K (2026-05-08 / 2026-08-11)",
+        "ref": "id 0001046179-26-000215 / 0001046179-26-000539"
+      },
+      "citations": [
+        {
+          "label": "2026-08-11 索尼合资最终协议（6-K）",
+          "short_label": "索尼JV",
+          "announcement_id": "0001046179-26-000539",
+          "start": "execution of a legally binding definitive agreement",
+          "end": "volume production in 2029.",
+          "distance": 328
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-sell-vis-8pct",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-05-15",
+      "title": "拟大宗减持世界先进（VIS）最多 8.1% 股份，持股降至约 19%",
+      "summary": "2026 年 5 月 15 日宣布计划通过大宗交易向机构投资者出售最多 1.52 亿股世界先进（VIS）普通股（约占完全摊薄总股本 8.1%），完成后持股比例由约 27.1% 降至约 19%（此前已于 2024 年 6 月退出 VIS 董事会）。公司强调不影响中介层外包与 GaN 授权等战略合作。",
+      "quote": "execution of the sale of up to 152.0 million common shares of Vanguard International Semiconductor Corporation (“VIS”), or approximately 8.1%... reduce its shareholding in VIS to approximately 19%.",
+      "impact": "进一步精简非核心转投资并回笼现金，聚焦先进逻辑与先进封装主业。",
+      "source": {
+        "doc": "Form 6-K (2026-05-15)",
+        "ref": "id 0001046179-26-000280"
+      },
+      "citations": [
+        {
+          "label": "2026-05-15 减持世界先进 8.1% 公告（6-K）",
+          "short_label": "减持VIS",
+          "announcement_id": "0001046179-26-000280",
+          "start": "TSMC to Sell 8.1% of Vanguard International Semiconductor",
+          "end": "approximately 19%.",
+          "distance": 696
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-section-232-and-ear",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2026-04-16",
+      "title": "美国 232 调查落地 25% 芯片关税令、台美 15% 协议及 EAR 先进芯片管制风险",
+      "summary": "FY2025 Form 20-F 披露三重地缘贸易变量：（1）2025 年 1 月美国再出先进计算 IC 出口管制新规，部分出货或需申请许可；（2）2025 年 4 月启动的半导体 232 调查于 12 月收官，发布公告对特定先进计算芯片征收 25% 从价关税；（3）台美达成贸易框架将台湾商品对等关税上限降至 15% 并给予赴美建厂半导体商 232 优惠，但叠加美国最高法院推翻 IEEPA 关税裁决后细则仍存不确定性。",
+      "quote": "imposing a 25% ad valorem tariff on the import of certain advanced computing chips... agreement also grants preferential Section 232 treatment for Taiwanese semiconductor producers investing in U.S. manufacturing capacity.",
+      "impact": "直接构成台积电 2025–2026 年在美扩产至 $1,650 亿并新增德州 2nm 厂的核心外部政策背景。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "id 0001628280-26-025362 · Item 3.D Risk Factors"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 232调查与25%关税披露",
+          "short_label": "232关税",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Section 232 investigation related to imports of Semiconductor Items",
+          "end": "preferential Section 232 treatment",
+          "distance": 633
+        },
+        {
+          "label": "FY2025 20-F 2025年1月EAR新规",
+          "short_label": "EAR新规",
+          "announcement_id": "0001628280-26-025362",
+          "start": "In January 2025, the U.S. further issued new rules to reinforce controls",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-a16-risk-production",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-16",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "A16（16 埃米）制程推进顺利，预期 2026 年内进入风险试产",
+      "summary": "FY2025 Form 20-F 披露：面向 AI/HPC 超高功耗需求的下一代 16 埃米（A16，背面供电架构）研发进展顺利，预计于 2026 年内进入风险试产（risk production）。",
+      "quote": "Also, the development of our 16-angstrom technology is on track, and its risk production is expected in 2026.",
+      "impact": "决定 2027–2028 年 AI GPU/ASIC 客户是否延续台积电独占优势的核心技术节点检验。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "id 0001628280-26-025362 · Item 4"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F A16 2026 风险试产预期",
+          "short_label": "A16节点",
+          "announcement_id": "0001628280-26-025362",
+          "start": "development of our 16-angstrom technology is on track, and its risk production is expected in 2026.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2026-capex-budget",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-01-15",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "FY2026 资本开支预算跳升至 $520–560 亿（11 月董事会单次核准 $409.3 亿）",
+      "summary": "继 FY2023–FY2025 资本开支分别为 NT$949.8B、NT$956.0B 与 NT$1,272.4B（US$40.90B）后，2026 年 1 月 Q4 业绩发布及 FY2025 Form 20-F 明确 2026 年全年资本预算进一步拉升至 US$52B–$56B。2026 年 5 月/8 月/11 月董事会亦分别核准 $31.28B、$29.44B、$40.93B 长期产能资本拨款，加码 2nm/3nm 及先进封装。",
+      "quote": "Our capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion, which, depending on market conditions, may be adjusted later.",
+      "impact": "预示 2027–2028 年先进制程与 CoWoS 产能进入新一轮超大周期投放。",
+      "revisions": [
+        {
+          "date": "2026-01-15",
+          "note": "Q4 2025 业绩发布首次给出 2026 资本预算 $52B–$56B"
+        },
+        {
+          "date": "2026-04-16",
+          "note": "FY2025 20-F 重申 $52B–$56B 预算区间"
+        },
+        {
+          "date": "2026-11-10",
+          "note": "董事会单次核准 $40,926.70M 长期资本拨款（含先进制程、封装及建厂）"
+        }
+      ],
+      "source": {
+        "doc": "FY2025 Form 20-F & 2026-11-10 Board 6-K",
+        "ref": "id 0001628280-26-025362 / 0001046179-26-000797"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 2026 资本预算 $52B–$56B",
+          "short_label": "预算指引",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Our capital expenditures in 2026 are expected to be between US$52 billion and US$56 billion",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2026-11-10 董事会核准 $40.93B 资本拨款（6-K）",
+          "short_label": "11月拨款",
+          "announcement_id": "0001046179-26-000797",
+          "start": "approved capital appropriations of approximately US$40,926.70 million",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2025-n2-volume-production",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-04-17",
+      "ddl": "2025-12-31",
+      "original_ddl": "2025-12-31",
+      "title": "2nm（N2）按期于 2025 年进入量产，2026Q3 已贡献 8% 晶圆营收",
+      "summary": "FY2025 Form 20-F 确认 2nm 制程已于 2025 年顺利进入量产；据 2026Q2 与 Q3 Form 6-K Exhibit 99.1 业绩新闻稿，2nm 占晶圆总营收比重已迅速爬坡至 3%（Q2 2026）与 8%（Q3 2026），叠加 3nm 33%、5nm 28%、7nm 10%，7nm 及以下先进制程合计占比高达 79%。",
+      "quote": "Our 2-nanometer technology entered volume production in 2025.",
+      "impact": "GAA 纳米片架构顺利商业化量产，进一步拉大与竞争对手的良率与客户锁定优势。",
+      "source": {
+        "doc": "FY2025 Form 20-F & Q3 2026 Form 6-K",
+        "ref": "id 0001628280-26-025362 / 0001046179-26-000726"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 确认 2nm 于 2025 年量产",
+          "short_label": "N2量产",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Our 2-nanometer technology entered volume production in 2025.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 6-K 封面索引（Ex 99.1 披露 N2 占 8%）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001046179-26-000726",
+          "start": "2026 Third Quarter Earnings Conference Presentation Material.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2025-us-165b-and-fab3",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-03-03",
+      "original_ddl": "2030-12-31",
+      "ddl": "2030-12-31",
+      "title": "在美总投资加码至 $1,650 亿（追加 $1,000 亿建三厂+封装+研发），三厂 2025 年已动工",
+      "summary": "2024 年 4 月宣布亚利桑那三厂（总投 $65B，目标本世纪末投产）；2025 年 3 月 3 日宣布再追加 $1,000 亿（新建 3 座晶圆厂、2 座先进封装设施及大型研发中心），在美总投资规模升至史无前例的 $1,650 亿。FY2025 Form 20-F 确认亚利桑那三厂已于 2025 年动工，且 2026 年增购土地储备。",
+      "quote": "total investment in the U.S. is expected to reach US$165 billion... plans for three new fabrication plants, two advanced packaging facilities and a major R&D team center.",
+      "impact": "美国成为台积电继台湾之外规模最大的先进制程与封装制造基地，但也意味着未来 5–10 年资本开支与折旧结构将显著全球化。",
+      "revisions": [
+        {
+          "date": "2024-04-08",
+          "note": "公布亚利桑那三厂（总投升至 $65B，目标本世纪末投产）"
+        },
+        {
+          "date": "2025-03-03",
+          "note": "宣布追加 $1,000 亿，在美总投资扩至 $1,650 亿"
+        },
+        {
+          "date": "2026-04-16",
+          "note": "FY2025 20-F 确认三厂 2025 年动工，2026 年追加购地"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2025-03-03) & FY2025 Form 20-F",
+        "ref": "id 0001046179-25-000024 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2025-03-03 追加 $1,000 亿至 $1,650 亿（6-K）",
+          "short_label": "$165B扩产",
+          "announcement_id": "0001046179-25-000024",
+          "start": "Expand Its Investment in the United States to US$165 Billion",
+          "end": "major R&D team center",
+          "distance": 629
+        },
+        {
+          "label": "FY2025 20-F 确认三厂 2025 动工及 2026 购地",
+          "short_label": "三厂动工",
+          "announcement_id": "0001628280-26-025362",
+          "start": "construction of our third facility commenced in 2025.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-chips-act-funding",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2024-11-15",
+      "announced_date": "2024-04-08",
+      "title": "签署美国《芯片法案》正式资助协议：最高 $66 亿补助 + $50 亿贷款（闭环 PMT）",
+      "summary": "2024 年 4 月 8 日与美国商务部签署非约束性初步条款备忘录（PMT）；2024 年 11 月正式签署《直接资助协议》（Direct Funding Agreement）及贷款担保协议，明确最高 US$6.6B 直接拨款及最高 US$5.0B 政府贷款（需满足里程碑及合规条件，由母公司提供无条件不可撤销担保）。",
+      "quote": "Under this agreement, the DOC agrees to award TSMC Arizona up to US$6.6 billion in direct funding... entitled to draw down up to US$5 billion in government loans.",
+      "impact": "以法定契约形式锁定美国政府对亚利桑那项目的资本补助，部分抵消海外建厂的高额折旧与人力成本溢价。",
+      "source": {
+        "doc": "Form 6-K (2024-04-08) & FY2025 Form 20-F",
+        "ref": "id 0001046179-24-000040 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2024-04-08 CHIPS Act 初步备忘录（6-K）",
+          "short_label": "PMT备忘录",
+          "announcement_id": "0001046179-24-000040",
+          "start": "signed a non-binding preliminary memorandum of terms (PMT) for up to US$6.6 billion",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F 正式资助及贷款协议确认",
+          "short_label": "正式协议",
+          "announcement_id": "0001628280-26-025362",
+          "start": "entered into a direct funding agreement",
+          "end": "up to US$5 billion in government loans",
+          "distance": 452
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-buyback-3-25m",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2024-06-05",
+      "title": "时隔 16 年重启股票回购：回购 324.9 万股对冲员工限制性股票摊薄",
+      "summary": "2024 年 6 月 5 日董事会批准在台交所回购 3,249,000 股普通股（FY2025 20-F 现金流量表显示实际支出 NT$3,089.2M），为继 2008 年回购后时隔 16 年首次启动库藏股回购，专门用于对冲员工限制性股票奖励（RSA）带来的股本摊薄。同场董事会亦核准约 $17.36B 资本预算。",
+      "quote": "In order to offset the dilution from the increase of outstanding shares due to Employee Restricted Stock Awards (RSAs) issuance, the Board approved a share buyback program for TSMC to buy back 3,249,000 common shares",
+      "impact": "向市场释放极强的股本纪律信号：即便在员工股权激励扩容下仍维持总股本零摊薄。",
+      "source": {
+        "doc": "Form 6-K (2024-06-05) & FY2025 Form 20-F",
+        "ref": "id 0001046179-24-000072 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2024-06-05 回购 324.9 万股公告（6-K）",
+          "short_label": "回购公告",
+          "announcement_id": "0001046179-24-000072",
+          "start": "buy back 3,249,000 common shares on Taiwan Stock Exchange.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-cc-wei-chairman-ceo",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2024-06-04",
+      "title": "魏哲家全票当选董事长兼 CEO，回归一元领导体制（闭环）",
+      "summary": "2024 年 6 月 4 日股东常会改选董事后，新一届董事会全票推举魏哲家（C.C. Wei）出任董事长兼首席执行官。双首长制顺利收官，魏哲家全面统领 AI 时代先进制程扩产、对美 $1,650 亿与德州 2nm 工厂战略决策。",
+      "quote": "Board of Directors Unanimously Elects Dr. C.C. Wei as Chairman and CEO",
+      "impact": "决策链条进一步缩短，以应对 AI 算力爆发、地缘关税谈判及千亿美元级全球资本开支。",
+      "source": {
+        "doc": "Form 6-K (2024-06-04)",
+        "ref": "id 0001046179-24-000070"
+      },
+      "citations": [
+        {
+          "label": "2024-06-04 魏哲家全票当选董事长兼 CEO（6-K）",
+          "short_label": "董事长就任",
+          "announcement_id": "0001046179-24-000070",
+          "start": "Board of Directors Unanimously Elects Dr. C.C. Wei as Chairman and CEO",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-hualien-earthquake",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2024-04-18",
+      "announced_date": "2024-04-03",
+      "title": "花莲 7.2 级强震考验产能韧性：10 小时机台复原超 70%、第 3 天全面恢复",
+      "summary": "2024 年 4 月 3 日台湾发生 25 年来最大 7.2 级地震（新竹/龙潭/竹南震度 5 级，台中/台南 4 级）。得益于长期防震演练与工程冗余，台积电全厂机台 10 小时内复原超 70%（Fab 18 等新厂超 80%），并于第 3 天底实现全面恢复。",
+      "quote": "overall tool recovery of our fabs reached more than 70% within 10 hours of the April 3 earthquake, with new fabs such as the Fab 18 facility reaching more than 80%... fully recovered by the end of the third day.",
+      "impact": "向全球客户验证了台湾本土晶圆厂极强的灾备与工程韧性，但亦进一步强化了海外分散产能（美日德）的长期战略诉求。",
+      "source": {
+        "doc": "Form 6-K (2024-04-03 / 2024-04-18)",
+        "ref": "id 0001046179-24-000034 / 0001046179-24-000050"
+      },
+      "citations": [
+        {
+          "label": "2024-04-03 地震首发声明（6-K）",
+          "short_label": "强震声明",
+          "announcement_id": "0001046179-24-000034",
+          "start": "reaching as high as magnitude level 7.2",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-04-18 震后全面恢复评估（6-K）",
+          "short_label": "复原评估",
+          "announcement_id": "0001046179-24-000050",
+          "start": "overall tool recovery of our fabs reached more than 70%",
+          "end": "end of the third day.",
+          "distance": 183
+        }
+      ]
+    },
+    {
+      "id": "tsm-2023-cycle-trough-to-ai-boom",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "date": "2024-04-18",
+      "title": "FY2023 周期低谷（-4.5%）后迎 AI 爆发，FY2025 营收破 $1,214 亿、毛利率跃至 59.9%",
+      "summary": "经历消费电子去库存低谷后，FY2023 合并营收微降 4.5% 至 NT$2,161.7B（毛利率 54.4%）；随后在 AI 与 3nm 驱动下，FY2024 营收反弹 +33.9% 至 NT$2,894.3B（毛利率 56.1%），FY2025 营收再跃 +31.6% 至 NT$3,809.1B（US$121.4B，毛利率 59.9%、归母净利润 NT$1,697.6B）。2026Q1–Q3 毛利率进一步跃升至 66.2%–67.7% 历史高位。",
+      "quote": "NET REVENUE | 2,161,735.8 | 2,894,307.7 | 3,809,054.3 | $121,423.5",
+      "impact": "盈利能力与定价权在 3nm/2nm 独霸格局下实现代际跃升。",
+      "source": {
+        "doc": "FY2023 & FY2025 Form 20-F",
+        "ref": "id 0001193125-24-099840 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F 2023–2025 营收及毛利率对比",
+          "short_label": "三年跃迁",
+          "announcement_id": "0001628280-26-025362",
+          "start": "$2,161,735.8",
+          "end": "$121,423.5",
+          "distance": 24
+        }
+      ]
+    },
+    {
+      "id": "tsm-2024-jasm-fab2-delayed",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2024-02-06",
+      "original_ddl": "2024-12-31",
+      "ddl": "2027-12-31",
+      "title": "JASM 熊本二厂：动工由原定 2024 年底延至 2025 年 10 月，仍瞄准 2027 年底运营",
+      "summary": "2024 年 2 月台积电联合索尼、电装与新入股的丰田宣布扩建 JASM 二厂（两厂总投超 $20B，月产能超 10 万片，制程延伸至 6/7nm），原计划 2024 年底前动工、2027 年底前投入运营。FY2025 Form 20-F 披露二厂实际于 2025 年 10 月方正式动工，较原动工计划延后约 10 个月。",
+      "quote": "plans to commence construction of its second fab by the end of 2024... Construction on the second site commenced in October 2025.",
+      "impact": "动工顺延使 2027 年底投产节点面临较紧的建设周期检验，需持续跟踪 2026–2027 年设备迁入进展。",
+      "revisions": [
+        {
+          "date": "2024-02-06",
+          "note": "宣布二厂投资（丰田入股），计划 2024 年底前动工、2027 年底前投产"
+        },
+        {
+          "date": "2025-10",
+          "note": "实际动工启动（见 FY2025 20-F），较原计划晚约 10 个月"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2024-02-06) & FY2025 Form 20-F",
+        "ref": "id 0001046179-24-000012 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2024-02-06 JASM 二厂原计划（6-K）",
+          "short_label": "原计划",
+          "announcement_id": "0001046179-24-000012",
+          "start": "commence construction of its second fab by the end of 2024.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F 实际 2025-10 动工",
+          "short_label": "实动工",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Construction on the second site commenced in October 2025.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2023-mark-liu-retire-plan",
+      "type": "commitment",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2023-12-19",
+      "ddl": "2024-06-04",
+      "original_ddl": "2024-06-04",
+      "title": "董事长刘德音宣布不参选下届董事，并将于 2024 年股东会后退休",
+      "summary": "2023 年 12 月 19 日宣布董事长刘德音决定不参与下届董事提名并将于 2024 年股东常会后退休，提名暨公司治理委员会推荐副董事长兼 CEO 魏哲家接任下届董事长。",
+      "quote": "Chairman Dr. Mark Liu has decided not to seek the nomination of TSMC board membership for the next term and will retire from the Company...",
+      "impact": "再次以提前半年透明公告完成高层换届，避免战略空窗期。",
+      "source": {
+        "doc": "Form 6-K (2023-12-19)",
+        "ref": "id 0001046179-23-000033"
+      },
+      "citations": [
+        {
+          "label": "2023-12-19 刘德音宣布退休（6-K）",
+          "short_label": "刘退休预告",
+          "announcement_id": "0001046179-23-000033",
+          "start": "Mark Liu has decided not to seek the nomination of TSMC board membership for the next term",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-06-04 魏哲家接任确认（6-K）",
+          "short_label": "魏接任",
+          "announcement_id": "0001046179-24-000070",
+          "start": "Unanimously Elects Dr. C.C. Wei as Chairman and CEO",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2023-esmc-dresden-jv",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2023-08-08",
+      "original_ddl": "2027-12-31",
+      "ddl": "2027-12-31",
+      "title": "德累斯顿 ESMC 欧洲合资厂（总投超 €10B、德国补贴 €5B），目标 2027 年底投产",
+      "summary": "2023 年 8 月携手博世、英飞凌、恩智浦成立德国 ESMC 合资厂（台积电持股 70%，三家各 10%），规划月产 4 万片 28/22nm 及 16/12nm FinFET 晶圆；2024 年 8 月破土动工，2024 年 12 月签署《欧洲芯片法案》最高 €5B 国家援助协议，目标 2027 年底投产。",
+      "quote": "ESMC aims to begin construction of the fab in the second half of 2024 with production targeted to begin by the end of 2027.",
+      "impact": "填补台积电欧洲本土先进车规/工业制造空白，显著分散单区域供应链风险。",
+      "revisions": [
+        {
+          "date": "2023-08-08",
+          "note": "公告合资设立 ESMC，目标 2H24 动工、2027 年底投产"
+        },
+        {
+          "date": "2024-08-20",
+          "note": "德累斯顿如期破土动工（欧盟主席与德国总理出席）"
+        },
+        {
+          "date": "2024-12",
+          "note": "与德国联邦政府签署最高 €50 亿国家补贴协议（见 FY2025 20-F）"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2023-08-08 / 2024-08-20) & FY2025 Form 20-F",
+        "ref": "id 0001628280-23-027976 / 0001046179-24-000097"
+      },
+      "citations": [
+        {
+          "label": "2023-08-08 ESMC 合资与 2027 目标（6-K）",
+          "short_label": "ESMC立项",
+          "announcement_id": "0001628280-23-027976",
+          "start": "production targeted to begin by the end of 2027.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-08-20 破土动工（6-K）",
+          "short_label": "如期动工",
+          "announcement_id": "0001046179-24-000097",
+          "start": "ESMC Breaks Ground on Dresden Fab",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F 获德国最高 €5B 补助",
+          "short_label": "€5B补贴",
+          "announcement_id": "0001628280-26-025362",
+          "start": "receipt of up to EUR5 billion state aid under the European Chips Act",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2022-hpc-overtakes-smartphone",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "date": "2022-12-31",
+      "title": "历史性收入结构拐点：HPC 占比 41% 首超智能手机（39%），2025 年拉大至 58% vs 29%",
+      "summary": "FY2022 Form 20-F 证实台积电第一大平台易主：高性能计算（HPC）营收同比激增 59% 至 NT$932.4B（占比由 37% 升至 41%），首次超过智能手机（NT$888.9B，39%）。至 FY2025，HPC 营收已飙升至 NT$2,192.9B（占比 58%），而智能手机降至 29%；北美客户占比同步升至 75%，第二大客户占比由 11%（2023）升至 17%（2025）。",
+      "quote": "High Performance Computing | 932,384 | 41% | Smartphone | 888,879 | 39%",
+      "impact": "驱动台积电从“苹果手机周期股”彻底跃迁为“全球 AI 算力基础设施卖水人”。",
+      "source": {
+        "doc": "FY2022 & FY2025 Form 20-F",
+        "ref": "id 0001193125-23-107214 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "FY2022 20-F HPC 首超智能手机（41% vs 39%）",
+          "short_label": "FY22结构",
+          "announcement_id": "0001193125-23-107214",
+          "start": "932,384",
+          "end": "888,879",
+          "distance": 33
+        },
+        {
+          "label": "FY2025 20-F HPC 升至 58% vs 手机 29%",
+          "short_label": "FY25结构",
+          "announcement_id": "0001628280-26-025362",
+          "start": "2,192,931 58%",
+          "end": "1,110,816 29%",
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "id": "tsm-2022-arizona-fab2-delayed",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2022-12-06",
+      "original_ddl": "2026-12-31",
+      "ddl": "2028-12-31",
+      "title": "亚利桑那二厂：原定 2026 年投产 3nm，升级至含 2nm 后顺延两年至 2028 年",
+      "summary": "2022 年 12 月宣布动工兴建亚利桑那二厂（两厂总投升至约 $40B），原承诺二厂 2026 年量产 3nm；2024 年 4 月将二厂技术路线升级为叠加下一代 2nm nanosheet 制程，并将量产时间推迟两年至 2028 年。FY2025 20-F 显示二厂仍在建设中。",
+      "quote": "second fab which is scheduled to begin production of 3nm process technology in 2026... revised: 2nm process technology with next-generation nanosheet transistors in addition to the previously announced 3nm technology, with production beginning in 2028.",
+      "impact": "反映海外先进制程厂在人力、设备与技术升级权衡下的实际爬坡节奏慢于早期政治时间表。",
+      "revisions": [
+        {
+          "date": "2022-12-06",
+          "note": "动工二厂，原定 2026 年投产 3nm（两厂总投 $40B）"
+        },
+        {
+          "date": "2024-04-08",
+          "note": "升级叠加 2nm nanosheet 制程，投产 DDL 顺延两年至 2028 年"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2022-12-06 / 2024-04-08)",
+        "ref": "id 0001564590-22-039051 / 0001046179-24-000040"
+      },
+      "citations": [
+        {
+          "label": "2022-12-06 原承诺 2026 投产 3nm（6-K）",
+          "short_label": "原定2026",
+          "announcement_id": "0001564590-22-039051",
+          "start": "started the construction of a second fab which is scheduled to begin production of 3nm process technology in 2026.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-04-08 升级含 2nm 顺延至 2028（6-K）",
+          "short_label": "延至2028",
+          "announcement_id": "0001046179-24-000040",
+          "start": "2nm process technology with next-generation nanosheet transistors",
+          "end": "beginning in 2028.",
+          "distance": 62
+        }
+      ]
+    },
+    {
+      "id": "tsm-2022-arizona-bonds-8b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2022-04-22",
+      "announced_date": "2021-10-25",
+      "title": "TSMC Arizona 两轮发行无担保美元优先债合计 $80 亿，锁定低息长期资金",
+      "summary": "在美联储加息周期前夕，全资子公司 TSMC Arizona 于 2021 年 10 月 25 日完成发行 US$4.5B 无担保美元优先债，随后于 2022 年 4 月 22 日再次完成 US$3.5B 美元债发行，两轮合计募资 US$8.0B。",
+      "quote": "Completion of Offering of US$4.5 Billion of Senior Unsecured Notes... Completion of Offering of US$3.5 Billion of Senior Unsecured Notes.",
+      "impact": "在利率历史低位窗口锁定长期美元债务资金，匹配美国厂长期资本开支久期。",
+      "source": {
+        "doc": "Form 6-K (2021-10-25 / 2022-04-22)",
+        "ref": "id 0001193125-21-306139 / 0001193125-22-114126"
+      },
+      "citations": [
+        {
+          "label": "2021-10-25 完成 $4.5B 美元债（6-K）",
+          "short_label": "$4.5B债",
+          "announcement_id": "0001193125-21-306139",
+          "start": "Completion of Offering of US$4.5 Billion of Senior Unsecured Notes",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2022-04-22 完成 $3.5B 美元债（6-K）",
+          "short_label": "$3.5B债",
+          "announcement_id": "0001193125-22-114126",
+          "start": "Completion of Offering of US$3.5 Billion of Senior Unsecured Notes",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2021-jasm-kumamoto-fab1",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2021-11-09",
+      "ddl": "2024-12-31",
+      "original_ddl": "2024-12-31",
+      "title": "携手索尼/电装设日本熊本 JASM 一厂，2024 年 12 月按期实现量产",
+      "summary": "2021 年 11 月联合索尼半导体宣布设立日本熊本晶圆厂（JASM / Fab 23）；2022 年 2 月电装（DENSO）入股。2022 年 4 月动工，2024 年 12 月如期进入量产（FY2025 Form 20-F 确认），成为台积电海外执行速度最快的标杆厂区。",
+      "quote": "Construction on the site commenced in April 2022 and volume production commenced in December 2024.",
+      "impact": "强化日本车用与图像传感器供应链绑定，并奠定后续 JASM 二厂及索尼新 CIS 合资厂基础。",
+      "source": {
+        "doc": "Form 6-K (2021-11-09 / 2022-02-15) & FY2025 Form 20-F",
+        "ref": "id 0001564590-21-055424 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2021-11-09 熊本厂与索尼合作（6-K）",
+          "short_label": "JASM首宣",
+          "announcement_id": "0001564590-21-055424",
+          "start": "TSMC to Build Specialty Technology Fab in Japan with Sony Semiconductor Solutions",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2022-02-15 电装入股 JASM（6-K）",
+          "short_label": "DENSO入股",
+          "announcement_id": "0001564590-22-005084",
+          "start": "DENSO to Take Minority Stake in JASM",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F 确认 2024-12 量产",
+          "short_label": "按期量产",
+          "announcement_id": "0001628280-26-025362",
+          "start": "commenced in April 2022 and volume production commenced in December 2024.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2020-huawei-export-controls",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2020-09-15",
+      "title": "美国升级对华为出口管制，台积电自 2020-09-15 起停止向华为出货",
+      "summary": "FY2020 Form 20-F 披露：2020 年美国政府收紧对华为及其关联方的出口管制措施（扩大受美国出口管制管辖物项的许可要求）。为遵循相关法规，台积电自 2020 年 9 月 15 日起停止向华为出货产品。虽然短期损失核心大客户订单，但随后被苹果、AMD、英伟达等北美客户迅速填补。",
+      "quote": "To comply with relevant laws and regulations, we have discontinued shipment of products to Huawei since September 15, 2020.",
+      "impact": "地缘出口管制首次实质性重塑台积电客户结构：中国大陆营收占比随后降至约 9%–12%，北美占比升至 2025 年的 75%。",
+      "source": {
+        "doc": "FY2020 Form 20-F",
+        "ref": "id 0001193125-21-118512 · Risk Factors"
+      },
+      "citations": [
+        {
+          "label": "FY2020 20-F 华为出口管制与停供披露",
+          "short_label": "FY20 20-F",
+          "announcement_id": "0001193125-21-118512",
+          "start": "tightened its export control measures against Huawei Technology",
+          "end": "since September 15, 2020.",
+          "distance": 236
+        }
+      ]
+    },
+    {
+      "id": "tsm-2020-arizona-fab1",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2020-05-15",
+      "ddl": "2024-12-31",
+      "original_ddl": "2024-12-31",
+      "title": "亚利桑那 Fab 21 一厂公布并实现 2024 年底高量产（期间一度下修至 1H25）",
+      "summary": "2020 年 5 月宣布拟投 $12B 在美建 5nm 厂（月产能 2 万片），目标 2024 年投产；2022 年 12 月升级为 N4 并维持 2024 年预期；2024 年 4 月一度将量产口径调整至 2025 年上半年；最终 FY2025 Form 20-F 确认一厂已于 2024 年底成功进入高量产，兑现原承诺且优于修订指引。",
+      "quote": "Our first facility successfully entered high volume production at the end of 2024.",
+      "impact": "里程碑式打破“美国无法量产先进制程晶圆”的质疑，为后续扩产至 $1,650 亿与德州建厂建立样板。",
+      "revisions": [
+        {
+          "date": "2020-05-15",
+          "note": "首宣亚利桑那 5nm 一厂（$12B），目标 2024 年投产"
+        },
+        {
+          "date": "2022-12-06",
+          "note": "制程升级至 N4，维持 2024 年投产预期"
+        },
+        {
+          "date": "2024-04-08",
+          "note": "受施工进度调整影响，修订为 2025 年上半年投产"
+        },
+        {
+          "date": "2026-04-16",
+          "note": "FY2025 20-F 确认已于 2024 年底成功实现高量产（达标且优于 1H25 修订指引）"
+        }
+      ],
+      "source": {
+        "doc": "Form 6-K (2020-05-15 / 2024-04-08) & FY2025 Form 20-F",
+        "ref": "id 0001564590-20-025607 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2020-05-15 亚利桑那 $12B 计划（6-K）",
+          "short_label": "AZ首宣",
+          "announcement_id": "0001564590-20-025607",
+          "start": "Construction is planned to start in 2021 with production targeted to begin in 2024.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-04-08 修订为 1H25（6-K）",
+          "short_label": "修1H25",
+          "announcement_id": "0001046179-24-000040",
+          "start": "first fab is on track to begin production leveraging 4nm technology in first half of 2025.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F 确认 2024 年底高量产",
+          "short_label": "如期量产",
+          "announcement_id": "0001628280-26-025362",
+          "start": "Our first facility successfully entered high volume production at the end of 2024.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2019-globalfoundries-settlement",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2019-10-29",
+      "announced_date": "2019-10-01",
+      "title": "美德新三地起诉格芯 25 项专利侵权后，28 天火速达成全球交互授权和解",
+      "summary": "继格芯（GlobalFoundries）发起专利战后，2019 年 10 月 1 日台积电在美国、德国、新加坡同步起诉格芯侵犯 25 项专利以捍卫技术领导地位；仅 28 天后的 10 月 29 日，双方宣布撤销所有涉己及涉客户诉讼，签署覆盖现有及未来十年新申请半导体专利的终身交互授权协议。",
+      "quote": "dismissing all litigation between them as well as those that involve any of their customers. The companies have agreed to a broad life-of-patents cross-license...",
+      "impact": "迅速消除客户供应链诉讼顾虑，巩固先进制程生态稳定性与专利自由运营权。",
+      "source": {
+        "doc": "Form 6-K (2019-10-01 / 2019-10-29)",
+        "ref": "id 0001564590-19-035985 / 0001564590-19-038179"
+      },
+      "citations": [
+        {
+          "label": "2019-10-01 起诉格芯 25 项专利（6-K）",
+          "short_label": "GF起诉",
+          "announcement_id": "0001564590-19-035985",
+          "start": "TSMC Files Complaints Against GlobalFoundries in U.S., Germany and Singapore",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2019-10-29 全球交互授权和解（6-K）",
+          "short_label": "GF和解",
+          "announcement_id": "0001564590-19-038179",
+          "start": "agreed to a broad life-of-patents cross-license",
+          "end": "freedom to operate",
+          "distance": 221
+        }
+      ]
+    },
+    {
+      "id": "tsm-2019-cfo-wendell-huang",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2019-07-02",
+      "title": "财务长交替：黄仁昭（Wendell Huang）接任 CFO 暨发言人",
+      "summary": "2019 年 7 月 2 日宣布完成 8 月正式任命程序后，副财务长黄仁昭（Wendell Huang）接替何丽梅担任公司首席财务官（CFO）暨发言人，直至 2026 年仍作为核心高管主持季度法说、资本配置及全球发债与资本注入。",
+      "quote": "TSMC Deputy Chief Financial Officer Wendell Huang will be appointed Chief Financial Officer and Spokesperson",
+      "impact": "保障了过去七年跨美日德多地建厂、大规模美元债发行及按季派息政策的财务连续性。",
+      "source": {
+        "doc": "Form 6-K (2019-07-02)",
+        "ref": "id 0001193125-19-187592"
+      },
+      "citations": [
+        {
+          "label": "2019-07-02 更换 CFO 公告（6-K）",
+          "short_label": "CFO变更",
+          "announcement_id": "0001193125-19-187592",
+          "start": "Deputy Chief Financial Officer Wendell Huang will be appointed Chief Financial Officer",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2019-quarterly-dividend-start",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2019-06-05",
+      "title": "开启按季现金分红制度：由起跳 NT$2.0/季攀升至 2026Q3 的 NT$9.0/季",
+      "summary": "2019 年 6 月 5 日董事会首次批准 2019Q1 按季现金股息 NT$2.0/股，标志着台积电从年度派息正式步入稳定递增的季度派息时代。FY2025 现金股息流出达 NT$466.8B（US$14.88B）；2026Q1–Q2 为 NT$7.0/股，2026 年 11 月董事会已将 Q3 2026 季度股息上调至 NT$9.0/股（年化 NT$36，较 2019 年起跳翻 4.5 倍），并新增外资可选美元领息。",
+      "quote": "Board of Directors Approve NT$2 Cash Dividend for 2019 Q1... Approved the distribution of a NT$9.0 per share cash dividend for the third quarter of 2026.",
+      "impact": "构建全球科技股中最稀缺的“高成长+高自由现金流+持续递增股息”股东回报模型。",
+      "source": {
+        "doc": "Form 6-K (2019-06-05 / 2026-11-10)",
+        "ref": "id 0001193125-19-165499 / 0001046179-26-000797"
+      },
+      "citations": [
+        {
+          "label": "2019-06-05 首次季度派息 NT$2（6-K）",
+          "short_label": "首季派息",
+          "announcement_id": "0001193125-19-165499",
+          "start": "Board of Directors Approve NT$2 Cash Dividend for 2019 Q1",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2026-11-10 2026Q3 派息上调至 NT$9（6-K）",
+          "short_label": "升至NT$9",
+          "announcement_id": "0001046179-26-000797",
+          "start": "Approved the distribution of a NT$9.0 per share cash dividend for the third quarter of 2026",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2018-computer-virus-incident",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2018-08-06",
+      "title": "机台电脑病毒停摆事件：预估影响 2018Q3 营收约 3%、毛利率 1 个百分点",
+      "summary": "2018 年 8 月 3 日晚间台积电台湾厂区部分电脑系统与晶圆厂机台感染病毒导致产线停摆。8 月 5 日公告约 80% 受影响机台已恢复、预计 8 月 6 日全面复工，预估导致 2018Q3 出货延误、营收影响约 3%、毛利率影响约 1 个百分点，但延误订单预计可于 Q4 补回。",
+      "quote": "We estimate the impact to third quarter revenue to be about three percent, and impact to gross margin to be about one percentage point.",
+      "impact": "凸显先进晶圆厂高度自动化下的网络安全单点风险，促使公司大幅升级产线内网隔离与资安防护体系。",
+      "source": {
+        "doc": "Form 6-K (2018-08-06)",
+        "ref": "id 0001193125-18-238914"
+      },
+      "citations": [
+        {
+          "label": "2018-08-06 病毒事件影响公告（6-K）",
+          "short_label": "病毒公告",
+          "announcement_id": "0001193125-18-238914",
+          "start": "estimate the impact to third quarter revenue to be about three percent",
+          "end": "one percentage point.",
+          "distance": 32
+        }
+      ]
+    },
+    {
+      "id": "tsm-2018-dual-leadership-transition",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2018-06-05",
+      "title": "刘德音当选董事长、魏哲家当选 CEO 兼副董事长，创始人交接闭环",
+      "summary": "2018 年 6 月 5 日股东常会通过每股 NT$8 现金股息并改选董事，随后董事会选举刘德音担任董事长、魏哲家担任总裁/CEO 兼副董事长。自此进入持续 6 年的“刘魏双首长制”时期，台积电成功跨越 7nm/5nm/3nm 代际并建立全球制造版图。",
+      "quote": "Board of Directors Elect Mark Liu as Chairman and C.C. Wei as CEO and Vice Chairman",
+      "impact": "完成对 2017-10-02 接班承诺的治理闭环，机构化管理体系经受住周期与地缘考验。",
+      "source": {
+        "doc": "Form 6-K (2018-06-05)",
+        "ref": "id 0001193125-18-183880"
+      },
+      "citations": [
+        {
+          "label": "2018-06-05 刘德音与魏哲家当选公告（6-K）",
+          "short_label": "双首长就任",
+          "announcement_id": "0001193125-18-183880",
+          "start": "Elect Mark Liu as Chairman and C.C. Wei as CEO and Vice Chairman",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2017-morris-chang-retire-plan",
+      "type": "commitment",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2017-10-02",
+      "ddl": "2018-06-05",
+      "original_ddl": "2018-06-05",
+      "title": "创始人张忠谋宣布 2018 年 6 月退休，确立“双首长制”接班方案",
+      "summary": "2017 年 10 月 2 日董事长张忠谋宣布将在 2018 年股东常会后正式退休、不再参选董事；未来由刘德音（Mark Liu）出任董事长领导董事会，魏哲家（C.C. Wei）出任 CEO 负责经营，开启双首长平行领导架构。",
+      "quote": "I will retire from the Company immediately after the Annual Shareholders Meeting in early June, 2018... Future dual leadership will be Mark Liu as Chairman and C.C. Wei as CEO.",
+      "impact": "提前 8 个月透明预告接班蓝图，实现跨国半导体巨头最平稳的创始人退场。",
+      "source": {
+        "doc": "Form 6-K (2017-10-02)",
+        "ref": "id 0001193125-17-300211"
+      },
+      "citations": [
+        {
+          "label": "2017-10-02 张忠谋退休公告（6-K）",
+          "short_label": "退休预告",
+          "announcement_id": "0001193125-17-300211",
+          "start": "Dr. Morris Chang announces retirement in June 2018.",
+          "end": "C.C. Wei as CEO.",
+          "distance": 46
+        },
+        {
+          "label": "2018-06-05 股东会及董事会确认交接（6-K）",
+          "short_label": "如期交接",
+          "announcement_id": "0001193125-18-183880",
+          "start": "Elect Mark Liu as Chairman and C.C. Wei as CEO and Vice Chairman",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2016-nanjing-fab16",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2016-03-28",
+      "ddl": "2018-12-31",
+      "original_ddl": "2018-12-31",
+      "title": "签约投建南京 12 吋晶圆厂（Fab 16），2018 年 4 月顺利实现商转量产",
+      "summary": "2016 年 3 月 28 日与南京市政府签署 12 吋晶圆厂投资协议，随后于 2018 年 4 月实现商业量产（FY2025 Form 20-F 确认），服务中国大陆及全球成熟/FinFET 客户需求。",
+      "quote": "the Company and the municipal government of Nanjing, China have signed an investment agreement... commenced commercial production in April 2018.",
+      "impact": "构建了台积电在中国大陆唯一一座 12 吋先进/成熟逻辑厂基地。",
+      "source": {
+        "doc": "Form 6-K (2016-03-28) & FY2025 Form 20-F",
+        "ref": "id 0001193125-16-518746 / 0001628280-26-025362"
+      },
+      "citations": [
+        {
+          "label": "2016-03-28 南京厂投资协议（6-K）",
+          "short_label": "南京签约",
+          "announcement_id": "0001193125-16-518746",
+          "start": "TSMC and Nanjing Sign 12-inch Fab Investment Agreement",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F 确认 2018-04 商转",
+          "short_label": "商转确认",
+          "announcement_id": "0001628280-26-025362",
+          "start": "commenced commercial production in April 2018.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsm-2015-exit-led-solar",
+      "type": "fact",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "date": "2015-08-25",
+      "announced_date": "2015-01-09",
+      "title": "剥离固态照明并关停太阳能业务，彻底聚焦纯晶圆代工主业",
+      "summary": "2015 年 1 月同意将台积电固态照明（TSMC SSL）94% 股权出售给晶元光电（Epistar）；2015 年 8 月 25 日宣布全资子公司台积电太阳能（TSMC Solar）于月底停止制造运营，果断结束非核心多元化尝试。",
+      "quote": "TSMC Solar, its 100% owned subsidiary, will cease manufacturing operations at the end of August 2015",
+      "impact": "及时止损并集中全部资本与工程资源投入先进逻辑制程与 CoWoS 先进封装。",
+      "source": {
+        "doc": "Form 6-K (2015-01-09 / 2015-08-25)",
+        "ref": "id 0001193125-15-005611 / 0001193125-15-300778"
+      },
+      "citations": [
+        {
+          "label": "2015-01-09 出售 TSMC SSL 94% 股权（6-K）",
+          "short_label": "售LED",
+          "announcement_id": "0001193125-15-005611",
+          "start": "Epistar to Buy 94% of TSMC SSL from TSMC and Subsidiary",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2015-08-25 关停太阳能制造（6-K）",
+          "short_label": "停光伏",
+          "announcement_id": "0001193125-15-300778",
+          "start": "TSMC to Cease Solar Manufacturing Operations",
+          "end": "end of August 2015",
+          "distance": 138
+        }
+      ]
+    },
+    {
+      "id": "tsm-2012-asml-euv-co-investment",
+      "type": "fact",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "date": "2012-08-06",
+      "title": "加入 ASML 共同投资计划：€8.38 亿入股 5% + €2.76 亿联合研发 EUV",
+      "summary": "2012 年 8 月台积电宣布加入 ASML 客户共同投资计划，斥资 €8.38 亿认购 ASML 5% 股权，并在五年内另投入 €2.76 亿用于极紫外光刻（EUV）及 450mm 光刻技术研发。",
+      "quote": "an investment amount of €838 million in ASML to acquire a 5% of its equity; and to commit €276 million, spread over 5 years, to ASML's research and development programs.",
+      "impact": "前瞻性锁定了全球 EUV 光刻机核心供应生态，是台积电随后在 7nm+/5nm/3nm/2nm 全面领跑英特尔与三星的技术原点。",
+      "source": {
+        "doc": "Form 6-K (2012-08-06)",
+        "ref": "id 0001193125-12-336109"
+      },
+      "citations": [
+        {
+          "label": "2012-08-06 ASML 共同投资公告（6-K）",
+          "short_label": "ASML合作",
+          "announcement_id": "0001193125-12-336109",
+          "start": "joined ASML Holding N.V. Customer Co-Investment Program",
+          "end": "5% of its equity",
+          "distance": 270
+        }
+      ]
+    },
+    {
+      "id": "tsm-2009-smic-litigation-resolved",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2009-11-09",
+      "announced_date": "2004-08-20",
+      "title": "中芯国际专利与商业秘密五年诉讼终局胜诉和解（获赔 $3.35 亿现金 + 约 8% 股权）",
+      "summary": "2004 年 8 月台积电起诉中芯国际（SMIC）侵犯专利及窃取商业秘密；2005 年 1 月首次达成 $1.75 亿现金及交互授权和解。2006 年 8 月台积电再诉中芯国际违反和解协议及窃密；2009 年 11 月加州陪审团裁定中芯国际违约且窃密后达成终局和解，除此前已付 $1.35 亿外，中芯国际另付现金 $2 亿并拟增发 1,789,493,218 股（约 8% 股权）予台积电。",
+      "quote": "SMIC has agreed to make cash payments to TSMC totaling US$200 million, which are in addition to the US$135 million previously paid to TSMC under the 2005 settlement agreement, and... issue to TSMC a total of 1,789,493,218 common shares of SMIC (representing about 8% of SMIC's total shares).",
+      "impact": "确立了台积电在全球晶圆代工行业的知识产权护城河与威慑力，完成长达五年的重大跨国诉讼闭环。",
+      "source": {
+        "doc": "Form 6-K (2004–2006) & FY2009 Form 20-F",
+        "ref": "id 0001145549-04-001104 / 0000950123-10-034985"
+      },
+      "citations": [
+        {
+          "label": "2004-08-20 起诉中芯国际（6-K）",
+          "short_label": "04起诉",
+          "announcement_id": "0001145549-04-001104",
+          "start": "TSMC Filed a Complaint Against SMIC for Patent Infringement",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2005-01-31 首次和解 $175M（6-K）",
+          "short_label": "05和解",
+          "announcement_id": "0001145549-05-000134",
+          "start": "Terms Include US$175 Million Cash Payment and Patent Cross License",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2006-08-28 再诉违约（6-K）",
+          "short_label": "06再诉",
+          "announcement_id": "0001145549-06-001236",
+          "start": "against SMIC for Breach of Settlement Agreement and Trade Secret Misappropriation",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2009 20-F 终局和解条款",
+          "short_label": "09终局",
+          "announcement_id": "0000950123-10-034985",
+          "start": "ruled in favor of TSMC and dismissed SMIC’s lawsuit. On November 4, 2009",
+          "end": "1,789,493,218 common shares of SMIC",
+          "distance": 673
+        }
+      ]
+    },
+    {
+      "id": "tsm-2009-morris-chang-returns-ceo",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2009-06-12",
+      "title": "金融危机后创始人张忠谋重返出任 CEO",
+      "summary": "据 FY2009 Form 20-F 记载，台积电创始人兼董事长张忠谋（Morris Chang）于 2009 年 6 月 12 日正式重新兼任公司首席执行官（CEO）。回归后大幅加码 28nm 资本开支并重塑研发与客户关系，奠定了后续十年击败竞争对手、独揽苹果及先进制程订单的战略格局。",
+      "quote": "had re-assumed his role as our Chief Executive Officer effective June 12, 2009.",
+      "impact": "台积电史上最关键的一次领导力纠偏与战略加速转折点。",
+      "source": {
+        "doc": "FY2009 Form 20-F",
+        "ref": "id 0000950123-10-034985 · Directors & Senior Management"
+      },
+      "citations": [
+        {
+          "label": "FY2009 20-F 张忠谋 2009-06-12 回任 CEO",
+          "short_label": "FY09 20-F",
+          "announcement_id": "0000950123-10-034985",
+          "start": "re-assumed his role as our Chief Executive Officer effective June 12, 2009.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}
