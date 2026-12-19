@@ -1,0 +1,2945 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>小米集团 (01810.HK) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "小米集团",
+    "code": "01810.HK",
+    "exchange": "HKEX",
+    "industry": "智能手机与 AIoT 生态 / 智能电动汽车（小米汽车）/ 互联网服务"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "xm-2018-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2018-07-06",
+      "title": "港股同股不同权首股 IPO 定价 17.00 港元（7 月 9 日挂牌）",
+      "summary": "小米作为港交所上市制度改革后首家「不同投票权」（-W）架构上市公司完成全球发售，发售价每股 17.00 港元，2018 年 7 月 9 日正式于主板挂牌（01810.HK），随后于 7 月 17 日悉数行使 3.269 亿股超额配股权。",
+      "quote": "每股發售股份17.00港元，另加1%經紀佣金",
+      "impact": "奠定雷军等创始人通过 A 类股（1 股 10 票）掌控长期战略与研发节奏的治理基础；上市后早期估值波动及限售解禁对股价形成阶段性压力。",
+      "source": {
+        "doc": "发售价及配发结果公告 / 悉数行使超额配股权",
+        "ref": "id 3195804；id 3204788"
+      },
+      "citations": [
+        {
+          "label": "发售价及配发结果公告（2018-07-06）",
+          "short_label": "IPO配发",
+          "announcement_id": "3195804",
+          "start": "發售價：每股發售股份17.00港元",
+          "end": "聯交所交易費",
+          "distance": 31,
+          "file": "公司/小米集团/公告/markdown/2018/0706_3195804_發售價及配發結果公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0706/ltn20180706030_c.htm"
+        },
+        {
+          "label": "悉数行使超额配股权（2018-07-18）",
+          "short_label": "绿鞋行使",
+          "announcement_id": "3204788",
+          "start": "招股章程所述的超額配股權已由聯席代表",
+          "end": "涉及合共326,937,0",
+          "distance": 25,
+          "file": "公司/小米集团/公告/markdown/2018/0718_3204788_悉數行使超額配股權.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0718/ltn20180718006_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2018-hw-5pct",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "management",
+      "status": "met",
+      "announced_date": "2018-04-25",
+      "ddl": "2021-12-31",
+      "title": "硬件综合净利率永久不超 5.0% 承诺（FY2018–FY2021 持续履约）",
+      "summary": "公司承诺自 2018 年起每年整体硬件业务（智能手机、IoT 及生活消费产品）综合净利率不超过 5.0%，超出部分回馈用户。FY2018（<1.0%）、FY2020（<1.0%）、FY2021（<2.0%）均兑现承诺。",
+      "quote": "從2018年開始，每年小米整體硬件業務（包括智能手機、IoT及生活消費產品）的綜合淨利率不會超過5.0%。如有超出的部分，我們都將回饋給用戶。",
+      "impact": "确立「硬件引流 + 互联网服务变现」的商业模式锚点，主动封顶硬件净利弹性但也强化了全球份额扩张与生态黏性。",
+      "source": {
+        "doc": "2018 / 2021 年全年业绩公告",
+        "ref": "id 3430088；id 10166957"
+      },
+      "citations": [
+        {
+          "label": "2018 全年业绩公告（硬件净利率 <1.0%）",
+          "short_label": "2018年报",
+          "announcement_id": "3430088",
+          "start": "的綜合淨利率不會超過5.0%",
+          "end": "履行了我們的承諾",
+          "distance": 68,
+          "file": "公司/小米集团/公告/markdown/2019/0319_3430088_截至2018年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0319/ltn20190319789_c.pdf"
+        },
+        {
+          "label": "2021 全年业绩公告（硬件净利率 <2.0%）",
+          "short_label": "2021年报",
+          "announcement_id": "10166957",
+          "start": "的綜合淨利潤率不會超過5.0%",
+          "end": "履行了我們的承諾",
+          "distance": 69,
+          "file": "公司/小米集团/公告/markdown/2022/0322_10166957_截至2021年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0322/2022032200832_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2019-lockup",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2019-01-09",
+      "ddl": "2020-01-09",
+      "title": "IPO 解禁之际雷军及 CFO 周受资承诺额外禁售 365 日",
+      "summary": "面对上市满 6 个月首批解禁压力，控股股东雷军（Smart Mobile/Smart Player）及 CFO 周受资自愿承诺自 2019 年 1 月 9 日起额外 365 日不出售所持股份（雷军慈善捐赠除外），到期完全履约。",
+      "quote": "自本公告日期起額外365日內，不得出售彼等直接或間接實益擁有的本公司股份",
+      "impact": "稳住 2019 年破发低谷期的市场信心，展示核心管理层长期绑定意愿。",
+      "source": {
+        "doc": "自愿性公告 - 控股股东的禁售期承诺",
+        "ref": "id 3373735"
+      },
+      "citations": [
+        {
+          "label": "控股股东及 CFO 自愿禁售期承诺（2019-01-09）",
+          "short_label": "禁售承诺",
+          "announcement_id": "3373735",
+          "start": "額外365日內，不得出售彼等",
+          "end": "周受資先生的承諾函",
+          "distance": 148,
+          "file": "公司/小米集团/公告/markdown/2019/0109_3373735_自願性公告-控股股東的禁售期承諾.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0109/ltn20190109018_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2019-cdr-withdraw",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2019-08-30",
+      "title": "正式撤回 A 股主板 CDR 发行申请",
+      "summary": "公司宣布鉴于聚焦业务发展且资本充足，终止 2018 年 6 月向中国证监会提交的主板中国存托凭证（CDR）公开发行申请，撤回申请已获证监会接纳。",
+      "quote": "經審慎研究考量，本公司決定終止本次主板存託憑證發行。",
+      "impact": "消除双地上市推进的不确定性，资本市场定价完全聚焦港股（01810.HK）流动性与南向资金。",
+      "source": {
+        "doc": "自愿性公告 - 撤回中国存托凭证发行申请",
+        "ref": "id 3598413"
+      },
+      "citations": [
+        {
+          "label": "撤回 CDR 发行申请公告（2019-08-30）",
+          "short_label": "撤回CDR",
+          "announcement_id": "3598413",
+          "start": "決定終止本次主板存託憑證發行",
+          "end": "已獲中國證監會接納",
+          "distance": 37,
+          "file": "公司/小米集团/公告/markdown/2019/0830_3598413_自願性公告撤回中國存託憑證發行申請.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0830/ltn201908301167_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2019-exec-reshuffle",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-11-29",
+      "title": "核心高管换防：林斌任副董事长、王翔升任总裁、周受资转战国际部",
+      "summary": "2019 年 10–11 月连续调整治理分工：林斌获委任副董事长并兼手机部总裁；王翔晋升集团总裁；周受资获任国际部总裁并兼任代理 CFO，同时成立遴选委员会物色新任 CFO。",
+      "quote": "王翔先生晉升為本集團總裁，負責本集團職能平台，並協助首席執行官負責集團運營",
+      "impact": "开启小米从创业合伙人直管走向职业化集团运营架构与国际化加速的关键过渡。",
+      "source": {
+        "doc": "委任副董事长公告 / 更换行政职位公告",
+        "ref": "id 3620365；id 9081704"
+      },
+      "citations": [
+        {
+          "label": "委任林斌为副董事长及周受资为执董（2019-10-25）",
+          "short_label": "副董委任",
+          "announcement_id": "3620365",
+          "start": "1.林斌先生已獲委任為副董事長",
+          "end": "負責管理公司手機研發部門",
+          "distance": 20,
+          "file": "公司/小米集团/公告/markdown/2019/1025_3620365_(1)委任副董事長；(2)非執行董事辭任；(3)委任執行董事；及(4)審核委員會.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1025/ltn20191025298_c.pdf"
+        },
+        {
+          "label": "王翔升任集团总裁及启动 CFO 遴选（2019-11-29）",
+          "short_label": "高管换防",
+          "announcement_id": "9081704",
+          "start": "王翔先生晉升為本集團總裁",
+          "end": "成立由劉芹先生、王舜德先生",
+          "distance": 49,
+          "file": "公司/小米集团/公告/markdown/2019/1129_9081704_(1)更換行政職位及(2)就委任新首席財務官成立遴選委員會.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1129/2019112901242_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2020-cfo-alain",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2020-08-26",
+      "title": "委任林世伟（Alain Lam）为 CFO，完成与周受资的交接闭环",
+      "summary": "前瑞信亚太 TMT 投行主管林世伟获委任副总裁兼首席财务官（2020-10-08 履新）；随后周受资于 2021-03-24 辞任执行董事，刘德接任执行董事，完成 CFO 换代闭环。",
+      "quote": "董事會欣然宣佈首席財務官遴選委員會已遴選林世偉先生（「林先生」）為首席財務官。",
+      "impact": "引入顶级投行资本市场老兵，为 2020–2021 大规模股债融资及后续 425 亿港元配售奠定专业支撑。",
+      "source": {
+        "doc": "委任首席财务官公告 / 执行董事委任及辞任公告",
+        "ref": "id 9413100；id 9670076"
+      },
+      "citations": [
+        {
+          "label": "委任林世伟为 CFO（2020-08-26）",
+          "short_label": "CFO上任",
+          "announcement_id": "9413100",
+          "start": "已遴選林世偉先生",
+          "end": "2020年10月8日開始擔任",
+          "distance": 36,
+          "file": "公司/小米集团/公告/markdown/2020/0826_9413100_委任首席財務官.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0826/2020082600768_c.pdf"
+        },
+        {
+          "label": "周受资辞任执行董事、刘德接任（2021-03-24）",
+          "short_label": "执董交接",
+          "announcement_id": "9670076",
+          "start": "劉德先生已獲委任為執行董事",
+          "end": "周受資先生已辭任執行董事職務",
+          "distance": 5,
+          "file": "公司/小米集团/公告/markdown/2021/0324_9670076_執行董事之委任及辭任.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0324/2021032400813_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2020-placement-cb",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2020-12-02",
+      "ddl": "2020-12-17",
+      "title": "约 40 亿美元股债组合融资（配售 10 亿股 + 8.55 亿美元零息 CB）交割",
+      "summary": "2020-12-02 宣布先旧后新配售 10 亿股（每股 HK$23.70，净筹约 31 亿美元）及发行 8.55 亿美元 2027 年到期零息可转债；配售于 12-04/12-09 完成、CB 于 12-17 发行完成。",
+      "quote": "合共1,000,000,000股配售股份已按每股配售股份23.70港元的配售價",
+      "impact": "在 2020 年股价高位精准补充约 40 亿美元弹药，为三个月后官宣造车（首期 100 亿人民币）备足现金储备。",
+      "source": {
+        "doc": "完成配售公告 / 完成发行可转债公告",
+        "ref": "id 9533432；id 9543651；id 9552558"
+      },
+      "citations": [
+        {
+          "label": "配售及发债建议公告（2020-12-02）",
+          "short_label": "融资官宣",
+          "announcement_id": "9533432",
+          "start": "估計所得款項淨額約31億美元",
+          "end": "其他一般公司用途",
+          "distance": 53,
+          "file": "公司/小米集团/公告/markdown/2020/1202_9533432_(1)建議根據一般授權發行可轉換為小米集團B類普通股的855,000,000美元.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1202/2020120200510_c.pdf"
+        },
+        {
+          "label": "完成 10 亿股先旧后新配售（2020-12-09）",
+          "short_label": "配售完成",
+          "announcement_id": "9543651",
+          "start": "1,000,000,000股配售股份已按每股",
+          "end": "不少於六名承配人",
+          "distance": 24,
+          "file": "公司/小米集团/公告/markdown/2020/1209_9543651_完成配售現有股份及根據一般授權先舊後新認購股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1209/2020120900894_c.pdf"
+        },
+        {
+          "label": "完成发行 8.55 亿美元零息 CB（2020-12-17）",
+          "short_label": "CB交割",
+          "announcement_id": "9552558",
+          "start": "完成發行債券董事會欣然宣佈",
+          "end": "並於2020年12月17日完成發行債券",
+          "distance": 21,
+          "file": "公司/小米集团/公告/markdown/2020/1217_9552558_完成發行855,000,000美元於2027年到期的零息有擔保可換股債券.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1217/2020121701139_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2021-dod-ccmc",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2021-01-15",
+      "ddl": "2021-05-25",
+      "title": "反击美国国防部 CCMC 军方企业清单：起诉仅 4 个月最终胜诉撤除",
+      "summary": "2021-01-14 被美国国防部列入 NDAA 第 1237 条清单；01-29 起诉美国国防部及财政部；03-12 获哥伦比亚特区法院临时禁令；05-25 获最终判决正式解除「中国军方公司」认定及全部美资买卖限制。",
+      "quote": "美國哥倫比亞特區地方法院頒發了最終判決，解除了美國國防部對於本公司「中國軍方公司」的認定",
+      "impact": "中概/港股企业通过美国司法程序成功推翻行政黑名单的里程碑案例，彻底消除 MSCI/富时指数剔除与美资被动抛售风险。",
+      "revisions": [
+        {
+          "date": "2021-01-15",
+          "note": "国防部列入清单，小米公告将采取合适措施维权"
+        },
+        {
+          "date": "2021-01-31",
+          "note": "01-29 在华盛顿联邦法院正式起诉国防部与财政部"
+        },
+        {
+          "date": "2021-03-14",
+          "note": "03-12 获颁临时禁令，解除美资购买限制"
+        },
+        {
+          "date": "2021-05-26",
+          "note": "05-25 获最终判决，永久撤销认定"
+        }
+      ],
+      "source": {
+        "doc": "系列澄清与诉讼公告",
+        "ref": "id 9584852；id 9604310；id 9655923；id 9776957"
+      },
+      "citations": [
+        {
+          "label": "国防部列入清单澄清公告（2021-01-15）",
+          "short_label": "列入清单",
+          "announcement_id": "9584852",
+          "start": "將本公司列入相關清單",
+          "end": "新聞稿全文",
+          "distance": 1,
+          "file": "公司/小米集团/公告/markdown/2021/0115_9584852_澄清公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0115/2021011500283_c.pdf"
+        },
+        {
+          "label": "正式起诉美国国防部及财政部（2021-01-31）",
+          "short_label": "提起诉讼",
+          "announcement_id": "9604310",
+          "start": "在美國哥倫比亞特區地方法院起訴",
+          "end": "要求法院宣告該決定違法",
+          "distance": 98,
+          "file": "公司/小米集团/公告/markdown/2021/0131_9604310_自願性公告&mdash;訴訟.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0131/2021013100164_c.pdf"
+        },
+        {
+          "label": "获颁临时禁令（2021-03-14）",
+          "short_label": "临时禁令",
+          "announcement_id": "9655923",
+          "start": "法院頒發了臨時禁令",
+          "end": "立即生效",
+          "distance": 50,
+          "file": "公司/小米集团/公告/markdown/2021/0314_9655923_自願性公告&mdash;訴訟.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0314/2021031400024_c.pdf"
+        },
+        {
+          "label": "最终判决永久撤销认定（2021-05-26）",
+          "short_label": "终局胜诉",
+          "announcement_id": "9776957",
+          "start": "頒發了最終判決，解除了美國國防部",
+          "end": "購買或持有本公司證券的全部限制",
+          "distance": 27,
+          "file": "公司/小米集团/公告/markdown/2021/0526_9776957_自願性公告-訴訟.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0526/2021052600030_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2021-ev-launch",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2021-03-30",
+      "ddl": "2031-03-30",
+      "title": "董事会批准智能电动汽车业务立项：10 年投资 100 亿美元",
+      "summary": "董事会正式批准设立全资子公司开展智能电动汽车业务，首期投资人民币 100 亿元，预计未来 10 年投资额 100 亿美元，雷军亲自兼任汽车业务 CEO。",
+      "quote": "首期投資為100億元人民幣，預計未來10年投資額100億美元。本集團首席執行官雷軍先生將兼任智能電動汽車業務的首席執行官。",
+      "impact": "小米史上最大规模战略转型，打开从「手机×AIoT」迈向「人车家全生态」的第二成长曲线，同时带来长达 3–4 年的资本开支与盈利估值重塑。",
+      "source": {
+        "doc": "自愿性公告 - 智能电动汽车业务立项",
+        "ref": "id 9680851"
+      },
+      "citations": [
+        {
+          "label": "智能电动汽车业务立项公告（2021-03-30）",
+          "short_label": "造车立项",
+          "announcement_id": "9680851",
+          "start": "正式批准智能電動汽車業務立項",
+          "end": "預計未來10年投資額100億美元",
+          "distance": 40,
+          "file": "公司/小米集团/公告/markdown/2021/0330_9680851_自願性公告-智能電動汽車業務立項.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033000825_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2021-linbin-trust",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2021-04-25",
+      "title": "获港交所批准 8A.18(1) 豁免，林斌 A 类超级投票权转入家族信托",
+      "summary": "联交所批准豁免严格遵守上市规则第 8A.18(1) 条，允许副董事长林斌将 Apex Star LLC（持有 A 类普通股）95% 股权转让予其家族信托，继续保留表决权控制。",
+      "quote": "香港聯合交易所有限公司已批准豁免嚴格遵守上市規則第8A.18(1)條",
+      "impact": "明确港股同股不同权架构下联合创始人超级投票权传承与信托化的监管边界。",
+      "source": {
+        "doc": "获得批准豁免严格遵守上市规则第 8A.18(1) 条",
+        "ref": "id 9733057"
+      },
+      "citations": [
+        {
+          "label": "港交所批准 8A.18(1) 豁免公告（2021-04-25）",
+          "short_label": "WVR豁免",
+          "announcement_id": "9733057",
+          "start": "豁免嚴格遵守上市規則第8a.18(1)條",
+          "end": "家族信託",
+          "distance": 374,
+          "file": "公司/小米集团/公告/markdown/2021/0425_9733057_獲得批准豁免嚴格遵守上市規則第8A.18(1)條.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0425/2021042500074_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2021-q2-global2",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2021-08-25",
+      "title": "手机市占率 16.7% 首晋全球第二，同日收购自动驾驶公司 DeepMotion",
+      "summary": "Q2 2021 小米全球智能手机市占率达 16.7%，首次超越苹果晋升全球第二；同日宣布以普通股对价约 6,247 万美元收购自动驾驶技术公司 DeepMotion 控股权（收购其全部股权），加速智驾自研。",
+      "quote": "本季度我們的智能手機全球市佔率達到16.7%，首次晉升全球第二。",
+      "impact": "标志着主业智能手机登顶第一梯队，并以并购快速切入智能汽车自动驾驶核心技术栈。",
+      "source": {
+        "doc": "Q2 2021 业绩公告 / 收购 DeepMotion 公告",
+        "ref": "id 9907361；id 9907437"
+      },
+      "citations": [
+        {
+          "label": "2021Q2 业绩公告（首次晋升全球第二）",
+          "short_label": "全球第二",
+          "announcement_id": "9907361",
+          "start": "全球市佔率達到16.7%，首次晉升全球第二",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2021/0825_9907361_截至2021年6月30日止三個月及六個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0825/2021082500732_c.pdf"
+        },
+        {
+          "label": "收购 DeepMotion Tech 全部股权公告（2021-08-25）",
+          "short_label": "收购智驾",
+          "announcement_id": "9907437",
+          "start": "本公司與相關訂約方訂立普通股購買協議",
+          "end": "總代價為約62.47百萬美元",
+          "distance": 113,
+          "file": "公司/小米集团/公告/markdown/2021/0825_9907437_有關收購涉及根據一般授權發行代價股份的DEEPMOTIONTECHLIMITED.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0825/2021082500808_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2022-lu-president",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2022-12-30",
+      "title": "王翔退休，卢伟冰晋升集团总裁并统筹手机/生态链/国际区",
+      "summary": "王翔退休辞任集团总裁转任高级顾问；卢伟冰晋升集团总裁，继续兼任国际业务部总裁，并统管手机部、生态链部、大家电部、中国区及印度区。",
+      "quote": "盧偉冰先生晉升為本集團總裁，並繼續兼任本集團國際業務部總裁",
+      "impact": "形成「雷军主抓造车 + 卢伟冰统筹手机×AIoT 基本盘」的双轮核心管理格局，为 2023–2025 盈利反转与汽车破局护航。",
+      "source": {
+        "doc": "高级管理人员委任公告",
+        "ref": "id 10556214"
+      },
+      "citations": [
+        {
+          "label": "卢伟冰晋升集团总裁公告（2022-12-30）",
+          "short_label": "卢伟冰晋升",
+          "announcement_id": "10556214",
+          "start": "盧偉冰先生晉升為本集團總裁",
+          "end": "王翔先生將於2022年12月30日起退休",
+          "distance": 551,
+          "file": "公司/小米集团/公告/markdown/2022/1230_10556214_高級管理人員委任.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1230/2022123000396_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2022-downturn",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2023-03-24",
+      "title": "2022 消费电子寒冬：营收跌至 2,800 亿（-14.7%），经调整净利 85 亿",
+      "summary": "受全球通胀、地缘冲突与海外清库存冲击，FY2022 智能手机出货量同比下降 20.9% 至 1.505 亿部，总营收由 FY2021 的 3,283 亿降至 2,800 亿，创新业务费用投入 31 亿。",
+      "quote": "由截至2021年12月31日止年度的190.3百萬部減少20.9%至報告期的150.5百萬部",
+      "impact": "基本面与股价双双触底，倒逼管理层在 2023 年将经营策略从「规模优先」切换至「规模与利润并重」。",
+      "source": {
+        "doc": "2022 全年业绩公告",
+        "ref": "id 10644396"
+      },
+      "citations": [
+        {
+          "label": "2022 全年业绩公告（手机出货下滑 20.9%）",
+          "short_label": "2022年报",
+          "announcement_id": "10644396",
+          "start": "190.3百萬部減少20.9%至報告期",
+          "end": "市場需求疲軟",
+          "distance": 39,
+          "file": "公司/小米集团/公告/markdown/2023/0324_10644396_截至2022年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0324/2023032400812_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2022-rd-100b",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "management",
+      "status": "beat",
+      "announced_date": "2023-03-24",
+      "ddl": "2026-12-31",
+      "title": "五年研发投入超 1,000 亿元承诺（2021–2025 已达 1,055 亿提前超额兑现）",
+      "summary": "2022 年报披露预计 2022–2026 五年总研发投入将超人民币 1,000 亿元；至 FY2025 末过去五年累计研发已达 1,055 亿（FY2025 单年 331 亿），即使仅计 2022–9M26 亦已超 1,197 亿，提前超额完成。",
+      "quote": "我們過去五年累計研發開支達到人民幣1,055億元。2025年，我們研發開支達到人民幣331億元",
+      "impact": "验证公司硬核科技投入承诺的强执行力，并支撑自研芯片「玄戒」、澎湃 OS、MiMo 大模型与汽车平台落地。",
+      "source": {
+        "doc": "2022 / 2025 全年业绩公告",
+        "ref": "id 10644396；id 12064536"
+      },
+      "citations": [
+        {
+          "label": "2022 全年业绩公告（五年超千亿研发承诺）",
+          "short_label": "千亿研发",
+          "announcement_id": "10644396",
+          "start": "總研發投入將超過人民幣1,000億元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2023/0324_10644396_截至2022年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0324/2023032400812_c.pdf"
+        },
+        {
+          "label": "2025 全年业绩公告（五年累计 1,055 亿）",
+          "short_label": "兑现1055亿",
+          "announcement_id": "12064536",
+          "start": "過去五年累計研發開支達到人民幣1,055億元",
+          "end": "25,457人",
+          "distance": 63,
+          "file": "公司/小米集团/公告/markdown/2026/0324_12064536_截至2025年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400609_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2023-rmb-counter",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2023-06-08",
+      "title": "首批增设港股人民币双柜台 81810.HK（2023-06-19 生效）",
+      "summary": "继 2023 年 4 月申请后，公告推出人民币柜台（股份代号 81810 / 小米集团-WR），2023-06-19 正式交易，成为港交所「港币-人民币双柜台模式」首批标的之一。",
+      "quote": "新推出的本公司人民幣櫃台將於2023年6月19日生效。",
+      "impact": "拓宽人民币投资者直接配置通道，提升跨境流动性弹性。",
+      "source": {
+        "doc": "推出人民币柜台公告",
+        "ref": "id 10767666"
+      },
+      "citations": [
+        {
+          "label": "推出人民币柜台 81810.HK（2023-06-08）",
+          "short_label": "人民币柜台",
+          "announcement_id": "10767666",
+          "start": "人民幣櫃台將於2023年6月19日生效",
+          "end": "81810",
+          "distance": 75,
+          "file": "公司/小米集团/公告/markdown/2023/0608_10767666_推出人民幣櫃台.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0608/2023060601510_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2023-margin-leap",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2024-03-19",
+      "title": "「规模与利润并重」见效：2023 毛利率跃升至 21.2%、经调整净利翻倍",
+      "summary": "FY2023 营收见底企稳于 2,710 亿元（-3.2%），但整体毛利率同比大升 4.2 个百分点至 21.2% 创历史新高，经调整净利润同比激增 126.3% 至 193 亿元，年末现金储备达 1,363 亿元。",
+      "quote": "2023年，集團整體毛利率達到21.2%，同比提升4.2個百分點。",
+      "impact": "彻底扭转市场对小米「低毛利组装厂」的刻板估值，主业强劲造血为汽车投入提供安全垫。",
+      "source": {
+        "doc": "2023 全年业绩公告",
+        "ref": "id 11105082"
+      },
+      "citations": [
+        {
+          "label": "2023 全年业绩公告（毛利率 21.2%）",
+          "short_label": "2023年报",
+          "announcement_id": "11105082",
+          "start": "集團整體毛利率達到21.2%",
+          "end": "同比提升4.2個百分點",
+          "distance": 1,
+          "file": "公司/小米集团/公告/markdown/2024/0319_11105082_截至2023年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0319/2024031900547_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2024-su7-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2024-05-23",
+      "title": "首款智能电动车 Xiaomi SU7 于 2024-03-28 正式发布并引爆订单",
+      "summary": "Xiaomi SU7 定位「C 级高性能生态科技轿车」，发布后即成为现象级爆款；截至 2024-04-30 已收到 88,063 份确认订单，4 月交付 7,058 辆、5 月 15 日累计交付破万辆。",
+      "quote": "截至2024年4月30日，本公司已收到88,063份確認訂單，自2024年4月3日首次交付起已交付7,058輛",
+      "impact": "小米造车实现「出道即爆款」，迅速跻身中国中高端纯电轿车头部阵营并重塑公司估值框架。",
+      "source": {
+        "doc": "Q1 2024 业绩公告 / 2024 年 4 月电动车交付数据",
+        "ref": "id 11218957；id 11194714"
+      },
+      "citations": [
+        {
+          "label": "2024Q1 业绩公告（SU7 发布与交付破万）",
+          "short_label": "2024Q1",
+          "announcement_id": "11218957",
+          "start": "正式發佈首款智能電動汽車xiaomisu7系列",
+          "end": "累計鎖單量達到",
+          "distance": 63,
+          "file": "公司/小米集团/公告/markdown/2024/0523_11218957_截至2024年3月31日止三個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0523/2024052300768_c.pdf"
+        },
+        {
+          "label": "2024 年 4 月电动车交付数据公告（2024-05-01）",
+          "short_label": "4月交付",
+          "announcement_id": "11194714",
+          "start": "已收到88,063份確認訂單",
+          "end": "交付7,058輛",
+          "distance": 17,
+          "file": "公司/小米集团/公告/markdown/2024/0501_11194714_自願公告&ndash;2024年4月電動汽車交付數據.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0501/2024050100048_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2024-ev-target",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "management",
+      "status": "beat",
+      "announced_date": "2024-05-23",
+      "ddl": "2024-12-31",
+      "title": "2024 年 SU7 交付目标三度上调（10万→12万→13万），实交 136,854 辆",
+      "summary": "从最初保底 10 万辆一路上调至冲刺 12 万辆（2024-08）、13 万辆（2024-11）；FY2024 实际交付 136,854 辆（ASP 234,479 元，EV 收入 321 亿，毛利率 18.5%），大幅超额兑现。",
+      "quote": "截至2024年12月31日，Xiaomi SU7系列首年交付量達136,854輛。",
+      "impact": "建立起极高的汽车产能爬坡与管理层指引公信力，推动 2024 年股价与盈利同步戴维斯双击。",
+      "revisions": [
+        {
+          "date": "2024-05-23",
+          "note": "Q1 2024 业绩：6 月单月冲刺交付超 1 万辆"
+        },
+        {
+          "date": "2024-08-21",
+          "note": "Q2 2024 业绩：提前至 11 月达 10 万辆，全年冲刺 12 万辆"
+        },
+        {
+          "date": "2024-11-18",
+          "note": "Q3 2024 业绩：11-13 产量达 10 万辆，上调全年目标至 13 万辆"
+        },
+        {
+          "date": "2025-03-18",
+          "note": "FY2024 业绩：全年实际交付 136,854 辆，超额兑现"
+        }
+      ],
+      "source": {
+        "doc": "Q2/Q3 2024 及 FY2024 业绩公告",
+        "ref": "id 11331216；id 11443839；id 11574506"
+      },
+      "citations": [
+        {
+          "label": "2024Q2 业绩公告（上调目标至 12 万辆）",
+          "short_label": "上调12万",
+          "announcement_id": "11331216",
+          "start": "累計交付新車100,000輛的目標",
+          "end": "120,000輛的新目標",
+          "distance": 29,
+          "file": "公司/小米集团/公告/markdown/2024/0821_11331216_截至2024年6月30日止三個月及六個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0821/2024082100538_c.pdf"
+        },
+        {
+          "label": "2024Q3 业绩公告（上调目标至 13 万辆）",
+          "short_label": "上调13万",
+          "announcement_id": "11443839",
+          "start": "衝刺2024年全年交付130,000輛",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2024/1118_11443839_截至2024年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1118/2024111800750_c.pdf"
+        },
+        {
+          "label": "2024 全年业绩公告（实交 136,854 辆）",
+          "short_label": "实交13.7万",
+          "announcement_id": "11574506",
+          "start": "首年交付量達136,854輛",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2025/0318_11574506_截至2024年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0318/2025031801046_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2025-placement",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-03-25",
+      "ddl": "2025-03-27",
+      "title": "约 425 亿港元先旧后新闪电配售完成（8 亿股 @ HK$53.25）",
+      "summary": "2025-03-25 宣布以每股 53.25 港元先旧后新配售 8 亿股 B 类股，2025-03-27 即完成交割，募资净额约 425 亿港元，用于加速业务扩张及研发投入。",
+      "quote": "合共800,000,000股配售股份已按每股配售股份53.25港元的配售價",
+      "impact": "在历史高位精准锁定约 425 亿港元超低成本股权弹药，将年末现金储备推升至创纪录的 2,326 亿元，足以穿越 2026 车市与存储双周期。",
+      "source": {
+        "doc": "配售公告 / 完成配售公告",
+        "ref": "id 11582990；id 11597676"
+      },
+      "citations": [
+        {
+          "label": "完成配售公告（2025-03-31，8亿股 @ HK$53.25）",
+          "short_label": "425亿配售",
+          "announcement_id": "11597676",
+          "start": "800,000,000股配售股份已按每股",
+          "end": "所得款項淨額",
+          "distance": 518,
+          "file": "公司/小米集团/公告/markdown/2025/0331_11597676_完成配售現有股份及根據一般授權先舊後新認購新股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0331/2025033100528_c.pdf"
+        },
+        {
+          "label": "完成配售公告（用途：加速扩张与研发）",
+          "short_label": "配售用途",
+          "announcement_id": "11597676",
+          "start": "約為425億港元",
+          "end": "其他一般公司用途",
+          "distance": 52,
+          "file": "公司/小米集团/公告/markdown/2025/0331_11597676_完成配售現有股份及根據一般授權先舊後新認購新股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0331/2025033100528_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2025-yu7-profit",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-11-18",
+      "title": "YU7 上市引爆交付破 10 万，Q3 2025 EV 分部首现单季经营盈利 7 亿",
+      "summary": "2025 年 6 月首款豪华 SUV Xiaomi YU7 正式发布（25.35–32.99 万元），叠加 SU7 Ultra 提升 ASP 至 260,053 元，Q3 2025 新车交付 108,796 辆，EV 及 AI 创新业务首次实现单季经营盈利 7 亿元。",
+      "quote": "本季度經營收益為人民幣7億元。2025年第三季度，我們共交付108,796輛新車，創歷史新高。",
+      "impact": "小米汽车从卖一辆亏一辆正式跨过规模盈利临界点，显著快于国内造车新势力平均盈亏平衡周期。",
+      "source": {
+        "doc": "Q2/Q3 2025 业绩公告",
+        "ref": "id 11800971；id 11919995"
+      },
+      "citations": [
+        {
+          "label": "2025Q2 业绩公告（YU7 系列发布）",
+          "short_label": "YU7发布",
+          "announcement_id": "11800971",
+          "start": "我們的首款suv產品xiaomiyu7系列正式發佈",
+          "end": "起售價分別為人民幣25.35萬元",
+          "distance": 60,
+          "file": "公司/小米集团/公告/markdown/2025/0819_11800971_截至2025年6月30日止三個月及六個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0819/2025081900869_c.pdf"
+        },
+        {
+          "label": "2025Q3 业绩公告（EV 首现单季经营盈利 7 亿）",
+          "short_label": "EV单季盈利",
+          "announcement_id": "11919995",
+          "start": "首次實現單季度經營盈利",
+          "end": "共交付108,796輛新車",
+          "distance": 30,
+          "file": "公司/小米集团/公告/markdown/2025/1118_11919995_截至2025年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1118/2025111800683_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2025-lei-buy",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-11-24",
+      "title": "雷军斥资约 1 亿港元公开市场增持 260 万股 B 类股",
+      "summary": "董事长兼 CEO 雷军通过全资拥有的 Team Guide Limited 于公开市场购入 260 万股 B 类普通股，均价每股约 38.58 港元，合计持有约 23.26% 已发行股份。",
+      "quote": "於2025年11月24日自公開市場通過由其全資擁有的Team Guide Limited購入合共2,600,000股",
+      "impact": "在 2025Q4 汽车补贴退坡预期与股价回调期间释放强烈大股东信心信号。",
+      "source": {
+        "doc": "自愿公告 - 控股股东增持本公司股份",
+        "ref": "id 11926245"
+      },
+      "citations": [
+        {
+          "label": "控股股东增持公告（2025-11-24）",
+          "short_label": "雷军增持",
+          "announcement_id": "11926245",
+          "start": "購入合共2,600,000股本公司b類普通股",
+          "end": "平均價為每股約38.58港元",
+          "distance": 1,
+          "file": "公司/小米集团/公告/markdown/2025/1124_11926245_自願公告-控股股東增持本公司股份.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1124/2025112400850_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2025-ev-target",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "management",
+      "status": "beat",
+      "announced_date": "2025-03-18",
+      "ddl": "2025-12-31",
+      "title": "2025 年冲刺 35 万辆目标超额 17.5%（实交 411,082 辆 + 全年经营盈利 9 亿）",
+      "summary": "2025-03-18 定下全年交付 35 万台目标；FY2025 实际交付 411,082 辆（+200.4%），EV&AI 收入突破千亿达 1,061 亿（毛利率 24.3%）并首次全年经营收益转正（+9 亿）；集团总营收 4,573 亿、经调整净利 392 亿双创历史新高。",
+      "quote": "2025年，我們的新車交付量達到411,082輛。",
+      "impact": "成为小米上市以来最强财务与产品巅峰年份，也为 2026 年高基数下遭遇逆风埋下对比压力。",
+      "source": {
+        "doc": "2024 / 2025 全年业绩公告",
+        "ref": "id 11574506；id 12064536"
+      },
+      "citations": [
+        {
+          "label": "2024 全年业绩公告（2025 年 35 万辆目标）",
+          "short_label": "目标35万",
+          "announcement_id": "11574506",
+          "start": "全力衝刺2025年小米汽車交付35萬台的目標",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2025/0318_11574506_截至2024年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0318/2025031801046_c.pdf"
+        },
+        {
+          "label": "2025 全年业绩公告（实交 411,082 辆 + 经营盈利 9 亿）",
+          "short_label": "实交41.1万",
+          "announcement_id": "12064536",
+          "start": "創新業務分部收入為人民幣1,061億元",
+          "end": "本年度經營收益為人民幣9億元",
+          "distance": 145,
+          "file": "公司/小米集团/公告/markdown/2026/0324_12064536_截至2025年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400609_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2026-linbin-sale",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-12-28",
+      "ddl": "2026-12",
+      "title": "副董事长林斌减持计划即将启动（2026-12 起年 ≤$5 亿、累计 ≤$20 亿）",
+      "summary": "联合创始人、副董事长林斌通知董事会，计划自 2026 年 12 月起每 12 个月出售不超过 5 亿美元 B 类股、累计不超过 20 亿美元，所得主要用于成立投资基金公司。",
+      "quote": "計劃自2026年12月開始，在符合相關法律法規以及香港聯合交易所有限公司證券上市規則相關要求的前提下，每12個月出售金額不超過5億美元",
+      "impact": "虽已提前一年透明披露且林斌承诺长期服务公司，但在 2026Q4 盈利承压阶段，启动减持仍构成二级市场情绪与筹码压制。",
+      "source": {
+        "doc": "自愿公告（林斌减持计划）",
+        "ref": "id 11967804"
+      },
+      "citations": [
+        {
+          "label": "副董事长林斌减持计划公告（2025-12-28）",
+          "short_label": "林斌减持",
+          "announcement_id": "11967804",
+          "start": "計劃自2026年12月開始",
+          "end": "累計出售總金額不超過20億美元",
+          "distance": 64,
+          "file": "公司/小米集团/公告/markdown/2025/1228_11967804_自願公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1228/2025122800246_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2026-vie-renew",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-04-02",
+      "title": "重组境内主要 VIE 实体股东结构并续签新合约安排",
+      "summary": "为提高行政效率，小米科技、北京瓦力网络等境内 VIE 实体减资调整登记股东（如小米科技仅保留雷军及刘德），同步终止现有合约安排并订立新合约安排。",
+      "quote": "為提高行政效率，已訂立以下安排：根據雷軍、黎萬強、洪鋒及劉德簽署的股東決議案",
+      "impact": "精简早期离职联合创始人代持架构，降低 VIE 控制权维护与行政合规成本。",
+      "source": {
+        "doc": "持续关连交易 - 终止现有合约安排及订立新合约安排",
+        "ref": "id 12095944"
+      },
+      "citations": [
+        {
+          "label": "VIE 合约安排重组及续签公告（2026-04-02）",
+          "short_label": "VIE重组",
+          "announcement_id": "12095944",
+          "start": "為提高行政效率，已訂立以下安排",
+          "end": "僅雷軍及劉德繼續作為小米科技的股東",
+          "distance": 41,
+          "file": "公司/小米集团/公告/markdown/2026/0402_12095944_持續關連交易終止現有合約安排及訂立新合約安排.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0402/2026040203833_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2026-ev-550k",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "management",
+      "status": "pending",
+      "announced_date": "2026-03-24",
+      "ddl": "2026-12-31",
+      "title": "2026 年冲刺交付 55 万辆目标高度承压（9M26 仅 28.6 万辆 / 完成 52%）",
+      "summary": "FY2025 业绩公告提出 2026 年全力冲刺 55 万辆交付目标；但受国内乘用车零售同比下滑 22%–24% 拖累，Q1–Q3 2026 实际交付 80,856 + 104,199 + 100,975 = 286,030 辆，仅达目标 52.0%，Q4 需完成 26.4 万辆，实际极难兑现。",
+      "quote": "2026年，我們將全力衝刺交付55萬輛小米汽車的目標。",
+      "impact": "成为 2026 年底最大业绩与预期兑现检验点；若最终显著低于 55 万辆，市场将重估小米汽车在增程 SUV「澎程」接棒前的成长斜率。",
+      "source": {
+        "doc": "FY2025 / Q1–Q3 2026 业绩公告",
+        "ref": "id 12064536；id 12423539"
+      },
+      "citations": [
+        {
+          "label": "2025 全年业绩公告（2026 年 55 万辆目标）",
+          "short_label": "目标55万",
+          "announcement_id": "12064536",
+          "start": "全力衝刺交付55萬輛小米汽車的目標",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2026/0324_12064536_截至2025年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400609_c.pdf"
+        },
+        {
+          "label": "2026Q3 业绩公告（Q3 交付 100,975 辆）",
+          "short_label": "26Q3交付",
+          "announcement_id": "12423539",
+          "start": "我們的新車交付量達到100,975輛",
+          "end": "",
+          "distance": 0,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2026-auto-buyback-4b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-06-18",
+      "ddl": "2026-12-31",
+      "title": "40 亿港元自动股份购回计划执行期届满（年内累计回购已达 131 亿港元）",
+      "summary": "继 2026-01 首次推出 25 亿港元自动回购计划后，06-18 宣布与独立经纪商签订新协议执行不超 40 亿港元自动回购（2026-06-19 至 2026-12-31），可在业绩静默期持续回购。截至 2026-11-19 年内累计回购已达约 131 亿港元（4.315 亿股）。",
+      "quote": "購回不超過40億港元之本公司B類普通股",
+      "impact": "大幅提升逆风期每股含金量与股价托底力度，体现公司对 1,969 亿现金储备安全垫的信心。",
+      "source": {
+        "doc": "自动股份购回计划公告 / Q3 2026 业绩公告",
+        "ref": "id 11998683；id 12208020；id 12423539"
+      },
+      "citations": [
+        {
+          "label": "40 亿港元自动股份购回计划公告（2026-06-18）",
+          "short_label": "40亿自动回购",
+          "announcement_id": "12208020",
+          "start": "購回不超過40億港元之本公司b類普通股",
+          "end": "2026年12月31日",
+          "distance": 148,
+          "file": "公司/小米集团/公告/markdown/2026/0618_12208020_自動股份購回計劃公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800868_c.pdf"
+        },
+        {
+          "label": "2026Q3 业绩公告（年内回购约 131 亿港元）",
+          "short_label": "年内131亿",
+          "announcement_id": "12423539",
+          "start": "股票回購金額達港幣約131億元",
+          "end": "已超過去年全年",
+          "distance": 18,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2026-india-dispute",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-11-24",
+      "title": "小米印度税务与外汇调查持续听证，495.24 亿卢比（约 34.61 亿元）受限",
+      "summary": "自 2022 年起印度所得税部门、税务情报局及执法局对小米印度展开调查并扣押部分银行账户。截至 2026-09-30 受限资金 495.24 亿卢比（约人民币 34.61 亿元，2025 末为 37.85 亿），仍处听证阶段未结案，公司未作重大拨备。",
+      "quote": "截至2026年9月30日，49,523,829,000印度盧比（相當於人民幣3,460,725,000元）被視為受到限制",
+      "impact": "约占广义现金储备 1.8%，长期拖累海外现金回收效率并构成潜在一次性罚没/和解尾险。",
+      "source": {
+        "doc": "2022 全年业绩公告 / Q3 2026 业绩公告",
+        "ref": "id 10644396；id 12423539"
+      },
+      "citations": [
+        {
+          "label": "2026Q3 业绩公告（印度受限资金 495.24 亿卢比）",
+          "short_label": "印度冻结",
+          "announcement_id": "12423539",
+          "start": "49,523,829,000印度盧比",
+          "end": "尚未結案",
+          "distance": 97,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        },
+        {
+          "label": "2022 全年业绩公告（印度调查首次重大披露）",
+          "short_label": "印度初披",
+          "announcement_id": "10644396",
+          "start": "印度有關部門就遵守相關所得稅法規",
+          "end": "受到限制",
+          "distance": 161,
+          "file": "公司/小米集团/公告/markdown/2023/0324_10644396_截至2022年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0324/2023032400812_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2026-q3-inflection",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-11-24",
+      "title": "存储涨价与车市下滑致 9M26 净利 -48%；玄戒三芯/MiMo-V2.6/澎程落地",
+      "summary": "2026 年遭遇存储等核心器件暴涨叠加乘用车零售下滑 24%，Q3 2026 收入 1,072 亿（-5.2%）、经调整净利 48.8 亿（-56.8%），EV/NEV&AI 经营亏损 34 亿（分部更名「新能源汽车及 AI 等创新业务」）；但手机 ASP 创 1,486 元新高，且 9 月密集发布增程 SUV「澎程」系列、三款玄戒芯片（O3/O100/D100）并开源 MiMo-V2.6。",
+      "quote": "2026年第三季度，存儲等核心器件成本持續上漲，行業競爭進一步加劇。",
+      "impact": "短期盈利陷入周期谷底，但「手机高端化 + 增程扩容 + 自研 AI 芯片与开源大模型」构成下一轮周期反转的核心看点。",
+      "source": {
+        "doc": "Q2/Q3 2026 业绩公告",
+        "ref": "id 12288686；id 12423539"
+      },
+      "citations": [
+        {
+          "label": "2026Q3 业绩公告（成本上涨与分部更名）",
+          "short_label": "26Q3业绩",
+          "announcement_id": "12423539",
+          "start": "存儲等核心器件成本持續上漲",
+          "end": "相關投資持續增加",
+          "distance": 32,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        },
+        {
+          "label": "2026Q3 业绩公告（玄戒 O3/O100/D100 回片验证）",
+          "short_label": "玄戒三芯",
+          "announcement_id": "12423539",
+          "start": "包含玄戒o3、玄戒o100和玄戒d100",
+          "end": "小米ai",
+          "distance": 107,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        },
+        {
+          "label": "2026Q3 业绩公告（开源 MiMo-V2.6）",
+          "short_label": "MiMo开源",
+          "announcement_id": "12423539",
+          "start": "正式發佈並開源xiaomimimo-v2.6",
+          "end": "原生全模態模型",
+          "distance": 16,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        },
+        {
+          "label": "2026Q2 业绩公告（首款增程 SUV 小米澎程）",
+          "short_label": "澎程增程",
+          "announcement_id": "12288686",
+          "start": "首個增程suv系列：小米澎程系列",
+          "end": "智能可變大空間suv",
+          "distance": 42,
+          "file": "公司/小米集团/公告/markdown/2026/0818_12288686_截至2026年6月30日止三個月及六個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081801015_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2027-buyback-20b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-05-26",
+      "ddl": "2027-06",
+      "title": "200 亿港元年度市场股份购回计划（有效期至 2027 股东周年大会）",
+      "summary": "2026-05-26 采纳新股份购回计划，于 2026 AGM 生效后未来 12 个月内可回购不超 200 亿港元 B 类普通股，直至 2027 年 AGM 结束，创小米史上单年最大回购授权。",
+      "quote": "本公司可於未來12個月內購回總價值不超過200億港元的本公司B類普通股",
+      "impact": "以真金白银取代现金分红回报股东，大幅对冲林斌减持及股份奖励计划带来的股本摊薄。",
+      "source": {
+        "doc": "自愿性公告 - 于市场实施 200 亿港元股份购回计划",
+        "ref": "id 12170953"
+      },
+      "citations": [
+        {
+          "label": "200 亿港元股份购回计划公告（2026-05-26）",
+          "short_label": "200亿回购",
+          "announcement_id": "12170953",
+          "start": "購回總價值不超過200億港元",
+          "end": "2027年將舉行的股東週年大會結束為止",
+          "distance": 20,
+          "file": "公司/小米集团/公告/markdown/2026/0526_12170953_自願性公告-於市場實施200億港元股份購回計劃.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0526/2026052600981_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2027-cb-maturity",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2020-12-17",
+      "ddl": "2027-12-17",
+      "title": "8.55 亿美元 2027 年到期零息有担保可换股债券到期",
+      "summary": "2020-12-17 发行的 8.55 亿美元零息 CB（初始转股价 HK$36.74）将于 2027 年 12 月 17 日到期。截至 2026-09-30 累计仅转股发行 1,211.26 万股 B 类股，仍存在股本稀释或到期兑付两条路径。",
+      "quote": "按每股轉換股份36.74港元（可予調整）的初始轉換價發行本金總額855百萬美元於2027年到期的零息有擔保可換股債券",
+      "impact": "若股价高于 HK$36.74 则倾向转股（轻微稀释 ~0.7%）；若低于则由 1,969 亿现金储备无压力刚性兑付。",
+      "source": {
+        "doc": "Q3 2026 业绩公告（借款及可转债披露）",
+        "ref": "id 12423539"
+      },
+      "citations": [
+        {
+          "label": "2026Q3 业绩公告（2027 年零息 CB 条款与转股进展）",
+          "short_label": "2027CB",
+          "announcement_id": "12423539",
+          "start": "初始轉換價發行本金總額855百萬美元",
+          "end": "12,112,587股本公司b類普通股",
+          "distance": 153,
+          "file": "公司/小米集团/公告/markdown/2026/1124_12423539_截至2026年9月30日止三個月及九個月之業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        }
+      ]
+    },
+    {
+      "id": "xm-2030-rd-200b",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "management",
+      "status": "pending",
+      "announced_date": "2026-03-24",
+      "ddl": "2030-12-31",
+      "title": "2026–2030 五年累计研发开支超 2,000 亿元承诺",
+      "summary": "FY2025 业绩公告提出「新十年目标」下一阶段硬核承诺：预计自 2026 年起未来五年累计研发开支超过人民币 2,000 亿元，较上一五年（1,055 亿）接近翻倍。",
+      "quote": "此外，我們預估自2026年開始，未來五年我們的累計研發開支將超過人民幣2,000億元。",
+      "impact": "年均研发开支锚定 400 亿元量级（9M26 已达 274 亿，年化 ~366 亿），重塑费用率底线并押注芯片、AI 基座模型与具身智能。",
+      "source": {
+        "doc": "2025 全年业绩公告",
+        "ref": "id 12064536"
+      },
+      "citations": [
+        {
+          "label": "2025 全年业绩公告（2026–2030 超 2,000 亿研发承诺）",
+          "short_label": "2000亿研发",
+          "announcement_id": "12064536",
+          "start": "自2026年開始，未來五年我們的累計",
+          "end": "超過人民幣2,000億元",
+          "distance": 5,
+          "file": "公司/小米集团/公告/markdown/2026/0324_12064536_截至2025年12月31日止年度之全年業績公告.md",
+          "pdf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400609_c.pdf"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-19T17:18:08+08:00",
+  "stock": {
+    "code": "01810.HK",
+    "name": "小米集團",
+    "name_hans": "小米集团",
+    "name_en": "Xiaomi Corporation"
+  },
+  "records": 928,
+  "date_range": [
+    "2018-05-03",
+    "2026-12-11"
+  ],
+  "by_year": {
+    "2018": 43,
+    "2019": 102,
+    "2020": 69,
+    "2021": 126,
+    "2022": 114,
+    "2023": 103,
+    "2024": 121,
+    "2025": 80,
+    "2026": 170
+  },
+  "by_theme": {
+    "业绩与财报": 51,
+    "融资与股本运作": 508,
+    "股本结构月报": 104,
+    "股权激励": 18,
+    "股东会与通函": 77,
+    "治理与合规": 60,
+    "关联交易": 4,
+    "上市与招股文件": 16,
+    "其他公告": 90
+  },
+  "by_category": {
+    "翌日披露報表": 502,
+    "公告及通告": 210,
+    "月報表": 104,
+    "通函": 51,
+    "財務報表/環境、社會及管治資料": 17,
+    "委任代表表格": 9,
+    "上市文件": 5,
+    "Debt and Structured Products": 5,
+    "債券及結構性產品": 5,
+    "Application Proofs and Post Hearing Information Packs or PHIPs": 4,
+    "申請版本及聆訊後資料集": 4,
+    "憲章文件": 4,
+    "展示文件": 2,
+    "(Cancelled and Reissued) Monthly Returns": 1,
+    "(此文件已經作廢，經修訂文件已另行發出) 月報表": 1,
+    "(Cancelled since Headlines Superseded and Replaced) Announcements and Notices": 1,
+    "(取消 - 標題已被取代及更換) 公告及通告": 1,
+    "(Headlines Revised) Announcements and Notices": 1,
+    "(修改後標題) 公告及通告": 1
+  },
+  "bytes": 536194022,
+  "pages": 20039,
+  "markdown_converted": 924
+}

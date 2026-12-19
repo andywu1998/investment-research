@@ -1,0 +1,21 @@
+{
+  "name_zh": "小米集團",
+  "name_hans": "小米集团",
+  "name_en": "Xiaomi Corporation",
+  "code": "01810",
+  "exchange": "HKEX",
+  "hkex_stock_id": "",
+  "listing_date": "2018-07-09",
+  "industry": "智能手机与 AIoT 生态 / 智能电动汽车（小米汽车）/ 互联网服务",
+  "website": "https://www.mi.com",
+  "ir_page": "https://www.mi.com",
+  "notes": "港股（01810.HK / HKEX，上市日 2018-07-09）。默认抓取 2018-01-01 至今全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "小米集团",
+    "小米集團",
+    "小米",
+    "01810",
+    "01810.HK",
+    "Xiaomi"
+  ]
+}
