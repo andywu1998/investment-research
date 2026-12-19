@@ -1,0 +1,21 @@
+{
+  "name_zh": "零跑汽車",
+  "name_hans": "零跑汽车",
+  "name_en": "Zhejiang Leapmotor Technology Co., Ltd.",
+  "code": "09863",
+  "exchange": "HKEX",
+  "hkex_stock_id": "",
+  "listing_date": "2022-09-29",
+  "industry": "智能电动汽车 / 全域自研与出海合作（Stellantis）",
+  "website": "https://www.leapmotor.com",
+  "ir_page": "https://www.leapmotor.com",
+  "notes": "港股（09863.HK / HKEX，上市日 2022-09-29）。默认抓取 2022-01-01 至今全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "零跑汽车",
+    "零跑汽車",
+    "零跑",
+    "09863",
+    "09863.HK",
+    "Leapmotor"
+  ]
+}
