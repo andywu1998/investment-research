@@ -1,0 +1,20 @@
+{
+  "name_zh": "蔚來",
+  "name_hans": "蔚来",
+  "name_en": "NIO Inc.",
+  "code": "09866",
+  "exchange": "HKEX",
+  "hkex_stock_id": "",
+  "listing_date": "2022-03-10",
+  "industry": "智能电动汽车 / 换电网络 / 自研智驾芯片（神玑 NX9031）",
+  "website": "https://www.nio.com",
+  "ir_page": "https://www.nio.com",
+  "notes": "港股（09866.HK / HKEX，上市日 2022-03-10）。默认抓取 2022-01-01 至今全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "蔚来",
+    "蔚來",
+    "09866",
+    "09866.HK",
+    "NIO"
+  ]
+}
