@@ -1,0 +1,20 @@
+{
+  "name_zh": "摩尔线程",
+  "name_hans": "摩尔线程",
+  "name_en": "Moore Threads Technology Co., Ltd.",
+  "code": "688795",
+  "exchange": "SSE",
+  "cninfo_org_id": "9900063221",
+  "cninfo_column": "sse",
+  "listing_date": "2025-12-05",
+  "industry": "国产全功能 GPU 与 AI 计算解决方案",
+  "website": "https://www.mthreads.com",
+  "ir_page": "https://www.mthreads.com",
+  "notes": "A 股（688795.SH）。巨潮资讯网内部 orgId=9900063221，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2025-01-01 至今的全部官方公告。",
+  "aliases": [
+    "摩尔线程",
+    "688795",
+    "688795.SH",
+    "Moore Threads Technology Co., Ltd."
+  ]
+}
