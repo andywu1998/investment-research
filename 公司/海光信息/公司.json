@@ -1,0 +1,20 @@
+{
+  "name_zh": "海光信息",
+  "name_hans": "海光信息",
+  "name_en": "Hygon Information Technology Co., Ltd.",
+  "code": "688041",
+  "exchange": "SSE",
+  "cninfo_org_id": "9900048365",
+  "cninfo_column": "sse",
+  "listing_date": "2022-08-12",
+  "industry": "国产高端 CPU（x86）与 AI 计算加速器 DCU",
+  "website": "https://www.hygon.cn",
+  "ir_page": "https://www.hygon.cn",
+  "notes": "A 股（688041.SH）。巨潮资讯网内部 orgId=9900048365，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2022-01-01 至今的全部官方公告。",
+  "aliases": [
+    "海光信息",
+    "688041",
+    "688041.SH",
+    "Hygon Information Technology Co., Ltd."
+  ]
+}
