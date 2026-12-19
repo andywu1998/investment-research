@@ -1,0 +1,18 @@
+{
+  "name_zh": "亚马逊",
+  "name_hans": "亚马逊",
+  "name_en": "AMAZON COM INC",
+  "code": "AMZN",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001018724",
+  "industry": "全球电商与物流 / 云计算（AWS）/ AI 基础设施与广告",
+  "website": "https://www.aboutamazon.com",
+  "ir_page": "https://www.aboutamazon.com",
+  "notes": "美股（AMZN.US / NASDAQ）。SEC EDGAR CIK=0001018724。默认收录 1997-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "亚马逊",
+    "AMZN",
+    "AMZN.US",
+    "AMAZON COM INC"
+  ]
+}

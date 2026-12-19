@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2023": 5747.85,
+    "FY2024": 6379.59,
+    "FY2025": 7169.24,
+    "9M 2025": 5035.38,
+    "9M 2026": 5840.69
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 716924,
+      "accession_number": "0001018724-26-000004",
+      "where": "FY2025 Form 10-K (Ended Dec 31, 2025) · page 37 Consolidated Statements of Operations"
+    },
+    "FY2024": {
+      "value_million_usd": 637959,
+      "accession_number": "0001018724-26-000004",
+      "where": "FY2025 Form 10-K · page 37 Consolidated Statements of Operations comparative"
+    },
+    "FY2023": {
+      "value_million_usd": 574785,
+      "accession_number": "0001018724-26-000004",
+      "where": "FY2025 Form 10-K · page 37 Consolidated Statements of Operations comparative"
+    },
+    "9M 2026": {
+      "value_million_usd": 584069,
+      "accession_number": "0001018724-26-000040",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 30, 2026) · page 4 Consolidated Statements of Operations"
+    },
+    "9M 2025": {
+      "value_million_usd": 503538,
+      "accession_number": "0001018724-26-000040",
+      "where": "Q3 2026 Form 10-Q · page 4 Consolidated Statements of Operations comparative"
+    }
+  },
+  "comparability": "Amazon.com, Inc.（AMZN.US）按自然年报告，美元报告、美元计价，无需汇率换算。三大报告分部（百万美元）：(1) North America：营收 FY2023 $352,828 / FY2024 $387,497 / FY2025 $426,305 / 9M 2025 $299,222 / 9M 2026 $333,172，营业利润 $14,877 / $24,967 / $29,619 / $18,147 / $26,113；(2) International：营收 $131,200 / $142,906 / $161,894 / $111,170 / $125,094，营业利润(亏损) $(2,656) / $3,792 / $4,750 / $3,710 / $4,721；(3) AWS：营收 $90,757 / $107,556 / $128,725 / $93,146 / $125,803（Q3 2026 单季 $45,984，同比 +39.3%），营业利润 $24,631 / $39,834 / $45,606 / $33,141 / $48,555（Q3 2026 单季 $17,773）。广告服务（Advertising services）独立披露收入：FY2023 $46,906M → FY2024 $56,214M → FY2025 $68,635M → 9M 2026 $56,689M（vs 9M 2025 $47,318M）。资本开支（Purchases of property and equipment）激增：FY2023 $52,729M → FY2024 $82,999M → FY2025 $131,819M → 9M 2026 $175,670M（TTM 总口径 $215,192M / 净口径 $210,657M，使 TTM 自由现金流转负至 $(42,357)M）；管理层指引 2026 全年现金 CapEx 约 $220B。净利润与营业利润可比性提示：FY2025 营业利润 $79,975M 含 Q3 2025 FTC 和解支出 $2.5B 及全年裁员遣散费 $2.7B；9M 2026 净利润 $113,587M 大幅受非经营性 Other income (expense), net $68,359M 拉动（主要为 Anthropic 无表决权优先股公允价值上调 $62,853M 及可转债转股重分类收益 $4,474M），估值宜聚焦营业利润与剔除非经常项后的现金流/分部盈利能力。截至 2026-09-30 长期债务面值由 2025 年末 $68,836M 增至 $180,887M（另于 2026-12-04 发行 $13.0B 0.75% 2030 到期可转债）。"
+}

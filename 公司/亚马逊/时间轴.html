@@ -1,0 +1,2891 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>亚马逊 (AMZN.US) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "亚马逊",
+    "code": "AMZN.US",
+    "exchange": "NASDAQ",
+    "industry": "全球电商与物流 / 云计算（AWS）/ AI 基础设施与广告"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "amzn-2036-aws-anthropic-100b",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-30",
+      "ddl": "2036",
+      "title": "AWS 与 Anthropic 扩大逾 1,000 亿美元十年期战略云合作（含自研芯片履约）",
+      "summary": "2026Q2，AWS 与 Anthropic 宣布将既有长期承诺与战略合作规模再扩大逾 1,000 亿美元（10 年期），条款包含与 AWS 自研芯片（Trainium 等）性能挂钩的履约义务。",
+      "quote": "In Q2 2026, AWS and Anthropic announced an expansion of the strategic collaboration and existing multi-year commitment by more than $100.0 billion over 10.0 years, which includes contractual obligations related to the performance of AWS chips.",
+      "impact": "超千亿美元级长单大幅锁定未来十年 AWS AI 算力消纳能力，直接为 2026 年 $220B 级 CapEx 护航；但芯片性能履约条款对 Trainium 迭代节奏提出硬约束。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（AWS 与 Anthropic 十年逾千亿美元合作）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001018724-26-000040",
+          "start": "In Q2 2026, AWS and Anthropic announced an expansion",
+          "end": "performance of AWS chips.",
+          "distance": 142,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2034-aws-openai-100b",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-30",
+      "ddl": "2034",
+      "title": "AWS 与 OpenAI 扩大 1,000 亿美元八年期云算力承诺（基于原 $38B 协议）",
+      "summary": "2026Q1，AWS 与 OpenAI 宣布在既有 380 亿美元多年期商业协议基础上，新增 1,000 亿美元（8 年期）算力采购承诺，并同样包含 AWS 自研芯片性能履约义务。",
+      "quote": "In Q1 2026, AWS and OpenAI Group PBC (“OpenAI”) announced an expansion of the existing $38.0 billion multi-year commitment and commercial arrangement with OpenAI by $100.0 billion over 8.0 years, which includes contractual obligations related to the performance of AWS chips.",
+      "impact": "同时拿下 Anthropic 与 OpenAI 两大前沿模型巨头逾 $200B 新增订单，确立 AWS 作为 AI 多模型中立基础设施的核心卡位；但客户集中度与应收/资本开支周期风险亦同步抬升。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（AWS 与 OpenAI 八年千亿美元扩单）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001018724-26-000040",
+          "start": "In Q1 2026, AWS and OpenAI Group PBC",
+          "end": "related to the performance of AWS chips.",
+          "distance": 172,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2030-convertible-notes",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-04",
+      "ddl": "2030",
+      "title": "发行 130 亿美元 0.75% 可转债（2030 年到期）",
+      "summary": "2026-12-04，亚马逊完成私募发行 130 亿美元本金、票面利率 0.75%、2030 年到期的可转换优先票据，预计净募资约 129.60 亿美元，以极低现金利息成本补充 AI 基础设施扩建资金。",
+      "quote": "completed its previously announced private unregistered offering of $13,000,000,000 aggregate principal amount of its 0.75% convertible senior notes due 2030",
+      "impact": "在 2026 年发行超 $1,100 亿普通债券后罕见动用可转债工具，显著压降当期利息负担（对比 2026 美元长债 5.8%–6.25% 票息），但赋予 2030 年潜在股权摊薄压力。",
+      "source": {
+        "doc": "2026-12-04 Form 8-K",
+        "ref": "id 0001104659-26-134848"
+      },
+      "citations": [
+        {
+          "label": "2026-12-04 8-K（130 亿美元 0.75% 2030 到期可转债完成交割）",
+          "short_label": "2026-12 8-K",
+          "announcement_id": "0001104659-26-134848",
+          "start": "completed its previously announced private unregistered offering of $13,000,000,000",
+          "end": "approximately $12.960 billion",
+          "distance": 118,
+          "file": "公司/亚马逊/公告/markdown/2026/1204_0001104659-26-134848_8_K_8_K_FORM_8_K_((Period_2026_12_01)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2027-commitments-wall",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-30",
+      "ddl": "2027",
+      "title": "8,836 亿美元总合约承诺（2027 年单年刚性支付达 1,243 亿美元）",
+      "summary": "截至 2026-09-30，亚马逊主要合约承诺总额达 8,835.81 亿美元，其中长期债务本息 $2,942.54 亿、未起租租赁 $1,649.22 亿、物业设备采购承诺 $1,596.40 亿、经营租赁 $1,214.92 亿、无条件采购义务 $947.59 亿。2027 年单年应付 $1,243.42 亿。",
+      "impact": "未来数年刚性现金流承诺接近 9,000 亿美元，使 2027–2029 年自由现金流与折旧曲线高度刚性，需持续追踪 AWS 收入兑现能否覆盖巨额折旧与利息。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（Note 4 合计 8,835.81 亿美元合约承诺表）",
+          "short_label": "2026Q3 承诺表",
+          "announcement_id": "0001018724-26-000040",
+          "start": "Property and equipment (2) 13,955 63,900",
+          "end": "Total commitments $31,625 $124,342 $85,605 $102,978 $76,373 $462,658 $883,581",
+          "distance": 158,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2027-globalstar-close",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-14",
+      "ddl": "2027",
+      "title": "拟约 109 亿美元收购 Globalstar（含债），预计 2027 年完成交割",
+      "summary": "2026-04-13 亚马逊签署最终合并协议收购卫星通信商 Globalstar（每股 $90 现金或 0.3210 股亚马逊普通股，现金上限 40%），隐含企业价值约 109 亿美元，并同步与 Globalstar 最大客户苹果达成后续服务与权益赎回协议。交易预计于 2027 年交割，取决于监管批准及卫星替换里程碑。",
+      "quote": "As of the date of the merger agreement, the acquisition implied a value for Globalstar of approximately $10.9 billion, including its debt... The acquisition is expected to close in 2027",
+      "impact": "收购 Globalstar 与频谱资源将补强 Amazon Leo（原 Project Kuiper）低轨卫星直连手机/全球宽带布局，但面临 FCC 与全球电信反垄断审查及苹果商业条款磨合风险。",
+      "source": {
+        "doc": "2026-04-14 8-K / 2026 Q3 10-Q",
+        "ref": "id 0001104659-26-042880"
+      },
+      "citations": [
+        {
+          "label": "2026-04-14 8-K（签署 Globalstar 最终合并协议）",
+          "short_label": "2026-04 8-K",
+          "announcement_id": "0001104659-26-042880",
+          "start": "entered into a definitive merger agreement for the Company to acquire Globalstar",
+          "end": "receipt of required regulatory approvals.",
+          "distance": 140,
+          "file": "公司/亚马逊/公告/markdown/2026/0414_0001104659-26-042880_8_K_8_K_FORM_8_K_((Period_2026_04_14)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926042880/tm2611746d1_8k.htm"
+        },
+        {
+          "label": "2026 Q3 10-Q（Note 4 对价 109 亿美元、苹果协议与 2027 交割预期）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0001018724-26-000040",
+          "start": "implied a value for Globalstar of approximately $10.9 billion",
+          "end": "The acquisition is expected to close in 2027",
+          "distance": 264,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026q4-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-30",
+      "ddl": "2026Q4",
+      "title": "2026Q4 营收指引 2,400–2,470 亿美元，维持全年现金 CapEx 约 2,200 亿美元",
+      "summary": "在 2026Q3 10-Q 中，亚马逊指引 2026Q4 净销售额 $240.0B–$247.0B（同比 +12% 至 +16%，含约 60bps 汇率逆风）、营业利润 $28.5B–$33.5B（对比 2025Q4 $25.0B），并维持 2026 全年现金资本开支预期约 $220B；同时预计 Q4 广告增速重返高双位数（high teens）。",
+      "quote": "Net sales are expected to be between $240.0 billion and $247.0 billion... Operating income is expected to be between $28.5 billion and $33.5 billion... We continue to expect 2026 cash capital expenditures to be approximately $220 billion.",
+      "impact": "若 Q4 如期兑现，亚马逊 FY2026 全年营收将突破 $8,240 亿大关，同时 $220B 单年 CapEx 强度将创全球企业史新高。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（Fourth Quarter 2026 Guidance）",
+          "short_label": "2026Q3 指引",
+          "announcement_id": "0001018724-26-000040",
+          "start": "Net sales are expected to be between $240.0 billion and $247.0 billion",
+          "end": "cash capital expenditures to be approximately $220 billion.",
+          "distance": 542,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026q3-ai-capex-anthropic",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-30",
+      "title": "2026Q3 AWS 飙增 +39.3% 至 460 亿美元，Anthropic 估值跃升推高 9M 收益 684 亿",
+      "summary": "2026 前三季度总营收 5,840.69 亿美元（+16.0%），营业利润 793.89 亿美元（+44.3%）；Q3 AWS 单季营收暴增 39.3% 至 $459.84 亿、营业利润 $177.73 亿（利润率 38.7%）。同期 Anthropic 优先股公允价值上调 $628.53 亿带动 9M 其他收益达 $683.59 亿；TTM CapEx 达 $2,151.92 亿，推动 TTM 自由现金流转负至 $(423.57) 亿。",
+      "impact": "AWS 收入与营业利润率双双加速印证 AI 变现拐点，但账面净利润大幅受 Anthropic 估值波动失真，且重资产 CapEx 导致自由现金流阶段性深度转负。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（AWS Q3 营收 $45,984M / 营业利润 $17,773M）",
+          "short_label": "AWS 分部",
+          "announcement_id": "0001018724-26-000040",
+          "start": "AWS Net sales $33,006 $45,984 $93,146 $125,803",
+          "end": "Operating income $11,434 $17,773 $33,141 $48,555",
+          "distance": 41,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        },
+        {
+          "label": "2026 Q3 10-Q（9M 2026 TTM FCF 转负至 -$42,357M）",
+          "short_label": "TTM FCF",
+          "announcement_id": "0001018724-26-000040",
+          "start": "Purchases of property and equipment, net of proceeds from sales and incentives (115,903) (210,657)",
+          "end": "Free cash flow $14,788 $(42,357)",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        },
+        {
+          "label": "2026 Q3 10-Q（Anthropic 驱动私募股权上调 $62,853M）",
+          "short_label": "Anthropic 收益",
+          "announcement_id": "0001018724-26-000040",
+          "start": "Upward adjustments relating to equity investments in private companies 7,226 39 7,312 62,853",
+          "end": "primarily from our nonvoting preferred stock in Anthropic.",
+          "distance": 666,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026-debt-binge",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-10-30",
+      "title": "2026 年跨币种史诗级发债与贷款：长期债务面值由 688 亿暴增至 1,809 亿",
+      "summary": "为筹措 AI 算力 CapEx 与战略投资资金，亚马逊 2026 年前三季度密集完成 USD（3 月 $37B、7 月 $25B）、EUR（€14.5B）、CAD（C$14.0B）、GBP（£4.3B）、CHF（2.8B）多币种发债及 $17.5B 延迟提款定期贷款（DDTL），令截至 2026-09-30 长期债务面值自 2025 年末 $688.36 亿跃升至 $1,808.87 亿（叠加 12 月 $13B 可转债后逼近 $1,940 亿）。",
+      "impact": "亚马逊资产负债表从「轻杠杆净现金科技巨头」转向「重资产算力融资主体」，Q3 单季利息支出同比激增逾 3 倍至 $16.91 亿，利率敏感度与信用利差进入核心跟踪视野。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q / 8-K 汇总",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026-03-13 8-K（发行 $37B 美元优先票据）",
+          "short_label": "3 月 USD 债",
+          "announcement_id": "0001104659-26-027729",
+          "start": "aggregate public offering price of the Notes was $36.898 billion",
+          "end": "approximately $36.813 billion",
+          "distance": 45,
+          "file": "公司/亚马逊/公告/markdown/2026/0313_0001104659-26-027729_8_K_8_K_FORM_8_K_((Period_2026_03_13)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926027729/tm266670d8_8k.htm"
+        },
+        {
+          "label": "2026-06-10 8-K（$17.5B 延迟提款定期贷款 DDTL）",
+          "short_label": "6 月 DDTL",
+          "announcement_id": "0001104659-26-072140",
+          "start": "provides the Company with a $17.5 billion senior unsecured delayed draw term loan",
+          "end": "expire on September 30, 2026",
+          "distance": 73,
+          "file": "公司/亚马逊/公告/markdown/2026/0610_0001104659-26-072140_8_K_8_K_FORM_8_K_((Period_2026_06_08)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926072140/tm2613616d4_8k.htm"
+        },
+        {
+          "label": "2026 Q3 10-Q（Note 5 长期债务面值升至 $180,887M）",
+          "short_label": "Note 5 债务表",
+          "announcement_id": "0001018724-26-000040",
+          "start": "Total face value of long-term debt 68,836 180,887",
+          "end": "Long-term debt $65,648 $173,125",
+          "distance": 97,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026-ftc-ad-lawsuit",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-08-31",
+      "title": "FTC 联合 22 州起诉广告竞价保留价违规；Xockets 发起 AWS GB200/GB300 ITC 调查",
+      "summary": "2026 年 8 月，美国 FTC 联合 22 个州总检察长（及得州单独诉讼）指控亚马逊在赞助广告竞价中使用保留价误导广告商并寻求民事处罚与追缴。另于 2026 年 5 月，Xockets 就 EC2 P6e-GB200/GB300 等 AI 服务器向美国 ITC 提起专利侵权投诉，ITC 已于 6 月立案调查。",
+      "impact": "广告业务已成为亚马逊利润率最高的新引擎（FY2025 营收 $686 亿），FTC 将监管锋芒从电商零售延伸至广告竞价算法，叠加 AWS AI 服务器专利诉讼，构成双线外部风险。",
+      "source": {
+        "doc": "2026 年 Q3 10-Q",
+        "ref": "id 0001018724-26-000040"
+      },
+      "citations": [
+        {
+          "label": "2026 Q3 10-Q（FTC 与 22 州起诉亚马逊广告竞价保留价）",
+          "short_label": "FTC 广告诉讼",
+          "announcement_id": "0001018724-26-000040",
+          "start": "In August 2026, the Federal Trade Commission and 22 state Attorneys General",
+          "end": "use of reserve prices in Amazon’s sponsored ad auctions",
+          "distance": 406,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        },
+        {
+          "label": "2026 Q3 10-Q（Xockets 就 AWS GB200/GB300 发起 ITC 调查）",
+          "short_label": "ITC 调查",
+          "announcement_id": "0001018724-26-000040",
+          "start": "In May 2026, Xockets filed a complaint against Amazon.com, Inc.",
+          "end": "instituted an investigation",
+          "distance": 400,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026-openai-35b-equity",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-02-27",
+      "ddl": "2026Q3",
+      "title": "兑现 OpenAI C 轮优先股 350 亿美元追加投资承诺（累计投入 500 亿美元）",
+      "summary": "2026-02-27，亚马逊在首笔投资 OpenAI C 轮优先股 $15.0B 外，签署 $35.0B 追加股权承诺函。随后亚马逊于 2026Q2 实投 $13.7B、2026Q3 实投尾款 $21.3B，截至 2026-09-30 全部 $50.0B C 轮投资已悉数完成出资（私募股权账面价值升至 $143.7B，主要为 Anthropic 与 OpenAI）。",
+      "quote": "In Q2 2026, we invested $13.7 billion of the Commitment Amount in Series C Preferred Stock. In Q3 2026, we invested the remaining $21.3 billion Commitment Amount in shares of Series C Preferred Stock.",
+      "impact": "至此亚马逊完成对 Anthropic 与 OpenAI 两大前沿 AI 实验室的双重巨额股权绑定，同时换取超 $200B AWS 算力长单，但也放大了非经营性公允价值波动与资金占用。",
+      "source": {
+        "doc": "2026-02-27 8-K / 2026 Q3 10-Q",
+        "ref": "id 0001104659-26-021050"
+      },
+      "citations": [
+        {
+          "label": "2026-02-27 8-K（签署 $35.0B OpenAI C 轮股权承诺函）",
+          "short_label": "2026-02 8-K",
+          "announcement_id": "0001104659-26-021050",
+          "start": "entered into an equity commitment letter agreement",
+          "end": "aggregate purchase price of $35.0 billion",
+          "distance": 157,
+          "file": "公司/亚马逊/公告/markdown/2026/0227_0001104659-26-021050_8_K_8_K_FORM_8_K_((Period_2026_02_27)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926021050/tm267374d1_8k.htm"
+        },
+        {
+          "label": "2026 Q3 10-Q（Q2 实投 $13.7B + Q3 实投 $21.3B 全额履约）",
+          "short_label": "2026Q3 兑现",
+          "announcement_id": "0001018724-26-000040",
+          "start": "In Q2 2026, we invested $13.7 billion of the Commitment Amount",
+          "end": "remaining $21.3 billion Commitment Amount",
+          "distance": 46,
+          "file": "公司/亚马逊/公告/markdown/2026/1030_0001018724-26-000040_10_Q_10_Q_(Period_2026_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026-custom-silicon-leo",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2026-04-09",
+      "title": "自研芯片 Trainium3/Graviton5 与 Amazon Leo 卫星星座突破 200 颗",
+      "summary": "2026 年 DEF 14A 披露：Trainium2 已完全订满并落地 140 万颗芯片、支撑 Bedrock 大部分推理；同时推出性价比提升至多 40% 的 Trainium3 与最强自研 CPU Graviton5。低轨卫星项目已更名为 Amazon Leo，在轨卫星突破 200 颗并签约捷蓝航空、澳大利亚 NBN 与哈萨克电信。",
+      "impact": "自研 AI 芯片是 AWS 在重资本开支周期守住 35%–39% 高营业利润率的关键护城河；注：2026 SEC 文件中并未披露所谓「高通服务器芯片合作交易」（Qualcomm 仅出现于董事 Jonathan Rubinstein 2013–2016 年履历中）。",
+      "source": {
+        "doc": "2026 年 DEF 14A",
+        "ref": "id 0001104659-26-041026"
+      },
+      "citations": [
+        {
+          "label": "2026 DEF 14A（Trainium2 140 万颗、Trainium3 与 Graviton5）",
+          "short_label": "自研芯片",
+          "announcement_id": "0001104659-26-041026",
+          "start": "Trainium2 is fully subscribed with 1.4 million chips landed",
+          "end": "launched Trainium3",
+          "distance": 78,
+          "file": "公司/亚马逊/公告/markdown/2026/0409_0001104659-26-041026_DEF_14A_DEF_14A_(Period_2026_05_20).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+        },
+        {
+          "label": "2026 DEF 14A（Amazon Leo 卫星群突破 200 颗及商业协议）",
+          "short_label": "Amazon Leo",
+          "announcement_id": "0001104659-26-041026",
+          "start": "Expanded the Amazon Leo low Earth orbit satellite fleet",
+          "end": "JetBlue, Australia’s National Broadband Network",
+          "distance": 57,
+          "file": "公司/亚马逊/公告/markdown/2026/0409_0001104659-26-041026_DEF_14A_DEF_14A_(Period_2026_05_20).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2026q1-guidance-beat",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2026-02-06",
+      "ddl": "2026Q1",
+      "title": "2026Q1 指引双双超预期兑现（营收 1,815 亿 / 营业利润 239 亿）",
+      "summary": "在 FY2025 10-K 中，公司指引 2026Q1 净销售额 $173.5B–$178.5B、营业利润 $16.5B–$21.5B（已包含 Amazon Leo 同比增加约 $1B 扩展成本）。最终 2026Q1 实际录得净销售额 $181.519B、营业利润 $23.852B，分别超出指引上限 $3.0B 与 $2.4B。",
+      "impact": "验证了在承担低轨卫星前置亏损的情况下，核心零售履约效率与 AWS 高毛利 AI 业务的盈利弹性依然强劲。",
+      "source": {
+        "doc": "FY2025 10-K / 2026 Q1 10-Q",
+        "ref": "id 0001018724-26-000004"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（2026Q1 营收与营业利润指引，含 Amazon Leo 增投）",
+          "short_label": "Q1 指引",
+          "announcement_id": "0001018724-26-000004",
+          "start": "Net sales are expected to be between $173.5 billion and $178.5 billion",
+          "end": "approximately $1 billion of higher year-over-year Amazon Leo costs",
+          "distance": 275,
+          "file": "公司/亚马逊/公告/markdown/2026/0206_0001018724-26-000004_10_K_10_K_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+        },
+        {
+          "label": "2026 Q1 10-Q（实际营收 $181,519M / 营业利润 $23,852M）",
+          "short_label": "Q1 实际",
+          "announcement_id": "0001018724-26-000014",
+          "start": "Total net sales 155,667 181,519",
+          "end": "Operating income 18,405 23,852",
+          "distance": 240,
+          "file": "公司/亚马逊/公告/markdown/2026/0430_0001018724-26-000014_10_Q_10_Q_(Period_2026_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2025-ftc-settlement",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-10-31",
+      "title": "FY2025 录得 $25 亿 FTC 和解费用与 $27 亿裁员遣散费；营收破 7,169 亿美元",
+      "summary": "2025Q3 亚马逊就 FTC 相关诉讼达成和解并计提 $2.5B 费用（计入北美分部 Other operating expense），同时全年计提约 $2.7B 岗位精简遣散费（其中 Q3 计提 $1.8B）。即便计入上述一次性项目，FY2025 营收仍达 $7,169.24 亿（+12.4%）、营业利润 $799.75 亿（+16.6%），CapEx 跃升至 $1,318.19 亿。",
+      "impact": "一次性监管和解出清后，核心主业营业利润率再创历史新高，但 FY2025 起 AWS 算力 CapEx 已正式迈入千亿美元以上量级。",
+      "source": {
+        "doc": "FY2025 10-K / 2025 Q3 10-Q",
+        "ref": "id 0001018724-26-000004"
+      },
+      "citations": [
+        {
+          "label": "2025 Q3 10-Q（Q3 2025 计提 $2.5B FTC 和解支出）",
+          "short_label": "2025Q3 FTC",
+          "announcement_id": "0001018724-25-000123",
+          "start": "During Q3 2025, we recorded $2.5 billion of expense",
+          "end": "impacted our North America segment.",
+          "distance": 128,
+          "file": "公司/亚马逊/公告/markdown/2025/1031_0001018724-25-000123_10_Q_10_Q_(Period_2025_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/amzn-20250930.htm"
+        },
+        {
+          "label": "FY2025 10-K（全年 $2.5B FTC 和解 + $2.7B 遣散费与 $80.0B 营业利润）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0001018724-26-000004",
+          "start": "Operating income for 2025 includes charges of $2.5 billion",
+          "end": "primarily related to planned role eliminations.",
+          "distance": 138,
+          "file": "公司/亚马逊/公告/markdown/2026/0206_0001018724-26-000004_10_K_10_K_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2024-anthropic-note-tranche",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2023-10-27",
+      "ddl": "2024Q1",
+      "title": "分期兑现 Anthropic 累计 80 亿美元可转债战略投资（2023–2025）",
+      "summary": "2023Q3 亚马逊向 Anthropic 投入首笔 $1.25B 可转债，并承诺在 2024Q1 前追加最多 $2.75B（如期完成首批 $4.0B）。2024Q4 再签新协议投入 $1.3B 并约定 2025Q4 前追加 $2.7B，后者亦于 2025 年足额完成。",
+      "quote": "In Q3 2023, we invested $1.25 billion in a convertible note from Anthropic, PBC. In Q1 2024, we invested $2.75 billion in a second convertible note. In Q4 2024, we entered into an agreement and invested $1.3 billion in a third convertible note, and will invest an additional $2.7 billion by Q4 2025.",
+      "impact": "Anthropic $8.0B 早期可转债投资在 2025–2026 年转为无表决权优先股后带来超 $70B 级别账面公允价值重估收益，堪称科技巨头最成功的 AI 战略押注之一。",
+      "source": {
+        "doc": "FY2024 10-K / FY2025 10-K",
+        "ref": "id 0001018724-25-000004"
+      },
+      "citations": [
+        {
+          "label": "2023 Q3 10-Q（首笔 $1.25B 与到期 Q1 2024 的 $2.75B 承诺）",
+          "short_label": "2023Q3 承诺",
+          "announcement_id": "0001018724-23-000018",
+          "start": "invested in a $1.25 billion note from Anthropic",
+          "end": "additional $2.75 billion",
+          "distance": 82,
+          "file": "公司/亚马逊/公告/markdown/2023/1027_0001018724-23-000018_10_Q_10_Q_(Period_2023_09_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000018/amzn-20230930.htm"
+        },
+        {
+          "label": "FY2024 10-K（Q1 2024 兑现 $2.75B + Q4 新签 $4.0B 分期）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0001018724-25-000004",
+          "start": "In Q3 2023, we invested $1.25 billion in a convertible note from Anthropic",
+          "end": "additional $2.7 billion by Q4 2025.",
+          "distance": 155,
+          "file": "公司/亚马逊/公告/markdown/2025/0207_0001018724-25-000004_10_K_10_K_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+        },
+        {
+          "label": "FY2025 10-K（2025 年足额投入尾款 $2.7B）",
+          "short_label": "FY2025 兑现",
+          "announcement_id": "0001018724-26-000004",
+          "start": "convertible notes from Anthropic, PBC",
+          "end": "including $2.7 billion we invested in 2025.",
+          "distance": 14,
+          "file": "公司/亚马逊/公告/markdown/2026/0206_0001018724-26-000004_10_K_10_K_(Period_2025_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2023-ftc-antitrust",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2023-09-26",
+      "title": "美国 FTC 联合多州提起里程碑反垄断诉讼（指控线上超级市场垄断）",
+      "summary": "2023 年 9 月，FTC 与多个州总检察长在华盛顿西区联邦法院起诉亚马逊，指控其在「线上超级市场」及卖家平台服务领域维持垄断地位，涉及定价政策、广告、Prime 结构与自有品牌推广等行为。",
+      "impact": "叠加 2020 年起欧盟与加拿大同类集体诉讼，标志着亚马逊核心电商双边平台规则面临历史级反垄断审查（截至 2026Q3 仍处于长期博弈阶段）。",
+      "source": {
+        "doc": "FY2024 10-K",
+        "ref": "id 0001018724-25-000004"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（FTC 联合多州 2023-09 反垄断诉讼概述）",
+          "short_label": "FTC 反垄断",
+          "announcement_id": "0001018724-25-000004",
+          "start": "filed a similar lawsuit in September 2023 in the W.D. Wash.",
+          "end": "monopoly in markets for online superstores",
+          "distance": 131,
+          "file": "公司/亚马逊/公告/markdown/2025/0207_0001018724-25-000004_10_K_10_K_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2023-one-medical",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2023-02-22",
+      "title": "完成收购 One Medical（约 35 亿美元净现金 / 含债约 39 亿），切入基层医疗",
+      "summary": "2022 年 7 月签约拟约 $3.9B（含债）收购 1Life Healthcare（One Medical），2023-02-22 正式交割（净现金对价约 $3.5B，确认商誉 $2.5B 及无形资产 $1.3B，并入北美分部）。",
+      "impact": "与 Amazon Pharmacy 协同切入高粘性医疗订阅场景，成对闭环签约→交割。",
+      "source": {
+        "doc": "2022 Q2 10-Q / FY2023 10-K",
+        "ref": "id 0001018724-24-000008"
+      },
+      "citations": [
+        {
+          "label": "2022 Q2 10-Q（2022-07 签约收购 One Medical 约 $3.9B）",
+          "short_label": "签约 2022-07",
+          "announcement_id": "0001018724-22-000019",
+          "start": "In July 2022, we entered into an agreement to acquire 1Life Healthcare",
+          "end": "approximately $3.9 billion, including its debt",
+          "distance": 20,
+          "file": "公司/亚马逊/公告/markdown/2022/0729_0001018724-22-000019_10_Q_10_Q_(Period_2022_06_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000019/amzn-20220630.htm"
+        },
+        {
+          "label": "FY2023 10-K（2023-02-22 交割确认净现金 $3.5B）",
+          "short_label": "交割 2023-02",
+          "announcement_id": "0001018724-24-000008",
+          "start": "On February 22, 2023, we acquired 1Life Healthcare, Inc. (One Medical)",
+          "end": "allocated to our North America segment.",
+          "distance": 201,
+          "file": "公司/亚马逊/公告/markdown/2024/0202_0001018724-24-000008_10_K_10_K_(Period_2023_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2022-rare-net-loss",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2023-02-03",
+      "title": "FY2022 罕见净亏损 27.2 亿美元（Rivian 税前亏损 127 亿 + 履约产能过剩）",
+      "summary": "FY2022 亚马逊营收仍达 $5,139.83 亿（+9%），但受股权投资 Rivian 公允价值税前亏损 $12.7B（对比 2021 年盈利 $11.8B）以及疫情后履约网络过度扩张与通胀影响，全年录得自 2014 年以来首次净亏损 $(2,722)M。",
+      "impact": "此役倒逼 Andy Jassy 启动「区域化履约网络改革」与大规模降本增效，为 2023–2025 年北美零售利润率V型反转埋下伏笔。",
+      "source": {
+        "doc": "FY2022 10-K",
+        "ref": "id 0001018724-23-000004"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（净亏损 $(2,722)M）",
+          "short_label": "净亏损",
+          "announcement_id": "0001018724-23-000004",
+          "start": "Net income (loss) 21,331 33,364 (2,722)",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2023/0203_0001018724-23-000004_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+        },
+        {
+          "label": "FY2022 10-K（Rivian 税前估值亏损 $12.7B）",
+          "short_label": "Rivian 亏损",
+          "announcement_id": "0001018724-23-000004",
+          "start": "valuation gain (loss) of $11.8 billion and $(12.7) billion from our equity investment in Rivian.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2023/0203_0001018724-23-000004_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2022-clark-exit-garman",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2022-06-03",
+      "title": "核心高管换代：零售 CEO Dave Clark 辞职；AWS 掌门人由 Selipsky 交棒 Matt Garman",
+      "summary": "2022-06-03 全球消费者业务 CEO David H. Clark 宣布辞职（2022-07-01 生效），后续由 Doug Herrington 接任全球亚马逊商店 CEO。AWS 方面，2021 年接替 Jassy 的 Adam Selipsky 于 2024 年卸任，由资深高管 Matt Garman 出任 AWS CEO（FY2024 10-K 正式列入核心高管名单）。",
+      "impact": "Jassy 时代的「零售降本（Herrington）+ AI 算力进攻（Garman）+ 财务纪律（Olsavsky）」核心铁三角全面成型。",
+      "source": {
+        "doc": "2022-06-03 8-K / FY2024 10-K",
+        "ref": "id 0001018724-22-000015"
+      },
+      "citations": [
+        {
+          "label": "2022-06-03 8-K（David H. Clark 宣布辞职）",
+          "short_label": "Clark 卸任",
+          "announcement_id": "0001018724-22-000015",
+          "start": "announced that David H. Clark, CEO Worldwide Consumer, is resigning",
+          "end": "effective as of July 1, 2022.",
+          "distance": 15,
+          "file": "公司/亚马逊/公告/markdown/2022/0603_0001018724-22-000015_8_K_8_K_(Period_2022_06_01).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000015/amzn-20220601.htm"
+        },
+        {
+          "label": "FY2024 10-K（高管名单：Matt Garman 任 AWS CEO、Doug Herrington 任 Stores CEO）",
+          "short_label": "新铁三角",
+          "announcement_id": "0001018724-25-000004",
+          "start": "Matthew S. Garman 48 CEO Amazon Web Services",
+          "end": "Douglas J. Herrington 58 CEO Worldwide Amazon Stores",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2025/0207_0001018724-25-000004_10_K_10_K_(Period_2024_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2022-stock-split-20for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-05-27",
+      "title": "实施 20 拆 1 股票拆分（1999 年以来首次拆股）",
+      "summary": "董事会于 2022-03-09 批准 20 拆 1 拆股方案，股东大会于 2022-05-25 通过，2022-05-27 正式生效，2022-06-06 开始按拆股后价格交易。",
+      "impact": "大幅降低每股交易门槛并提升员工股权激励灵活性，也为后续纳入道琼斯工业平均指数奠定价格条件。",
+      "source": {
+        "doc": "2022-03-09 8-K / 2022 Q2 10-Q",
+        "ref": "id 0001018724-22-000009"
+      },
+      "citations": [
+        {
+          "label": "2022-03-09 8-K（董事会批准 20 拆 1）",
+          "short_label": "批准拆股",
+          "announcement_id": "0001018724-22-000009",
+          "start": "approved a 20-for-1 split of the Company’s common stock",
+          "end": "June 6, 2022.",
+          "distance": 759,
+          "file": "公司/亚马逊/公告/markdown/2022/0309_0001018724-22-000009_8_K_8_K_(Period_2022_03_09).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000009/amzn-20220309.htm"
+        },
+        {
+          "label": "2022 Q2 10-Q（2022-05-27 正式生效）",
+          "short_label": "拆股生效",
+          "announcement_id": "0001018724-22-000019",
+          "start": "On May 27, 2022, we effected a 20-for-1 stock split",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2022/0729_0001018724-22-000019_10_Q_10_Q_(Period_2022_06_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000019/amzn-20220630.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2022-buyback-10b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2022-03-09",
+      "ddl": "2022",
+      "title": "批准 100 亿美元股票回购授权（2022 年内已回购 60 亿美元）",
+      "summary": "2022-03-09 董事会批准无固定期限 $10.0B 股票回购授权（继 2016 年计划后首次大幅启动回购）。2022 年全年亚马逊实际回购 4,620 万股普通股耗资 $6.0B（对比 2020–2021 年零回购），截至 2022 年末尚余 $6.1B 额度。",
+      "impact": "在 2022 科技股回调期果断执行 $6.0B 回购，展现了财务纪律；此后因全面转向 AI CapEx 扩张而放缓现金回购。",
+      "source": {
+        "doc": "2022-03-09 8-K / FY2022 10-K",
+        "ref": "id 0001018724-22-000009"
+      },
+      "citations": [
+        {
+          "label": "2022-03-09 8-K（授权回购最多 $10B 普通股）",
+          "short_label": "回购授权",
+          "announcement_id": "0001018724-22-000009",
+          "start": "authorized the Company to repurchase up to $10 billion",
+          "end": "does not have a fixed expiration.",
+          "distance": 193,
+          "file": "公司/亚马逊/公告/markdown/2022/0309_0001018724-22-000009_8_K_8_K_(Period_2022_03_09).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000009/amzn-20220309.htm"
+        },
+        {
+          "label": "FY2022 10-K（2022 年实际回购 4,620 万股 / $6.0B）",
+          "short_label": "执行 $6.0B",
+          "announcement_id": "0001018724-23-000004",
+          "start": "We repurchased 46.2 million shares of our common stock for $6.0 billion in 2022",
+          "end": "$6.1 billion remaining under the repurchase program.",
+          "distance": 93,
+          "file": "公司/亚马逊/公告/markdown/2023/0203_0001018724-23-000004_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2022-mgm-acquisition",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-03-17",
+      "title": "完成收购 MGM Holdings（净现金 61 亿美元 + 承债 25 亿美元），扩容 Prime Video",
+      "summary": "2022-03-17 完成收购好莱坞老牌制片厂米高梅（MGM Holdings），净现金对价约 $6.1B 并承担及立即偿还债务 $2.5B（总规模约 $8.5B），新增视频内容资产 $3.4B 及商誉 $4.9B。",
+      "impact": "补强 Prime 会员生态的原创影视与 IP 库（含 007 系列等），为后续 Prime Video 广告化奠定内容基础。",
+      "source": {
+        "doc": "FY2022 10-K",
+        "ref": "id 0001018724-23-000004"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（2022-03-17 收购 MGM 净现金 $6.1B + 承债 $2.5B）",
+          "short_label": "收购 MGM",
+          "announcement_id": "0001018724-23-000004",
+          "start": "On March 17, 2022, we acquired MGM Holdings Inc.",
+          "end": "$4.9 billion of goodwill.",
+          "distance": 249,
+          "file": "公司/亚马逊/公告/markdown/2023/0203_0001018724-23-000004_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2021-eu-gdpr-ica",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2021-12-09",
+      "title": "欧洲监管重罚连击：GDPR 罚 €7.46 亿 + 意大利反垄断罚 €11.3 亿",
+      "summary": "2021 年 7 月卢森堡国家数据保护委员会（CNPD）以违反 EU GDPR 为由对亚马逊开出 €7.46 亿创纪录罚单；2021 年 12 月意大利竞争管理局（ICA）以物流与平台排他做法为由再罚 €11.3 亿并附带整改令。亚马逊均提出异议并上诉。",
+      "impact": "开启了亚马逊在欧盟《数字市场法》（DMA）「守门人」框架下的长期合规与商业模式调整周期。",
+      "source": {
+        "doc": "FY2021 10-K",
+        "ref": "id 0001018724-22-000005"
+      },
+      "citations": [
+        {
+          "label": "FY2021 10-K（卢森堡 CNPD €7.46 亿 GDPR 罚款）",
+          "short_label": "GDPR 罚单",
+          "announcement_id": "0001018724-22-000005",
+          "start": "Luxembourg National Commission for Data Protection",
+          "end": "imposes a fine of €746 million",
+          "distance": 164,
+          "file": "公司/亚马逊/公告/markdown/2022/0204_0001018724-22-000005_10_K_10_K_(Period_2021_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm"
+        },
+        {
+          "label": "FY2021 10-K（意大利 ICA €11.3 亿反垄断罚款）",
+          "short_label": "意大利罚单",
+          "announcement_id": "0001018724-22-000005",
+          "start": "Italian Competition Authority (the “ICA”) issued a decision",
+          "end": "imposes a fine of €1.13 billion",
+          "distance": 234,
+          "file": "公司/亚马逊/公告/markdown/2022/0204_0001018724-22-000005_10_K_10_K_(Period_2021_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2021-bezos-to-jassy",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2021-07-05",
+      "title": "贝索斯卸任 CEO 转任执行董事长，AWS 掌门人 Andy Jassy 接棒 CEO",
+      "summary": "2021-07-05，创始人 Jeff Bezos 正式卸任执掌 27 年的 CEO 职务并转任执行董事长；原 AWS CEO Andrew R. Jassy 晋升为总裁兼 CEO 并进入董事会（7 月 2 日 8-K 披露任命与股权激励）。",
+      "impact": "亚马逊历史上最具里程碑意义的权杖交接，云计算基因正式上升为全集团最高战略中枢。",
+      "source": {
+        "doc": "2021-07-02 8-K / FY2021 10-K",
+        "ref": "id 0001018724-21-000016"
+      },
+      "citations": [
+        {
+          "label": "2021-07-02 8-K（Andy Jassy 2021-07-05 晋升总裁兼 CEO）",
+          "short_label": "Jassy 接任",
+          "announcement_id": "0001018724-21-000016",
+          "start": "In connection with Andrew R. Jassy’s promotion to President and Chief Executive Officer",
+          "end": "which will occur on July 5, 2021",
+          "distance": 32,
+          "file": "公司/亚马逊/公告/markdown/2021/0702_0001018724-21-000016_8_K_8_K_(Period_2021_06_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000016/amzn-20210628.htm"
+        },
+        {
+          "label": "FY2021 10-K（高管名单：Bezos 转任 Executive Chair、Selipsky 接任 AWS CEO）",
+          "short_label": "执行董事长",
+          "announcement_id": "0001018724-22-000005",
+          "start": "Jeffrey P. Bezos 58 Executive Chair",
+          "end": "Adam N. Selipsky 55 CEO Amazon Web Services",
+          "distance": 224,
+          "file": "公司/亚马逊/公告/markdown/2022/0204_0001018724-22-000005_10_K_10_K_(Period_2021_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2020-covid-surge",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2021-02-03",
+      "title": "疫情红利催化飞轮爆发：FY2020 营收达 3,861 亿美元，净利润近翻倍",
+      "summary": "FY2020 亚马逊净销售额同比跃升 37.6% 至 $3,860.64 亿（对比 FY2019 $2,805.22 亿），营业利润达 $228.99 亿（+57.5%），净利润跃升至 $213.31 亿（+84.1%）。",
+      "impact": "疫情将电商渗透率与云迁移进程提前数年，同时也促使亚马逊启动激进的履约网络倍增扩建（埋下 2022 年产能消化阵痛）。",
+      "source": {
+        "doc": "FY2020 10-K",
+        "ref": "id 0001018724-21-000004"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（五年汇总：2020 营收 $386,064M / 营业利润 $22,899M）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0001018724-21-000004",
+          "start": "Net sales $135,987 $177,866 $232,887 $280,522 $386,064",
+          "end": "Net income (loss) $2,371 $3,033 $10,073 $11,588 $21,331",
+          "distance": 48,
+          "file": "公司/亚马逊/公告/markdown/2021/0203_0001018724-21-000004_10_K_10_K_(Period_2020_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2017-whole-foods",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2017-08-28",
+      "title": "收购 Whole Foods Market 交割（约 132 亿美元净现金 / 含债 137 亿美元）",
+      "summary": "2017-06-16 宣布达成并购协议，2017-08-28 正式完成收购高端有机生鲜连锁 Whole Foods Market（净现金对价约 $13.2B，含承担债务约 $13.7B），成为彼时亚马逊史上最大规模并购案。",
+      "impact": "奠定亚马逊实体零售与生鲜即时配网络基盘，并开启「线上线下一体化」战略探索。",
+      "source": {
+        "doc": "2017-06-16 8-K / FY2017 10-K",
+        "ref": "id 0001018724-18-000005"
+      },
+      "citations": [
+        {
+          "label": "2017-06-16 8-K（签署收购 Whole Foods Market 协议）",
+          "short_label": "签约 2017-06",
+          "announcement_id": "0001193125-17-205287",
+          "start": "Agreement and Plan of Merger (the “Merger Agreement”) among Whole Foods Market",
+          "end": "Walnut Merger Sub, Inc.",
+          "distance": 58,
+          "file": "公司/亚马逊/公告/markdown/2017/0616_0001193125-17-205287_8_K_8_K_(Period_2017_06_15).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000119312517205287/d352949d8k.htm"
+        },
+        {
+          "label": "FY2017 10-K（2017-08-28 完成交割约 $13.2B 净现金）",
+          "short_label": "交割 2017-08",
+          "announcement_id": "0001018724-18-000005",
+          "start": "on August 28, 2017, we acquired Whole Foods Market",
+          "end": "approximately $13.2 billion, net of cash acquired.",
+          "distance": 23,
+          "file": "公司/亚马逊/公告/markdown/2018/0202_0001018724-18-000005_10_K_10_K_(Period_2017_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000005/amzn-20171231x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2015-aws-breakout",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2016-01-29",
+      "title": "首次单列 AWS 为独立报告分部：全年营收 78.8 亿美元（+70%）、营业利润 18.6 亿",
+      "summary": "自 2015Q1 起，亚马逊将报告分部重组为 North America、International 与 AWS 三大分部。FY2015 亚马逊总营收首度突破千亿美元大关（$1,070.06 亿），其中 AWS 营收暴增 70% 至 $78.80 亿、贡献分部营业利润 $18.63 亿（利润率 23.6%）。",
+      "impact": "AWS 财务透明度首次兑现，彻底重塑市场对亚马逊的估值框架——从低毛利零售商跃升为「电商现金流 + 高盈利云计算引擎」双轮驱动巨头。",
+      "source": {
+        "doc": "2015 Q1 10-Q / FY2015 10-K",
+        "ref": "id 0001018724-16-000172"
+      },
+      "citations": [
+        {
+          "label": "2015 Q1 10-Q（正式切换为北美、国际、AWS 三大报告分部）",
+          "short_label": "分部调整",
+          "announcement_id": "0001018724-15-000038",
+          "start": "SEGMENT INFORMATION Beginning in the first quarter of 2015, we changed our reportable segments to North America, International, and AWS.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2015/0424_0001018724-15-000038_10_Q_10_Q_(Period_2015_03_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872415000038/amzn-20150331x10q.htm"
+        },
+        {
+          "label": "FY2015 10-K（AWS 全年营收 $7,880M / 营业利润 $1,863M）",
+          "short_label": "AWS 盈利",
+          "announcement_id": "0001018724-16-000172",
+          "start": "AWS Net sales $7,880 $4,644 $3,108",
+          "end": "Segment operating income (loss) $1,863 $660 $673",
+          "distance": 42,
+          "file": "公司/亚马逊/公告/markdown/2016/0129_0001018724-16-000172_10_K_10_K_FORM_10_K_((Period_2015_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2014-olsavsky-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2014-09-03",
+      "title": "CFO 交接官宣：Brian Olsavsky 接替退休的 Thomas Szkutak（2015-06 生效）",
+      "summary": "2014-09-03 披露，任职逾十年的 CFO Thomas Szkutak 计划于 2015 年 6 月退休，由全球消费者业务财务副总裁 Brian T. Olsavsky 接任 SVP 兼 CFO。",
+      "impact": "Olsavsky 稳健掌管亚马逊财务与资本配置至今逾 11 年，完整穿越 AWS 腾飞、疫情扩张、2022 逆转与 2026 千亿债务/AI CapEx 周期。",
+      "source": {
+        "doc": "2014-09-03 8-K",
+        "ref": "id 0001018724-14-000039"
+      },
+      "citations": [
+        {
+          "label": "2014-09-03 8-K（Olsavsky 接替 Szkutak 出任 CFO）",
+          "short_label": "CFO 交接",
+          "announcement_id": "0001018724-14-000039",
+          "start": "plans to retire from the Company in June 2015, and Brian T. Olsavsky",
+          "end": "will succeed Mr. Szkutak as Chief Financial",
+          "distance": 80,
+          "file": "公司/亚马逊/公告/markdown/2014/0903_0001018724-14-000039_8_K_8_K_(Period_2014_09_03).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000101872414000039/amzn-2014septemberx8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2012-kiva-robotics",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2013-01-30",
+      "title": "2012-05 以 6.78 亿美元收购 Kiva Systems，开启仓储自动化革命",
+      "summary": "2012 年 5 月亚马逊以 $678M 全资收购仓储机器人先锋 Kiva Systems，专用于内部履约中心自动化升级。",
+      "impact": "亚马逊历史上投入产出比最高的收购之一，为后来全球最大规模自动化物流与「当日/次日达」履约壁垒奠定硬件底座。",
+      "source": {
+        "doc": "FY2012 10-K",
+        "ref": "id 0001193125-13-028520"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（2012-05 以 $678M 收购 Kiva Systems）",
+          "short_label": "收购 Kiva",
+          "announcement_id": "0001193125-13-028520",
+          "start": "In May 2012, we acquired Kiva Systems, Inc. (“Kiva”) for a purchase price of $678 million.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2013/0130_0001193125-13-028520_10_K_10_K_FORM_10_K_((Period_2012_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2007-aws-and-kindle",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2008-02-11",
+      "title": "AWS 云计算与 Kindle 阅读器首次并入年报核心业务叙事",
+      "summary": "FY2007 10-K 首次将面向开发者的 Amazon Web Services（AWS）基础设施服务与无线电子阅读器 Amazon Kindle 纳入核心业务介绍。",
+      "impact": "标志着亚马逊从纯在线零售商正式跨入「公共云计算 + 自有数字硬件生态」的新时代。",
+      "source": {
+        "doc": "FY2007 10-K",
+        "ref": "id 0001193125-08-024707"
+      },
+      "citations": [
+        {
+          "label": "FY2007 10-K（AWS 面向开发者提供基础设施服务）",
+          "short_label": "AWS 首载",
+          "announcement_id": "0001193125-08-024707",
+          "start": "We serve developer customers through Amazon Web Services",
+          "end": "virtually any type of business.",
+          "distance": 74,
+          "file": "公司/亚马逊/公告/markdown/2008/0211_0001193125-08-024707_10_K_10_K_FORM_10_K_((Period_2007_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000119312508024707/d10k.htm"
+        },
+        {
+          "label": "FY2007 10-K（Kindle 无线电子阅读器）",
+          "short_label": "Kindle 首载",
+          "announcement_id": "0001193125-08-024707",
+          "start": "wireless e-reading device, the Amazon Kindle.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2008/0211_0001193125-08-024707_10_K_10_K_FORM_10_K_((Period_2007_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000119312508024707/d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2005-prime-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2005-03-11",
+      "title": "推出 Amazon Prime 两日免费送达会员计划",
+      "summary": "2005 年亚马逊正式上线 Amazon Prime 付费会员服务，提供全美免费两日送达及隔日达折扣。",
+      "impact": "通过锁定高粘性订阅心智将单次交易转化为终身复购飞轮，成为亚马逊电商护城河与后续视频/广告变现的核心入口。",
+      "source": {
+        "doc": "FY2004 10-K（期后披露）",
+        "ref": "id 0001193125-05-047032"
+      },
+      "citations": [
+        {
+          "label": "FY2004 10-K（披露 2005 年上线 Amazon Prime 会员）",
+          "short_label": "Prime 推出",
+          "announcement_id": "0001193125-05-047032",
+          "start": "in 2005, we introduced a new shipping membership program, Amazon Prime",
+          "end": "discounted overnight shipping.",
+          "distance": 44,
+          "file": "公司/亚马逊/公告/markdown/2005/0311_0001193125-05-047032_10_K_10_K_ANNUAL_REPORT_FOR_THE_FISCAL_YEAR.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000119312505047032/d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-2003-first-profit",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2004-02-25",
+      "title": "穿越互联网泡沫：FY2003 实现上市以来首个全年 GAAP 盈利（3,528 万美元）",
+      "summary": "在连续多年烧钱扩张及 2000 年巨亏 $14.11 亿后，亚马逊于 FY2003 录得净利润 $3,528.2 万美元（FY2004 进一步跃升至 $5.885 亿美元），验证电商规模经济可行性。",
+      "impact": "彻底终结市场对「烧钱书店」能否自我造血的质疑，奠定长期自由现金流复利增长起点。",
+      "source": {
+        "doc": "FY2003 10-K",
+        "ref": "id 0001193125-04-029488"
+      },
+      "citations": [
+        {
+          "label": "FY2003 10-K（1999–2003 净利润由负转正至 $35,282K）",
+          "short_label": "首次盈利",
+          "announcement_id": "0001193125-04-029488",
+          "start": "Net income (loss) 35,282 (149,132) (567,277) (1,411,273)",
+          "end": "",
+          "distance": 0,
+          "file": "公司/亚马逊/公告/markdown/2004/0225_0001193125-04-029488_10_K_10_K_FORM_10_K_FOR_THE_FISCAL_YEAR_ENDE.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000119312504029488/d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amzn-1997-ipo-s1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "1997-03-24",
+      "title": "递交 Form S-1 招股书开启美股 IPO（以「地球最大书店」切入互联网）",
+      "summary": "1997-03-24，1995 年 7 月上线的在线书商 Amazon.com 正式向 SEC 递交 IPO 招股书 Form S-1，开启了从「Earth's Biggest Bookstore」向全球云计算、AI 与数字商业帝国演进的近三十年公开市场历程。",
+      "impact": "档案起点（最早可考 SEC 官方文件为 1997-03-24 S-1；注：2001-02-02 单份 8-K 缺转换后 MD 正文，不影响主干）。",
+      "source": {
+        "doc": "1997-03-24 Form S-1",
+        "ref": "id 0000891618-97-001309"
+      },
+      "citations": [
+        {
+          "label": "1997 Form S-1（Earth's Biggest Bookstore 在线书商定位）",
+          "short_label": "S-1 招股书",
+          "announcement_id": "0000891618-97-001309",
+          "start": "Since opening for business as \"Earth's Biggest Bookstore\" in July 1995",
+          "end": "World Wide Web",
+          "distance": 93,
+          "file": "公司/亚马逊/公告/markdown/1997/0324_0000891618-97-001309_S_1_S_1_FORM_S_1.md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1018724/000089161897001309/0000891618-97-001309.txt"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
