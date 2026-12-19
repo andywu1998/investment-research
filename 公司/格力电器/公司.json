@@ -1,0 +1,20 @@
+{
+  "name_zh": "格力电器",
+  "name_hans": "格力电器",
+  "name_en": "Gree Electric Appliances, Inc. of Zhuhai",
+  "code": "000651",
+  "exchange": "SZSE",
+  "cninfo_org_id": "gssz0000651",
+  "cninfo_column": "szse",
+  "listing_date": "1996-11-18",
+  "industry": "家用空调与暖通设备 / 智能装备与工业制品",
+  "website": "https://www.gree.com",
+  "ir_page": "https://www.gree.com",
+  "notes": "A 股（000651.SZ）。巨潮资讯网内部 orgId=gssz0000651，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 1996-01-01 至今的全部官方公告。",
+  "aliases": [
+    "格力电器",
+    "000651",
+    "000651.SZ",
+    "Gree Electric Appliances, Inc. of Zhuhai"
+  ]
+}
