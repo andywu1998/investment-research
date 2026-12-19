@@ -1,0 +1,22 @@
+{
+  "name_zh": "美的集团",
+  "name_hans": "美的集团",
+  "name_en": "Midea Group Co., Ltd.",
+  "code": "000333",
+  "exchange": "SZSE",
+  "cninfo_org_id": "9900005965",
+  "cninfo_column": "szse",
+  "listing_date": "2013-09-18",
+  "industry": "智能家居家电 / 工业自动化与机器人（库卡）/ 楼宇科技",
+  "website": "https://www.midea.com",
+  "ir_page": "https://www.midea.com",
+  "notes": "A 股（000333.SZ）。巨潮资讯网内部 orgId=9900005965，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2013-01-01 至今的全部官方公告。 2024-09-17 完成香港联交所主板 H 股挂牌（0300.HK），实现 A+H 两地上市。",
+  "aliases": [
+    "美的集团",
+    "000333",
+    "000333.SZ",
+    "Midea Group Co., Ltd.",
+    "0300.HK",
+    "00300.HK"
+  ]
+}

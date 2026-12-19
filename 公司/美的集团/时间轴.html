@@ -1,0 +1,2787 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>美的集团 (000333.SZ) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "美的集团",
+    "code": "000333.SZ",
+    "exchange": "SZSE",
+    "industry": "智能家居家电 / 楼宇科技 / 工业技术 / 机器人与自动化（KUKA）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "midea-2013-ipo-overall",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2013-09-18",
+      "title": "换股吸收合并美的电器，美的集团实现 A 股整体上市（实控人何享健、董事长方洪波）",
+      "summary": "美的集团通过发行 686,323,389 股股份换股吸收合并广东美的电器股份有限公司，于 2013 年 9 月 18 日在深交所主板整体上市（000333.SZ），总股本 1,686,323,389 股。控股股东美的控股由创始人何享健（94.55%）与卢德燕（5.45%）持有，上市前即完成向职业经理人方洪波团队的交棒，奠定现代治理根基。",
+      "impact": "终结旗下双主体分治格局，将大家电、小家电与核心部件资产全面装入集团平台，为后续跨国并购与千亿级股东回报提供统一资本载体。",
+      "source": {
+        "doc": "2013-09-12 发行股份吸收合并广东美的电器股份有限公司上市公告书",
+        "ref": "id 63073851"
+      },
+      "citations": [
+        {
+          "label": "上市公告书（上市时间与总股本）",
+          "short_label": "13整体上市",
+          "announcement_id": "63073851",
+          "start": "上市时间：2013年9月18日",
+          "end": "1,686,323,389股",
+          "distance": 40,
+          "file": "公司/美的集团/公告/markdown/2013/0912_63073851_发行股份吸收合并广东美的电器股份有限公司上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2013-09-12/63073851.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2014-xiaomi-coop",
+      "type": "fact",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "event_date": "2014-12-15",
+      "title": "与小米签署全生态链战略合作协议（此后演变为亦敌亦友竞合关系）",
+      "summary": "美的与小米科技签署战略合作协议，约定在智能家居产业链协同、移动互联网电商及生态链联合投资三大领域展开深度合作，开启传统家电巨头与互联网生态企业的跨界联动。随着后续小米米家大家电全面扩张，双方逐步从股权/生态合作转向正面竞争。",
+      "impact": "推动美的早早拥抱电商与 IoT 智能家居转型，同时提示投资者长期持续跟踪互联网品牌（小米等）在国内空调、冰洗市场的价格与份额竞争。",
+      "source": {
+        "doc": "2014-12-15 关于美的与小米战略合作事宜的公告",
+        "ref": "id 1200462246"
+      },
+      "citations": [
+        {
+          "label": "关于美的与小米战略合作事宜的公告",
+          "short_label": "14联手小米",
+          "announcement_id": "1200462246",
+          "start": "智能家居产业链全面协同发展",
+          "end": "共同投资，及其他经双方协商一致",
+          "distance": 37,
+          "file": "公司/美的集团/公告/markdown/2014/1215_1200462246_关于美的与小米战略合作事宜的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2014-12-15/1200462246.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2015-rev-dip",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2016-03-26",
+      "title": "FY2015 营收 1,384.41 亿元（-2.28%），整体上市以来唯一一次年度营收下滑",
+      "summary": "受行业去库存与国内需求放缓影响，FY2015 营业收入 1,384.41 亿元（同比 -2.28%，为 2013 整体上市至 2025 年唯一一次年度营收负增长）；但得益于“产品领先、效率驱动、全球经营”战略及原材料红利，归母净利润逆势增长 20.99% 至 127.07 亿元。",
+      "impact": "印证公司在白电下行周期中极强的成本管控与利润率韧性，也促使其在 2016 年加速出海并购打开第二增长曲线。",
+      "source": {
+        "doc": "2016-03-26 2015年年度报告摘要",
+        "ref": "id 1202084984"
+      },
+      "citations": [
+        {
+          "label": "2015年年度报告摘要（营收与归母净利润）",
+          "short_label": "15年报拐点",
+          "announcement_id": "1202084984",
+          "start": "营业收入（千元）138,441,226",
+          "end": "12,706,725",
+          "distance": 45,
+          "file": "公司/美的集团/公告/markdown/2016/0326_1202084984_2015年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2016-03-26/1202084984.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2016-toshiba-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2016-06-30",
+      "title": "交割东芝白色家电 80.1% 股权（约 514 亿日元 / 5 亿美元），获 40 年全球品牌授权",
+      "summary": "美的完成收购东芝生活电器株式会社 80.1% 股权（调整后价款约 514 亿日元、约 5 亿美元），东芝保留 19.9%。交易同时赋予美的东芝品牌 40 年全球授权及超 5,000 项白电相关专利，获日本公平贸易委员会反垄断审查及国家发改委备案通过。",
+      "impact": "标志着美的从 OEM/ODM 代工出口正式迈向自主多品牌全球运营，直接切入日本及东南亚中高端白电市场。",
+      "source": {
+        "doc": "2016-07-01 关于收购东芝白色家电业务80.1%股份交割进展的公告",
+        "ref": "id 1202440657"
+      },
+      "citations": [
+        {
+          "label": "收购东芝白电 80.1% 股权交割进展公告",
+          "short_label": "16东芝交割",
+          "announcement_id": "1202440657",
+          "start": "总额约为514亿日元（约5亿美元）",
+          "end": "持有东芝家电80.1%的股权",
+          "distance": 81,
+          "file": "公司/美的集团/公告/markdown/2016/0701_1202440657_关于收购东芝白色家电业务80.1%股份交割进展的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2016-07-01/1202440657.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2017-kuka-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2017-01-06",
+      "title": "完成全面要约收购德国机器人巨头 KUKA（每股 115 欧元、耗资 37.07 亿欧元，持股 94.55%）",
+      "summary": "美的通过境外子公司 MECCA 以每股 115 欧元现金完成对德国工业机器人四大家族之一 KUKA Aktiengesellschaft 的全面要约收购，要约金额达 37.07 亿欧元（3,706,856,640 欧元），收购后合计持有 37,605,732 股，占总股本 94.55%。资金来源为工行欧洲银团贷款及自有资金。",
+      "impact": "美的转型“全球科技集团”最具里程碑意义的跨国并购，正式开辟工业机器人与智能自动化（ToB）新主航道，亦带来阶段性商誉与欧洲整合考验。",
+      "source": {
+        "doc": "2017-01-07 完成公告 / 2017-01-12 实施情况报告书",
+        "ref": "id 1202998230 / 1203009030"
+      },
+      "citations": [
+        {
+          "label": "关于要约收购 KUKA 实施完成的公告",
+          "short_label": "17KUKA交割",
+          "announcement_id": "1202998230",
+          "start": "2017年1月6日（北京时间），公司完成了",
+          "end": "占库卡集团已发行股本的94.55%",
+          "distance": 117,
+          "file": "公司/美的集团/公告/markdown/2017/0107_1202998230_关于要约收购KUKAAktiengesellschaft实施完成的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2017-01-07/1202998230.PDF"
+        },
+        {
+          "label": "要约收购 KUKA 实施情况报告书（对价 37.07 亿欧元）",
+          "short_label": "17要约对价",
+          "announcement_id": "1203009030",
+          "start": "本次收购的要约价格为每股115欧元",
+          "end": "3,706,856,640欧元",
+          "distance": 5,
+          "file": "公司/美的集团/公告/markdown/2017/0112_1203009030_要约收购KUKAAktiengesellschaft实施情况报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2017-01-12/1203009030.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2017-rev-2000b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2018-03-31",
+      "title": "FY2017 营收暴增 51.35% 首破 2,000 亿大关（2,407.12 亿元）",
+      "summary": "受益于 KUKA 与东芝家电全年并表及核心家电内生高增，FY2017 营业收入跳升至 2,407.12 亿元（+51.35%），归母净利润 172.84 亿元（+17.70%），实现向两千亿级跨国科技集团的体量跃迁。",
+      "impact": "集团营收结构首次跨入“家电 + 机器人/海外品牌”多元并表阶段，海外业务与 B 端占比显著抬升。",
+      "source": {
+        "doc": "2018-03-31 2017年年度报告摘要",
+        "ref": "id 1204557294"
+      },
+      "citations": [
+        {
+          "label": "2017年年度报告摘要（营收破 2,000 亿）",
+          "short_label": "17年报2407亿",
+          "announcement_id": "1204557294",
+          "start": "营业收入（千元）240,712,301",
+          "end": "51.35%",
+          "distance": 11,
+          "file": "公司/美的集团/公告/markdown/2018/0331_1204557294_2017年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2018-03-31/1204557294.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2019-littleswan-merge",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2019-06-19",
+      "title": "换股吸收合并无锡小天鹅完成并新增股份上市，白电品牌架构全面整合",
+      "summary": "继 2018 年 10 月发布预案后，美的集团于 2019 年 6 月完成发行 A 股换股吸收合并无锡小天鹅（A/B 股）并新增股份上市，小天鹅终止上市并注销法人资格。此举彻底消除母子公司交叉上市与同业竞争。",
+      "impact": "打通冰箱、洗衣机研发制造与渠道协同，简化集团股权治理层级并显著增厚上市公司权益与现金流集中度。",
+      "source": {
+        "doc": "2019-06-19 换股吸收合并无锡小天鹅实施情况暨新增股份上市公告书",
+        "ref": "id 1206364891"
+      },
+      "citations": [
+        {
+          "label": "换股吸收合并无锡小天鹅实施情况报告书",
+          "short_label": "19合小天鹅",
+          "announcement_id": "1206364891",
+          "start": "小天鹅将终止上市并注销法人资格",
+          "end": "合同及其他一切权利与义务",
+          "distance": 33,
+          "file": "公司/美的集团/公告/markdown/2019/0619_1206364891_发行A股股份换股吸收合并无锡小天鹅股份有限公司暨关联交易实施情况暨新增股份上市公.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2019-06-19/1206364891.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2020-hiconics-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2020-04-30",
+      "title": "完成收购合康新能控股权，切入工业变频与户储新能源赛道",
+      "summary": "美的下属美的暖通受让合康新能（300048.SZ）208,685,418 股无限售流通股并于 2020 年 4 月 30 日完成过户登记，正式取得控股权，切入高压变频器、户用储能及分布式光伏业务。",
+      "impact": "开启美的在“工业自动化核心部件 + 新能源”赛道的第二轮 A 股并购布局，与后续收购万东、科陆电子形成 ToB 拼图。",
+      "source": {
+        "doc": "2020-05-06 关于收购合康新能控股权涉及股份过户完成的公告",
+        "ref": "id 1207703690"
+      },
+      "citations": [
+        {
+          "label": "收购合康新能股份过户完成公告",
+          "short_label": "20并合康",
+          "announcement_id": "1207703690",
+          "start": "合康新能208,685,418股无限售条件流通股已全部完成过户登记",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2020/0506_1207703690_关于收购北京合康新能科技股份有限公司控股权涉及的股份过户完成的自愿性公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-05-06/1207703690.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2021-wandong-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2021-05-01",
+      "title": "收购万东医疗控股权及日立压缩机泰国工厂，延伸医疗影像与海外部件",
+      "summary": "2021 年 3 月完成收购 Hitachi Compressor (Thailand) Ltd.，5 月完成收购北京万东医疗科技股份有限公司控股权，美的正式进入 X-ray/CT/MR 等医学影像设备赛道，并强化东南亚核心部件自供能力。",
+      "impact": "医疗影像成为集团继家电、楼宇、工业技术、机器人之外的第五个战略支点（美的医疗），为 2025 年收购锐珂医疗海外资产奠定平台。",
+      "source": {
+        "doc": "2022-04-30 2021年年度报告（附注五 合并范围的变更）",
+        "ref": "id 1213264815"
+      },
+      "citations": [
+        {
+          "label": "2021年年度报告附注（收购日立泰国与万东医疗）",
+          "short_label": "21并万东",
+          "announcement_id": "1213264815",
+          "start": "于2021年3月收购了HitachiCompressor",
+          "end": "于2021年5月收购了万东医疗",
+          "distance": 18,
+          "file": "公司/美的集团/公告/markdown/2022/0430_1213264815_2021年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213264815.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2021-rev-3000b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2022-04-30",
+      "title": "FY2021 营收首破 3,000 亿元大关（3,412.33 亿元，+20.06%）",
+      "summary": "在疫后出口景气与国内高端套系化发力下，FY2021 营业收入同比大增 20.06% 至 3,412.33 亿元，首次站上三千亿台阶；同期归母净利润 285.74 亿元，有效消化了大宗商品（铜、铝、钢）涨价与海运成本飙升压力。",
+      "impact": "验证全球供应链韧性与龙头提价传导能力，集团正式形成五大业务板块（智能家居、工业技术、楼宇科技、机器人与自动化、数字化创新）架构。",
+      "source": {
+        "doc": "2022-04-30 2021年年度报告摘要",
+        "ref": "id 1213264760"
+      },
+      "citations": [
+        {
+          "label": "2021年年度报告摘要（营收首破 3,000 亿）",
+          "short_label": "21年报3412亿",
+          "announcement_id": "1213264760",
+          "start": "营业收入（千元）341,233,208",
+          "end": "20.06%",
+          "distance": 22,
+          "file": "公司/美的集团/公告/markdown/2022/0430_1213264760_2021年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213264760.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2022-kuka-privatize",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2021-11-24",
+      "ddl": "2022-12-31",
+      "actual_date": "2022-11-26",
+      "title": "全面收购 KUKA 剩余股权并私有化退市摘牌（2017 控股→2022 闭环）",
+      "summary": "2021 年 11 月 24 日美的宣布通过美的电气全面收购德国 KUKA 剩余少数股东股权并推动私有化；历经约一年推进法定挤出程序后，2022 年 11 月 26 日公告 KUKA 已获境外证券交易所同意终止上市并摘牌。",
+      "quote": "截至本公告披露日，KUKA已收到境外证券交易所通知，同意KUKA终止上市并摘牌。",
+      "impact": "彻底解除 KUKA 作为德国公众公司的治理掣肘与披露成本，加速中国本土研发制造导入及与集团供应链深度协同。",
+      "source": {
+        "doc": "2021-11-24 私有化公告 / 2022-11-26 进展公告",
+        "ref": "id 1211684600 / 1215213471"
+      },
+      "citations": [
+        {
+          "label": "全面收购 KUKA 并私有化公告",
+          "short_label": "21启动私有化",
+          "announcement_id": "1211684600",
+          "start": "KUKA将成为公司全资控制的境外子公司",
+          "end": "从法兰克福交易所退市",
+          "distance": 2,
+          "file": "公司/美的集团/公告/markdown/2021/1124_1211684600_关于全面收购KUKAAktiengesellschaft股权并私有化的自愿性信息.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2021-11-24/1211684600.PDF"
+        },
+        {
+          "label": "KUKA 获准终止上市并摘牌公告",
+          "short_label": "22KUKA退市",
+          "announcement_id": "1215213471",
+          "start": "同意KUKA终止上市并摘牌",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2022/1126_1215213471_关于全面收购KUKAAktiengesellschaft股权并私有化进展的自愿性.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-11-26/1215213471.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2023-buyback-50b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2022-03-10",
+      "ddl": "2023-03-10",
+      "actual_date": "2023-03-10",
+      "title": "2022–2023 年 25–50 亿元 A 股回购方案期满达标完成（实耗 26.37 亿元）",
+      "summary": "2022 年 3 月董事会推出 25–50 亿元回购方案（价格上限 70 元/股）。截至 2023 年 3 月 10 日期限届满，累计回购 48,558,888 股（占总股本 0.6927%），成交区间 48.08–60.05 元/股，耗资 26.37 亿元（2,636,704,772.26 元），超过下限如期完成。",
+      "quote": "支付的总金额为2,636,704,772.26元（不含交易费用）。综上，公司本次回购股份金额已达回购方案的金额下限25亿元",
+      "impact": "在 2022 年地产下行与估值低谷期果断低位回购（均价约 54 元/股），奠定后续几年资本回报升级的纪律示范。",
+      "source": {
+        "doc": "2023-03-13 关于回购公司股份结果暨股份变动公告",
+        "ref": "id 1216101575"
+      },
+      "citations": [
+        {
+          "label": "2023-03 回购结果公告（26.37 亿元）",
+          "short_label": "23回购26亿",
+          "announcement_id": "1216101575",
+          "start": "支付的总金额为2,636,704,772.26元",
+          "end": "达回购方案的金额下限25亿元",
+          "distance": 23,
+          "file": "公司/美的集团/公告/markdown/2023/0313_1216101575_关于回购公司股份结果暨股份变动公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2023-03-13/1216101575.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2023-clou-consolidate",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2023-05-01",
+      "title": "增持并表科陆电子（总持股 22.79%，合并成本 18.10 亿元），切入大储与智能电网",
+      "summary": "在原持股 8.95% 基础上，2023 年 5 月美的以现金 8.28 亿元增持科陆电子（002121.SZ）13.84% 股权，持股升至 22.79% 并纳入合并报表（合并总成本约 18.10 亿元，形成商誉 10.74 亿元）。2023 年并表期内科陆营收 30.90 亿元、净亏损 4.34 亿元。",
+      "impact": "补齐大型电化学储能与智能电网版图，与合康新能（户储/光伏）形成储能双平台；同时提示其历史包袱及短期扭亏整合进度。",
+      "source": {
+        "doc": "2024-03-28 2023年年度报告（附注五 合并范围的变更）",
+        "ref": "id 1219429374"
+      },
+      "citations": [
+        {
+          "label": "2023年年度报告附注（收购并表科陆电子）",
+          "short_label": "23并科陆",
+          "announcement_id": "1219429374",
+          "start": "以现金对价人民币828,094,000元购买科陆电子",
+          "end": "股权增加至22.79%",
+          "distance": 27,
+          "file": "公司/美的集团/公告/markdown/2024/0328_1219429374_2023年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429374.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2024-board-reelection",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-06-15",
+      "title": "董事会第五届换届：方洪波续任董事长兼总裁，赵军与业务线总裁领衔核心席位",
+      "summary": "美的公布第五届董事会候选人名单（10 名董事：6 非独董 + 4 独董）。非独董为方洪波（持股 1.17 亿股）、赵军（美的控股执行总裁）、王建国（智能家居/美的国际总裁）、伏拥军、顾炎民、管金伟；独董为肖耿、许定波、刘俏、邱锂力。",
+      "impact": "确保 H 股上市前后及 ToB 转型深水期核心职业经理人班子的高度稳定性，并维持控股股东与经营层清晰的权责边界。",
+      "source": {
+        "doc": "2024-06-15 关于董事会换届选举的公告",
+        "ref": "id 1220361368"
+      },
+      "citations": [
+        {
+          "label": "关于董事会换届选举的公告（第五届名单）",
+          "short_label": "24五届换届",
+          "announcement_id": "1220361368",
+          "start": "第五届董事会非独立董事候选人为方洪波先生",
+          "end": "管金伟先生",
+          "distance": 24,
+          "file": "公司/美的集团/公告/markdown/2024/0615_1220361368_关于董事会换届选举的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-06-15/1220361368.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2024-h-share-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-09-17",
+      "title": "H 股挂牌香港联交所（0300.HK），绿鞋悉数行使合计发行 6.51 亿股（净额逾 306.73 亿港元）",
+      "summary": "美的集团于 2024 年 9 月 17 日正式登陆港交所主板（0300.HK），发行价 54.80 港元/股，初始发行 565,955,300 股（净额约 306.73 亿港元）；9 月 25 日整体协调人悉数行使 15% 超额配售权（84,893,200 股），总发行 H 股达 650,848,500 股，成为近年港股最大规模 IPO 之一。",
+      "impact": "构建 A+H 双资本平台，大幅补充海外并购（如 2025 年 Arbonia/Teka/锐珂）与全球本地化建厂的离岸外币资金弹药。",
+      "source": {
+        "doc": "2024-09-18 H股挂牌上市公告 / 2024-10-15 稳价期结束公告",
+        "ref": "id 1221221481 / 1221384542"
+      },
+      "citations": [
+        {
+          "label": "关于 H 股挂牌并上市交易的公告",
+          "short_label": "24H股挂牌",
+          "announcement_id": "1221221481",
+          "start": "净额估计约为306.73亿港元",
+          "end": "于2024年9月17日在香港联交所主板挂牌并上市交易",
+          "distance": 44,
+          "file": "公司/美的集团/公告/markdown/2024/0918_1221221481_关于H股挂牌并上市交易的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-09-18/1221221481.PDF"
+        },
+        {
+          "label": "关于 H 股发行稳定价格期结束的公告（绿鞋全行）",
+          "short_label": "24绿鞋全行",
+          "announcement_id": "1221384542",
+          "start": "本次发行的H股由565,955,300股增加至650,848,500股",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2024/1015_1221384542_关于H股发行稳定价格行动及稳定价格期结束的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-10-15/1221384542.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2025-arbonia-toshiba-elev",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-02-01",
+      "title": "交割欧洲暖通 Arbonia Climate（40.71 亿元）与东芝电梯中国/沈阳 58% 股权（9.89 亿元）",
+      "summary": "2025 年 2 月，美的同月完成两项楼宇科技重磅交割：① 以 5.424 亿欧元（折合 40.71 亿元，经调整 41.22 亿元，商誉 11.36 亿元）收购 Arbonia Climate 22 家子公司 100% 股权（2024-04 签约）；② 以 9.89 亿元收购东芝电梯（中国/沈阳）58% 股权（2024-10 签约，商誉 3.62 亿元）。",
+      "impact": "大幅补强欧洲热泵/暖通渠道及国内电梯高端品牌与维保网络，直接驱动 2025 年楼宇科技收入同比跃升 25.72% 至 357.91 亿元。",
+      "source": {
+        "doc": "2026-03-31 2025年年度报告（附注五 合并范围的变更）",
+        "ref": "id 1225065145"
+      },
+      "citations": [
+        {
+          "label": "2025年年度报告附注（Arbonia Climate 交割）",
+          "short_label": "25交割Arbonia",
+          "announcement_id": "1225065145",
+          "start": "以欧元542,425,000元",
+          "end": "于2025年2月，本集团完成了该项收购",
+          "distance": 63,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225065145_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF"
+        },
+        {
+          "label": "2025年年度报告附注（东芝电梯 58% 交割）",
+          "short_label": "25东芝电梯",
+          "announcement_id": "1225065145",
+          "start": "以人民币988,834,000元的对价完成了该项收购",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225065145_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2025-board-sec-change",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2025-03-29",
+      "title": "董事会秘书暨联席公司秘书江鹏工作变动离任，聘任高书接任",
+      "summary": "2025 年 3 月 28 日起，江鹏因工作变动不再担任董事会秘书、联席公司秘书（仍在集团内任职，持有 494,600 股，与董事会无歧见）；第五届董事会第六次会议聘任高书女士接任董事会秘书兼联席公司秘书，负责 A+H 两地资本市场与治理沟通。",
+      "impact": "属正常内部工作安排，平稳衔接 A+H 双重上市后的信息披露与投资者关系管理。",
+      "source": {
+        "doc": "2025-03-29 关于变更董事会秘书的公告",
+        "ref": "id 1222951196"
+      },
+      "citations": [
+        {
+          "label": "关于变更董事会秘书的公告（江鹏→高书）",
+          "short_label": "25董秘变更",
+          "announcement_id": "1222951196",
+          "start": "江鹏先生的离任自2025年3月28日起生效",
+          "end": "董事会同意聘任高书女士为公司董事会秘书",
+          "distance": 178,
+          "file": "公司/美的集团/公告/markdown/2025/0329_1222951196_关于变更董事会秘书的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951196.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2024-rev-4000b",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-03-29",
+      "title": "FY2024 营收首破 4,000 亿元（4,071.50 亿元，+9.44%），ToB 业务跨越千亿大关",
+      "summary": "受益于“以旧换新”国补与全球化突破，FY2024 营业收入首次突破四千亿至 4,071.50 亿元（+9.44%），归母净利润 385.37 亿元（+14.29%），经营现金流 605.12 亿元。同年商业及工业解决方案（ToB）达 1,044.96 亿元，正式跨越千亿门槛。",
+      "impact": "奠定“家电基本盘 + 千亿级 ToB 引擎”的双轮驱动估值框架，海外收入亦升至 1,690.34 亿元（占比 41.52%）。",
+      "source": {
+        "doc": "2025-03-29 2024年年度报告摘要 / 2025年年度报告",
+        "ref": "id 1222951198 / 1225065145"
+      },
+      "citations": [
+        {
+          "label": "2024年年度报告摘要（营收首破 4,000 亿）",
+          "short_label": "24年报4071亿",
+          "announcement_id": "1222951198",
+          "start": "营业收入（千元）407,149,600",
+          "end": "38,537,237",
+          "distance": 44,
+          "file": "公司/美的集团/公告/markdown/2025/0329_1222951198_2024年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951198.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2024-dividend-plan-beat",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2022-04-30",
+      "ddl": "2024-12-31",
+      "actual_date": "2025-03-29",
+      "title": "2022–2024 三年股东回报规划（单次分红 ≥60%）：分红率连升至 58.2% / 61.6% / 69.3%",
+      "summary": "2022 年 4 月承诺未来三年（2022–2024）现金分红在每次利润分配中所占比例最低达 60%，且不少于三年年均可分配利润的 30%。实际 FY2022–FY2024 股息支付率连跳三级达 58.16%、61.63%、69.34%（每股派息由 2.5 元升至 3.5 元，FY2024 分红总额约 267 亿元），大幅超越底线。",
+      "quote": "2021-2023年股息支付率分别为40.9%、58.2%、61.6%，分红比例持续提升……2024年度现金分红总额占2024年度合并报表归属于母公司所有者的净利润比例为69.3%",
+      "impact": "美的彻底重塑全球高股息现金牛形象，估值中枢获得长期分红确定性托底。",
+      "source": {
+        "doc": "2022-04-30 / 2025-03-29 未来三年股东回报规划",
+        "ref": "id 1213264764 / 1222951882"
+      },
+      "citations": [
+        {
+          "label": "2022–2024 股东回报规划（≥60% 条款）",
+          "short_label": "22回报承诺",
+          "announcement_id": "1213264764",
+          "start": "现金分红在该次利润分配中所占比例最低应达到60%",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2022/0430_1213264764_未来三年股东回报规划（2022-2024年）.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213264764.PDF"
+        },
+        {
+          "label": "2025–2027 股东回报规划（复盘 2021–2024 兑现率）",
+          "short_label": "24分红69.3%",
+          "announcement_id": "1222951882",
+          "start": "2021-2023年股息支付率分别为40.9%",
+          "end": "净利润比例为69.3%",
+          "distance": 95,
+          "file": "公司/美的集团/公告/markdown/2025/0329_1222951882_未来三年股东回报规划（2025-2027年）.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951882.pdf"
+        }
+      ]
+    },
+    {
+      "id": "midea-2025-teka-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-04-01",
+      "title": "交割欧洲百年厨电 Teka Industrial 100% 股权（2.13 亿欧元 / 17.52 亿元）",
+      "summary": "继 2024 年 6 月及 2025 年 4 月签署协议后，美的于 2025 年 4 月完成收购欧洲知名嵌入式厨电企业 Teka Industrial, S.A. 全部股权（97.38% + 2.62%），总对价 2.130 亿欧元（折合 17.52 亿元，产生商誉 6.99 亿元），大幅强化欧洲与拉美厨电品牌及渠道矩阵。",
+      "impact": "继日本东芝后补强欧洲嵌入式厨电高毛利品类，夯实海外自有品牌（OBM）占比提升路径。",
+      "source": {
+        "doc": "2026-03-31 2025年年度报告（附注五 合并范围的变更）",
+        "ref": "id 1225065145"
+      },
+      "citations": [
+        {
+          "label": "2025年年度报告附注（收购 Teka 100% 股权）",
+          "short_label": "25交割Teka",
+          "announcement_id": "1225065145",
+          "start": "以欧元213,011,000元",
+          "end": "2025年4月，本集团完成了该项收购",
+          "distance": 66,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225065145_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2025-buyback-100b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-03-29",
+      "ddl": "2026-05-30",
+      "actual_date": "2025-12-08",
+      "title": "2025 年 50–100 亿元 A 股回购方案提前近半年顶格完成（100.00 亿元）",
+      "summary": "2025 年 3 月 28 日董事会提出、5 月 30 日股东会通过 50–100 亿元 A 股回购方案（用于注销减资及激励，上限 100 元/股）。截至 2025 年 12 月 8 日仅用约 6 个月即顶格完成：累计回购 135,012,663 股（占总股本 1.76%），成交区间 69.91–83.11 元/股，实耗 100.00 亿元（9,999,994,748 元）。",
+      "quote": "截至2025年12月8日，公司累计回购股份数量为135,012,663股……支付的总金额为9,999,994,748元（不含交易费用）。",
+      "impact": "刷新 A 股大型白电龙头单年回购力度纪录，与高现金分红共同实现 2025 年股东总回报 >100% 归母净利润。",
+      "source": {
+        "doc": "2025-03-29 回购方案 / 2025-12-09 回购结果公告",
+        "ref": "id 1222951185 / 1224858730"
+      },
+      "citations": [
+        {
+          "label": "2025-12 回购结果公告（顶格 100 亿元）",
+          "short_label": "25回购100亿",
+          "announcement_id": "1224858730",
+          "start": "截至2025年12月8日，公司累计回购股份数量为135,012,663股",
+          "end": "9,999,994,748元",
+          "distance": 51,
+          "file": "公司/美的集团/公告/markdown/2025/1209_1224858730_关于回购公司股份结果暨股份变动公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-12-09/1224858730.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2025-carestream-close",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-12-01",
+      "title": "交割锐珂医疗（Carestream）美国以外 11 家子公司（2.65 亿美元 / 18.62 亿元）",
+      "summary": "继 2025 年 5 月签约后，美的于 2025 年 12 月以 2.647 亿美元（折合 18.62 亿元，暂定商誉 4.11 亿元）完成收购锐珂医疗（Carestream Health）美国以外 11 家子公司全部股权，成为 2025 年并购大年的收官落子。",
+      "impact": "与万东医疗形成国内外医学影像渠道互补，推动美的医疗板块走向全球高端市场。",
+      "source": {
+        "doc": "2026-03-31 2025年年度报告（附注五 合并范围的变更）",
+        "ref": "id 1225065145"
+      },
+      "citations": [
+        {
+          "label": "2025年年度报告附注（收购锐珂医疗海外资产）",
+          "short_label": "25并锐珂",
+          "announcement_id": "1225065145",
+          "start": "以美元264,712,000元",
+          "end": "于2025年12月，本集团完成了该项收购",
+          "distance": 53,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225065145_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2025-record-year",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-31",
+      "title": "FY2025 营收 4,564.52 亿元、归母净利首破 400 亿（439.45 亿元），分红+回购占净利 100.05%",
+      "summary": "FY2025 营收 4,564.52 亿元（+12.11%，营业总收入 4,585.02 亿元），归母净利 439.45 亿元（+14.03%）。海外收入 1,959.48 亿元（42.93%，+15.92%），ToB 业务 1,227.53 亿元（26.89%，+17.47%）。同年拟派现 323.61 亿元（每 10 股 43 元，分红率 73.64%），叠加回购 116.05 亿元，总回报达 439.66 亿元（100.05%）。",
+      "impact": "基本面与资本回报同时创历史新高，证实美的在“关税风暴+地产磨底”背景下依然具备顶级现金创造与股东回馈能力。",
+      "source": {
+        "doc": "2026-03-31 2025年年度报告摘要 / 全文",
+        "ref": "id 1225058109 / 1225065145"
+      },
+      "citations": [
+        {
+          "label": "2025年年度报告摘要（营收与净利润新高）",
+          "short_label": "25年报4565亿",
+          "announcement_id": "1225058109",
+          "start": "营业收入456,451,731",
+          "end": "43,945,411",
+          "distance": 41,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225058109_2025年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225058109.PDF"
+        },
+        {
+          "label": "2025年年度报告（分红 323.61 亿 + 回购 116.05 亿）",
+          "short_label": "25回报100%",
+          "announcement_id": "1225065145",
+          "start": "现金分红总额（含其他方式）（元）43,965,949,849",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225065145_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2024-segment-restructure",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-03-31",
+      "title": "FY2024–FY2025 连续重塑会计报告分部：从传统“暖通+消费电器”全面转向 ToC/ToB 四分部",
+      "summary": "继 FY2024 将历史“暖通空调/消费电器/机器人”重构为“智能家居/智能建筑科技/新能源及工业技术/其他”后，FY2025 再次调整内部管理报告分部为“智能家居业务、楼宇科技、工业技术、其他分部”（新能源与机器人等归入商业及工业解决方案下其他或单列产品线披露），并对可比期间予以重述。",
+      "impact": "提醒研究者跨年对比分部收入及利润率时须留意重述口径，切勿混用 FY2023 前“暖通空调”口径与新“楼宇科技”口径。",
+      "source": {
+        "doc": "2026-03-31 2025年年度报告（附注七 分部信息）",
+        "ref": "id 1225065145"
+      },
+      "citations": [
+        {
+          "label": "2025年年度报告附注七（报告分部调整说明）",
+          "short_label": "25分部重塑",
+          "announcement_id": "1225065145",
+          "start": "本集团有4个报告分部，分别为：-智能家居业务",
+          "end": "因此，对比期间的相关数据也予以重述",
+          "distance": 373,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225065145_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2026-buyback-30b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-04-09",
+      "ddl": "2026-04-07",
+      "actual_date": "2026-03-30",
+      "title": "2025 年第二期 15–30 亿元 A 股回购方案顶格完成（30.00 亿元 / 4,040 万股）",
+      "summary": "继 50–100 亿元方案后，2025 年 4 月公司再推 15–30 亿元 A 股回购方案（用于激励/持股，价格上限 100 元/股）。2026 年 3 月 30 日（注：公告原文笔误写作“2025年3月30日”）累计回购 40,399,878 股，成交区间 69.50–80.44 元/股，实耗 2,999,952,549 元，再次顶格达成上限。",
+      "quote": "累计回购股份数量为40,399,878股……支付的总金额为2,999,952,549元（不含交易费用）。",
+      "impact": "连续两期 A 股回购均以 100% 触及上限完成，大幅强化管理层护盘与兑现承诺的资本市场信誉。",
+      "source": {
+        "doc": "2025-04-09 回购报告书 / 2026-03-31 回购结果公告",
+        "ref": "id 1223032208 / 1225058108"
+      },
+      "citations": [
+        {
+          "label": "2025-04 第二期回购报告书（15–30 亿元）",
+          "short_label": "25二期方案",
+          "announcement_id": "1223032208",
+          "start": "不超过30亿元且不低于15亿元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2025/0409_1223032208_关于以集中竞价方式回购公司A股股份方案的报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-04-09/1223032208.PDF"
+        },
+        {
+          "label": "2026-03 回购结果公告（顶格 30 亿元）",
+          "short_label": "26回购30亿",
+          "announcement_id": "1225058108",
+          "start": "累计回购股份数量为40,399,878股",
+          "end": "2,999,952,549元",
+          "distance": 51,
+          "file": "公司/美的集团/公告/markdown/2026/0331_1225058108_关于回购公司股份结果暨股份变动公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225058108.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2026-cb-17b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-05-13",
+      "title": "发行 172.48 亿港元双年期零息 H 股可转债（2027 年 86.24 亿 + 2033 年 86.24 亿）",
+      "summary": "境外全资子公司美的投资发展完成发行合计 172.48 亿港元零息有担保可转换为公司 H 股的公司债券，并于维也纳 Vienna MTF 申请上市：① 2027 年 5 月 11 日到期 86.24 亿港元（初始转股价 96.82 港元/H 股）；② 2033 年到期 86.24 亿港元（初始转股价 115.76 港元/H 股）。净筹资约 171.74 亿港元，60% 用于国际扩张及海外流动性。",
+      "impact": "以零票息锁定超低成本长期离岸港元资金，与 A 股百亿级注销回购形成“低成本借外债+缩 A 股股本”的跨市场资本套利组合。",
+      "source": {
+        "doc": "2026-05-07 拟发行公告 / 2026-05-14 完成公告",
+        "ref": "id 1225280951 / 1225304414"
+      },
+      "citations": [
+        {
+          "label": "2026-05 可转债发行条款公告（转股价 96.82 / 115.76 港元）",
+          "short_label": "26可转债条款",
+          "announcement_id": "1225280951",
+          "start": "2027年债券初始转换价每股H股96.82港元（可予调整）",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2026/0507_1225280951_关于拟根据一般性授权发行于2027年到期的86.24亿港元及于2033年到期的8.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-05-07/1225280951.PDF"
+        },
+        {
+          "label": "2026-05 可转债完成公告（净额 171.74 亿港元）",
+          "short_label": "26可转债交割",
+          "announcement_id": "1225304414",
+          "start": "已于2026年5月13日完成发行",
+          "end": "约为171.74亿港元",
+          "distance": 100,
+          "file": "公司/美的集团/公告/markdown/2026/0514_1225304414_关于完成发行于2027年到期的86.24亿港元及于2033年到期的86.24亿港.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-05-14/1225304414.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2026-tariff-fx-risk",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-08-29",
+      "title": "逆全球化关税壁垒、反倾销与汇率波动成为核心海外风险条款",
+      "summary": "2026 年半年报风险提示明确强调：“逆全球化”思潮与贸易保护主义加剧，部分核心市场反倾销、加征关税、安全与环保合规门槛抬升正在推高出口及海外本地化经营成本；同时外币资产/营收占比超 42%，汇率大幅波动亦直接扰动表观利润。",
+      "impact": "迫使公司持续向海外 43 座制造基地及区域化供应链迁移（CAPEX 上升），并考验美国/欧洲市场定价权。",
+      "source": {
+        "doc": "2026-08-29 2026年半年度报告（风险提示）",
+        "ref": "id 1225531404"
+      },
+      "citations": [
+        {
+          "label": "2026年半年报（贸易摩擦和关税壁垒风险）",
+          "short_label": "26关税风险",
+          "announcement_id": "1225531404",
+          "start": "（5）贸易摩擦和关税壁垒带来市场风险",
+          "end": "反倾销和加征关税等措施",
+          "distance": 176,
+          "file": "公司/美的集团/公告/markdown/2026/0829_1225531404_2026年半年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531404.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2026-q3-fx-divergence",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-30",
+      "title": "2026Q1–Q3 营收 3,673.65 亿元（+1.19%）、归母净利 413.93 亿元（+9.27%），扣非因汇兑错配 -22.49%",
+      "summary": "2026 前三季度实现营收 3,673.65 亿元（Q3 单季 1,073.22 亿元、同比 -4.12%），归母净利润 413.93 亿元（+9.27%），但扣非归母净利润同比 -22.49% 至 287.88 亿元。公司专项说明主因人民币升值产生的外币货币性项目汇兑损失计入经常性损益，而外汇衍生品对冲收益计入非经常性损益。",
+      "impact": "单季营收小幅回落与工业技术（-13%）走弱需密切跟踪；但账面扣非暴跌系会计科目错配所致，评估真实盈利能力须将套保收益还原。",
+      "source": {
+        "doc": "2026-10-30 2026年第三季度报告",
+        "ref": "id 1225645132"
+      },
+      "citations": [
+        {
+          "label": "2026年三季度报告（营收/归母/扣非与汇率说明）",
+          "short_label": "26Q3汇兑分化",
+          "announcement_id": "1225645132",
+          "start": "营业收入（千元）107,322,446",
+          "end": "367,364,936",
+          "distance": 6,
+          "file": "公司/美的集团/公告/markdown/2026/1030_1225645132_2026年三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645132.PDF"
+        },
+        {
+          "label": "2026年三季度报告（扣非同比下滑原因备注）",
+          "short_label": "26Q3扣非说明",
+          "announcement_id": "1225645132",
+          "start": "人民币汇率持续走高",
+          "end": "归属于非经常性损益所致",
+          "distance": 53,
+          "file": "公司/美的集团/公告/markdown/2026/1030_1225645132_2026年三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645132.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2026-buyback-130b-cancel",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2026-03-31",
+      "ddl": "2027-03-30",
+      "actual_date": "2026-12-10",
+      "title": "2026 年 65–130 亿元注销式 A 股回购提前收官并注销 1.485 亿股（实耗 121.06 亿元）",
+      "summary": "2026 年 3 月底推出 65–130 亿元 A 股回购方案，4 月底董事会升级变更为全部“用于依法注销减少注册资本”（6 月股东会通过）。仅用 8 个月于 12 月 1 日提前收官：累计回购 148,497,601 股（成交区间 73.66–93.99 元/股，均价 81.52 元/股，实耗 121.06 亿元，达上限 93%）；12 月 10 日完成注销，总股本由 7,630,616,411 股降至 7,482,118,810 股。",
+      "quote": "本次注销回购A股股份数量为148,497,601股，占注销前本公司总股本的1.95%。本次注销完成后，本公司总股本由7,630,616,411股变更为7,482,118,810股。",
+      "impact": "直接永久减少近 2% 总股本、厚增 EPS 与每股分红，展现管理层极致的资本配置纪律与股东价值导向。",
+      "source": {
+        "doc": "2026-03-31 回购报告书 / 2026-12-12 注销完成公告",
+        "ref": "id 1225058103 / 1225721056"
+      },
+      "citations": [
+        {
+          "label": "2026-12 回购结果公告（121.06 亿元收官）",
+          "short_label": "26回购121亿",
+          "announcement_id": "1225700514",
+          "start": "累计回购股份数量为148,497,601股",
+          "end": "12,105,750,850元",
+          "distance": 51,
+          "file": "公司/美的集团/公告/markdown/2026/1202_1225700514_关于回购公司股份结果暨股份变动公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700514.PDF"
+        },
+        {
+          "label": "2026-12 注销完成暨股份变动公告",
+          "short_label": "26注销1.49亿股",
+          "announcement_id": "1225721056",
+          "start": "本次注销回购A股股份数量为148,497,601股",
+          "end": "7,482,118,810股",
+          "distance": 50,
+          "file": "公司/美的集团/公告/markdown/2026/1212_1225721056_关于回购股份注销完成暨股份变动公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721056.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2027-cb-maturity",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-05-13",
+      "ddl": "2027-05-11",
+      "title": "86.24 亿港元零息 H 股可转债到期兑付或转股（初始转股价 96.82 港元）",
+      "summary": "2026 年 5 月发行的 2027 年期零息有担保 H 股可转债本金 86.24 亿港元，到期日为 2027 年 5 月 11 日。若到期前 H 股股价站上 96.82 港元初始转股价并触发转股将小幅摊薄，否则需由离岸港元现金兑付本金。",
+      "quote": "2027年债券到期日指2027年5月11日……2027年债券初始转换价每股H股96.82港元（可予调整）转换为H股。",
+      "impact": "关注 2027 上半年 H 股股价与转股价相对位置，以及再融资或现金偿付对境外流动性的影响。",
+      "source": {
+        "doc": "2026-05-07 拟发行可转债公告",
+        "ref": "id 1225280951"
+      },
+      "citations": [
+        {
+          "label": "2026-05 可转债公告（2027-05-11 到期日）",
+          "short_label": "27可转债到期",
+          "announcement_id": "1225280951",
+          "start": "2027年债券到期日指2027年5月11日",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2026/0507_1225280951_关于拟根据一般性授权发行于2027年到期的86.24亿港元及于2033年到期的8.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-05-07/1225280951.PDF"
+        }
+      ]
+    },
+    {
+      "id": "midea-2027-dividend-plan",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-03-29",
+      "ddl": "2027-12-31",
+      "title": "未来三年（2025–2027）股东回报规划：每年两次分红、现金分配占比 ≥60%",
+      "summary": "规划 2025–2027 年在满足条件下每年实施两次现金分红（含中期分红），且每次利润分配中现金分红占比最低达 60%（回购视同现金分红）。首年（FY2025）已兑现 73.64% 纯现金分红率（323.61 亿元）并连续于 2025/2026 中期各派 10 股 5 元，后续盯 FY2026/FY2027 派息率能否稳守 70%+。",
+      "quote": "未来三年（2025年-2027年）公司在符合相关条件下每年实施两次现金分红……现金分红在该次利润分配中所占比例最低应达到60%。",
+      "impact": "中期分红制度化叠加注销回购常态化，使美的在 A/H 股消费与制造业核心资产中具备稀缺的高现金回报能见度。",
+      "source": {
+        "doc": "2025-03-29 未来三年股东回报规划（2025-2027年）",
+        "ref": "id 1222951882"
+      },
+      "citations": [
+        {
+          "label": "未来三年股东回报规划（2025–2027 年）",
+          "short_label": "25-27回报规划",
+          "announcement_id": "1222951882",
+          "start": "未来三年（2025年-2027年）公司在符合相关条件下每年实施两次现金分红",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2025/0329_1222951882_未来三年股东回报规划（2025-2027年）.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951882.pdf"
+        }
+      ]
+    },
+    {
+      "id": "midea-ande-spinoff-hk",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-04-30",
+      "ddl": "2027",
+      "title": "分拆智慧物流子公司安得智联赴港交所主板独立上市（2026-06 已更新递表）",
+      "summary": "2023 年曾筹划深交所主板分拆的安得智联，于 2025 年 4 月 30 日改道发布分拆至香港联交所主板上市预案（6 月获股东大会通过）。2026 年 6 月 12 日已向港交所更新递交上市申请资料，后续仍待中国证监会备案及港交所聆讯核准。",
+      "quote": "安得智联于2026年6月12日向香港联交所更新递交了首次公开发行H股股票并在香港联交所主板上市的申请",
+      "impact": "若顺利分拆上市，将释放智慧物流板块独立估值并进一步降低母公司 ToB/物流板块资产折价。",
+      "source": {
+        "doc": "2025-04-30 分拆预案 / 2026-06-16 进展公告",
+        "ref": "id 1223412462 / 1225371822"
+      },
+      "citations": [
+        {
+          "label": "2025-04 安得智联分拆赴港上市预案",
+          "short_label": "25安得预案",
+          "announcement_id": "1223412462",
+          "start": "本次分拆上市后，上市公司与拟分拆所属子公司安得智联之间不",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2025/0430_1223412462_关于分拆所属子公司安得智联供应链科技股份有限公司至香港联合交易所有限公司主板上市.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223412462.pdf"
+        },
+        {
+          "label": "2026-06 分拆上市进展公告（更新递表）",
+          "short_label": "26安得递表",
+          "announcement_id": "1225371822",
+          "start": "于2026年6月12日向香港联交所更新递交了首次公开发行H股",
+          "end": "",
+          "distance": 0,
+          "file": "公司/美的集团/公告/markdown/2026/0616_1225371822_关于分拆所属子公司至香港联合交易所有限公司主板上市的进展公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-06-16/1225371822.PDF"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
