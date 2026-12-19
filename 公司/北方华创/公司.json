@@ -1,0 +1,20 @@
+{
+  "name_zh": "北方华创",
+  "name_hans": "北方华创",
+  "name_en": "NAURA Technology Group Co., Ltd.",
+  "code": "002371",
+  "exchange": "SZSE",
+  "cninfo_org_id": "9900006137",
+  "cninfo_column": "szse",
+  "listing_date": "2010-03-16",
+  "industry": "半导体平台型设备龙头（刻蚀/薄膜沉积/清洗/炉管）",
+  "website": "https://www.naura.com",
+  "ir_page": "https://www.naura.com",
+  "notes": "A 股（002371.SZ）。巨潮资讯网内部 orgId=9900006137，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2010-01-01 至今的全部官方公告。",
+  "aliases": [
+    "北方华创",
+    "002371",
+    "002371.SZ",
+    "NAURA Technology Group Co., Ltd."
+  ]
+}
