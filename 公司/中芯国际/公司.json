@@ -1,0 +1,22 @@
+{
+  "name_zh": "中芯國際",
+  "name_hans": "中芯国际",
+  "name_en": "Semiconductor Manufacturing International Corporation",
+  "code": "00981",
+  "exchange": "HKEX",
+  "hkex_stock_id": "",
+  "listing_date": "2004-03-18",
+  "industry": "晶圆代工制造（成熟及先进逻辑制程 / 国产代工龙头）",
+  "website": "https://www.smics.com",
+  "ir_page": "https://www.smics.com",
+  "notes": "港股（00981.HK / HKEX，上市日 2004-03-18）。默认抓取 2007-01-01 至今全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "中芯国际",
+    "中芯國際",
+    "00981",
+    "00981.HK",
+    "688981",
+    "688981.SH",
+    "SMIC"
+  ]
+}
