@@ -1,0 +1,2860 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>AMD (AMD.US) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "AMD",
+    "code": "AMD.US",
+    "exchange": "NASDAQ",
+    "industry": "高性能 CPU/GPU / AI 算力加速卡（Instinct）/ 自适应计算（Xilinx）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "amd-2031-meta-warrant",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-02-24",
+      "ddl": "2031-02-23",
+      "title": "Meta 6 GW Instinct GPU 认股权证协议（至多 1.6 亿股，行权价 $0.01）",
+      "summary": "AMD 与 Meta 达成战略合作并签发业绩挂钩认股权证：Meta 承诺采购首批 1 GW 等效 AMD Instinct GPU，若采购总量达 6 GW 且 AMD 股价逐级达标（终档达 600 美元/股），可按每股 0.01 美元获配最多 1.6 亿股普通股；权证有效期至 2031-02-23。",
+      "quote": "Meta agreed to a binding commitment under the Agreement to purchase ... the initial one (1) gigawatt equivalent of certain AMD Instinct GPU products ... full vesting for the 160 million Warrant Shares contingent upon Meta, its affiliates or Authorized Purchasers purchasing six (6) gigawatt equivalent",
+      "impact": "锁定超大规模云厂商 6 GW 级别的 AI GPU 长期采购承诺，但也带来潜在最高约 9.8%（按 16.4 亿总股本计）的股权摊薄及收入冲减（ASC 606）压力。",
+      "source": {
+        "doc": "2026-02-24 8-K",
+        "ref": "id 0000002488-26-000045"
+      },
+      "citations": [
+        {
+          "label": "2026-02-24 8-K（Meta 1.6 亿股认股权证与 6 GW 采购里程碑及 600 美元股价门槛）",
+          "short_label": "26-02-24 8-K",
+          "announcement_id": "0000002488-26-000045",
+          "start": "with the first tranche of Warrant Shares vesting upon shipment of the initial one (1) gigawatt",
+          "end": "escalate to $600 per share for the final tranche.",
+          "distance": 295,
+          "file": "公司/AMD/公告/markdown/2026/0224_0000002488-26-000045_8_K_8_K_(Period_2026_02_23).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm"
+        },
+        {
+          "label": "2026-02-24 8-K（Meta 权证到期日 2031-02-23）",
+          "short_label": "26-02-24 8-K",
+          "announcement_id": "0000002488-26-000045",
+          "start": "until 5:00 p.m. Eastern time on February 23, 2031",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2026/0224_0000002488-26-000045_8_K_8_K_(Period_2026_02_23).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2030-openai-warrant",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-10-06",
+      "ddl": "2030-10-05",
+      "title": "OpenAI 6 GW Instinct MI450 认股权证协议（至多 1.6 亿股，行权价 $0.01）",
+      "summary": "AMD 向 OpenAI 签发业绩挂钩认股权证：在首批 1 GW AMD Instinct MI450 系列 GPU 交付后启动归属，采购达 6 GW 且满足股价与商业条件后全部 1.6 亿股按 0.01 美元/股归属；有效期至 2030-10-05。与 Meta 权证合计最高 3.2 亿股。",
+      "quote": "a warrant (the “Warrant”) to purchase up to an aggregate of 160 million shares of common stock of the Company ... full vesting for the 160 million shares contingent upon Warrantholder, its affiliates or Authorized Purchasers purchasing six (6) gigawatts of AMD Instinct GPU products.",
+      "impact": "确立 AMD 在前沿大模型算力生态的第二极地位，将核心客户利益与自身市值深度绑定；同时成为 2026 年 Q3 财报非经营损益波动与长期摊薄的核心变量。",
+      "source": {
+        "doc": "2025-10-06 8-K",
+        "ref": "id 0001193125-25-230895"
+      },
+      "citations": [
+        {
+          "label": "2025-10-06 8-K（OpenAI 1.6 亿股 MI450 认股权证及 6 GW 归属条件）",
+          "short_label": "25-10-06 8-K",
+          "announcement_id": "0001193125-25-230895",
+          "start": "after the delivery of the initial one (1) gigawatt of AMD Instinct MI450 Series GPU products",
+          "end": "six (6) gigawatts of AMD Instinct GPU products.",
+          "distance": 109,
+          "file": "公司/AMD/公告/markdown/2025/1006_0001193125-25-230895_8_K_8_K_(Period_2025_10_05).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm"
+        },
+        {
+          "label": "2025-10-06 8-K（OpenAI 权证到期日 2030-10-05）",
+          "short_label": "25-10-06 8-K",
+          "announcement_id": "0001193125-25-230895",
+          "start": "until 5:00 p.m. Eastern time on October 5, 2030",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2025/1006_0001193125-25-230895_8_K_8_K_(Period_2025_10_05).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2027-purchase-commitments",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-04",
+      "ddl": "2027-12-31",
+      "title": "487.6 亿美元未来采购承诺（2027 年峰值 222.1 亿）及 51 亿美元股权投资承诺",
+      "summary": "截至 2026-09-26，AMD 未来不可撤销采购承诺总额达 487.61 亿美元（2026 年余下 112.18 亿、2027 年峰值 222.06 亿、2028 年 49.59 亿、2029 年 37.86 亿、2030 年 42.31 亿、2031 年及以后 23.61 亿）；另持有最高 51 亿美元私营 AI/SI 科技公司股权投资承诺。",
+      "quote": "Future purchase commitments related to the Company’s operations as of September 26, 2026 were as follows (in millions): ... Purchase commitments $11,218 $22,206 $4,959 $3,786 $4,231 $2,361 $48,761",
+      "impact": "反映公司为满足 MI350/MI450 爆发式需求大举锁定的晶圆与先进封装产能；若下游 AI CapEx 出现节奏放缓，高额前置承诺将考验库存周转与毛利率。",
+      "source": {
+        "doc": "Q3 2026 10-Q",
+        "ref": "id 0000002488-26-000191"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（487.61 亿美元未来采购承诺年度明细表）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "Future purchase commitments related to the Company’s operations as of September 26, 2026 were as follows",
+          "end": "$48,761",
+          "distance": 133,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q（51 亿美元股权投资承诺）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "As of September 26, 2026, the Company had commitments to make equity investments of up to $5.1 billion",
+          "end": "including early-stage companies.",
+          "distance": 68,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2026-pending-ma-taalas-worldlabs",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-28",
+      "ddl": "2026-12-31",
+      "title": "拟收购 Taalas（约 $29 亿）与 World Labs（约 $82 亿全股票），预计 2026 年底前交割",
+      "summary": "2026 年 8 月 AMD 签署协议拟以现金+股票约 29 亿美元收购专用推理芯片公司 Taalas Inc.（含最高约 14 亿美元或有对价）；9 月 26 日签署协议拟以全股票约 82 亿美元收购空间智能模型实验室 World Labs Technologies, Inc.。两项交易均预计于 2026 年底前交割。",
+      "quote": "In August 2026, the Company entered into a definitive agreement to acquire Taalas Inc. ... valued at approximately $2.9 billion ... In September 2026, the Company entered into a definitive agreement to acquire World Labs Technologies, Inc. ... valued at approximately $8.2 billion. The acquisitions are expected to close by the end of 2026",
+      "impact": "标志着 AMD 从“算力硬件厂商”向“专用推理芯片 + 空间智能模型生态”纵深拓展，合计约 111 亿美元并购亦将成为继赛灵思之后最大手笔战略扩张，年底交割窗口值得紧盯。",
+      "source": {
+        "doc": "Q3 2026 10-Q / 2026-09-28 8-K",
+        "ref": "id 0000002488-26-000191"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q Note 5（Taalas 与 World Labs 两笔待交割并购及 2026 年底窗口）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "In August 2026, the Company entered into a definitive agreement to acquire Taalas Inc.",
+          "end": "expected to close by the end of 2026, subject to regulatory approvals and customary closing conditions.",
+          "distance": 377,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        },
+        {
+          "label": "2026-09-28 8-K（World Labs 约 82 亿美元全股票合并协议）",
+          "short_label": "26-09-28 8-K",
+          "announcement_id": "0000002488-26-000182",
+          "start": "to acquire all of the equity interests in World Labs Technologies, Inc.",
+          "end": "approximately $8.2 billion to be paid in shares of the Company’s common stock",
+          "distance": 55,
+          "file": "公司/AMD/公告/markdown/2026/0928_0000002488-26-000182_8_K_8_K_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2026-12-papermaster-president",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-12-08",
+      "title": "Mark Papermaster 获任总裁兼首席技术官（President & CTO）",
+      "summary": "AMD 于 2026-12-08 宣布任命长期担任 CTO 的 Mark Papermaster（65 岁）兼任公司总裁，自同日起生效。",
+      "quote": "On December 8, 2026, Advanced Micro Devices, Inc. (“AMD”) announced that Mark Papermaster has been appointed as President of AMD effective as of the same day. Mr. Papermaster will also continue to serve as Chief Technology Officer of AMD.",
+      "impact": "强化技术路线执行与系统级架构统筹能力，也预示公司在迈入百亿美元级季度营收与多线并购整合期后进一步夯实高层梯队。",
+      "source": {
+        "doc": "2026-12-08 8-K",
+        "ref": "id 0000002488-26-000223"
+      },
+      "citations": [
+        {
+          "label": "2026-12-08 8-K（Mark Papermaster 获任总裁兼 CTO）",
+          "short_label": "26-12-08 8-K",
+          "announcement_id": "0000002488-26-000223",
+          "start": "announced that Mark Papermaster has been appointed as President of AMD",
+          "end": "Chief Technology Officer of AMD.",
+          "distance": 63,
+          "file": "公司/AMD/公告/markdown/2026/1208_0000002488-26-000223_8_K_8_K_(Period_2026_12_02).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2026-11-q3-explosion-warrant-mtm",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-11-04",
+      "title": "9M 2026 营收达 $351.7 亿超 FY2025 全年；客户权证触发 $10.97 亿非现金重估损失",
+      "summary": "2026 前三季度总营收 351.66 亿美元（YoY +44.3%），已超越 FY2025 全年（346.39 亿）；其中数据中心单季（Q3 2026）飙升至 85.46 亿美元（YoY +96.9%），9M 累计 210.39 亿（占比 59.8%）。因股价大涨导致 OpenAI 与 Meta 权证多数市场条件达成，加权公允价值升至 $178.58/股，Q3 计提 10.97 亿美元非现金重估损失（未确认授予日公允价值余额 45 亿美元将随收入冲减）。",
+      "quote": "As of September 26, 2026, the weighted-average fair value of the warrants was $178.58 per share ... Change in fair value of warrant liability (1,097)",
+      "impact": "基本面迎来 AI 算力爆发式拐点（单季营收破 133.8 亿美元），但投资者须同时区分 GAAP 净利润（受权证重估拖累）与潜在高达 3.2 亿股的长期股权摊薄效应。",
+      "source": {
+        "doc": "Q3 2026 10-Q",
+        "ref": "id 0000002488-26-000191"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（前三季度营收 $351.66 亿及营业利润 $62.98 亿）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "Net revenue $13,377 $9,246 $35,166 $24,369",
+          "end": "Operating income 2,832 1,270 6,298 1,942",
+          "distance": 355,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q Note 14（客户权证公允价值 $178.58/股及 $45 亿未确认收入冲减）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "the weighted-average fair value of the warrants was $178.58 per share",
+          "end": "unrecognized grant-date fair value of the unvested warrants was $4.5 billion",
+          "distance": 550,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2026-08-senior-notes",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-08-17",
+      "title": "公开发行 $47.5 亿高级无抵押票据（债务总额由 $32.5 亿升至 $71.25 亿）",
+      "summary": "AMD 于 2026-08-17 完成 47.5 亿美元高级票据发行（含 2029/2031/2033/2036 多档期限，票息 4.600% 起），叠加经营现金流（9M 2026 达 65 亿美元），截至 Q3 末账面现金与短期投资增至 158 亿美元。",
+      "quote": "closed its public offering (the “Offering”) of $4.75 billion aggregate principal amount of senior notes, consisting of $1.25 billion aggregate principal amount of its 4.600% Senior Notes due 2029",
+      "impact": "在保持净现金充裕（现金 158 亿 vs 债务本金 71.25 亿）的前提下，提前为 AI 产能预付款与 Taalas 等并购储备低成本长期弹药。",
+      "source": {
+        "doc": "2026-08-17 8-K",
+        "ref": "id 0001193125-26-354029"
+      },
+      "citations": [
+        {
+          "label": "2026-08-17 8-K（47.5 亿美元高级票据发行明细）",
+          "short_label": "26-08-17 8-K",
+          "announcement_id": "0001193125-26-354029",
+          "start": "closed its public offering (the “Offering”) of $4.75 billion aggregate principal amount of senior notes",
+          "end": "5.250% Senior Notes due 2033",
+          "distance": 218,
+          "file": "公司/AMD/公告/markdown/2026/0817_0001193125-26-354029_8_K_8_K_(Period_2026_08_13).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312526354029/d142696d8k.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q（现金及短期投资 $158 亿，债务本金 $71.25 亿）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "cash, cash equivalents and short-term investments were $15.8 billion compared to $10.6 billion",
+          "end": "generated $6.5 billion of cash from operating",
+          "distance": 63,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2026-02-fy2025-results",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-02-04",
+      "title": "FY2025 营收跃升至 $346.4 亿（+34% YoY），MI350 放量与审计师连任 56 年",
+      "summary": "FY2025 营收 346.39 亿美元（Data Center 166.35 亿 +32%、Client 106.40 亿、Gaming 39.10 亿、Embedded 34.54 亿），净利润 43.35 亿美元（YoY +164%）；全年启用 MI350/MI350X 系列年度迭代，并将原 Client 与 Gaming 合并列报。安永（EY）自 1970 年起连续担任外部审计师。",
+      "quote": "Data Center net revenue of $16.6 billion increased by 32% compared to $12.6 billion in 2024, primarily driven by strong demand for our 5th generation AMD EPYC™ processors and AMD Instinct™ MI350 Series GPUs.",
+      "impact": "证明 AMD 已建立起 AI GPU 年度迭代节奏，且在 MI308 出口管制冲击下仍实现毛利率提升至 50% 与盈利倍增。",
+      "source": {
+        "doc": "FY2025 10-K",
+        "ref": "id 0000002488-26-000018"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K Item 8（三年期营收与净利润表）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000002488-26-000018",
+          "start": "Net revenue $34,639 $25,785 $22,680",
+          "end": "Net income $4,335 $1,641 $854",
+          "distance": 687,
+          "file": "公司/AMD/公告/markdown/2026/0204_0000002488-26-000018_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        },
+        {
+          "label": "FY2025 10-K（安永自 1970 年起担任公司审计师）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000002488-26-000018",
+          "start": "Ernst & Young LLP We have served as the Company’s auditor since 1970.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2026/0204_0000002488-26-000018_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2025-10-zt-sanmina-close",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-05-19",
+      "ddl": "2025-12-31",
+      "actual_date": "2025-10-27",
+      "title": "ZT Systems 制造业务以 $30 亿剥离予 Sanmina（签约至交割仅 5 个月）",
+      "summary": "2025-05-19 签署协议将刚收购的 ZT Systems 制造业务出售给 Sanmina（总对价含或有部分约 30 亿美元，含 24 亿现金），保留核心 AI 系统设计与客户赋能团队；2025-10-27 如期完成交割，聚焦轻资产设计。",
+      "quote": "On October 27, 2025, Advanced Micro Devices, Inc. (“AMD”) completed the previously announced sale of ZT Group Int’l, Inc. (“ZT”) pursuant to the Equity Purchase Agreement ... and Sanmina Corporation (“Sanmina”).",
+      "impact": "迅速消除自建机架代工与 OEM 客户的潜在渠道冲突及重资产拖累，同时锁定 Sanmina 作为首选 NPI 制造伙伴。",
+      "source": {
+        "doc": "2025-10-27 8-K",
+        "ref": "id 0001193125-25-250803"
+      },
+      "citations": [
+        {
+          "label": "2025-05-19 8-K（ZT 制造业务 30 亿美元出售协议）",
+          "short_label": "25-05-19 8-K",
+          "announcement_id": "0001193125-25-122121",
+          "start": "The aggregate consideration (including contingent consideration) payable by Buyer to the Seller in connection with the Equity Sale is $3.0 billion.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2025/0519_0001193125-25-122121_8_K_8_K_(Period_2025_05_18).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312525122121/d831221d8k.htm"
+        },
+        {
+          "label": "2025-10-27 8-K（ZT 制造业务完成交割予 Sanmina）",
+          "short_label": "25-10-27 8-K",
+          "announcement_id": "0001193125-25-250803",
+          "start": "completed the previously announced sale of ZT Group Int’l, Inc.",
+          "end": "Sanmina Corporation (“Sanmina”).",
+          "distance": 161,
+          "file": "公司/AMD/公告/markdown/2025/1027_0001193125-25-250803_8_K_8_K_(Period_2025_10_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312525250803/d917887d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2025-05-buyback-6b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-05-13",
+      "title": "新增 $60 亿股票回购授权（累计授权升至 $140 亿）",
+      "summary": "董事会于 2025-05-13 批准新增 60 亿美元回购计划，叠加既有授权使总回购额度提升至 140 亿美元；截至 2026-09-26 仍余 92 亿美元额度可用。",
+      "quote": "On May 13, 2025, the Company’s board of directors approved a new $6 billion share repurchase program. The authorization is in addition to the Company’s existing share repurchase program ... increasing the total repurchase authority to $14 billion.",
+      "impact": "以充沛自由现金流持续对冲股权激励与并购发行股本，构筑股东回报底线。",
+      "source": {
+        "doc": "Q2 2025 10-Q",
+        "ref": "id 0000002488-25-000108"
+      },
+      "citations": [
+        {
+          "label": "Q2 2025 10-Q（新增 60 亿美元回购，总授权达 140 亿美元）",
+          "short_label": "Q2 2025 10-Q",
+          "announcement_id": "0000002488-25-000108",
+          "start": "approved a new $6 billion share repurchase program",
+          "end": "increasing the total repurchase authority to $14 billion.",
+          "distance": 109,
+          "file": "公司/AMD/公告/markdown/2025/0806_0000002488-25-000108_10_Q_10_Q_(Period_2025_06_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q Note 14（截至 2026-09-26 剩余回购额度 $92 亿）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "As of September 26, 2026, $9.2 billion remained available for future stock repurchases.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2025-04-mi308-export-control",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-04-16",
+      "ddl": "2025-12-31",
+      "actual_date": "2025-12-27",
+      "title": "美国 BIS 管制 MI308 出口中国（预警最高 $8 亿计提 → 实际净计提 $4.4 亿并获部分许可）",
+      "summary": "2025-04-15 美国政府对向中国（含港澳）及 D:5 国家出口 MI308 实施新许可要求，AMD 次日披露可能计提高达约 8 亿美元库存及采购承诺损失；最终 FY2025 实际净计提约 4.4 亿美元，并于 2025 年底取得部分客户出口许可恢复发货。",
+      "quote": "The Export Control applies to the Company’s MI308 products. ... may result in charges of up to approximately $800 million ... partially offset by approximately $440 million of net inventory and related charges",
+      "impact": "地缘管制持续压制中国特供 AI GPU 变现弹性，但实际减值明显低于最坏预警且恢复部分许可出货，体现风控与合规申报能力。",
+      "source": {
+        "doc": "2025-04-16 8-K / FY2025 10-K / Q3 2026 10-Q",
+        "ref": "id 0000002488-25-000039"
+      },
+      "citations": [
+        {
+          "label": "2025-04-16 8-K（MI308 出口管制及最高约 8 亿美元计提预警）",
+          "short_label": "25-04-16 8-K",
+          "announcement_id": "0000002488-25-000039",
+          "start": "The Export Control applies to the Company’s MI308 products.",
+          "end": "charges of up to approximately $800 million in inventory, purchase commitments and related reserves.",
+          "distance": 130,
+          "file": "公司/AMD/公告/markdown/2025/0416_0000002488-25-000039_8_K_8_K_(Period_2025_04_15).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000039/amd-20250415.htm"
+        },
+        {
+          "label": "FY2025 10-K（实际净计提约 4.4 亿美元）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000002488-26-000018",
+          "start": "Gross margin of 50% increased by 1% compared to 49% in 2024, primarily due to product mix, partially offset by approximately $440 million",
+          "end": "export control on AMD Instinct™ MI308 Data Center GPU products.",
+          "distance": 62,
+          "file": "公司/AMD/公告/markdown/2026/0204_0000002488-26-000018_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q（取得部分许可并于 2025 年底恢复对华发货）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "in or with an ultimate parent located in such D5 Country. This restriction impacts our AMD Instinct™ MI308 products. We applied for",
+          "end": "we began shipping products at the end of fiscal 2025.",
+          "distance": 110,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2025-03-zt-systems-close",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-08-19",
+      "ddl": "2025-06-30",
+      "actual_date": "2025-03-31",
+      "title": "完成收购 AI 服务器系统商 ZT Systems（签约估值至高 $49 亿 → 实际总对价 $44 亿）",
+      "summary": "2024-08-19 AMD 宣布收购超大规模计算基础设施商 ZT Group Int’l, Inc.（ZT Systems），股权价值上限约 49 亿美元；2025 年 3 月完成交割，总对价 44 亿美元（32 亿现金 + 8.6 亿股票 + 3.61 亿或有对价）。",
+      "quote": "In March 2025, the Company completed the acquisition of ZT Group Int’l, Inc. (ZT Systems) ... for total purchase consideration of $4.4 billion, consisting of $3.2 billion in cash, $860 million in shares of AMD common stock and $361 million of contingent consideration.",
+      "impact": "补齐机柜级 AI 系统工程设计短板，直接加速 MI350/MI450 集群在云巨头数据中心的部署周期。",
+      "source": {
+        "doc": "2024-08-19 8-K / Q3 2026 10-Q",
+        "ref": "id 0001193125-24-202457"
+      },
+      "citations": [
+        {
+          "label": "2024-08-19 8-K（收购 ZT Systems 协议，最高 49 亿美元）",
+          "short_label": "24-08-19 8-K",
+          "announcement_id": "0001193125-24-202457",
+          "start": "entered into a Stock Purchase Agreement (the “Agreement”) with ZT Group Int’l, Inc.",
+          "end": "equity value for all outstanding equity interests of the Company of up to $4.9 billion.",
+          "distance": 374,
+          "file": "公司/AMD/公告/markdown/2024/0819_0001193125-24-202457_8_K_8_K_(Period_2024_08_17).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312524202457/d808469d8k.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q Note 5（2025 年 3 月完成交割，总对价 $44 亿）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0000002488-26-000191",
+          "start": "In March 2025, the Company completed the acquisition of ZT Group Int’l, Inc. (ZT Systems)",
+          "end": "total purchase consideration of $4.4 billion",
+          "distance": 96,
+          "file": "公司/AMD/公告/markdown/2026/1104_0000002488-26-000191_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2025-02-fy2024-dc-inflection",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-02-05",
+      "title": "FY2024 数据中心飙升 94% 至 $125.8 亿，MI300X 放量推动其跃居第一大业务",
+      "summary": "受益于 AMD Instinct MI300X GPU 及 EPYC CPU 放量，FY2024 数据中心营收由 64.96 亿美元猛增 94% 至 125.79 亿美元，占总营收（257.85 亿）近半（48.8%），正式超越 Client 与 Gaming 总和成为第一大支柱。",
+      "quote": "Data Center net revenue of $12.6 billion increased by 94% compared to $6.5 billion in 2023, driven by higher sales of our AMD Instinct™ GPUs and AMD EPYC™ CPUs.",
+      "impact": "完成公司历史上从“PC/主机半导体厂商”向“AI 数据中心算力核心供应商”的结构性切换。",
+      "source": {
+        "doc": "FY2024 10-K",
+        "ref": "id 0000002488-25-000012"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（数据中心营收同比 +94% 至 126 亿美元）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000002488-25-000012",
+          "start": "Data Center net revenue of $12.6 billion increased by 94% compared to $6.5 billion in 2023",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2025/0205_0000002488-25-000012_10_K_10_K_(Period_2024_12_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2023-01-jean-hu-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2023-01-11",
+      "title": "Jean Hu 接任 CFO（执掌 10 余年的 Devinder Kumar 退休）",
+      "summary": "AMD 于 2023-01-11 宣布任命原 Marvell CFO Jean Hu 为执行副总裁兼首席财务官，接替自 2012 年起任 CFO 的老将 Devinder Kumar。",
+      "quote": "On January 11, 2023, the Company announced that Ms. Jean Hu was appointed as Chief Financial Officer",
+      "impact": "在公司并购赛灵思迈入 200 亿美元级体量后引入具备大规模半导体并购整合经验的 CFO。",
+      "source": {
+        "doc": "2023-01-11 8-K",
+        "ref": "id 0000002488-23-000003"
+      },
+      "citations": [
+        {
+          "label": "2023-01-11 8-K（Jean Hu 获任 CFO）",
+          "short_label": "23-01-11 8-K",
+          "announcement_id": "0000002488-23-000003",
+          "start": "announced that Ms. Jean Hu was appointed as Chief Financial Officer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2023/0111_0000002488-23-000003_8_K_8_K_(Period_2023_01_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000003/amd-20230108.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2022-05-pensando",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-05-26",
+      "title": "以 $19 亿收购 DPU 厂商 Pensando Systems",
+      "summary": "2022 年 5 月 AMD 达成协议并以约 19 亿美元完成收购分布式服务平台与 DPU 厂商 Pensando Systems, Inc.，完善数据中心 CPU/GPU/FPGA/DPU 全栈布局。",
+      "quote": "the Company entered into a definitive agreement to acquire Pensando Systems, Inc., for $1.9 billion (Pensando Merger)",
+      "impact": "为超大规模云客户 AI 集群提供可编程网络、安全与存储卸载能力，强化整机架协同竞争力。",
+      "source": {
+        "doc": "Q1 2022 10-Q / FY2022 10-K",
+        "ref": "id 0000002488-22-000078"
+      },
+      "citations": [
+        {
+          "label": "Q1 2022 10-Q（19 亿美元收购 Pensando 协议）",
+          "short_label": "Q1 2022 10-Q",
+          "announcement_id": "0000002488-22-000078",
+          "start": "definitive agreement to acquire Pensando Systems, Inc., for $1.9 billion",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2022/0504_0000002488-22-000078_10_Q_10_Q_(Period_2022_03_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000078/amd-20220326.htm"
+        },
+        {
+          "label": "FY2022 10-K（2022-05-26 完成交割）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000002488-23-000047",
+          "start": "On May 26, 2022 (the Pensando Acquisition Date), the Company completed the acquisition of Pensando Systems, Inc.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2023/0227_0000002488-23-000047_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2022-bis-mi250",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2023-02-27",
+      "title": "首轮美国 BIS 对华高端 GPU 出口限制落地（MI250/MI250X 须获许可）",
+      "summary": "FY2022 10-K 披露美国商务部产业与安全局（BIS）发布新出口管制要求，禁止 AMD 在未获许可情况下向中国与俄罗斯发运 Instinct MI250 及 MI250X 芯片。",
+      "quote": "BIS has issued new requirements that prevent us from shipping MI250 and MI250X integrated circuits to China and Russia without a license.",
+      "impact": "开启中美 AI 算力芯片出口管制长期博弈序幕，为后续 2025 年 MI308 管制埋下政策伏笔。",
+      "source": {
+        "doc": "FY2022 10-K",
+        "ref": "id 0000002488-23-000047"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（BIS 对 MI250/MI250X 实施对华/俄出口许可限制）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000002488-23-000047",
+          "start": "BIS has issued new requirements that prevent us from shipping MI250 and MI250X integrated circuits to China and Russia without a license.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2023/0227_0000002488-23-000047_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2022-02-buyback-4b-8b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-02-23",
+      "title": "连续推出 $40 亿（2021）与 $80 亿（2022-02）股票回购计划",
+      "summary": "资产负债表彻底修复后，AMD 先后于 2021 年批准 40 亿美元回购计划，并于 2022 年 2 月赛灵思交割后立即追加 80 亿美元新回购授权，合计 120 亿美元资本回报。",
+      "quote": "In February 2022, our Board of Directors approved a new stock repurchase program in addition to our Existing Repurchase Program to purchase up to $8 billion of our outstanding common stock",
+      "impact": "由 2016 年濒临破产的股权融资求生，彻底反转为大手笔注销股份回馈股东的优质现金牛。",
+      "source": {
+        "doc": "FY2021 10-K / FY2022 10-K",
+        "ref": "id 0000002488-23-000047"
+      },
+      "citations": [
+        {
+          "label": "FY2021 10-K（2021 年批准 40 亿美元回购计划）",
+          "short_label": "FY2021 10-K",
+          "announcement_id": "0000002488-22-000016",
+          "start": "approved a new stock repurchase program to purchase up to $4 billion of our outstanding common stock in the open market. This repurchase program does not obligate us",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2022/0203_0000002488-22-000016_10_K_10_K_(Period_2021_12_25).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm"
+        },
+        {
+          "label": "FY2022 10-K（2022 年 2 月追加 80 亿美元回购计划）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000002488-23-000047",
+          "start": "In February 2022, our Board of Directors approved a new stock repurchase program in addition to our Existing Repurchase Program to purchase up to $8 billion",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2023/0227_0000002488-23-000047_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2022-02-xilinx-close",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2020-10-27",
+      "original_ddl": "2021-12-31",
+      "ddl": "2022-02-14",
+      "actual_date": "2022-02-14",
+      "revisions": [
+        {
+          "date": "2022-02-14",
+          "from_ddl": "2021-12-31",
+          "to_ddl": "2022-02-14",
+          "reason": "因跨境反垄断监管审批跨年，较原定 2021 年底目标顺延约 1.5 个月完成交割"
+        }
+      ],
+      "title": "收购赛灵思（Xilinx）交割完成，实际总对价 $488 亿（半导体史上最大并购之一）",
+      "summary": "2020-10-26 宣布全股票换股合并（每 1 股赛灵思换 1.7234 股 AMD），原预计 2021 年底交割；因监管审批顺延至 2022-02-14 交割。由于期间 AMD 股价大涨，最终合并总对价高达 488 亿美元（扣除现金后净额 464 亿）。",
+      "quote": "On February 14, 2022, Advanced Micro Devices, Inc. (“AMD”) completed the previously announced acquisition of Xilinx, Inc. ... for a total purchase consideration of $48.8 billion",
+      "impact": "奠定嵌入式 FPGA 与自适应计算护城河，FY2022 营收跃升至 236 亿美元，但也带来巨额并购无形资产摊销（每年约 22–28 亿美元）压制 GAAP 营业利润。",
+      "source": {
+        "doc": "2020-10-27 8-K / 2022-02-14 8-K / FY2022 10-K",
+        "ref": "id 0000002488-22-000031"
+      },
+      "citations": [
+        {
+          "label": "2020-10-27 8-K（赛灵思合并协议，换股比例 1.7234）",
+          "short_label": "20-10-27 8-K",
+          "announcement_id": "0001193125-20-277468",
+          "start": "right to receive 1.7234 (the “Exchange Ratio”) fully paid and non-assessable shares",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2020/1027_0001193125-20-277468_8_K_8_K_(Period_2020_10_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312520277468/d67182d8k.htm"
+        },
+        {
+          "label": "FY2020 10-K（原预计 2021 年底完成交割）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0001628280-21-001185",
+          "start": "the acquisition of Xilinx, Inc. is currently expected to close by the end of calendar year 2021.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2021/0129_0001628280-21-001185_10_K_10_K_(Period_2020_12_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000162828021001185/amd-20201226.htm"
+        },
+        {
+          "label": "2022-02-14 8-K（赛灵思合并正式交割）",
+          "short_label": "22-02-14 8-K",
+          "announcement_id": "0000002488-22-000031",
+          "start": "On February 14, 2022, Advanced Micro Devices, Inc. (“AMD”) completed the previously announced acquisition of Xilinx, Inc.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2022/0214_0000002488-22-000031_8_K_8_K_(Period_2022_02_14).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000031/amd-20220214.htm"
+        },
+        {
+          "label": "FY2022 10-K（总购买对价 488 亿美元）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000002488-23-000047",
+          "start": "for a total purchase consideration of $48.8 billion ($46.4 billion, net of cash acquired of $2.4 billion).",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2023/0227_0000002488-23-000047_10_K_10_K_(Period_2022_12_31).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2021-12-gf-wsa-final",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2021-12-23",
+      "ddl": "2025-12-31",
+      "actual_date": "2025-12-27",
+      "title": "格芯晶圆供应协议（WSA）第七次修订案履约至 2025 年底到期",
+      "summary": "2021-12-23 与 GLOBALFOUNDRIES 签署第七次修订案修正案，锁定 2022–2025 年 12nm/14nm 最低产能分配与采购目标，如期运行至 2025-12-31。",
+      "quote": "continuing through December 31, 2025. GF agreed to increase the minimum annual capacity allocation to the Company for years 2022 through 2025.",
+      "impact": "彻底化解长达十余年的格芯晶圆采购束缚，使 AMD 得以外部全面聚焦台积电先进制程（同时维持成熟节点多元化）。",
+      "source": {
+        "doc": "2021-12-23 8-K",
+        "ref": "id 0000002488-21-000205"
+      },
+      "citations": [
+        {
+          "label": "2021-12-23 8-K（WSA 延长至 2025-12-31 并锁定年度产能与定价）",
+          "short_label": "21-12-23 8-K",
+          "announcement_id": "0000002488-21-000205",
+          "start": "continuing through December 31, 2025. GF agreed to increase the minimum annual capacity allocation",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2021/1223_0000002488-21-000205_8_K_8_K_(Period_2021_12_23).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000205/amd-20211223.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2018-02-fy2017-profitability",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2018-02-27",
+      "title": "FY2017 营收 $53.3 亿并实现全年扭亏为盈（Zen/Ryzen/EPYC 全面破局）",
+      "summary": "在 Zen 架构驱动 Ryzen 消费级与 EPYC 服务器处理器全面发布后，FY2017 营收同比跳升 24.7% 至 53.29 亿美元，净利润 4,300 万美元（终结 2012–2016 连续多年亏损）。",
+      "quote": "Net revenue $5,329 $4,272 $3,991 ... Net income (loss) 43 (497) (660)",
+      "impact": "标志苏姿丰主导的 Zen 架构豪赌全面兑现，公司从生死线重返高速成长轨道。",
+      "source": {
+        "doc": "FY2017 10-K",
+        "ref": "id 0000002488-18-000042"
+      },
+      "citations": [
+        {
+          "label": "FY2017 10-K（营收 $53.29 亿，净利润 $4,300 万，全年扭亏）",
+          "short_label": "FY2017 10-K",
+          "announcement_id": "0000002488-18-000042",
+          "start": "Net revenue $5,329 $4,272 $3,991",
+          "end": "Net income (loss) (2)(3)(4)(5)(6)(7)(8) 43 (497) (660)",
+          "distance": 12,
+          "file": "公司/AMD/公告/markdown/2018/0227_0000002488-18-000042_10_K_10_K_(Period_2017_12_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/amd-12302017x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2016-09-recapitalization",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2016-09-14",
+      "title": "低谷期生死再融资：增发 1 亿股（$6/股）+ $7 亿 2.125% 可转债",
+      "summary": "2016-09-14 AMD 同步完成 1 亿股普通股增发（发行价 6.00 美元/股，募资 6 亿美元）及 7 亿美元 2026 年到期 2.125% 可转换高级票据发行，用于偿还高息旧债与补充流动资金。",
+      "quote": "completed its registered underwritten public offering of 100 million shares ... at a public offering price of $6.00 per share ... $700 million aggregate principal amount of the Company’s 2.125% convertible senior notes due 2026",
+      "impact": "虽然在底部大幅摊薄股本，但成功化解短期违约危机，为 2017 年 Zen 架构绝地反击赢得关键喘息窗口。",
+      "source": {
+        "doc": "2016-09-14 8-K",
+        "ref": "id 0001193125-16-709676"
+      },
+      "citations": [
+        {
+          "label": "2016-09-14 8-K（增发 1 亿股 @ $6.00 及 7 亿美元可转债）",
+          "short_label": "16-09-14 8-K",
+          "announcement_id": "0001193125-16-709676",
+          "start": "public offering of 100 million shares (the “Shares”) of the Company’s common stock",
+          "end": "$700 million aggregate principal amount of the Company’s 2.125% convertible senior notes due 2026",
+          "distance": 393,
+          "file": "公司/AMD/公告/markdown/2016/0914_0001193125-16-709676_8_K_8_K_(Period_2016_09_08).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312516709676/d258400d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2016-02-fy2015-trough",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2016-02-18",
+      "title": "至暗时刻：FY2015 营收跌至 $39.9 亿低谷（2012–2015 累计亏损逾 $23 亿）",
+      "summary": "受推土机架构失利与 PC 衰退双重打击，AMD 营收自 2011 年 65.68 亿美元连跌至 FY2015 的 39.91 亿美元（-39%），FY2012–FY2015 连续四年净亏损（-11.83 亿、-0.83 亿、-4.03 亿、-6.60 亿美元，合计亏损 23.29 亿）。",
+      "quote": "Net revenue $3,991 $5,506 $5,299 $5,422 $6,568 ... Net income (loss) attributable to AMD common stockholders $(660) $(403) $(83) $(1,183) $491",
+      "impact": "构成 AMD 半个世纪发展史上最严峻的生存低谷，也衬托出此后十年市值百倍级反转的惊人幅度。",
+      "source": {
+        "doc": "FY2015 10-K",
+        "ref": "id 0000002488-16-000111"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K（2011–2015 五年财务低谷汇总表）",
+          "short_label": "FY2015 10-K",
+          "announcement_id": "0000002488-16-000111",
+          "start": "Net revenue $3,991 $5,506 $5,299 $5,422 $6,568",
+          "end": "attributable to AMD common stockholders $(660) $(403) $(83) $(1,183) $491",
+          "distance": 142,
+          "file": "公司/AMD/公告/markdown/2016/0218_0000002488-16-000111_10_K_10_K_(Period_2015_12_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000000248816000111/amd-12262015x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2014-10-lisa-su-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2014-10-08",
+      "title": "苏姿丰（Dr. Lisa T. Su）出任总裁兼 CEO，开启半导体史诗级逆转",
+      "summary": "2014-10-08 董事会任命现年 44 岁的苏姿丰博士（2012 年 1 月加入公司）为总裁、首席执行官及董事，接替 Rory Read 执掌帅印。",
+      "quote": "On October 8, 2014, the Board appointed Dr. Lisa T. Su as the Company’s President and Chief Executive Officer and as a director of the Company.",
+      "impact": "战略上果断砍掉低效非核心线、全力押注 Zen/Chiplet 高性能架构并深度绑定台积电，奠定此后十余年 AMD 重回全球半导体顶峰的根基。",
+      "source": {
+        "doc": "2014-10-08 8-K",
+        "ref": "id 0001193125-14-366751"
+      },
+      "citations": [
+        {
+          "label": "2014-10-08 8-K（任命苏姿丰为总裁、CEO 及董事）",
+          "short_label": "14-10-08 8-K",
+          "announcement_id": "0001193125-14-366751",
+          "start": "the Board appointed Dr. Lisa T. Su as the Company’s President and Chief Executive Officer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2014/1008_0001193125-14-366751_8_K_8_K_FORM_8_K_((Period_2014_10_08)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312514366751/d802345d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2012-09-devinder-kumar-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2012-09-17",
+      "title": "老将 Devinder Kumar 出任代理 CFO（随后转正掌管财务逾十年）",
+      "summary": "2012-09-17 董事会任命 1984 年即加入公司的资深财务高管 Devinder Kumar 担任代理 CFO（后转正并留任至 2023 年初交棒 Jean Hu）。",
+      "quote": "On September 17, 2012, the Company appointed Devinder Kumar, age 57, the Company’s Senior Vice President and Corporate Controller, to serve as interim Chief Financial Officer of the Company.",
+      "impact": "陪伴 AMD 度过 2012–2016 生死存亡去杠杆周期与 2017–2022 爆发期，是苏姿丰逆转团队的关键柱石。",
+      "source": {
+        "doc": "2012-09-17 8-K",
+        "ref": "id 0001193125-12-394038"
+      },
+      "citations": [
+        {
+          "label": "2012-09-17 8-K（任命 Devinder Kumar 为代理 CFO）",
+          "short_label": "12-09-17 8-K",
+          "announcement_id": "0001193125-12-394038",
+          "start": "appointed Devinder Kumar, age 57, the Company’s Senior Vice President and Corporate Controller, to serve as interim Chief Financial Officer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2012/0917_0001193125-12-394038_8_K_8_K_FORM_8_K_((Period_2012_09_17)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312512394038/d412319d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2011-08-rory-read-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2011-08-25",
+      "title": "Rory Read 出任总裁兼 CEO（启动过渡期瘦身与半定制主机业务）",
+      "summary": "2011-08-25 原联想高管 Rory Read 获任 AMD 总裁兼首席执行官，填补前任 Dirk Meyer 离任后的空缺，并在任内引入苏姿丰与启动 Xbox/PS 半定制业务。",
+      "quote": "On August 25, 2011, Rory P. Read was named President and Chief Executive Officer of Advanced Micro Devices, Inc.",
+      "impact": "虽未能阻止推土机架构带来的市占流失，但通过半定制主机芯片订单与成本削减为 Zen 研发续命。",
+      "source": {
+        "doc": "2011-08-25 8-K",
+        "ref": "id 0001193125-11-231889"
+      },
+      "citations": [
+        {
+          "label": "2011-08-25 8-K（Rory Read 获任总裁兼 CEO）",
+          "short_label": "11-08-25 8-K",
+          "announcement_id": "0001193125-11-231889",
+          "start": "Rory P. Read was named President and Chief Executive Officer of Advanced Micro Devices, Inc.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2011/0825_0001193125-11-231889_8_K_8_K_FORM_8_K_((Period_2011_08_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312511231889/d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2009-11-intel-settlement",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2009-11-17",
+      "title": "与英特尔达成 $12.5 亿反垄断和解及 x86 交叉授权协议",
+      "summary": "2009-11-17 AMD 披露与英特尔签署全球和解协议及交叉授权协议，英特尔须于签署后 30 日内向 AMD 支付 12.5 亿美元现金，并相互豁免既有诉讼索赔。",
+      "quote": "The Settlement Agreement provides that Intel will pay $1.25 billion to the Company within 30 days of execution of the Settlement Agreement.",
+      "impact": "一举注入急需现金流并稳固 x86 专利交叉授权底座，消除困扰公司多年的法律不确定性。",
+      "source": {
+        "doc": "2009-11-17 8-K",
+        "ref": "id 0001193125-09-236705"
+      },
+      "citations": [
+        {
+          "label": "2009-11-17 8-K（英特尔支付 12.5 亿美元和解金及交叉授权）",
+          "short_label": "09-11-17 8-K",
+          "announcement_id": "0001193125-09-236705",
+          "start": "Intel will pay $1.25 billion to the Company within 30 days of execution of the Settlement Agreement.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2009/1117_0001193125-09-236705_8_K_8_K_FORM_8_K_((Period_2009_11_11)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312509236705/d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2009-03-globalfoundries-spinoff",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2008-10-10",
+      "ddl": "2009-03-31",
+      "actual_date": "2009-03-02",
+      "title": "分拆晶圆厂成立格芯（GLOBALFOUNDRIES），迈向无晶圆厂（Fabless）",
+      "summary": "2008-10-10 AMD 与阿布扎比 ATIC 签署协议筹建合资晶圆厂 The Foundry Company；2009-03-02 完成资产注入交割，3 月 4 日正式更名为 GLOBALFOUNDRIES Inc.。",
+      "quote": "On March 4, 2009, The Foundry Company changed its name to “GLOBALFOUNDRIES Inc.” On March 2, 2009, the Company, ATIC and WCH consummated the transactions",
+      "impact": "彻底剥离每年数十亿美元的晶圆厂重资产资本开支包袱，完成向纯 Fabless 设计公司的历史性转型。",
+      "source": {
+        "doc": "2008-10-10 8-K / 2009-03-05 8-K",
+        "ref": "id 0001193125-09-046101"
+      },
+      "citations": [
+        {
+          "label": "2008-10-10 8-K（筹建合资晶圆厂 Foundry Company）",
+          "short_label": "08-10-10 8-K",
+          "announcement_id": "0001193125-08-209112",
+          "start": "will form a manufacturing joint venture, Foundry Company",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2008/1010_0001193125-08-209112_8_K_8_K_FORM_8_K_((Period_2008_10_06)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312508209112/d8k.htm"
+        },
+        {
+          "label": "2009-03-05 8-K（完成交割并更名为 GLOBALFOUNDRIES Inc.）",
+          "short_label": "09-03-05 8-K",
+          "announcement_id": "0001193125-09-046101",
+          "start": "The Foundry Company changed its name to “GLOBALFOUNDRIES Inc.”",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2009/0305_0001193125-09-046101_8_K_8_K_FORM_8_K_((Period_2009_03_02)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312509046101/d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2008-07-dirk-meyer-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2008-07-18",
+      "title": "Dirk Meyer 接替 Hector Ruiz 出任 CEO",
+      "summary": "在 ATI 收购整合阵痛与 2008 年金融危机前夕，董事会于 2008-07-18 与 Derrick R. (Dirk) Meyer 签署雇佣协议，接替 Hector Ruiz 担任首席执行官。",
+      "quote": "entered into an employment agreement with Derrick R. Meyer (the “Meyer Employment Agreement”) pursuant to which Mr. Meyer will succeed Dr. Ruiz as the Company’s Chief Executive Officer",
+      "impact": "任内完成格芯分拆与英特尔反垄断和解两大里程碑，为 AMD 轻装上阵奠定条件。",
+      "source": {
+        "doc": "2008-07-18 8-K",
+        "ref": "id 0001193125-08-153147"
+      },
+      "citations": [
+        {
+          "label": "2008-07-18 8-K（Dirk Meyer 接任 CEO）",
+          "short_label": "08-07-18 8-K",
+          "announcement_id": "0001193125-08-153147",
+          "start": "Mr. Meyer will succeed Dr. Ruiz as the Company’s Chief Executive Officer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2008/0718_0001193125-08-153147_8_K_8_K_FORM_8_K_((Period_2008_07_17)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312508153147/d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2006-10-ati-acquisition",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2006-07-24",
+      "ddl": "2006-12-31",
+      "actual_date": "2006-10-25",
+      "title": "以 $56 亿收购图形芯片巨头 ATI Technologies（埋下十年 GPU 基因）",
+      "summary": "2006-07-23/24 签署收购协议并举借 25 亿美元定期贷款；2006-10-25 完成交割，总购买价 56 亿美元（含 2,500 万并购费用），正式进入 3D 图形与 GPU 领域。",
+      "quote": "On October 25, 2006, we completed our acquisition of ATI ... The total purchase price for ATI was $5.6 billion, including acquisition related costs of $25 million",
+      "impact": "短期因举债与整合引发 2007–2008 财务剧痛，但长期赋予 AMD 全球唯一同时手握顶尖 x86 CPU 与独立 GPU 架构的稀缺壁垒，直接孕育了二十年后的 Instinct AI GPU 帝国。",
+      "source": {
+        "doc": "2006-07-24 8-K / FY2006 10-K",
+        "ref": "id 0001193125-07-044191"
+      },
+      "citations": [
+        {
+          "label": "2006-07-24 8-K（签署 ATI 收购协议）",
+          "short_label": "06-07-24 8-K",
+          "announcement_id": "0001193125-06-151361",
+          "start": "and ATI Technologies Inc., a corporation continued under the laws of Canada (“ATI”), entered into an Acquisition Agreement",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2006/0724_0001193125-06-151361_8_K_8_K_FORM_8_K_((Period_2006_07_23)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312506151361/d8k.htm"
+        },
+        {
+          "label": "FY2006 10-K（2006-10-25 交割，总价 56 亿美元）",
+          "short_label": "FY2006 10-K",
+          "announcement_id": "0001193125-07-044191",
+          "start": "borrowed $2.5 billion under the October 2006 Term Loan. The total purchase price for ATI was $5.6 billion, including acquisition related costs of $25 million",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2007/0301_0001193125-07-044191_10_K_10_K_FORM_10_K_((Period_2006_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000119312507044191/d10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "amd-2002-03-sanders-to-ruiz",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2002-03-07",
+      "title": "创始人 Jerry Sanders 时代谢幕，Hector Ruiz 接棒董事长兼 CEO",
+      "summary": "AMD 创始人 W. J. Sanders III 自 1969 年创立公司以来持续执掌帅印逾 33 年（FY2001 10-K 留档）；至 FY2002 10-K 正式由原总裁 Hector de J. Ruiz 接任 CEO 引领 K8/Opteron 黄金期与 ATI 并购。",
+      "quote": "W. J. Sanders III--Mr. Sanders, 65, is our Chairman of the Board and Chief Executive Officer and has been since he co-founded AMD in 1969.",
+      "impact": "完成第一代创业家向职业经理人治理架构的交接。",
+      "source": {
+        "doc": "FY2001 10-K / FY2002 10-K",
+        "ref": "id 0001012870-02-001071"
+      },
+      "citations": [
+        {
+          "label": "FY2001 10-K（创始人 Jerry Sanders 自 1969 年创立并掌舵）",
+          "short_label": "FY2001 10-K",
+          "announcement_id": "0001012870-02-001071",
+          "start": "Mr. Sanders, 65, is our Chairman of the Board and Chief Executive Officer and has been since he co-founded AMD in 1969.",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2002/0307_0001012870-02-001071_10_K_10_K_FORM_10_K_((Period_2001_12_30)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000101287002001071/d10k.txt"
+        },
+        {
+          "label": "FY2002 10-K（Hector de J. Ruiz 任总裁兼 CEO）",
+          "short_label": "FY2002 10-K",
+          "announcement_id": "0001012870-03-001181",
+          "start": "Hector de J. Ruiz Director, President and Chief Executive Officer",
+          "end": "",
+          "distance": 0,
+          "file": "公司/AMD/公告/markdown/2003/0314_0001012870-03-001181_10_K_10_K_FORM_10_K_((Period_2002_12_29)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/2488/000101287003001181/d10k.htm"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

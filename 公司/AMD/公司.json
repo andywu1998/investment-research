@@ -1,0 +1,18 @@
+{
+  "name_zh": "AMD",
+  "name_hans": "AMD",
+  "name_en": "ADVANCED MICRO DEVICES INC",
+  "code": "AMD",
+  "exchange": "NASDAQ",
+  "sec_cik": "0000002488",
+  "industry": "高性能 CPU/GPU / AI 算力加速卡（Instinct）/ 自适应计算（Xilinx）",
+  "website": "https://www.amd.com",
+  "ir_page": "https://www.amd.com",
+  "notes": "美股（AMD.US / NASDAQ）。SEC EDGAR CIK=0000002488。默认收录 1994-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "AMD",
+    "AMD",
+    "AMD.US",
+    "ADVANCED MICRO DEVICES INC"
+  ]
+}

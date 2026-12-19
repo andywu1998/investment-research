@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2023": 226.8,
+    "FY2024": 257.85,
+    "FY2025": 346.39,
+    "9M 2025": 243.69,
+    "9M 2026": 351.66
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 34639,
+      "accession_number": "0000002488-26-000018",
+      "where": "FY2025 Form 10-K (Ended Dec 27, 2025) · Item 8 / p.61 Consolidated Statements of Operations"
+    },
+    "FY2024": {
+      "value_million_usd": 25785,
+      "accession_number": "0000002488-26-000018",
+      "where": "FY2025 Form 10-K · Item 8 / p.61 Consolidated Statements of Operations (comparative)"
+    },
+    "FY2023": {
+      "value_million_usd": 22680,
+      "accession_number": "0000002488-26-000018",
+      "where": "FY2025 Form 10-K · Item 8 / p.61 Consolidated Statements of Operations (comparative)"
+    },
+    "9M 2026": {
+      "value_million_usd": 35166,
+      "accession_number": "0000002488-26-000191",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 26, 2026) · Item 1 / p.3 Condensed Consolidated Statements of Operations"
+    },
+    "9M 2025": {
+      "value_million_usd": 24369,
+      "accession_number": "0000002488-26-000191",
+      "where": "Q3 2026 Form 10-Q · Item 1 / p.3 Condensed Consolidated Statements of Operations (comparative)"
+    }
+  },
+  "comparability": "Advanced Micro Devices, Inc.（AMD.US / NASDAQ）采用 52/53 周财年（截至每年 12 月最后一个周六，FY2023 截至 2023-12-30，FY2024 截至 2024-12-28，FY2025 截至 2025-12-27；9M 2026 截至 2026-09-26，9M 2025 截至 2025-09-27）。美元报告、美元计价，无需汇率换算。以上营收均为持续经营口径（ZT Systems 制造业务于 2025 年剥离并列报为终止经营业务）。分部构成（单位：百万美元）：FY2023 为 Data Center 6,496 / Client 4,651 / Gaming 6,212 / Embedded 5,321（合计 22,680）；FY2024 为 Data Center 12,579 / Client 7,054 / Gaming 2,595 / Embedded 3,557（合计 25,785）；FY2025 为 Data Center 16,635 / Client and Gaming 14,550（其中 Client 10,640、Gaming 3,910）/ Embedded 3,454（合计 34,639）。9M 2026 分部营收为 Data Center 21,039（YoY +86.9% vs 9M 2025 的 11,255，占总营收 59.8%）/ Client and Gaming 11,168（Client 8,896、Gaming 2,272 vs 10,610）/ Embedded 2,959（vs 2,504）。FY2025 将原独立的 Client 与 Gaming 合并为 Client and Gaming 可报告分部（仍保留子项披露）。注：Q3 2026 起向 OpenAI 与 Meta 发放的客户认股权证公允价值变动计入 Other income (expense), net（Q3 2026 单季确认 -10.97 亿美元非现金负债重估损失），按 ASC 606 授予日公允价值随合格采购收入按比例冲减营收。"
+}
