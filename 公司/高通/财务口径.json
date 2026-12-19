@@ -1,0 +1,34 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。高通财年截至每年 9 月最后一个周日（FY2026 截至 2026-09-27）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2024": 389.62,
+    "FY2025": 442.84,
+    "FY2026": 431.2
+  },
+  "ttm": {
+    "formula": "最新年报 FY2026(10-K，截至 2026-09-27；尚无 FY2027 Q1 10-Q)",
+    "fy": "FY2026",
+    "current": "",
+    "prior": ""
+  },
+  "sources": {
+    "FY2026": {
+      "value_million_usd": 43120,
+      "accession_number": "0000804328-26-000128",
+      "where": "FY2026 Form 10-K (Ended Sep 27, 2026, filed Nov 4, 2026) · F-4 Consolidated Statements of Operations (Equipment & services $36,895M + Licensing $6,225M)"
+    },
+    "FY2025": {
+      "value_million_usd": 44284,
+      "accession_number": "0000804328-26-000128",
+      "where": "FY2026 Form 10-K · F-4 comparative (Equipment & services $37,869M + Licensing $6,415M)"
+    },
+    "FY2024": {
+      "value_million_usd": 38962,
+      "accession_number": "0000804328-26-000128",
+      "where": "FY2026 Form 10-K · F-4 comparative (Equipment & services $32,791M + Licensing $6,171M)"
+    }
+  },
+  "comparability": "Qualcomm Incorporated（QCOM）按财年报告（截至每年 9 月最后一个周日），美元报告、美元计价，无需汇率换算。历史周期参照（FY2024 10-K，0000804328-24-000075）：FY2022 营收 $442.00 亿（净利润 $129.36 亿）、FY2023 下行谷底 $358.20 亿（净利润 $72.32 亿）；FY2025 创新高 $442.84 亿（+13.7% YoY），FY2026 微降 2.6% 至 $431.20 亿。分部结构（FY2026 10-K Note 8）：QCT 半导体 FY2026 $372.08 亿（占比 86.3%，EBT $101.01 亿 / 利润率 27%；同比 -3.0%），其中 Handsets $240.72 亿（FY25 $277.93 亿 / FY24 $248.63 亿，受存储紧缺导致的手机 OEM 去库存影响）、Automotive $60.04 亿（FY25 $39.57 亿 / FY24 $29.10 亿，+51.7% YoY）、IoT $71.32 亿（FY25 $66.17 亿 / FY24 $54.23 亿，+7.8% YoY）；QTL 专利授权 FY2026 $55.56 亿（EBT $40.22 亿 / 利润率 72.4%；FY25 $55.82 亿 / FY24 $55.72 亿）；QSI 营收 $0（EBT $7.94 亿）；非报告分部（含 Data Center、QGOV、Modular）营收 $4.76 亿（EBT -$6.07 亿），FY2027 Q1 起 Data Center 业务将并入 QCT 报告分部；未分配收入抵销 -$1.20 亿。地域结构（按客户总部）：中国（含香港）42%（$180.79 亿，FY25 46%）、美国 25%（$107.92 亿）、韩国 22%（$94.67 亿）、其他 11%。大客户与苹果基带退出风险：FY2026 仅 Apple 与 Samsung 各自占比 ≥10%（前两大客户分别为 22% 与 20%；第三大客户由 FY25 的 13% 降至 <10%）。公司明确提示 Apple 已在部分机型采用自研基带，预期未来将主要采用自研基带，对 QCT 收入、利润及现金流构成重大不利影响。税项失真提示：FY2025 因 OBBB 法案导致美国联邦递延所得税资产计提约 $57 亿估值备抵，压低 GAAP 净利润至 $55.41 亿（所得税费用 $71.22 亿）；FY2026 Q2 因美国财政部与 IRS 发布 Notice 2026-07（允许以过往资本化研发支出抵减 CAMT），释放约 $57 亿估值备抵，推高 GAAP 净利润至 $136.28 亿（所得税收益 +$42.14 亿），评估盈利能力时应剔除该一次性税项波动。"
+}

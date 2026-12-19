@@ -1,0 +1,18 @@
+{
+  "name_zh": "高通",
+  "name_hans": "高通",
+  "name_en": "QUALCOMM INC/DE",
+  "code": "QCOM",
+  "exchange": "NASDAQ",
+  "sec_cik": "0000804328",
+  "industry": "移动与车载芯片（骁龙数字底盘）/ 5G 通信专利授权 / 端侧 AI",
+  "website": "https://www.qualcomm.com",
+  "ir_page": "https://www.qualcomm.com",
+  "notes": "美股（QCOM.US / NASDAQ）。SEC EDGAR CIK=0000804328。默认收录 1994-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "高通",
+    "QCOM",
+    "QCOM.US",
+    "QUALCOMM INC/DE"
+  ]
+}

@@ -1,0 +1,1148 @@
+{
+  "company": {
+    "name": "高通",
+    "code": "QCOM.US",
+    "exchange": "NASDAQ",
+    "industry": "移动与车载芯片（骁龙数字底盘）/ 5G 通信专利授权 / 端侧与数据中心 AI"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "qcom-2036-amazon-warrant-60b",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-08",
+      "ddl": "2036-09-03",
+      "title": "亚马逊最高 600 亿美元服务器芯片合作与 2,500 万股认股权证（10 年期归属）",
+      "summary": "2026-09-03 高通与 Amazon Data Services 达成服务器芯片、技术、系统及制造服务战略合作，并向亚马逊关联方授予 2,500 万股认股权证（行权价 $161.26，到期日 2036-09-03）。权证按采购订单与实际付款里程碑分批归属，对应最高 600 亿美元付款规模；签署即归属 375 万股，授出日公允价值 $18 亿（每股 $71.57），随收入确认冲减营收。",
+      "quote": "up to a maximum amount of $60 billion in payments, with 3,750,000 shares being vested upon issuance of the Warrant based on initial purchase commitments.",
+      "impact": "标志着高通正式打入全球头部云厂商超大规模数据中心供应链，但需持续跟踪未来十年实际采购落地节奏及权证冲减营收对 QCT 数据中心毛利率的稀释效应。",
+      "source": {
+        "doc": "2026-09-08 8-K & FY2026 Form 10-K",
+        "ref": "id 0001104659-26-105718 / 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "2026-09-08 8-K（亚马逊 2,500 万股认股权证、$161.26 行权价与 600 亿美元上限）",
+          "short_label": "亚马逊600亿权证",
+          "announcement_id": "0001104659-26-105718",
+          "start": "acquire up to an aggregate of 25,000,000 shares (the “Warrant Shares”) of the Company’s common stock",
+          "end": "based on initial purchase commitments.",
+          "distance": 428
+        },
+        {
+          "label": "FY2026 10-K（权证公允价值每股 $71.57、合计 $18 亿并冲减营收）",
+          "short_label": "权证会计处理",
+          "announcement_id": "0000804328-26-000128",
+          "start": "The grant date fair value of the warrant was determined to be $71.57 per share",
+          "end": "total fair value of $1.8 billion using the Black-Scholes option pricing model.",
+          "distance": 4
+        }
+      ]
+    },
+    {
+      "id": "qcom-2036-senior-notes-4b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-13",
+      "ddl": "2036-11-20",
+      "title": "新发 40 亿美元高级票据（2028–2036 到期，叠加既有 151 亿债券矩阵）",
+      "summary": "2026-11-12 高通发行总额 40 亿美元五档高级无担保票据：2028 年到期 $7.5 亿（5.000%）、2029 年 $7.5 亿（5.150%）、2031 年 $10 亿（5.350%）、2033 年 $7.5 亿（5.600%）及 2036 年 $7.5 亿（5.800%）。叠加 FY2026 末既有 $151.07 亿固定利率债，长期债规模抬升至约 $191 亿。",
+      "quote": "in connection with the sale of $750,000,000 in aggregate principal amount of the Company’s 5.000% Notes due 2028... and $750,000,000 in aggregate principal amount of the Company’s 5.800% Notes due 2036",
+      "impact": "在保持高额回购与股息的同时补充数据中心扩张与再融资流动性，需关注 5%–5.8% 新债票息对未来净利息支出的影响。",
+      "source": {
+        "doc": "2026-11-13 8-K",
+        "ref": "id 0001104659-26-127163"
+      },
+      "citations": [
+        {
+          "label": "2026-11-13 8-K（五档共 40 亿美元高级票据金额与期限）",
+          "short_label": "40亿新债条款",
+          "announcement_id": "0001104659-26-127163",
+          "start": "in connection with the sale of $750,000,000 in aggregate principal amount",
+          "end": "the Company’s 5.800% Notes due 2036",
+          "distance": 346
+        },
+        {
+          "label": "2026-11-13 8-K（票面利率 5.000% 至 5.800%）",
+          "short_label": "票息区间",
+          "announcement_id": "0001104659-26-127163",
+          "start": "The 2028 Notes will bear interest at the rate of 5.000% per year",
+          "end": "the 2036 Notes will bear interest at the rate of 5.800% per year.",
+          "distance": 162
+        }
+      ]
+    },
+    {
+      "id": "qcom-2027-purchase-obligations-debt",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-04",
+      "ddl": "2027-09-26",
+      "title": "FY2027 刚性资金兑付：138 亿美元供应链采购承诺 + 20 亿美元到期债务",
+      "summary": "截至 FY2026 末（2026-09-27），高通面向晶圆及封测等供应商的多年度采购承诺总额达 186 亿美元，其中 138 亿美元预计在未来 12 个月内支付；此外 FY2027 有 20 亿美元固定利率票据到期。",
+      "quote": "Our purchase obligations at September 27, 2026, which primarily relate to purchase commitments with certain suppliers of our integrated circuit products, including those under multi-year capacity commitments, totaled $18.6 billion, of which, $13.8 billion is expected to be paid in the next 12 months.",
+      "impact": "在苹果基带逐步退出及存储紧缺导致手机 OEM 去库存背景下，高刚性年度晶圆采购承诺考验 QCT 存货周转与产能消化能力。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（总采购承诺 $186 亿，未来 12 个月到期 $138 亿）",
+          "short_label": "138亿采购承诺",
+          "announcement_id": "0000804328-26-000128",
+          "start": "Our purchase obligations at September 27, 2026, which primarily relate to purchase commitments",
+          "end": "expected to be paid in the next 12 months.",
+          "distance": 142
+        },
+        {
+          "label": "FY2026 10-K（FY2027 到期固定利率债券 $20 亿）",
+          "short_label": "FY27债到期",
+          "announcement_id": "0000804328-26-000128",
+          "start": "we had $15.1 billion of principal fixed-rate notes outstanding, $2.0 billion of which matures in 2027.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2027-arm-final-rulings",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-04",
+      "ddl": "2027",
+      "title": "Arm 诉讼双线终局裁决待落定：第三巡回上诉法院 + 特拉华法官审理",
+      "summary": "Arm 就 2025-09 败诉案向第三巡回上诉法院提起的上诉已于 2026-10-21 完成听证，尚待判决；同时高通反诉 Arm 案在 2026-10-13 陪审团裁决后，部分主张、抗辩与潜在救济措施仍待特拉华州联邦法院法官作出判决。",
+      "quote": "A hearing on Arm’s appeal was held on October 21, 2026. The court has not yet issued a ruling.",
+      "impact": "裁决结果直接决定自研 Oryon CPU 架构的长期法律确定性，以及高通与 Arm 之间下一代架构授权（ALA/TLA）的续约筹码与成本。",
+      "source": {
+        "doc": "FY2026 Form 10-K · Note 7",
+        "ref": "id 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（第三巡回法院 2026-10-21 听证后待决）",
+          "short_label": "第三巡回待决",
+          "announcement_id": "0000804328-26-000128",
+          "start": "On October 1, 2025, Arm filed a notice of appeal to the United States Court of Appeals for the Third Circuit.",
+          "end": "The court has not yet issued a ruling.",
+          "distance": 45
+        },
+        {
+          "label": "FY2026 10-K（高通反诉案法官审理部分待决）",
+          "short_label": "法官审理待决",
+          "announcement_id": "0000804328-26-000128",
+          "start": "The court also held bench trial proceedings on certain of the claims, defenses and potential remedies",
+          "end": "decision on the bench trial issues.",
+          "distance": 75
+        }
+      ]
+    },
+    {
+      "id": "qcom-2027-dc-reorg-ramp",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-04",
+      "ddl": "2027 Q1",
+      "title": "FY2027 Q1 起 Data Center 并入 QCT 报告分部并启动超大规模定制芯片爬坡",
+      "summary": "高通披露自 FY2027 Q1 起将原非报告分部 Data Center（含 Dragonfly CPU/AI 加速器及 Alphawave 资产）正式纳入 QCT 报告分部管理，并预期随着与大型超大规模客户（hyperscale）的定制芯片协议交付，数据中心营收开始起量爬坡。",
+      "quote": "Beginning in the first quarter of fiscal 2027, we expect Data Center revenue growth as shipments begin to ramp under our previously announced custom silicon agreements with certain large hyperscale customers.",
+      "impact": "这是验证高通能否借数据中心第三增长曲线对冲苹果基带流失的关键窗口，届时需紧盯 QCT 内 Data Center 收入拆分与 EBT 利润率。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（Data Center FY27Q1 并入 QCT 报告分部）",
+          "short_label": "分部重组",
+          "announcement_id": "0000804328-26-000128",
+          "start": "Beginning in the first quarter of fiscal 2027, our Data Center business, which has been presented as a nonreportable segment",
+          "end": "how we plan to manage the business going forward.",
+          "distance": 54
+        },
+        {
+          "label": "FY2026 10-K（FY27Q1 定制芯片出货爬坡指引）",
+          "short_label": "定制芯片爬坡",
+          "announcement_id": "0000804328-26-000128",
+          "start": "Beginning in the first quarter of fiscal 2027, we expect Data Center revenue growth",
+          "end": "certain large hyperscale customers.",
+          "distance": 76
+        }
+      ]
+    },
+    {
+      "id": "qcom-2026-buyback-20b-over-15b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-11-06",
+      "ddl": "2026-09-27",
+      "actual_date": "2026-09-27",
+      "title": "150 亿美元回购授权于 FY26Q4 全部用毕，2026-03 再加码 200 亿美元新授权",
+      "summary": "2024-11-06 宣布新增 150 亿美元无到期日股票回购授权；2026-03-17 再批准 200 亿美元新回购授权（叠加旧计划余额）。截至 FY2026 Q4 已全部耗尽 150 亿美元旧授权并启动新授权，FY2026 全年回购股票 4,800 万股、支出约 78 亿美元（外加现金分红 39 亿美元，合计回馈 117 亿美元）。",
+      "quote": "On November 6, 2024, we announced a $15.0 billion stock repurchase program. On March 17, 2026, we announced a new $20.0 billion stock repurchase authorization... During the fourth quarter of fiscal 2026, we utilized the remaining repurchase authority under the previous program and began repurchases under the new program.",
+      "impact": "在资本开支加码数据中心与并购背景下，持续以百亿美元级股东回报托底 EPS 与估值。",
+      "source": {
+        "doc": "FY2026 Form 10-K",
+        "ref": "id 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（$150 亿回购用毕及 2026-03 新增 $200 亿回购授权）",
+          "short_label": "回购150+200亿",
+          "announcement_id": "0000804328-26-000128",
+          "start": "On November 6, 2024, we announced a $15.0 billion stock repurchase program.",
+          "end": "began repurchases under the new program.",
+          "distance": 295
+        },
+        {
+          "label": "FY2026 10-K（FY26 回购支出 $78 亿、分红 $39 亿）",
+          "short_label": "FY26股东回报",
+          "announcement_id": "0000804328-26-000128",
+          "start": "$7.8 billion in payments to repurchase shares of our common stock, $3.9 billion in cash dividends paid",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2024-huawei-revocation-guidance",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-05-09",
+      "ddl": "2024-06-23",
+      "actual_date": "2024-07-31",
+      "title": "美国撤销华为 4G/Wi-Fi 出口许可，高通维持 FY24Q3 指引并如期兑现（$93.93 亿）",
+      "summary": "2024-05-07 美国商务部通知立即撤销高通向华为出口 4G 及 Wi-Fi 等芯片的许可证，将原本预计年底结束的对华产品出货提前终止。高通在 2024-05-09 8-K 中明确维持 FY24Q3 业绩指引不变；最终 FY24Q3（截至 2024-06-23）实现总营收 93.93 亿美元（同比 +11.1%），如期兑现。",
+      "quote": "Despite the revocation, we are not changing our financial guidance for the third quarter of fiscal year 2024 previously provided in our earnings release issued on May 1, 2024.",
+      "impact": "证明高通已提前消化华为芯片退出敞口，中国大陆收入敞口重心转向小米/OPPO/vivo 等安卓阵营与车企客户。",
+      "source": {
+        "doc": "2024-05-09 8-K & FY24 Q3 10-Q",
+        "ref": "id 0000804328-24-000042 / 0000804328-24-000056"
+      },
+      "citations": [
+        {
+          "label": "2024-05-09 8-K（华为许可撤销但维持 FY24Q3 指引不变）",
+          "short_label": "维持指引承诺",
+          "announcement_id": "0000804328-24-000042",
+          "start": "revoking the Company’s license to export 4G and certain other integrated circuit products",
+          "end": "earnings release issued on May 1, 2024.",
+          "distance": 416
+        },
+        {
+          "label": "FY24 Q3 10-Q（FY24Q3 实际营收 $93.93 亿，同比 +11.1%）",
+          "short_label": "FY24Q3兑现",
+          "announcement_id": "0000804328-24-000056",
+          "start": "Total revenues 9,393 8,451 28,718 27,189",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2024-arm-breach-notice-withdrawn",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-10-22",
+      "ddl": "2024-12-21",
+      "actual_date": "2025-01-08",
+      "title": "Arm 发出 60 天终止高通 ALA 违约通知，陪审团裁决后被迫撤回",
+      "summary": "2024-10-22 Arm 向高通发出违约通知，称若 60 天内（原定 DDL 2024-12-21）未整改将有权终止 Qualcomm ALA 架构授权。2024-12-20 特拉华州陪审团裁决高通未违约且包含 Nuvia 设计的 CPU 仍受 Qualcomm ALA 覆盖；随后 Arm 于 2025-01-08 正式撤回该违约终止通知。",
+      "quote": "On January 8, 2025, Arm notified us that it was withdrawing its October 22, 2024 notice of breach and indicated that it has no current plan to terminate the Qualcomm ALA",
+      "revisions": [
+        {
+          "date": "2024-10-22",
+          "new_ddl": "2024-12-21",
+          "reason": "Arm 发出违约通知，声称若 60 天内未整改将终止 Qualcomm ALA 架构授权"
+        },
+        {
+          "date": "2024-12-20",
+          "new_ddl": "2025-01-08",
+          "reason": "特拉华联邦陪审团裁决高通胜诉，认定高通未违约且相关 CPU 受 ALA 许可覆盖"
+        },
+        {
+          "date": "2025-01-08",
+          "new_ddl": "2025-01-08",
+          "reason": "Arm 正式通知撤回违约通知并表示暂无计划终止 Qualcomm ALA"
+        }
+      ],
+      "impact": "彻底解除自研 Oryon 架构遭“断供授权”的最极端尾部风险，稳固骁龙 X Elite PC 与手机芯片路线图。",
+      "source": {
+        "doc": "FY2026 Form 10-K · Note 7",
+        "ref": "id 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（Arm 2024-10-22 发出 60 天终止通知）",
+          "short_label": "Arm终止通知",
+          "announcement_id": "0000804328-26-000128",
+          "start": "On October 22, 2024, Arm provided us with a notice alleging that we have breached the Qualcomm ALA",
+          "end": "if such alleged breaches are not cured within 60 days of such notice.",
+          "distance": 335
+        },
+        {
+          "label": "FY2026 10-K（Arm 2025-01-08 正式撤回违约通知）",
+          "short_label": "撤回终止通知",
+          "announcement_id": "0000804328-26-000128",
+          "start": "On January 8, 2025, Arm notified us that it was withdrawing its October 22, 2024 notice of breach",
+          "end": "no current plan to terminate the Qualcomm ALA",
+          "distance": 21
+        }
+      ]
+    },
+    {
+      "id": "qcom-2023-apple-modem-extension",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-01-18",
+      "ddl": "2026",
+      "actual_date": "2026-11-04",
+      "title": "苹果 2024–2026 年 Snapdragon 5G 基带供应协议如期履约，但退潮拐点已现",
+      "summary": "继 2019 年和解后，高通披露已与苹果达成协议，继续为 2024、2025 和 2026 年发布的新机供应 Snapdragon 5G Modem-RF 系统。截至 FY2026 末（苹果占比仍达 22%）协议窗口如期履约；但 FY2026 10-K 首次明确提示苹果已在部分机型采用自研基带且预期未来主要使用自研基带。",
+      "quote": "We entered into an agreement with Apple Inc. to supply Snapdragon 5G Modem-RF Systems for smartphone launches in 2024, 2025 and 2026",
+      "impact": "协议成功为高通争取了三年汽车、IoT、PC 与数据中心转型窗口期；FY2027 起苹果基带加速减量是 QCT 估值压制核心变量。",
+      "source": {
+        "doc": "2024 DEF 14A & FY2026 Form 10-K",
+        "ref": "id 0001104659-24-004813 / 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "2024 DEF 14A（与苹果签约供应 2024–2026 年 5G 基带）",
+          "short_label": "苹果2024-26协议",
+          "announcement_id": "0001104659-24-004813",
+          "start": "We entered into an agreement with Apple Inc. to supply Snapdragon 5G Modem-RF Systems",
+          "end": "smartphone launches in 2024, 2025 and 2026",
+          "distance": 3
+        },
+        {
+          "label": "FY2026 10-K（提示苹果已开始并将主要采用自研基带）",
+          "short_label": "苹果自研退出风险",
+          "announcement_id": "0000804328-26-000128",
+          "start": "Apple currently uses its own internally developed modem in certain of its smartphones",
+          "end": "rather than our products",
+          "distance": 56
+        }
+      ]
+    },
+    {
+      "id": "qcom-2018-nxp-acquisition-failed",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2016-10-27",
+      "ddl": "2018-07-25",
+      "actual_date": "2018-07-26",
+      "title": "拟收购恩智浦（NXP）历时 21 个月未获中国监管批准而终止，赔付 20 亿美元分手费",
+      "summary": "2016-10-27 高通宣布以每股 $110.00 现金收购汽车芯片巨头恩智浦（NXP）；2018-02-20 为抵御博通敌意收购并争取股东支持，签署修订协议并多次延后截止日。最终截至 2018-07-25 深夜仍未集齐监管批准，高通于次日终止交易并计提 20 亿美元终止费。",
+      "quote": "On July 26, 2018, as a result of the fact that the transactions contemplated by the Purchase Agreement were not consummated on or prior to 11:59 p.m. (New York City time) on July 25, 2018, Buyer delivered to NXP a written notice terminating the Purchase Agreement",
+      "revisions": [
+        {
+          "date": "2016-10-27",
+          "new_ddl": "2017-10-27",
+          "reason": "初始宣布以 $110.00/股现金要约收购 NXP，开启全球反垄断审批"
+        },
+        {
+          "date": "2018-02-20",
+          "new_ddl": "2018-04-25",
+          "reason": "签署 Amendment No.1 调整交易条款以推进收购"
+        },
+        {
+          "date": "2018-04-19",
+          "new_ddl": "2018-07-25",
+          "reason": "签署 Amendment No.2 再次延长最终截止日至 2018-07-25"
+        },
+        {
+          "date": "2018-07-26",
+          "new_ddl": "2018-07-26",
+          "reason": "未能于截止日前完成交割，正式终止并承担 $20 亿分手费"
+        }
+      ],
+      "impact": "并购折戟客观上倒逼高通转向自研“骁龙数字底盘”与回购 300 亿美元股票，反而轻装迎来 FY2021–2026 汽车业务 6 倍爆发。",
+      "source": {
+        "doc": "2016-10-27 / 2018-07-26 8-K & FY2018 10-K",
+        "ref": "id 0001193125-16-749835 / 0001104659-18-047166 / 0001728949-18-000095"
+      },
+      "citations": [
+        {
+          "label": "2016-10-27 8-K（初始宣布以每股 $110.00 现金要约收购 NXP）",
+          "short_label": "NXP初始要约",
+          "announcement_id": "0001193125-16-749835",
+          "start": "at a price of $110.00 per NXP Share, net to the seller in cash",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2018-07-26 8-K（因未能于 7/25 截止日前交割正式终止交易）",
+          "short_label": "NXP终止公告",
+          "announcement_id": "0001104659-18-047166",
+          "start": "On July 26, 2018, as a result of the fact that the transactions contemplated by the Purchase Agreement",
+          "end": "terminating the Purchase Agreement",
+          "distance": 102
+        },
+        {
+          "label": "FY2018 10-K（计提 $20 亿 NXP 终止分手费）",
+          "short_label": "20亿分手费",
+          "announcement_id": "0001728949-18-000095",
+          "start": "$2.0 billion charge related to the NXP termination fee, a $1.2 billion charge related to the fine imposed by the European Commission",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2026-11-value-creation-awards",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-11-24",
+      "title": "董事会授予 CEO Amon 5,000 万美元、CFO/COO Palkhiwala 1,500 万美元价值创造奖",
+      "summary": "2026-11-20 董事会批准向 CEO Cristiano Amon 及 EVP/CFO/COO Akash Palkhiwala 授予特别长期绩效股（Value Creation Awards），目标价值分别为 5,000 万美元与 1,500 万美元，旨在绑定空前战略转型期的长期留任与超额股东回报。",
+      "quote": "The Value Creation Awards have a target value of $50 million for Mr. Amon and $15 million for Mr. Palkhiwala.",
+      "impact": "董事会以超规格 PSU 将核心二人组与数据中心/端侧 AI 转型及苹果退坡后的业绩重塑深度挂钩。",
+      "source": {
+        "doc": "2026-11-24 8-K",
+        "ref": "id 0000804328-26-000138"
+      },
+      "citations": [
+        {
+          "label": "2026-11-24 8-K（Amon $5,000 万、Palkhiwala $1,500 万特别长期绩效股）",
+          "short_label": "高管价值创造奖",
+          "announcement_id": "0000804328-26-000138",
+          "start": "The Value Creation Awards have a target value of $50 million for Mr. Amon",
+          "end": "and $15 million for Mr. Palkhiwala.",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2024-12-cto-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-12-12",
+      "title": "CTO 世代交接：功勋 CTO James Thompson 退休，Baaziz Achour 接任",
+      "summary": "2024-12-10 任职多年、主导 4G/5G 通信架构的高通 CTO Dr. James H. Thompson 宣布于 2025-02-03 退休并转为顾问，副 CTO Dr. Baaziz Achour 同步获任 CTO-elect 并于 2025-02-03 正式履新。",
+      "quote": "Dr. James H. Thompson, the Chief Technology Officer (CTO) of Qualcomm Technologies, Inc., ... announced his intention to retire from his position as CTO effective February 3, 2025.",
+      "impact": "内部晋升实现研发技术体系平稳过渡，确保端侧 AI、6G 标准与自研 CPU/NPU 路线图连贯性。",
+      "source": {
+        "doc": "2024-12-12 8-K",
+        "ref": "id 0000804328-24-000079"
+      },
+      "citations": [
+        {
+          "label": "2024-12-12 8-K（Thompson 退休与 Achour 接任 CTO）",
+          "short_label": "CTO交接",
+          "announcement_id": "0000804328-24-000079",
+          "start": "announced his intention to retire from his position as CTO effective February 3, 2025.",
+          "end": "upon Dr. Thompson’s retirement from the position on February 3, 2025.",
+          "distance": 207
+        }
+      ]
+    },
+    {
+      "id": "qcom-2024-01-akash-coo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-01-23",
+      "title": "CFO Akash Palkhiwala 兼任 COO，统筹全球市场与运营（二把手架构确立）",
+      "summary": "2024-01-22 董事会任命自 2019-11 起担任 CFO 的 Akash Palkhiwala 兼任首席运营官（COO），接管全球 Go-to-Market 组织与运营职能，形成 Amon + Palkhiwala 双核治理。",
+      "quote": "appointed Akash Palkhiwala, the Company’s Chief Financial Officer, to also serve as the Company’s Chief Operating Officer, effective immediately.",
+      "impact": "强化财务纪律与业务商业化的统一协调，直接推动汽车、PC 及数据中心大单落地。",
+      "source": {
+        "doc": "2024-01-23 8-K",
+        "ref": "id 0000804328-24-000005"
+      },
+      "citations": [
+        {
+          "label": "2024-01-23 8-K（Akash Palkhiwala 扩任 CFO 兼 COO）",
+          "short_label": "CFO兼任COO",
+          "announcement_id": "0000804328-24-000005",
+          "start": "appointed Akash Palkhiwala, the Company’s Chief Financial Officer",
+          "end": "global go-to-market organization and operations.",
+          "distance": 131
+        }
+      ]
+    },
+    {
+      "id": "qcom-2021-01-amon-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2021-01-08",
+      "title": "CEO 更替：Steve Mollenkopf 宣布退休，Cristiano Amon 接棒（2021-07-01 履新）",
+      "summary": "2021-01-04 在高通效力 26 年、担任 CEO 七年的 Steve Mollenkopf 宣布于 2021-06-30 退休；总裁 Cristiano Amon 接任第四任 CEO，正式开启高通由“移动基带公司”向“多元智能计算公司”的战略转型。",
+      "quote": "Steve Mollenkopf, the Chief Executive Officer (“CEO”) of QUALCOMM Incorporated (the “Company”), informed the Chair of the Board of Directors of the Company of his intention to retire as CEO effective June 30, 2021.",
+      "impact": "与 2013-12 Mollenkopf 上任形成完整 CEO 生命周期闭环；Amon 时代主导 NUVIA/Veoneer/Alphawave/Modular 四大收购并兑现汽车业务 6 倍增长。",
+      "source": {
+        "doc": "2021-01-08 8-K",
+        "ref": "id 0001728949-21-000004"
+      },
+      "citations": [
+        {
+          "label": "2021-01-08 8-K（Mollenkopf 2021-06-30 退休）",
+          "short_label": "Mollenkopf卸任",
+          "announcement_id": "0001728949-21-000004",
+          "start": "informed the Chair of the Board of Directors of the Company of his intention to retire as CEO effective June 30, 2021.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2021-01-08 8-K（Cristiano Amon 接任 CEO）",
+          "short_label": "Amon接任CEO",
+          "announcement_id": "0001728949-21-000004",
+          "start": "appointed Cristiano Amon as CEO-elect",
+          "end": "beginning on July 1, 2021.",
+          "distance": 25
+        }
+      ]
+    },
+    {
+      "id": "qcom-2019-11-akash-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-11-06",
+      "title": "Akash Palkhiwala 正式出任 EVP & CFO",
+      "summary": "2019-10-31 董事会任命内部资深财务高管 Akash Palkhiwala 为执行副总裁兼首席财务官，自 2019-11-06 生效，奠定此后多年稳健资本配置与回购框架。",
+      "quote": "appointed Akash Palkhiwala to serve as the Company’s Executive Vice President and Chief Financial Officer, effective November 6, 2019.",
+      "impact": "开启高通高确定性资本回报与多元并购财务纪律周期，后续于 2024-01 晋升兼任 COO。",
+      "source": {
+        "doc": "2019-11-06 8-K",
+        "ref": "id 0001728949-19-000074"
+      },
+      "citations": [
+        {
+          "label": "2019-11-06 8-K（Akash Palkhiwala 出任 CFO）",
+          "short_label": "Akash履新CFO",
+          "announcement_id": "0001728949-19-000074",
+          "start": "appointed Akash Palkhiwala to serve as the Company’s Executive Vice President and Chief Financial Officer",
+          "end": "effective November 6, 2019.",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "qcom-2013-12-mollenkopf-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2013-12-18",
+      "title": "董事会任命 Steve Mollenkopf 为 CEO-elect（2014 年股东大会后接替 Paul Jacobs）",
+      "summary": "2013-12-12 董事会任命总裁 Steve Mollenkopf 为 CEO-elect，于 2014 年年度股东大会后正式出任第三任 CEO。其任内扛过中国 NDRC、韩国 KFTC、欧盟罚款、苹果全球诉讼战及博通敌意收购五大危机。",
+      "quote": "On December 12, 2013, the Board of Directors of QUALCOMM Incorporated (the Company) appointed Steven M. Mollenkopf to the position of Chief Executive Officer-elect.",
+      "impact": "完成由创始人家族掌舵向职业经理人治理的历史性跨越，奠定 5G 时代全球标准引领地位。",
+      "source": {
+        "doc": "2013-12-18 8-K",
+        "ref": "id 0001234452-13-000640"
+      },
+      "citations": [
+        {
+          "label": "2013-12-18 8-K（Mollenkopf 获任 CEO-elect）",
+          "short_label": "Mollenkopf任命",
+          "announcement_id": "0001234452-13-000640",
+          "start": "appointed Steven M. Mollenkopf to the position of Chief Executive Officer-elect.",
+          "end": "following the Company’s 2014 Annual Meet",
+          "distance": 133
+        }
+      ]
+    },
+    {
+      "id": "qcom-2005-07-paul-jacobs-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2005-07-08",
+      "title": "创始人代际交接：Paul E. Jacobs 于 2005-07-01 接任第二任 CEO",
+      "summary": "依据既定高管继任计划，联合创始人 Irwin Mark Jacobs 留任董事长，其子 Paul E. Jacobs 自 2005-07-01 起出任高通 CEO（FY2005 年营收达 56.73 亿美元，营业利润 23.86 亿美元）。",
+      "quote": "in accordance with the Company’s previously announced executive succession plan, which took effect on July 1, 2005.",
+      "impact": "主导高通在 3G WCDMA/CDMA2000 爆发期及 4G LTE 智能手机浪潮中确立 QCT+QTL 双轮垄断。",
+      "source": {
+        "doc": "2005-07-08 8-K & FY2005 Form 10-K",
+        "ref": "id 0000950137-05-008520 / 0000936392-05-000362"
+      },
+      "citations": [
+        {
+          "label": "2005-07-08 8-K（高管继任计划于 2005-07-01 生效）",
+          "short_label": "2005继任生效",
+          "announcement_id": "0000950137-05-008520",
+          "start": "previously announced executive succession plan, which took effect on July 1, 2005.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2005 10-K（Paul E. Jacobs 任 CEO 及 FY05 营收 $56.73 亿）",
+          "short_label": "FY05财务与CEO",
+          "announcement_id": "0000936392-05-000362",
+          "start": "Paul E. Jacobs, age 42, has served as a director since June 2005 and as our Chief Executive Officer since July 2005.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2005 10-K（五年汇总：FY05 营收 $5,673M）",
+          "short_label": "FY05营收56.7亿",
+          "announcement_id": "0000936392-05-000362",
+          "start": "Revenues $5,673 $4,880 $3,847",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2026-07-modular-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2026-07-28",
+      "title": "以约 26 亿美元会计对价收购 AI 原生软件平台 Modular Inc（发股 1,800 万股）",
+      "summary": "2026-06-21 签署协议、2026-07-28 完成交割收购 Modular Inc，发行约 1,800 万股普通股（含 400 万股附带四年服务期条件的高管股票；其中 $3.25 亿计入对价、$3.42 亿计入后续薪酬费用），总会计收购对价 26 亿美元，新增商誉 21.40 亿美元划归 Data Center 分部。",
+      "quote": "On July 28, 2026 (the Modular Closing Date), we completed the acquisition of Modular Inc (Modular)... $2.6 billion accounting purchase price.",
+      "impact": "补齐跨硬件架构的开放式 AI 原生软件栈（对抗 CUDA 生态壁垒），为生成式与 Agentic AI 在数据中心和边缘端协同运行奠定软件底座。",
+      "source": {
+        "doc": "2026-07-31 8-K & FY2026 Form 10-K · Note 9",
+        "ref": "id 0001104659-26-089234 / 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Note 9（Modular 2026-07-28 交割，会计对价 $26 亿）",
+          "short_label": "Modular交割26亿",
+          "announcement_id": "0000804328-26-000128",
+          "start": "On July 28, 2026 (the Modular Closing Date), we completed the acquisition of Modular Inc (Modular).",
+          "end": "$2.6 billion accounting purchase price.",
+          "distance": 294
+        },
+        {
+          "label": "2026-07-31 8-K（实际发行 17,826,566 股普通股作为并购对价）",
+          "short_label": "发行1783万股",
+          "announcement_id": "0001104659-26-089234",
+          "start": "The Company issued such 17,826,566 Shares as consideration for the acquisition of Modular",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2025-12-alphawave-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-12-18",
+      "title": "以约 23 亿美元完成收购高速互联芯片商 Alphawave（FY26 另并购 8 家共 11 亿）",
+      "summary": "继 2025-06-09 宣布要约（每股 $2.48 现金或换股）后，高通于 2025-12-18 完成收购英国高速有线互联 IP 与定制芯片商 Alphawave IP Group plc，会计对价 23 亿美元（含 $18 亿股权对价约 1,100 万股及 $3.01 亿现金）。同财年高通另完成 8 笔共 11 亿美元收购以强化多元产品矩阵。",
+      "quote": "On December 18, 2025 (the Alphawave Closing Date), we completed the acquisition of Alphawave IP Group plc (Alphawave) for an accounting purchase price of $2.3 billion",
+      "impact": "与 Dragonfly CPU/AI 加速器及 Modular 软件平台拼成高通完整数据中心基础设施拼图，FY2026 单年并购投入达 60 亿美元。",
+      "source": {
+        "doc": "2025-06-09 8-K & FY2026 Form 10-K · Note 9",
+        "ref": "id 0001104659-25-057814 / 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "2025-06-09 8-K（按英国并购守则 Rule 2.7 宣布收购 Alphawave）",
+          "short_label": "Alphawave公告",
+          "announcement_id": "0001104659-25-057814",
+          "start": "disclosing that Qualcomm, Bidco and Alphawave IP Group plc (“Alphawave”) had reached agreement",
+          "end": "receive, in exchange for each Alphawave Share, $2.48 in cash",
+          "distance": 260
+        },
+        {
+          "label": "FY2026 10-K Note 9（Alphawave 2025-12-18 交割，会计对价 $23 亿）",
+          "short_label": "Alphawave交割",
+          "announcement_id": "0000804328-26-000128",
+          "start": "On December 18, 2025 (the Alphawave Closing Date), we completed the acquisition of Alphawave IP Group plc",
+          "end": "accounting purchase price of $2.3 billion",
+          "distance": 16
+        },
+        {
+          "label": "FY2026 10-K Note 9（FY26 另收购 8 家业务共 $11 亿）",
+          "short_label": "其他8笔收购11亿",
+          "announcement_id": "0000804328-26-000128",
+          "start": "During fiscal 2026, we acquired eight other businesses for a total accounting purchase price of $1.1 billion.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2022-04-veoneer-arriver",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-04-01",
+      "title": "以约 47 亿美元现金完成收购 Veoneer，将 Arriver 自动驾驶视觉与智驾栈收归麾下",
+      "summary": "继 2021-10-04 宣布以每股 $37.00 现金联手 SSW Partners 截胡麦格纳收购 Veoneer 后，交易于 2022-04-01 完成交割（总现金对价约 47 亿美元），非 Arriver 业务列为终止经营待剥离资产。",
+      "quote": "The transaction closed on April 1, 2022. We funded substantially all of the total cash consideration paid in the transaction, which was approximately $4.7 billion.",
+      "impact": "补齐 Snapdragon Ride 智能驾驶视觉感知与软件能力，直接促成汽车业务由 FY21 的 $9.75 亿跃升至 FY26 的 $60.04 亿。",
+      "source": {
+        "doc": "2021-10-04 8-K & FY2022 Form 10-K",
+        "ref": "id 0001104659-21-122578 / 0000804328-22-000021"
+      },
+      "citations": [
+        {
+          "label": "2021-10-04 8-K（每股 $37.00 现金签约收购 Veoneer）",
+          "short_label": "Veoneer签约",
+          "announcement_id": "0001104659-21-122578",
+          "start": "converted into the right to receive $37.00 per share in cash",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2022 10-K（2022-04-01 交割，现金对价约 $47 亿）",
+          "short_label": "Veoneer交割47亿",
+          "announcement_id": "0000804328-22-000021",
+          "start": "The transaction closed on April 1, 2022. We funded substantially all of the total cash consideration",
+          "end": "approximately $4.7 billion.",
+          "distance": 29
+        }
+      ]
+    },
+    {
+      "id": "qcom-2021-01-nuvia-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2021-01-13",
+      "title": "收购初创 CPU 设计商 NUVIA（2021-03 交割），奠定自研 Oryon 核心基石",
+      "summary": "2021-01-13 高通签署协议收购前苹果芯片架构师创办的 NuVia, Inc.（2021 年 3 月完成交割），旨在打造高性能低功耗自研 ARM 架构 Oryon CPU 核心，覆盖笔记本 PC、手机旗舰与汽车座舱，也由此埋下后续与 Arm 的世纪诉讼伏笔。",
+      "quote": "for the acquisition of NuVia, Inc. (NUVIA), which transaction closed in March 2021.",
+      "impact": "这是高通过去十年最具战略回报率的收购之一，直接撬开 Windows AI PC 与高端车载算力新战场。",
+      "source": {
+        "doc": "2021-01-13 8-K & FY2021 Form 10-K",
+        "ref": "id 0001728949-21-000009 / 0001728949-21-000076"
+      },
+      "citations": [
+        {
+          "label": "2021-01-13 8-K（签署收购 NuVia, Inc. 并购协议）",
+          "short_label": "NUVIA签约",
+          "announcement_id": "0001728949-21-000009",
+          "start": "Agreement and Plan of Merger (the “Merger Agreement”) with NuVia, Inc.",
+          "end": "surviving the Merger as a whol",
+          "distance": 187
+        },
+        {
+          "label": "FY2021 10-K（2021 年 3 月完成 NUVIA 交割）",
+          "short_label": "NUVIA交割",
+          "announcement_id": "0001728949-21-000076",
+          "start": "for the acquisition of NuVia, Inc. (NUVIA), which transaction closed in March 2021.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2015-08-csr-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-08-13",
+      "title": "以 23 亿美元净现金收购英国 CSR plc，切入蓝牙音频、物联网与车载信息娱乐",
+      "summary": "2015-08-13 高通完成以每股 £9.00 现金收购 CSR plc（净现金对价约 23 亿美元）并整合入 QCT 分部，大幅拓展音频、蓝牙低功耗及汽车座舱连接芯片矩阵。",
+      "quote": "On August 13, 2015, we acquired CSR plc for total cash consideration of $2.3 billion, net of cash acquired.",
+      "impact": "成为高通早期布局 IoT 与汽车信息娱乐业务的关键跳板。",
+      "source": {
+        "doc": "FY2015 Form 10-K",
+        "ref": "id 0001234452-15-000271"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K（2015-08-13 完成收购 CSR plc，净现金 $23 亿）",
+          "short_label": "CSR交割23亿",
+          "announcement_id": "0001234452-15-000271",
+          "start": "On August 13, 2015, we acquired CSR plc for total cash consideration of $2.3 billion, net of cash acquired.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2011-05-atheros-acq",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2011-05-24",
+      "title": "以 31 亿美元净现金收购 Wi-Fi 芯片龙头 Atheros，打造一站式无线连接平台",
+      "summary": "2011-05-24 高通完成收购 Atheros Communications（更名为 Qualcomm Atheros），净现金对价 31 亿美元，补齐 Wi-Fi、蓝牙及以太网芯片能力，形成“蜂窝基带+Wi-Fi”系统级竞争壁垒。",
+      "quote": "On May 24, 2011, we acquired Atheros Communications, Inc., which was renamed Qualcomm Atheros, Inc. (Atheros), for total cash consideration of $3.1 billion, net of cash acquired",
+      "impact": "奠定高通此后十余年在智能手机 Wi-Fi/连接芯片及边缘网络设备的长期领先份额。",
+      "source": {
+        "doc": "FY2011 Form 10-K",
+        "ref": "id 0001234452-11-000360"
+      },
+      "citations": [
+        {
+          "label": "FY2011 10-K（2011-05-24 完成收购 Atheros，净现金 $31 亿）",
+          "short_label": "Atheros交割31亿",
+          "announcement_id": "0001234452-11-000360",
+          "start": "On May 24, 2011, we acquired Atheros Communications, Inc., which was renamed Qualcomm Atheros, Inc.",
+          "end": "for total cash consideration of $3.1 billion, net of cash acquired",
+          "distance": 10
+        }
+      ]
+    },
+    {
+      "id": "qcom-2026-11-fy26-auto-6b-obbb-tax",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-11-04",
+      "title": "FY2026 汽车营收飙破 60 亿美元（+51.7%），OBBB 与 Notice 2026-07 触发 $57 亿税项大反转",
+      "summary": "FY2026 总营收 431.20 亿美元（同比 -2.6%；FY25 创 $442.84 亿新高），QCT 汽车飙升至 60.04 亿美元（+51.7%，较 FY21 的 $9.75 亿翻 6 倍），IoT $71.32 亿（+7.8%），手机降至 $240.72 亿（-13.4%）。中国区（含港）营收占比由 FY25 的 46% 降至 42%（$180.79 亿）。因 FY25 计提、FY26Q2 全额释放 $57 亿联邦递延税估值备抵，GAAP 净利由 $55.41 亿飙升至 $136.28 亿。",
+      "quote": "Accordingly, we released our valuation allowance on our federal deferred tax assets resulting in a $5.7 billion income tax benefit in the second quarter of fiscal 2026.",
+      "impact": "汽车+IoT+数据中心三大非手机引擎合计已超 $136 亿，但 GAAP 净利润受两次 $57 亿一次性税项剧烈失真，分析应紧盯经营利润与 QCT/QTL EBT。",
+      "source": {
+        "doc": "FY2025 & FY2026 Form 10-K",
+        "ref": "id 0000804328-25-000085 / 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（总营收 $431.20 亿 vs FY25 $442.84 亿；Automotive $60.04 亿）",
+          "short_label": "FY26分部业绩",
+          "announcement_id": "0000804328-26-000128",
+          "start": "Handsets $24,072 $27,793 $(3,721) Automotive 6,004 3,957 2,047",
+          "end": "Total revenues (1) $37,208 $38,367 $(1,159)",
+          "distance": 34
+        },
+        {
+          "label": "FY2026 10-K（释放 $57 亿联邦递延税估值备抵）",
+          "short_label": "Notice2026-07释放",
+          "announcement_id": "0000804328-26-000128",
+          "start": "released our valuation allowance on our federal deferred tax assets",
+          "end": "$5.7 billion income tax benefit in the second quarter of fiscal 2026.",
+          "distance": 12
+        },
+        {
+          "label": "FY2025 10-K（因 OBBB 法案计提 $57 亿估值备抵压低净利至 $55.41 亿）",
+          "short_label": "FY25计提57亿税",
+          "announcement_id": "0000804328-25-000085",
+          "start": "We recorded a charge of $5.7 billion to income tax expense to establish a valuation allowance in the fourth quarter of fiscal 2025",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2023-11-fy23-cycle-trough",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2023-11-01",
+      "title": "全球手机去库存寒冬：FY2023 营收同比骤降 19.0% 至 358.20 亿，净利回落 44.1%",
+      "summary": "受疫情后消费电子需求断崖与安卓 OEM 激烈去库存冲击，FY2023 营收由 FY2022 峰值 $442.00 亿回落至 $358.20 亿（-$83.80 亿），GAAP 净利润下滑 44.1% 至 $72.32 亿；但同期汽车业务逆势增长 24% 至 $18.72 亿。",
+      "quote": "Total revenues $35,820 $44,200 $(8,380)... Net income $7,232 $12,936",
+      "impact": "验证了高通仍具显著手机周期弹性，同时汽车业务逆周期高增开始独立定价。",
+      "source": {
+        "doc": "FY2023 Form 10-K",
+        "ref": "id 0000804328-23-000055"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（FY23 营收 $358.20 亿 vs FY22 $442.00 亿）",
+          "short_label": "FY23营收谷底",
+          "announcement_id": "0000804328-23-000055",
+          "start": "$35,820 $44,200 $(8,380)",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2023 10-K（FY23 净利润 $72.32 亿 vs FY22 $129.36 亿）",
+          "short_label": "FY23净利谷底",
+          "announcement_id": "0000804328-23-000055",
+          "start": "Net income $7,232 $12,936",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2022-11-fy22-5g-peak",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2022-11-02",
+      "title": "5G 换机潮巅峰：FY2022 营收跃升 31.7% 至 442.00 亿，净利润达 129.36 亿",
+      "summary": "受益于 5G 旗舰机渗透、射频前端（RFFE $43.30 亿）与苹果基带放量，FY2022 营收同比暴增 $106.34 亿至 $442.00 亿，GAAP 净利润飙升至 $129.36 亿（较 FY20 的 $51.98 亿增长 149%）。",
+      "quote": "$44,200 $33,566 $10,634... Net income $12,936 $9,043 $5,198",
+      "impact": "确立高通在 5G 换机周期中的盈利上限标杆（FY25 营收微超至 $442.84 亿）。",
+      "source": {
+        "doc": "FY2022 Form 10-K",
+        "ref": "id 0000804328-22-000021"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（营收 $442.00 亿，同比 +$106.34 亿）",
+          "short_label": "FY22营收巅峰",
+          "announcement_id": "0000804328-22-000021",
+          "start": "$44,200 $33,566 $10,634",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2022 10-K（净利润 $129.36 亿）",
+          "short_label": "FY22净利129亿",
+          "announcement_id": "0000804328-22-000021",
+          "start": "Net income $12,936 $9,043 $5,198",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2018-09-buyback-30b-tcja",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2018-09-13",
+      "title": "NXP 终止后启动 300 亿美元史上最大回购（首期 160 亿 ASR），TCJA 一次性税费 57 亿致净亏",
+      "summary": "NXP 交易告吹后，高通迅速转向巨额回购：推出 300 亿美元股票回购计划，并于 2018-09-12 与美银、花旗、摩根士丹利签署 160 亿美元加速回购协议（ASR）。同时 FY2018 受美国 TCJA 税改一次性计提 57 亿美元所得税费用、NXP $20 亿分手费及欧盟 $12 亿罚款三重冲击，GAAP 净亏 48.64 亿美元（经 ASC 606 重述后 -$49.64 亿）。",
+      "quote": "entered into accelerated stock buyback agreements (each, an ASR Agreement) ... to repurchase an aggregate of $16 billion of Qualcomm’s common stock. The ASR Agreements are part of Qualcomm’s previously announced $30 billion stock repurchase program.",
+      "impact": "大幅缩减流通股本并兑现对股东“无 NXP 亦能提升 EPS”的承诺，成为 FY2019–2022 股价主升浪的重要股本杠杆。",
+      "source": {
+        "doc": "2018-09-13 8-K & FY2018 Form 10-K",
+        "ref": "id 0001104659-18-056544 / 0001728949-18-000095"
+      },
+      "citations": [
+        {
+          "label": "2018-09-13 8-K（$160 亿加速回购 ASR 属于 $300 亿回购计划）",
+          "short_label": "160亿ASR回购",
+          "announcement_id": "0001104659-18-056544",
+          "start": "to repurchase an aggregate of $16 billion of Qualcomm’s common stock.",
+          "end": "$30 billion stock repurchase program.",
+          "distance": 54
+        },
+        {
+          "label": "FY2018 10-K（TCJA 税改一次性计提 $57 亿税费）",
+          "short_label": "TCJA税费57亿",
+          "announcement_id": "0001728949-18-000095",
+          "start": "net loss for fiscal 2018 was negatively impacted by the $5.7 billion charge related to the Tax Legislation.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2018 10-K（FY18 GAAP 净亏 $48.64 亿）",
+          "short_label": "FY18净亏48.6亿",
+          "announcement_id": "0001728949-18-000095",
+          "start": "Net (loss) income attributable to Qualcomm (2) (4,864) 2,466",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-1999-2004-splits-cdma",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2004-07-21",
+      "title": "CDMA 爆发与互联网泡沫高光：1999 年 2 拆 1 与 4 拆 1，2004 年再实施 2 拆 1",
+      "summary": "随着 CDMA 无线标准席卷全球，高通在 1999 年 5 月（2-for-1）与 1999 年 12 月（4-for-1）一年内连续拆股；2004 年 7 月再度宣布 2-for-1 拆股（8 月派发），见证公司迈入 3G 时代核心红利期。",
+      "quote": "On July 13, 2004, the Company announced a two-for-one stock split, to be effected in the form of a stock dividend",
+      "impact": "记录高通自 1990 年代末 CDMA 商业化起步以来累计 16 倍股本拆细的超级成长周期。",
+      "source": {
+        "doc": "2000 10-Q & 2004-07-21 8-K",
+        "ref": "id 0000936392-00-000080 / 0000936392-04-000768"
+      },
+      "citations": [
+        {
+          "label": "FY2000 Q1 10-Q（1999 年 5 月 2-for-1 与 12 月 4-for-1 两次拆股）",
+          "short_label": "1999两次拆股",
+          "announcement_id": "0000936392-00-000080",
+          "start": "effected a two-for-one stock split in May 1999 and a four-for-one stock split in December 1999.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2004-07-21 8-K（2004 年 2-for-1 拆股与现金股息）",
+          "short_label": "2004拆股",
+          "announcement_id": "0000936392-04-000768",
+          "start": "On July 13, 2004, the Company announced a two-for-one stock split",
+          "end": "Stock will be distributed on August 13, 2004",
+          "distance": 56
+        }
+      ]
+    },
+    {
+      "id": "qcom-2026-10-arm-verdict",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-11-04",
+      "title": "Arm 诉讼双线重大胜利：2025-09 获原案终审胜诉，2026-10 反诉获陪审团认定 Arm 违约",
+      "summary": "2024-12-20 陪审团认定高通未违约且 Nuvia 衍生 CPU 受 Qualcomm ALA 保护，2025-09-30 法院正式作出终审判决驳回 Arm 剩余主张。高通反诉 Arm 案于 2026-10-13 再获陪审团裁决：认定 Arm (i) 违反 Qualcomm ALA 未交付特定标的，(ii) 不当干预高通与客户经济关系；但 (iii) 未违反 Qualcomm TLA。",
+      "quote": "on October 13, 2026, the jury found that (i) Arm breached the Qualcomm ALA by failing to provide certain deliverables, (ii) Arm improperly interfered with Qualcomm’s economic relationship with a customer and (iii) Arm did not breach the Qualcomm TLA",
+      "impact": "大幅扭转市场对高通 Oryon CPU 授权法律风险的担忧，并在与 Arm 的续约谈判中占据道德与法理优势（待第三巡回上诉及法官审理落定）。",
+      "source": {
+        "doc": "FY2026 Form 10-K · Note 7",
+        "ref": "id 0000804328-26-000128"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（2024-12-20 陪审团胜诉及 2025-09-30 终审判决）",
+          "short_label": "Nuvia案终审胜诉",
+          "announcement_id": "0000804328-26-000128",
+          "start": "on December 20, 2024, the jury found that (i) Qualcomm did not breach the Nuvia ALA",
+          "end": "dismissing Arm’s remaining claims.",
+          "distance": 305
+        },
+        {
+          "label": "FY2026 10-K（2026-10-13 陪审团认定 Arm 违约及不当干预客户）",
+          "short_label": "反诉陪审团裁决",
+          "announcement_id": "0000804328-26-000128",
+          "start": "on October 13, 2026, the jury found that (i) Arm breached the Qualcomm ALA",
+          "end": "did not breach the Qualcomm TLA as we alleged.",
+          "distance": 123
+        }
+      ]
+    },
+    {
+      "id": "qcom-2022-06-eu-annul-ftc-win",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2022-07-27",
+      "title": "欧美反垄断双线大翻盘：FTC 判决遭推翻（2020-08）+ 欧盟 €9.97 亿罚款遭全额撤销（2022-06）",
+      "summary": "继 2020-08-11 美国第九巡回上诉法院推翻地方法院 FTC 反垄断判决及禁令（10 月拒绝全席重审）后，2022-06-15 欧盟普通法院作出裁决，全额撤销欧盟委员会 2018 年对高通开出的 €9.97 亿（约 $12 亿）排他性交易罚款，高通在 FY22Q3 转回 6,200 万美元应计利息。",
+      "quote": "On June 15, 2022, the court issued a ruling annulling the EC’s decision in its entirety.",
+      "impact": "从司法顶层彻底捍卫了高通“无许可不供货”（No License, No Chips）与整机收费 QTL 商业模式的合法性。",
+      "source": {
+        "doc": "FY2020 10-K & FY2022 Q3 10-Q",
+        "ref": "id 0001728949-20-000067 / 0001728949-22-000040"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（2020-08-11 第九巡回法院推翻 FTC 反垄断判决）",
+          "short_label": "FTC上诉胜诉",
+          "announcement_id": "0001728949-20-000067",
+          "start": "On August 11, 2020, on appeal, the Ninth Circuit reversed the district court’s judgment",
+          "end": "vacated its partial grant of summary judgment.",
+          "distance": 24
+        },
+        {
+          "label": "FY2022 Q3 10-Q（2022-06-15 欧盟法院全额撤销 €9.97 亿罚款）",
+          "short_label": "欧盟罚款撤销",
+          "announcement_id": "0001728949-22-000040",
+          "start": "On June 15, 2022, the court issued a ruling annulling the EC’s decision in its entirety.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2019-04-apple-settlement",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2019-04-16",
+      "title": "与苹果达成全球世纪和解：撤销全部诉讼并确认 47 亿美元一次性收入",
+      "summary": "2019-04-16 高通与苹果联合宣布达成多年期全球专利授权协议及多年期芯片供应协议，彻底撤销双方（含苹果代工厂）在全球范围内的全部诉讼。FY2019 高通因此确认高达 47 亿美元和解相关营收，推动当年总营收升至 242.73 亿美元、净利润转正至 43.86 亿美元。",
+      "quote": "On April 16, 2019, QUALCOMM Incorporated (the “Company”) and Apple Inc. issued a joint press release announcing a multi-year global patent license agreement and a multi-year chipset supply agreement, and an agreement to dismiss all litigation between the two companies worldwide",
+      "impact": "直接终结困扰高通两年多的商业模式生存危机，随即引爆 iPhone 12/13/14 时代 5G 基带与 QTL 利润双升。",
+      "source": {
+        "doc": "2019-04-16 8-K & FY2019 Form 10-K",
+        "ref": "id 0001728949-19-000026 / 0001728949-19-000072"
+      },
+      "citations": [
+        {
+          "label": "2019-04-16 8-K（苹果全球专利授权、供货及撤诉联合公告）",
+          "short_label": "苹果世纪和解",
+          "announcement_id": "0001728949-19-000026",
+          "start": "multi-year global patent license agreement and a multi-year chipset supply agreement",
+          "end": "involving Apple’s contract manufacturers).",
+          "distance": 88
+        },
+        {
+          "label": "FY2019 10-K（FY19 营收包含苹果和解收入 $47 亿）",
+          "short_label": "47亿和解收入",
+          "announcement_id": "0001728949-19-000072",
+          "start": "Revenues in fiscal 2019 included $4.7 billion resulting from the settlement with Apple",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2018-03-broadcom-blocked",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2018-03-13",
+      "title": "美国总统发布行政令，以国家安全为由禁止博通（Broadcom）敌意收购高通",
+      "summary": "2018-03-12 美国总统签发行政令（次日经 8-K 披露），以国家安全及 5G 技术主导权考量正式禁止新加坡注册的博通（Broadcom Limited）对高通发起的敌意要约收购，彻底终结半导体史上最大规模并购攻防战。",
+      "quote": "On March 12, 2018, the President of the United States of America issued an Order Regarding the Proposed Takeover of QUALCOMM Incorporated by Broadcom Limited.",
+      "impact": "守住高通独立研发体制与美国 5G 通信标准核心资产，但也令管理层背负起加速多元化和股东回报的刚性压力。",
+      "source": {
+        "doc": "2018-03-13 8-K",
+        "ref": "id 0001104659-18-016916"
+      },
+      "citations": [
+        {
+          "label": "2018-03-13 8-K（美国总统行政令禁止博通敌意收购高通）",
+          "short_label": "总统令禁博通",
+          "announcement_id": "0001104659-18-016916",
+          "start": "On March 12, 2018, the President of the United States of America issued an Order Regarding the Proposed Takeover of QUALCOMM Incorporated by Broadcom Limited.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "qcom-2015-02-global-antitrust-fines",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2015-02-09",
+      "title": "全球反垄断罚款浪潮：中国 NDRC $9.75 亿、韩国 KFTC 1.03 万亿韩元、台湾 TFTC $7.78 亿及欧盟 €2.42 亿",
+      "summary": "2015-02-09 高通与中国发改委（NDRC）就反垄断调查达成和解并缴纳 9.75 亿美元罚款（FY15Q2 计提）；随后 2017–2019 年相继遭遇韩国公平交易委员会（KFTC）1.03 万亿韩元（约 $9.27 亿）、台湾公平交易委员会（TFTC）$7.78 亿（FY18 和解转回 $6.76 亿）及欧盟委员会 2019 年 €2.42 亿（$2.75 亿）罚款。",
+      "quote": "in the second quarter of fiscal 2015, we recorded and paid a $975 million fine after reaching a resolution with the China National Development and Reform Commission (NDRC)",
+      "impact": "推动 QTL 授权费率与整机计费基数（如中国区按 65% 计费）实现制度化再平衡，反垄断阴云直至 2020–2022 年欧美胜诉才逐步出清。",
+      "source": {
+        "doc": "2015-02-09 8-K / FY2015 / FY2018 / FY2019 Form 10-K",
+        "ref": "id 0001234452-15-000031 / 0001234452-15-000271 / 0001234452-17-000077 / 0001728949-19-000072"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K（中国发改委 NDRC $9.75 亿反垄断罚款）",
+          "short_label": "NDRC罚9.75亿",
+          "announcement_id": "0001234452-15-000271",
+          "start": "recorded and paid a $975 million fine after reaching a resolution with the China National Development and Reform Commission",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2017 Q2 10-Q（韩国 KFTC 1.03 万亿韩元 / 约 $9.27 亿罚款）",
+          "short_label": "KFTC罚9.27亿",
+          "announcement_id": "0001234452-17-000077",
+          "start": "1.03 trillion Korean Won (approximately $927 million), which was paid on March 30, 2017.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2019 10-K（欧盟 2019 年 €2.42 亿 / $2.75 亿掠夺性定价罚款）",
+          "short_label": "EU2019罚2.42亿欧",
+          "announcement_id": "0001728949-19-000072",
+          "start": "imposed a fine (2019 EC fine) of approximately 242 million Euros",
+          "end": "$275 million charge to other expenses in the third quarter of fiscal 2019.",
+          "distance": 17
+        }
+      ]
+    }
+  ]
+}
