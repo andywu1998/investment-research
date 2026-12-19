@@ -185,6 +185,7 @@ wiki:
 <!-- AUTO-INDEX:START -->
 | 公司 | 股票代码 | 核心入口 |
 | --- | --- | --- |
+| [Mobileye](./公司/Mobileye/README.md) | `MBLY.US` | [时间轴](./公司/Mobileye/时间轴.html) · [自研笔记](./公司/Mobileye/笔记/README.md) · [研报与专题](./公司/Mobileye/研报与专题/README.md) · [公告索引](./公司/Mobileye/index.md) |
 | [Momenta](./公司/Momenta/README.md) | `06880.HK` | [自研笔记](./公司/Momenta/笔记/README.md) · [研报与专题](./公司/Momenta/研报与专题/README.md) · [公告索引](./公司/Momenta/index.md) |
 | [中国平安](./公司/中国平安/README.md) | `02318.HK` | [时间轴](./公司/中国平安/时间轴.html) · [自研笔记](./公司/中国平安/笔记/README.md) · [研报与专题](./公司/中国平安/研报与专题/README.md) · [公告索引](./公司/中国平安/index.md) |
 | [中国金茂](./公司/中国金茂/README.md) | `00817.HK` | [时间轴](./公司/中国金茂/时间轴.html) · [自研笔记](./公司/中国金茂/笔记/README.md) · [研报与专题](./公司/中国金茂/研报与专题/README.md) · [公告索引](./公司/中国金茂/index.md) |

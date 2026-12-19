@@ -1,0 +1,52 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2022": 18.69,
+    "FY2023": 20.79,
+    "FY2024": 16.54,
+    "FY2025": 18.94,
+    "9M 2025": 14.48,
+    "9M 2026": 15.58
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 1894,
+      "accession_number": "0001104659-26-014300",
+      "where": "FY2025 Form 10-K (Ended Dec 27, 2025) · Consolidated Statements of Operations (p. 102/105)"
+    },
+    "FY2024": {
+      "value_million_usd": 1654,
+      "accession_number": "0001104659-26-014300",
+      "where": "FY2025 Form 10-K · Consolidated Statements of Operations comparative (FY2024 ended Dec 28, 2024)"
+    },
+    "FY2023": {
+      "value_million_usd": 2079,
+      "accession_number": "0001104659-26-014300",
+      "where": "FY2025 Form 10-K · Consolidated Statements of Operations comparative (FY2023 ended Dec 30, 2023)"
+    },
+    "FY2022": {
+      "value_million_usd": 1869,
+      "accession_number": "0001410578-25-000127",
+      "where": "FY2024 Form 10-K · Consolidated Statements of Operations comparative (FY2022 ended Dec 31, 2022)"
+    },
+    "9M 2026": {
+      "value_million_usd": 1558,
+      "accession_number": "0001104659-26-120226",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 26, 2026) · Condensed Consolidated Statements of Operations (p. 4)"
+    },
+    "9M 2025": {
+      "value_million_usd": 1448,
+      "accession_number": "0001104659-26-120226",
+      "where": "Q3 2026 Form 10-Q · Condensed Consolidated Statements of Operations comparative (Nine Months Ended Sep 27, 2025)"
+    }
+  },
+  "comparability": "Mobileye Global Inc.（MBLY.US）采用 52/53 周财年（截至 12 月最后一个周六：FY2022 截至 2022-12-31、FY2023 截至 2023-12-30、FY2024 截至 2024-12-28、FY2025 截至 2025-12-27；Q3 2026 截至 2026-09-26、Q3 2025 截至 2025-09-27），均为 52 周财年、美元报告、美元计价，无需汇率换算。注：GAAP 净利润在 Q3 2024 与 Q1 2026 分别计提 26.95 亿美元与 37.88 亿美元非现金商誉减值（合计 64.83 亿美元），但营业收入口径完全可比。FY2021 对比营收为 13.86 亿美元（据 FY2023 10-K）。"
+}

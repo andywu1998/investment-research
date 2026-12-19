@@ -1,0 +1,18 @@
+{
+  "name_zh": "Mobileye",
+  "name_hans": "Mobileye",
+  "name_en": "Mobileye Global Inc.",
+  "code": "MBLY",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001910139",
+  "industry": "自动驾驶与辅助驾驶视觉芯片（EyeQ 系列）/ ADAS 系统",
+  "website": "https://www.mobileye.com",
+  "ir_page": "https://www.mobileye.com",
+  "notes": "美股（MBLY.US / NASDAQ）。SEC EDGAR CIK=0001910139。默认收录 2022-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "Mobileye",
+    "MBLY",
+    "MBLY.US",
+    "Mobileye Global Inc."
+  ]
+}

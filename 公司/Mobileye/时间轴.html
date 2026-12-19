@@ -1,0 +1,2566 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>Mobileye (MBLY.US) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "Mobileye",
+    "code": "MBLY.US",
+    "exchange": "NASDAQ",
+    "industry": "自动驾驶与辅助驾驶视觉芯片（EyeQ 系列）/ ADAS 系统 / Physical AI"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "mbly-2030-mentee-vesting",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-01-06",
+      "ddl": "2030-02-03",
+      "title": "Mentee Robotics 收购股份 90% 分两批解锁 DDL（2028-02 与 2030-02）",
+      "summary": "收购 Mentee Robotics 所发行的 26,279,824 股 A 类股全部分配给三位创始人（Shashua、Shalev-Shwartz、Wolf）。其中 10% 锁定 6 个月；剩余 90% 交由递延对价受托人保管，在 2026-02-03 交割后满 24 个月（2028-02-03）及 48 个月（2030-02-03）等额分批释放，条件为持续受雇或关联。",
+      "quote": "The remaining 90% of the Aggregate Stock Consideration was deposited with a deferred consideration trustee and will be released in equal portions twenty-four and forty-eight months after the closing date of February 3, 2026, subject to continued employment",
+      "impact": "4 年分批解锁将创始人利益与长期股价绑定，但 2028-02 与 2030-02 也是潜在的新增二级市场流通股释放节点；若创始人发生离任（关注 Shashua 卸任 CEO 后的雇佣/关联界定），将影响归属。",
+      "source": {
+        "doc": "Q3 2026 10-Q",
+        "ref": "id 0001104659-26-120226"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（Note 2 Mentee 股权对价 90% 递延解锁条款）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0001104659-26-120226",
+          "start": "The remaining 90% of the Aggregate Stock Consideration was deposited",
+          "end": "twenty-four and forty-eight months after the closing date of February 3, 2026",
+          "distance": 65,
+          "file": "公司/Mobileye/公告/markdown/2026/1029_0001104659-26-120226_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926120226/mbly-20260926x10q.htm"
+        },
+        {
+          "label": "2026-01-06 8-K（SPA 签署及创始人分配比例）",
+          "short_label": "2026-01 8-K",
+          "announcement_id": "0001104659-26-001340",
+          "start": "Prof. Amnon Shashua will receive approximately 37.87% of the total consideration",
+          "end": "valued at approximately $118 million, to be paid evenly in cash and Class A Stock.",
+          "distance": 150,
+          "file": "公司/Mobileye/公告/markdown/2026/0106_0001104659-26-001340_8_K_8_K_FORM_8_K_((Period_2026_01_05)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926001340/tm261864d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2029-bis-hardware",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-02-12",
+      "ddl": "2029-01-01",
+      "title": "美国 BIS 网联汽车最终规则：中/俄关联硬件禁令生效 DDL（MY2030 / 2029-01-01）",
+      "summary": "据 FY2025 10-K 披露，美国商务部 BIS 针对与中国或俄罗斯存在足够关联的网联汽车最终规则，其硬件相关禁令将于 2030 车型年（无车型年产品为 2029-01-01）生效。公司称已建立并执行合规流程，预计生效时达成合规。",
+      "quote": "and the hardware-related prohibitions will take effect in model year 2030, or January 1, 2029 for units without a model year. We have developed and implemented compliance processes for these new rules and expect to be compliant when these restrictions are effective.",
+      "impact": "对同时服务中美欧三大车市、且中国占 2025 年营收 22.6% 的 Mobileye 而言，供应链与研发数据的地理隔离成本可能上升。",
+      "source": {
+        "doc": "FY2025 10-K",
+        "ref": "id 0001104659-26-014300"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（BIS 网联汽车最终规则硬件禁令生效日）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "the hardware-related prohibitions will take effect in model year 2030",
+          "end": "expect to be compliant when these restrictions are effective.",
+          "distance": 109,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2028-imaging-radar-l3",
+      "type": "commitment",
+      "category": "客户与订单",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-02-12",
+      "ddl": "2028",
+      "title": "新全球头部车企定点 Imaging Radar：2028 年启动高速 L3 量产",
+      "summary": "2025 年内，一家全球领先汽车制造商在多年评估后选定 Mobileye Imaging Radar™ 作为其个人乘用车脱眼/脱手（eyes-off/hands-off）自动驾驶系统的关键组件，计划自 2028 年起在高速场景实现 SAE Level 3 自动驾驶量产。",
+      "quote": "Starting in 2028, this new customer for Mobileye plans to use the imaging radar to deliver SAE Level 3 automated driving at highway speeds",
+      "impact": "成像雷达成为 Mobileye 放弃自研 FMCW LiDAR 后的核心主动传感抓手；2028 年能否按期 SOP 是检验 Chauffeur/L3 商业化兑现率的关键节点。",
+      "source": {
+        "doc": "FY2025 10-K",
+        "ref": "id 0001104659-26-014300"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（Imaging Radar 获新全球头部车企定点及 2028 年 L3 计划）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "During 2025, a leading global automaker chose Mobileye Imaging Radar",
+          "end": "deliver SAE Level 3 automated driving at highway speeds",
+          "distance": 239,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2027-eyeq6-supervision-sop",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2023-03-09",
+      "original_ddl": "2024",
+      "ddl": "2027",
+      "revisions": [
+        {
+          "date": "2023-03-09",
+          "from": "—",
+          "to": "2024",
+          "note": "FY2022 10-K 首次披露预期 2023/2024 年发布 EyeQ6 Lite/High，并于 2024 年底前开始量产（begin production by the end of 2024）。"
+        },
+        {
+          "date": "2026-02-12",
+          "from": "2024",
+          "to": "2027",
+          "note": "FY2025 10-K 披露搭载两颗 EyeQ6 SoC 的新一代 SuperVision 预计于 2027 年启动车型上市（targeting Porsche and Audi）。"
+        }
+      ],
+      "title": "EyeQ6 High 二代 SuperVision 量产时间表由 2024 年底后延至 2027 年",
+      "summary": "公司在 FY2022 10-K 中预计 7nm EyeQ6 Lite/High 将于 2024 年底前启动量产；截至 FY2025 10-K，搭载两颗 EyeQ6 的新一代 SuperVision（面向大众集团保时捷、奥迪等品牌）预期启动上市窗口已后移至 2027 年，显著晚于原定节奏。",
+      "quote": "We expect to release the EyeQ®6 Lite/High in 2023 or 2024 and begin production by the end of 2024. / starting with expected launches in 2027, two EyeQ™6 SoCs.",
+      "impact": "EyeQ6 High 量产爬坡延迟是 2024–2026 年估值承压的核心原因之一，也解释了 SuperVision 年度增量为何从 2024 年约 10 万台放缓至 2025 年约 5 万台（累计 35 万台）。",
+      "source": {
+        "doc": "FY2022 10-K / FY2025 10-K",
+        "ref": "id 0001104659-23-030588 / 0001104659-26-014300"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（原定 EyeQ6 Lite/High 2024 年底前启动量产）",
+          "short_label": "FY22 10-K",
+          "announcement_id": "0001104659-23-030588",
+          "start": "Both the EyeQ®6 Lite and EyeQ®6 High are designed on the 7nm FinFET",
+          "end": "begin production by the end of 2024.",
+          "distance": 72,
+          "file": "公司/Mobileye/公告/markdown/2023/0309_0001104659-23-030588_10_K_10_K_FORM_10_K_((Period_2022_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465923030588/mbly-20221231x10k.htm"
+        },
+        {
+          "label": "FY2025 10-K（新一代 EyeQ6 SuperVision 预期 2027 年启动上市）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "powered (plus optional radar) processes by a turnkey ECU with two EyeQ",
+          "end": "starting with expected launches in 2027, two EyeQ™6 SoCs.",
+          "distance": 5,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2027-bis-software",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-02-12",
+      "ddl": "2027",
+      "title": "美国 BIS 网联汽车最终规则：中/俄关联软件禁令生效 DDL（2027 车型年）",
+      "summary": "美国 BIS 针对涉及中/俄关联的网联汽车软件及整车销售禁令将于 2027 车型年（MY2027）率先生效，早于 2030 车型年的硬件禁令。",
+      "quote": "The software provisions of the final rule and the prohibition on sales of connected vehicles will take effect for model 2027",
+      "impact": "MY2027 是距今最近的刚性监管合规大考，需重点关注欧美车企客户软件架构切割是否导致定点验证周期延长。",
+      "source": {
+        "doc": "FY2025 10-K",
+        "ref": "id 0001104659-26-014300"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（BIS 网联汽车最终规则 MY2027 软件禁令）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "The software provisions of the final rule and the prohibition on sales",
+          "end": "will take effect for model 2027",
+          "distance": 19,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-09-ops-leadership",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2026-09-10",
+      "title": "治理架构重整：指定 Kobi Ohayon 为主要运营官，战略 EVP 转 20% 兼职",
+      "summary": "2026-09-03 董事会认定 COO Yaacov “Kobi” Ohayon 为公司 principal operating officer 及 Section 16 高管；同日 EVP 业务拓展与战略 Nimrod Nehushtan 转为兼职企业战略顾问（2026-10-28 修订协议明确工作量降至 20%，月薪 NIS 50,000）。",
+      "quote": "Yaacov “Kobi” Ohayon, the Company’s Chief Operating Officer, shall be designated as the Company’s principal operating officer.",
+      "impact": "在创始人 Shashua 准备卸任 CEO 的过渡期内，运营实权向深耕公司 9 年的 COO 集中，同时核心战略高管淡出全职一线。",
+      "source": {
+        "doc": "2026-09-10 8-K / 2026-10-29 8-K/A",
+        "ref": "id 0001104659-26-106535"
+      },
+      "citations": [
+        {
+          "label": "2026-09-10 8-K（指定 Kobi Ohayon 为 Principal Operating Officer）",
+          "short_label": "2026-09 8-K",
+          "announcement_id": "0001104659-26-106535",
+          "start": "Yaacov “Kobi” Ohayon, the Company’s Chief Operating Officer",
+          "end": "designated as the Company’s principal operating officer.",
+          "distance": 8,
+          "file": "公司/Mobileye/公告/markdown/2026/0910_0001104659-26-106535_8_K_8_K_FORM_8_K_((Period_2026_09_03)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926106535/tm2624975d2_8k.htm"
+        },
+        {
+          "label": "2026-10-29 8-K/A（Nehushtan 工作量调至 20% 兼职及薪酬修订）",
+          "short_label": "2026-10 8-K/A",
+          "announcement_id": "0001104659-26-120225",
+          "start": "title will be Executive Vice President Corporate Strategy",
+          "end": "scope of employment will be reduced to 20% of a full-time position.",
+          "distance": 6,
+          "file": "公司/Mobileye/公告/markdown/2026/1029_0001104659-26-120225_8_KA_8_KA_FORM_8_KA_((Period_2026_09_03)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926120225/tm2628197d2_8ka.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-07-shashua-ceo-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2026-07-23",
+      "title": "创始人 Amnon Shashua 宣布卸任 CEO 意向，待继任者到位后转任董事长",
+      "summary": "2026-07-18 创始人兼总裁/CEO Prof. Amnon Shashua 通知董事会，将在继任者任命后卸任总裁与 CEO 职务；董事会已启动遴选程序，并向其提供董事会主席（Chair of the Board）职务。公告称此次卸任不涉及分歧。",
+      "quote": "On July 18, 2026, Prof. Amnon Shashua, President and Chief Executive Officer of Mobileye Global Inc. (the “Company”) informed the Company’s Board of Directors (the “Board”) of his intention to step down as President and Chief Executive Officer upon the appointment of his successor.",
+      "impact": "Shashua 是 Mobileye 过去 27 年的核心灵魂人物，叠加 2026 年初刚完成 9 亿美元关联收购 Mentee Robotics，其退居幕后的节奏与继任者人选构成公司史上最大治理变量。",
+      "source": {
+        "doc": "2026-07-23 8-K",
+        "ref": "id 0001104659-26-086061"
+      },
+      "citations": [
+        {
+          "label": "2026-07-23 8-K（Shashua 通知董事会拟卸任 CEO 并启动遴选）",
+          "short_label": "2026-07 8-K",
+          "announcement_id": "0001104659-26-086061",
+          "start": "On July 18, 2026, Prof. Amnon Shashua, President and Chief Executive Officer",
+          "end": "his intention to step down as President and Chief Executive Officer upon the appointment of his successor.",
+          "distance": 84,
+          "file": "公司/Mobileye/公告/markdown/2026/0723_0001104659-26-086061_8_K_8_K_FORM_8_K_((Period_2026_07_18)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926086061/tm2621099d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-04-buyback-program",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-04-23",
+      "title": "董事会批准首次 2.5 亿美元公开市场 A 类股回购计划（无固定期限）",
+      "summary": "2026-04-23 公司宣布董事会批准回购最多 2.5 亿美元 A 类普通股（无固定到期日）。据 Q3 2026 10-Q，截至 2026-09-26 已累计回购 3,517,833 股（现金流出约 3,300 万美元，Q3 均价 $9.34/股），剩余可用额度 2.1707 亿美元。",
+      "quote": "On April 23, 2026, the Company announced that its Board of Directors authorized the repurchase of up to $250 million of our Class A common stock. The program has no fixed expiration date.",
+      "impact": "在股价较 IPO 价 ($21) 腰斩以上、账上仍持有 $13.46 亿现金及 $1.53 亿有价证券的情况下，首次独立公开回购释放估值托底信号，并部分对冲 Mentee 收购发股摊薄。",
+      "source": {
+        "doc": "Q3 2026 10-Q",
+        "ref": "id 0001104659-26-120226"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（Part II Item 2 2.5 亿美元回购计划及执行进度）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0001104659-26-120226",
+          "start": "On April 23, 2026, the Company announced that its Board of Directors authorized",
+          "end": "3,517,833 shares were repurchased under the program.",
+          "distance": 109,
+          "file": "公司/Mobileye/公告/markdown/2026/1029_0001104659-26-120226_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926120226/mbly-20260926x10q.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-04-q1-goodwill-impairment",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2026-04-23",
+      "title": "Q1 2026 再次计提 37.88 亿美元商誉减值（18 个月累计减值达 64.83 亿）",
+      "summary": "由于 A 类股价格自前次评估后暴跌 35% 及宏观与地缘政治不确定性上升，公司于 Q1 2026 对 Mobileye 报告单元执行中期定量减值测试并计提 37.88 亿美元非现金商誉减值。叠加 Q3 2024 的 26.95 亿，累计商誉减值达 64.83 亿美元，商誉余额降至 49.11 亿（含 Mentee 新增 4.98 亿），9M 2026 GAAP 净亏扩大至 39.06 亿美元。",
+      "quote": "During the first quarter of 2026, the Company performed an interim quantitative goodwill impairment analysis for the “Mobileye” reporting unit, due to a 35% decline in the price of the Company’s Class A common stock",
+      "impact": "反映市场对其高阶智驾落地周期与长期终端份额的重估已深刻传导至资产负债表（净资产由 $118.81 亿缩水至 $82.29 亿）；好消息是 9M 2026 营收仍同比 +7.6% 至 $15.58 亿，Q3 单季毛利率回升至 53.0%。",
+      "source": {
+        "doc": "Q1 2026 10-Q / Q3 2026 10-Q",
+        "ref": "id 0001104659-26-047712 / 0001104659-26-120226"
+      },
+      "citations": [
+        {
+          "label": "Q1 2026 10-Q（35% 股价下跌触发 37.88 亿商誉减值）",
+          "short_label": "Q1 2026 10-Q",
+          "announcement_id": "0001104659-26-047712",
+          "start": "During the first quarter of 2026, the Company performed an interim quantitative",
+          "end": "due to a 35% decline in the price of the Company’s Class A common stock",
+          "distance": 56,
+          "file": "公司/Mobileye/公告/markdown/2026/0423_0001104659-26-047712_10_Q_10_Q_(Period_2026_03_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926047712/mbly-20260328x10q.htm"
+        },
+        {
+          "label": "Q3 2026 10-Q（商誉变动表：8,200→+498→-3,788→4,911 百万美元）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0001104659-26-120226",
+          "start": "December 27, 2025 $8,089 $111 $8,200",
+          "end": "September 26, 2026 $4,799 $111 $4,911",
+          "distance": 54,
+          "file": "公司/Mobileye/公告/markdown/2026/1029_0001104659-26-120226_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926120226/mbly-20260926x10q.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-02-israel-iran-conflict",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "date": "2026-02-28",
+      "title": "美以联合对伊作战升级（核心研发总部以色列地缘风险常态化）",
+      "summary": "继 2025-06-13 以色列空袭伊朗（6 月 23 日停火）与 2025-10-09 加沙停火框架后，2026-02-28 美国与以色列在伊朗发动联合军事行动，伊朗与真主党随后对以色列及周边美军基地发动弹道导弹与无人机袭击。",
+      "quote": "On February 28, 2026, the United States and Israel launched joint combat operations in Iran to which Iran and Hezbollah responded with ballistic missile and drone attacks on Israel",
+      "impact": "Mobileye 全球总部及核心算法/芯片研发团队集中于耶路撒冷，长期中东战事不仅带来预备役征召与业务连续性风险，也直接抬升股权风险溢价（ERP）。",
+      "source": {
+        "doc": "Q3 2026 10-Q / 2025-07-08 8-K",
+        "ref": "id 0001104659-26-120226"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（2026-02-28 美以联合对伊作战披露）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0001104659-26-120226",
+          "start": "On February 28, 2026, the United States and Israel launched joint combat operations",
+          "end": "ballistic missile and drone attacks on Israel",
+          "distance": 42,
+          "file": "公司/Mobileye/公告/markdown/2026/1029_0001104659-26-120226_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926120226/mbly-20260926x10q.htm"
+        },
+        {
+          "label": "2025-07-08 8-K（2025-06 以伊冲突与 6-23 停火）",
+          "short_label": "2025-07 8-K",
+          "announcement_id": "0001104659-25-066407",
+          "start": "On June 13, 2025, Israel launched a preemptive attack on Iran",
+          "end": "On June 23, 2025, Israel and Iran agreed to a ceasefire",
+          "distance": 57,
+          "file": "公司/Mobileye/公告/markdown/2025/0708_0001104659-25-066407_8_K_8_K_FORM_8_K_((Period_2025_07_07)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465925066407/tm2519655d2_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-02-mentee-acquisition",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-01-06",
+      "ddl": "2026-02-03",
+      "title": "9 亿美元关联收购人形机器人公司 Mentee Robotics 迅速交割（跨界 Physical AI）",
+      "summary": "2026-01-05 签署 SPA、2026-02-03 即完成交割，以总对价 9 亿美元（现金 $6.119 亿 + 26,279,824 股 A 类股）收购以色列人形机器人公司 Mentee Robotics 100% 股权。该交易为重大关联交易：CEO Shashua 获约 37.87%（~$3.41 亿），CTO Shalev-Shwartz 获约 13.08%（~$1.18 亿）。",
+      "quote": "On February 3, 2026, the Corporation and MEIL completed the Acquisition and paid the aggregate purchase price of $900,000,000, consisting of $611,914,666 in cash and 26,279,824 shares of Class A Stock.",
+      "impact": "战略上将 Mobileye 从自动驾驶拓展至“自动驾驶+人形机器人”双赛道 Physical AI；但也耗用约 1/3 账面现金并引发关联方估值与治理审视（Intel 持股被稀释至约 77.0% / 96.9% 投票权）。",
+      "source": {
+        "doc": "2026-01-06 / 2026-02-05 8-K",
+        "ref": "id 0001104659-26-010947"
+      },
+      "citations": [
+        {
+          "label": "2026-02-05 8-K（Mentee Robotics 于 2026-02-03 完成交割及最终对价）",
+          "short_label": "2026-02 8-K",
+          "announcement_id": "0001104659-26-010947",
+          "start": "On February 3, 2026, the Corporation and MEIL completed the Acquisition",
+          "end": "consisting of $611,914,666 in cash and 26,279,824 shares of Class A Stock.",
+          "distance": 47,
+          "file": "公司/Mobileye/公告/markdown/2026/0205_0001104659-26-010947_8_K_8_K_FORM_8_K_((Period_2026_02_03)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926010947/tm265388d1_8k.htm"
+        },
+        {
+          "label": "FY2025 10-K（交割后 Intel 持股稀释至 77.0% / 96.9% 投票权）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "Acquisition (as defined below), Intel beneficially owns approximately 77.0%",
+          "end": "96.9% of the voting power of our outstanding common stock as of February 3, 2026.",
+          "distance": 3,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2026-02-fy25-recovery-china",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2026-02-12",
+      "title": "FY2025 营收反弹至 18.94 亿美元，中国区占比跌至 22.6% & 分部口径变更",
+      "summary": "随着去库存周期结束，FY2025 出货量由 2,900 万回升至 3,570 万套（+23.1%），营收增至 18.94 亿美元（+14.5%），但仍较 FY2023 高点低 8.9%。中国区收入由 2023 年 $6.40 亿（30.8%）降至 $4.28 亿（22.6%），前四大客户占总营收 76%；SuperVision 累计交付破 35 万台（全年增量约 5 万台）。同年起 ASC 280 分部绩效口径调整为剔除 SBC。",
+      "quote": "For the year ended December 27, 2025, we shipped approximately 35.7 million of our EyeQ™ SoC and SuperVision™ systems",
+      "impact": "基本盘 ADAS 恢复正增长证明护城河仍存，但中国份额流失与前四大客户高集中度（Customer A 单一占比 30%）成为结构性约束。",
+      "source": {
+        "doc": "FY2025 10-K",
+        "ref": "id 0001104659-26-014300"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（FY2025 出货 3,570 万套对比 FY2024 2,900 万套）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "we shipped approximately 35.7 million of our EyeQ",
+          "end": "increase from approximately 29.0 million systems that we shipped in 2024.",
+          "distance": 86,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        },
+        {
+          "label": "FY2025 10-K（Note 12 区域营收：中国 2023 年 640M→2025 年 428M）",
+          "short_label": "FY25 10-K Note 12",
+          "announcement_id": "0001104659-26-014300",
+          "start": "China $428 $424 $640",
+          "end": "Total $1,894 $1,654 $2,079",
+          "distance": 156,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        },
+        {
+          "label": "FY2025 10-K（SuperVision 截至 2025 年底累计交付超 35 万台）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "Through the end of 2025, over 350,000 SuperVision",
+          "end": "delivered to ZEEKR, Polestar and other brands.",
+          "distance": 12,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        },
+        {
+          "label": "FY2025 10-K（2025 年分部绩效口径剔除 SBC）",
+          "short_label": "FY25 10-K Note 12",
+          "announcement_id": "0001104659-26-014300",
+          "start": "Starting in 2025, the measure of segment performance used by the CODM",
+          "end": "updated to also exclude share-based compensation expenses",
+          "distance": 60,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2025-12-class-action-closed",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "date": "2025-12-16",
+      "title": "Tier-1 去库存证券集体诉讼二审维持驳回并终审结案（零计提）",
+      "summary": "2024-01-16 原告在纽约南区联邦法院提起 McAuliffe v. Mobileye 集体诉讼（后合并 Le v. Mobileye），指控公司在 Tier-1 超额库存问题上存在虚假陈述。2025-04-16 一审全面驳回且不允许修订；2025-12-16 第二巡回上诉法院发出简易命令维持驳回，此后原告未向最高法院申诉，案件彻底终结。",
+      "quote": "On December 16, 2025, the Second Circuit issued a summary order affirming the Court’s dismissal of the second amended complaint in full.",
+      "impact": "消除了 2024 年库存暴雷衍生出的重大潜在证券赔付尾风险，资产负债表无需计提任何或有负债准备。",
+      "source": {
+        "doc": "Q3 2026 10-Q / FY2025 10-K",
+        "ref": "id 0001104659-26-120226"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（Note 11 第二巡回法院终审维持驳回且申诉期届满）",
+          "short_label": "Q3 2026 10-Q",
+          "announcement_id": "0001104659-26-120226",
+          "start": "On December 16, 2025, the Second Circuit issued a summary order",
+          "end": "No provision was recorded in the condensed consolidated financial statements as of September 26, 2026.",
+          "distance": 200,
+          "file": "公司/Mobileye/公告/markdown/2026/1029_0001104659-26-120226_10_Q_10_Q_(Period_2026_09_26).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926120226/mbly-20260926x10q.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2025-07-intel-secondary-deconsol",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2025-07-11",
+      "title": "Intel 二次减持 5,750 万股（$16.50/股）+ 公司 1 亿回购 + 脱离税务合并",
+      "summary": "2025-07-09 定价、07-11 交割，Intel 子公司通过二级市场出售 5,750 万股 A 类股（公开发行价 $16.50/股，较 2023 年首次减持价 $42 折价 60.7%）；同期 Mobileye 向 Intel 定向回购 $1 亿（6,231,985 股注销），Intel 并将额外 5,000 万股 B 类股转为 A 类股以提高流通量。自 2025-07-11 起公司正式脱离 Intel 美国联邦合并税务申报组。",
+      "quote": "relating to the offer and sale by the Selling Stockholder of 57,500,000 shares of the Company’s Class A common stock (the “Class A Stock”), at a price to the public of $16.50 per share",
+      "impact": "二级市场流通盘大幅扩容改善流动性，但控股股东“卖在底部”的悬顶压力（overhang）持续压制估值；税务脱离标志着两者治理与财务进一步解绑。",
+      "source": {
+        "doc": "2025-07-11 8-K / FY2025 10-K",
+        "ref": "id 0001104659-25-067413"
+      },
+      "citations": [
+        {
+          "label": "2025-07-11 8-K（Intel 减持 5,750 万股 @ $16.50 完成交割）",
+          "short_label": "2025-07 8-K",
+          "announcement_id": "0001104659-25-067413",
+          "start": "sale by the Selling Stockholder of 57,500,000 shares of the Company",
+          "end": "at a price to the public of $16.50 per share",
+          "distance": 38,
+          "file": "公司/Mobileye/公告/markdown/2025/0711_0001104659-25-067413_8_K_8_K_FORM_8_K_((Period_2025_07_11)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465925067413/tm2519655d6_8k.htm"
+        },
+        {
+          "label": "FY2025 10-K（$1 亿回购注销 623.2 万股及 2025-07-11 脱离税务合并）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001104659-26-014300",
+          "start": "we were deconsolidated from Intel’s U.S. domestic consolidated income tax return",
+          "end": "effective July 11, 2025 (the “Tax Deconsolidation”).",
+          "distance": 0,
+          "file": "公司/Mobileye/公告/markdown/2026/0212_0001104659-26-014300_10_K_10_K_(Period_2025_12_27).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2024-12-intel-board-turnover",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2024-12-02",
+      "title": "Intel 危机引发董事会席位震荡：Gelsinger 卸任，多位派驻高管进退",
+      "summary": "2024-12-01 因辞去 Intel CEO，Patrick Gelsinger 同步退出 Mobileye 董事会；Frank Yeary 出任 Intel 临时执行董事长并退出审计委员会。此后 2025 年 4 月及 2026 年 8 月，Intel 高管 Christine Pambianchi、Christoph Schell、Patrick Bombach 相继辞任，2025 年 8 月 Intel CFO David Zinsner 等补位。",
+      "quote": "On December 1, 2024, Mr. Patrick P. Gelsinger retired from Mobileye Global Inc.’s (the “Company”) board of directors",
+      "impact": "凸显双层股权结构下（Intel 仍掌握 ~96.9% 投票权），母公司自身动荡持续外溢至 Mobileye 董事会稳定性与资本市场预期。",
+      "source": {
+        "doc": "2024-12-02 8-K / 2026-08-12 8-K",
+        "ref": "id 0001104659-24-124704"
+      },
+      "citations": [
+        {
+          "label": "2024-12-02 8-K（Gelsinger 卸任董事及 Frank Yeary 退出审计委员会）",
+          "short_label": "2024-12 8-K",
+          "announcement_id": "0001104659-24-124704",
+          "start": "On December 1, 2024, Mr. Patrick P. Gelsinger retired from Mobileye Global Inc.",
+          "end": "in connection with his resignation as chief executive officer of Intel Corporation",
+          "distance": 68,
+          "file": "公司/Mobileye/公告/markdown/2024/1202_0001104659-24-124704_8_K_8_K_FORM_8_K_((Period_2024_12_01)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465924124704/tm2429954d1_8k.htm"
+        },
+        {
+          "label": "2025-08-28 8-K（委任 Intel CFO David Zinsner 及 Naga Chandrasekaran 入董）",
+          "short_label": "2025-08 8-K",
+          "announcement_id": "0001104659-25-084775",
+          "start": "appointed David Zinsner and Nagasubramaniyan",
+          "end": "as members of the Board, effective as of August 25, 2025.",
+          "distance": 20,
+          "file": "公司/Mobileye/公告/markdown/2025/0828_0001104659-25-084775_8_K_8_K_FORM_8_K_((Period_2025_08_25)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465925084775/tm2524640d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2024-10-q3-goodwill-impairment",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2024-10-31",
+      "title": "Q3 2024 计提 26.95 亿美元商誉减值（FY2024 营收首降 20%，净亏 30.90 亿）",
+      "summary": "受 2024 年 8 月以来股价大幅下跌及宏观/行业因素影响，Q3 2024 对 Mobileye 报告单元计提 26.95 亿美元非现金商誉减值（税后 26.13 亿）。全年营收由 FY2023 的 $20.79 亿骤降至 $16.54 亿（-20.4%），出货量从 3,740 万降至 2,900 万套，GAAP 净亏 $30.90 亿（Non-GAAP 净利润从 $6.59 亿降至 $2.05 亿）。",
+      "quote": "During the third quarter of 2024, the Company performed an interim quantitative goodwill impairment analysis for the “Mobileye” reporting unit, due to a recent decline (from August) in the price of the Company’s Class A common stock",
+      "impact": "标志着 Mobileye 告别上市初期高成长溢价叙事，第一次以财务报表形式确认 Intel 2017 年 153 亿美元高价收购形成的巨额商誉承压。",
+      "source": {
+        "doc": "Q3 2024 10-Q / FY2024 10-K",
+        "ref": "id 0001410578-24-001734"
+      },
+      "citations": [
+        {
+          "label": "Q3 2024 10-Q（26.95 亿美元商誉减值变动及触发原因）",
+          "short_label": "Q3 2024 10-Q",
+          "announcement_id": "0001410578-24-001734",
+          "start": "December 30, 2023 $10,784 $111 $10,895",
+          "end": "September 28, 2024 $8,089 $111 $8,200",
+          "distance": 25,
+          "file": "公司/Mobileye/公告/markdown/2024/1031_0001410578-24-001734_10_Q_10_Q_(Period_2024_09_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000141057824001734/mbly-20240928x10q.htm"
+        },
+        {
+          "label": "FY2024 10-K（FY2024 出货 2,900 万套及营收同比降 20%）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001410578-25-000127",
+          "start": "we shipped approximately 29.0 million of our EyeQ",
+          "end": "reduction in volumes shipped to China in 2024.",
+          "distance": 276,
+          "file": "公司/Mobileye/公告/markdown/2025/0213_0001410578-25-000127_10_K_10_K_(Period_2024_12_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000141057825000127/mbly-20241228x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2024-09-lidar-exit",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "date": "2024-09-09",
+      "title": "关停自研 FMCW 激光雷达研发部，终止与 Intel 的 LiDAR 合作协议",
+      "summary": "2024-09-09 宣布于年底前关停 LiDAR 研发部门并停止下一代 FMCW 激光雷达内部开发，理由包括 EyeQ6 视觉感知进步、自研成像雷达性能明朗及第三方 ToF LiDAR 降本超预期。裁员约 90 人（确认 $460 万离职费用），并于 2024-10-02 终止与 Intel 的 LiDAR 产品合作协议。",
+      "quote": "On September 9, 2024, the Company announced the winding down of the Lidar R&D Unit by the end of 2024 and the cessation of internal development of next-generation frequency modulated continuous wave (FMCW) lidars",
+      "impact": "果断止损非核心重资产传感器研发，将资源聚焦 EyeQ6 视觉、自研成像雷达及第三方外采激光雷达路线。",
+      "source": {
+        "doc": "FY2024 10-K",
+        "ref": "id 0001410578-25-000127"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（关停 LiDAR 研发部、裁员约 90 人及终止费用 $4.6M）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001410578-25-000127",
+          "start": "On September 9, 2024, the Company announced the winding down",
+          "end": "termination costs in the amount of approximately $4.6 million",
+          "distance": 605,
+          "file": "公司/Mobileye/公告/markdown/2025/0213_0001410578-25-000127_10_K_10_K_(Period_2024_12_28).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000141057825000127/mbly-20241228x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2024-01-inventory-shock",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2024-01-04",
+      "title": "Tier-1 去库存暴雷：发布 FY2024 预警，Q1 2024 营收腰斩 47.8%、毛利率跌至 22.6%",
+      "summary": "2024-01-04 盘前公司罕见发布 8-K 公布 FY2023 初步业绩及 FY2024 初步展望，揭开全球 Tier-1 客户大举去库存序幕。随后 Q1 2024 10-Q 证实单季营收由去年同期 $4.58 亿暴跌至 $2.39 亿（-47.8%），毛利由 $2.07 亿缩水至 $0.54 亿（毛利率骤降至 22.6%）。",
+      "quote": "On January 4, 2024 Mobileye Global Inc. (the “Company”) issued a press release announcing preliminary financial results for the fiscal year ended December 30, 2023 and a preliminary financial outlook for the fiscal year ending December 28, 2024.",
+      "impact": "彻底打破市场对“汽车芯片需求刚性直供、渠道透明”的信念，成为股价自 IPO 高点滑落的决定性拐点，并直接引发了后续两年的证券集体诉讼。",
+      "source": {
+        "doc": "2024-01-04 8-K / Q1 2024 10-Q",
+        "ref": "id 0001104659-24-001137"
+      },
+      "citations": [
+        {
+          "label": "2024-01-04 8-K（罕见盘前发布 FY2024 初步展望预警）",
+          "short_label": "2024-01 8-K",
+          "announcement_id": "0001104659-24-001137",
+          "start": "On January 4, 2024 Mobileye Global Inc.",
+          "end": "preliminary financial outlook for the fiscal year ending December 28, 2024.",
+          "distance": 110,
+          "file": "公司/Mobileye/公告/markdown/2024/0104_0001104659-24-001137_8_K_8_K_FORM_8_K_((Period_2024_01_04)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465924001137/tm241545d1_8k.htm"
+        },
+        {
+          "label": "Q1 2024 10-Q（Q1 2024 营收 $239M 对比 $458M，毛利 $54M 对比 $207M）",
+          "short_label": "Q1 2024 10-Q",
+          "announcement_id": "0001410578-24-000632",
+          "start": "Revenue $239 $458",
+          "end": "Gross profit 54 207",
+          "distance": 19,
+          "file": "公司/Mobileye/公告/markdown/2024/0508_0001410578-24-000632_10_Q_10_Q_(Period_2024_03_30).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000141057824000632/mbly-20240330x10q.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2023-09-cfo-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2023-09-11",
+      "title": "CFO 交接闭环：Anat Heller 因家庭变故辞任，Moran Shemesh Rojansky 正式接任",
+      "summary": "2023-06-20 CFO Anat Heller 因个人家庭变故通知辞任（06-26 生效），董事会任命原财务副总裁 Moran Shemesh Rojansky 为代理 CFO；2023-09-11 正式转正为 CFO。次年 2024-05-09 研发老将 Gaby Hayon 亦公告将于年底退休，由 CTO Shai Shalev-Shwartz 接掌研发。",
+      "quote": "On September 11, 2023, Mobileye Global Inc. (“Mobileye”) announced that its Board of Directors (the “Board”) appointed Moran Shemesh Rojansky as Chief Financial Officer",
+      "impact": "内部晋升实现财务团队平滑过渡，此后 Rojansky 经历了 2024 去库存危机、两次大额商誉减值及 Mentee 收购，但无财务重述或审计师变更。",
+      "source": {
+        "doc": "2023-06-26 / 2023-09-11 8-K",
+        "ref": "id 0001104659-23-099468"
+      },
+      "citations": [
+        {
+          "label": "2023-06-26 8-K（Anat Heller 辞任及 Rojansky 代理 CFO）",
+          "short_label": "2023-06 8-K",
+          "announcement_id": "0001104659-23-074755",
+          "start": "Anat Heller, Chief Financial Officer of Mobileye Global Inc.",
+          "end": "appoint Moran Shemesh Rojansky as the Company’s acting Chief Financial Officer",
+          "distance": 433,
+          "file": "公司/Mobileye/公告/markdown/2023/0626_0001104659-23-074755_8_K_8_K_FORM_8_K_((Period_2023_06_20)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465923074755/tm2319577d1_8k.htm"
+        },
+        {
+          "label": "2023-09-11 8-K（正式任命 Moran Shemesh Rojansky 为 CFO）",
+          "short_label": "2023-09 8-K",
+          "announcement_id": "0001104659-23-099468",
+          "start": "appointed Moran Shemesh Rojansky as Chief Financial Officer",
+          "end": "effective as of September 11, 2023.",
+          "distance": 1,
+          "file": "公司/Mobileye/公告/markdown/2023/0911_0001104659-23-099468_8_K_8_K_FORM_8_K_((Period_2023_09_07)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465923099468/tm2325768d1_8k.htm"
+        },
+        {
+          "label": "2024-05-09 8-K（研发 EVP Gaby Hayon 宣布退休，CTO 接棒）",
+          "short_label": "2024-05 8-K",
+          "announcement_id": "0001104659-24-059073",
+          "start": "Dr. Gavriel “Gaby” Hayon, Executive Vice President",
+          "end": "will assume leadership of Research & Development at the Company",
+          "distance": 420,
+          "file": "公司/Mobileye/公告/markdown/2024/0509_0001104659-24-059073_8_K_8_K_FORM_8_K_((Period_2024_05_06)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465924059073/tm2413863d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2023-06-intel-secondary",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2023-06-12",
+      "title": "Intel 首次二级市场减持 3,850 万股（定价 $42.00/股，较两年后高出 155%）",
+      "summary": "2023-06-05 提交 S-1，06-07 公告定价、06-12 交割：Intel 将 3,850 万股 B 类股转为 A 类股并向公众二次发售，每股 $42.00（对应募资总额约 $16.17 亿全部归 Intel 所有，Mobileye 未获任何募资并承担约 $100 万注册费用）。",
+      "quote": "public secondary offering of 38,500,000 shares of its Class A common stock (which shares were received upon the conversion of 38,500,000 shares of Class B common stock into Class A common stock) by Intel at a public offering price of $42.00 per share",
+      "impact": "事后看是 Mobileye 重新上市以来最优的高位减持窗口；此后随着 FY2024 暴雷，二级市场承接力与 Intel 的减持定价双双大幅回落。",
+      "source": {
+        "doc": "FY2023 10-K / 2023-06-05 S-1",
+        "ref": "id 0001104659-24-026792"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（Intel 首次减持 3,850 万股 @ $42.00 交割）",
+          "short_label": "FY23 10-K",
+          "announcement_id": "0001104659-24-026792",
+          "start": "pricing of a public secondary offering of 38,500,000 shares",
+          "end": "at a public offering price of $42.00 per share, which closed on June 12, 2023",
+          "distance": 129,
+          "file": "公司/Mobileye/公告/markdown/2024/0223_0001104659-24-026792_10_K_10_K_FORM_10_K_((Period_2023_12_30)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465924026792/mbly-20231230x10k.htm"
+        }
+      ]
+    },
+    {
+      "id": "mbly-2022-10-ipo-dividend-note",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2022-10-28",
+      "title": "自 Intel 分拆重返纳斯达克 IPO（$21/股募资约 $10 亿，结清 $35 亿股息票据）",
+      "summary": "2022-10-28 以 $21.00/股完成 4,100 万股 A 类股 IPO（叠加 476.2 万股 General Atlantic 同步私募及 11-01 全额行使 615 万股超额配售权），净募资约 10 亿美元；其中约 9 亿美元用于偿还重组时向 Intel 发行的 35 亿美元股息票据，余款由 Intel 注资豁免清零。",
+      "quote": "The net proceeds to the Company from the Concurrent Private Placement and the IPO, including the exercise of the Option, after deducting underwriting discounts and commissions and estimated offering expenses payable by the Company, is approximately $1.0 billion.",
+      "impact": "确立“双层股权（B 类 10 票/股）+ Intel 绝对控股”的资本框架，Mobileye 以零有息债务轻装再出发，但也奠定了后续 Intel 持续减持的股本悬顶。",
+      "source": {
+        "doc": "2022-11-01 8-K / FY2022 10-K",
+        "ref": "id 0001104659-22-113512"
+      },
+      "citations": [
+        {
+          "label": "2022-11-01 8-K（IPO + 超额配售 + GA 私募净募资约 $10 亿）",
+          "short_label": "2022-11 8-K",
+          "announcement_id": "0001104659-22-113512",
+          "start": "The net proceeds to the Company from the Concurrent Private Placement",
+          "end": "is approximately $1.0 billion.",
+          "distance": 139,
+          "file": "公司/Mobileye/公告/markdown/2022/1101_0001104659-22-113512_8_K_8_K_FORM_8_K_((Period_2022_10_28)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465922113512/tm227410d36_8k.htm"
+        },
+        {
+          "label": "FY2022 10-K（偿还约 $9 亿并由 Intel 注资清零 $35 亿 Dividend Note）",
+          "short_label": "FY22 10-K",
+          "announcement_id": "0001104659-23-030588",
+          "start": "we agreed to pay Intel an aggregate of $3.5 billion",
+          "end": "no amounts under the Dividend Note remain owed by us to Intel.",
+          "distance": 225,
+          "file": "公司/Mobileye/公告/markdown/2023/0309_0001104659-23-030588_10_K_10_K_FORM_10_K_((Period_2022_12_31)).md",
+          "pdf": "https://www.sec.gov/Archives/edgar/data/1910139/000110465923030588/mbly-20221231x10k.htm"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

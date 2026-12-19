@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-19T15:08:16+08:00",
+  "stock": {
+    "code": "MBLY.US",
+    "name": "Mobileye",
+    "name_hans": "Mobileye",
+    "name_en": "Mobileye Global Inc."
+  },
+  "records": 72,
+  "date_range": [
+    "2022-09-30",
+    "2026-10-29"
+  ],
+  "by_year": {
+    "2022": 6,
+    "2023": 14,
+    "2024": 16,
+    "2025": 17,
+    "2026": 19
+  },
+  "by_theme": {
+    "业绩与定期报告 (10-K / 10-Q / 20-F)": 17,
+    "重大事项与业绩快讯 (8-K / 6-K)": 44,
+    "股东大会与治理 (DEF 14A)": 8,
+    "其他 SEC 申报文件": 3
+  },
+  "by_category": {
+    "8-K": 43,
+    "10-Q": 13,
+    "10-K": 4,
+    "DEF 14A": 4,
+    "DEFA14A": 4,
+    "S-1": 2,
+    "S-1/A": 1,
+    "8-K/A": 1
+  },
+  "bytes": 50947256,
+  "pages": 2035,
+  "markdown_converted": 72
+}
