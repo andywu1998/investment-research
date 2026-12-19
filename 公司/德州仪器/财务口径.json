@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2023": 175.19,
+    "FY2024": 156.41,
+    "FY2025": 176.82,
+    "9M 2025": 132.59,
+    "9M 2026": 163.43
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 17682,
+      "accession_number": "0000097476-26-000059",
+      "where": "FY2025 Form 10-K (Ended Dec 31, 2025) · page 27 Consolidated Statements of Income"
+    },
+    "FY2024": {
+      "value_million_usd": 15641,
+      "accession_number": "0000097476-26-000059",
+      "where": "FY2025 Form 10-K · page 27 comparative"
+    },
+    "FY2023": {
+      "value_million_usd": 17519,
+      "accession_number": "0000097476-26-000059",
+      "where": "FY2025 Form 10-K · page 27 comparative"
+    },
+    "9M 2026": {
+      "value_million_usd": 16343,
+      "accession_number": "0000097476-26-000169",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 30, 2026) · page 2 Consolidated Statements of Income"
+    },
+    "9M 2025": {
+      "value_million_usd": 13259,
+      "accession_number": "0000097476-26-000169",
+      "where": "Q3 2026 Form 10-Q · page 2 comparative"
+    }
+  },
+  "comparability": "Texas Instruments Incorporated（TXN.US）按自然年报告（12月31日结账），美元报告、美元计价，无需汇率换算。三大报告分部（百万美元）：(1) Analog（电源+信号链，FY2025 占比 79.2%）：FY2022 $15,359 / FY2023 $13,040 / FY2024 $12,161 / FY2025 $14,006（营业利润率 38.6%）/ 9M 2025 $10,391 / 9M 2026 $13,200（+27% YoY，营业利润率跃升至 46.5%）；(2) Embedded Processing（MCU+处理器，FY2025 占比 15.3%）：FY2022 $3,261 / FY2023 $3,368 / FY2024 $2,533 / FY2025 $2,697（营业利润率 11.3%，受犹他州 LFAB 产能爬坡折旧与制造费用拖累）/ 9M 2025 $2,035 / 9M 2026 $2,369（+16% YoY，营业利润率回升至 21.8%）；(3) Other（DLP/计算器/定制 ASIC，含重组与并购费用）：FY2022 $1,408 / FY2023 $1,111 / FY2024 $947 / FY2025 $979 / 9M 2025 $833 / 9M 2026 $774。300mm 晶圆厂扩产周期与每股自由现金流（FCF/share）框架：FY2020–FY2025 为六年高资本开支周期（累计 CapEx 约 240 亿美元，其中 FY2023 $5,071M / FY2024 $4,820M / FY2025 $4,550M，拖累 FCF 利润率分别降至 7.7% / 9.6% / 16.6%）；随着 RFAB2、LFAB 与 Sherman SM1 陆续投产爬坡及 2026 年 CapEx 指引收敛至 20–30 亿美元（9M 2026 实际仅 $1,653M，同比降 54%），叠加工业/汽车半导体需求复苏与 CHIPS Act 补贴现金兑现（9M 2026 收款 $1,104M，直接拨款累计已收 $630M/上限 $1.6B，2026 起投产资产享 35% ITC），截至 2026-09-30 之 TTM 营收达 $20,766M（超 FY2022 周期高点 $20,028M）、TTM 经营现金流 $9,896M（47.7%）、TTM 非 GAAP FCF 飙升至 $8,422M（同比 +249%，FCF 利润率达 40.6%）。注：TTM 口径校验与 Q3 2026 10-Q Non-GAAP 披露完全一致；2026 年 9 月宣布季度股息上调 7% 至 $1.52/股（连续 23 年增长），FY2025 末剩余回购授权 $18.79B；中国风险敞口：FY2025 按终端客户总部口径中国约占 20%，按产品发货目的地口径约占 50%。2026-02-04 宣布以每股 $231 全现金收购 Silicon Labs（EV 约 $7.5B），预计 2027H1 交割；2026-11-09 发行 $2.0B 优先票据。"
+}

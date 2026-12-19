@@ -1,0 +1,820 @@
+{
+  "company": {
+    "name": "德州仪器",
+    "code": "TXN.US",
+    "exchange": "NASDAQ",
+    "industry": "模拟芯片与嵌入式处理器 / 汽车与工业半导体"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "txn-1997-raytheon-defense-sale",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "1997-01-06",
+      "title": "以 $2.95B 出售国防电子业务予雷神（Raytheon），开启半导体纯化转型",
+      "summary": "1997 年 1 月 4 日签署资产出售协议，将导弹系统、电子系统等国防业务售予 Raytheon，现金对价 $2.875B，另加 $75M 相关知识产权许可费（合计 $2.95B），集中资源投向半导体主业。",
+      "quote": "The consideration to be paid to the Company in connection with the sale is $2.875 billion in cash, subject to certain adjustments (and not including an additional payment of $75 million in respect of a related assignment and license of certain related intellectual property).",
+      "impact": "德州仪器剥离重资产国防业务的历史转折点，奠定随后 25 年聚焦模拟与嵌入式半导体的纯粹资产结构。",
+      "source": {
+        "doc": "1997-01-06 Form 8-K",
+        "ref": "id 0000950103-97-000005"
+      },
+      "citations": [
+        {
+          "label": "1997-01-06 8-K（国防业务售予雷神，$2.875B 现金 + $75M IP 许可）",
+          "short_label": "1997-01 8-K",
+          "announcement_id": "0000950103-97-000005",
+          "start": "has agreed to sell, and Raytheon has agreed to purchase",
+          "end": "certain related intellectual property).",
+          "distance": 492
+        }
+      ]
+    },
+    {
+      "id": "txn-1998-micron-memory-exit",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "1998-07-02",
+      "title": "剥离 DRAM/存储业务售予美光科技，彻底告别大宗商品周期",
+      "summary": "德州仪器与 Micron 签署协议出售全球半导体存储业务及两家 DRAM 合资企业权益，换取 2,890 万股美光普通股及由美光承接意大利存储业务相关 $192M 政府支持债务。",
+      "quote": "The consideration to be paid to the Company in connection with the sale is 28.9 million shares of common stock of Micron and assumption by Micron of $192 million of government-sponsored debt",
+      "impact": "成功甩掉高资本密集、剧烈周期波动的 DRAM 包袱，为后续押注高毛利、长生命周期的模拟芯片腾出全部管理层与资金带宽。",
+      "source": {
+        "doc": "1998-07-02 Form 8-K",
+        "ref": "id 0000950134-98-005689"
+      },
+      "citations": [
+        {
+          "label": "1998-07-02 8-K（存储业务售予美光，2,890 万股美光股票 + $192M 债务承接）",
+          "short_label": "1998-07 8-K",
+          "announcement_id": "0000950134-98-005689",
+          "start": "agreed to sell, and Micron has agreed to purchase, the assets",
+          "end": "government-sponsored debt associated with the Company's Italian memory operations",
+          "distance": 318
+        }
+      ]
+    },
+    {
+      "id": "txn-2000-burr-brown-acquisition",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2000-08-31",
+      "title": "换股收购高精度模拟芯片龙头 Burr-Brown（签约→交割闭环）",
+      "summary": "2000 年 7 月宣布以每股 Burr-Brown 换取 1.3 股 TI 普通股的方式并购；同年 8 月 31 日完成合并交割，Burr-Brown 成为全资子公司，大幅补强高性能数据转换器与放大器实力。",
+      "quote": "Pursuant to the Merger Agreement, 1.3 shares of TI common stock, par value $1.00 per share (\"TI Common Stock\"), will be issued for each outstanding share of Burr-Brown",
+      "impact": "德州仪器历史上最具战略眼光的技术并购之一，直接确立其在高性能信号链模拟芯片领域的领先壁垒。",
+      "source": {
+        "doc": "2000-07-06 / 2000-08-31 Form 8-K",
+        "ref": "id 0000950134-00-007568"
+      },
+      "citations": [
+        {
+          "label": "2000-07-06 8-K（Burr-Brown 并购协议：每股换 1.3 股 TI 普通股）",
+          "short_label": "2000-07 8-K",
+          "announcement_id": "0000950134-00-005517",
+          "start": "Burma will be merged with and into Burr-Brown",
+          "end": "each outstanding share",
+          "distance": 122
+        },
+        {
+          "label": "2000-08-31 8-K（Burr-Brown 并购正式完成交割）",
+          "short_label": "2000-08 8-K",
+          "announcement_id": "0000950134-00-007568",
+          "start": "Burma was merged with and into Burr-Brown (the \"Merger\").",
+          "end": "wholly owned subsidiary of TI.",
+          "distance": 57
+        }
+      ]
+    },
+    {
+      "id": "txn-2004-templeton-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2004-03-12",
+      "title": "Richard Templeton 接任 CEO（2004-05-01 生效），开启资本配置黄金二十年",
+      "summary": "2004 年委托书披露 Richard Templeton 自 2004 年 5 月 1 日起接替 Tom Engibous 出任 CEO（Engibous 留任董事长）。Templeton 随后主导剥离无线、并购国家半导体及“每股 FCF 最大化”核心纲领。",
+      "quote": "Mr. Templeton will become chief executive officer of the company effective May 1, 2004, taking over from Mr. Engibous, who will remain as chairman of the board.",
+      "impact": "美国半导体史上最成功的 CEO 任期之一，建立长期主义、自有 300mm 产能与股东回报纪律的企业基因。",
+      "source": {
+        "doc": "2004 DEF 14A",
+        "ref": "id 0001193125-04-040060"
+      },
+      "citations": [
+        {
+          "label": "2004 DEF 14A（Templeton 于 2004-05-01 接任 CEO）",
+          "short_label": "2004 DEF 14A",
+          "announcement_id": "0001193125-04-040060",
+          "start": "Mr. Templeton will become chief executive officer of the company effective May 1, 2004",
+          "end": "remain as chairman of the board.",
+          "distance": 34
+        }
+      ]
+    },
+    {
+      "id": "txn-2010-rfab1-300mm",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "date": "2010-02-23",
+      "title": "全球首座 300mm 模拟晶圆厂 RFAB1（理查森）进入量产认证",
+      "summary": "FY2009 年报披露公司建成行业首座 300mm 模拟晶圆厂 RFAB（德州理查森）并启动量产认证，同时在菲律宾启用新封装测试厂。相比传统 200mm 晶圆，300mm 单颗芯片成本显著更低。",
+      "quote": "industry’s first 300-millimeter analog wafer factory, located in Richardson, Texas, and are currently qualifying for production.",
+      "impact": "率先跨越 300mm 模拟制造门槛，开启德州仪器相对同业长达十余年的结构性毛利率与现金流成本优势。",
+      "source": {
+        "doc": "FY2009 Form 10-K",
+        "ref": "id 0001140361-10-007923"
+      },
+      "citations": [
+        {
+          "label": "FY2009 10-K（行业首座 300mm 模拟晶圆厂 RFAB 量产认证）",
+          "short_label": "FY2009 10-K",
+          "announcement_id": "0001140361-10-007923",
+          "start": "first 300-millimeter analog wafer factory, located in Richardson, Texas",
+          "end": "currently qualifying for production.",
+          "distance": 7
+        }
+      ]
+    },
+    {
+      "id": "txn-2011-natsemi-announce",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2011-04-04",
+      "title": "宣布以每股 $25.00 全现金收购美国国家半导体（约 $6.5B）",
+      "summary": "2011 年 4 月 4 日与 National Semiconductor 签署合并协议，拟以每股 $25.00 全现金收购其全部流通股（总估值约 65 亿美元），等待股东大会及反垄断审批。",
+      "quote": "will be converted into the right to receive $25.00 in cash, without interest. The completion of the Merger is subject to various closing conditions",
+      "impact": "模拟芯片行业史上标志性世纪并购，大幅扩大 TI 在电源管理与工业客户覆盖面的市场份额。",
+      "source": {
+        "doc": "2011-04-04 Form 8-K",
+        "ref": "id 0001193125-11-088304"
+      },
+      "citations": [
+        {
+          "label": "2011-04-04 8-K（签署 National Semiconductor 并购协议，每股 $25.00 现金）",
+          "short_label": "2011-04 8-K",
+          "announcement_id": "0001193125-11-088304",
+          "start": "National Semiconductor Corporation, a Delaware corporation (“National”)",
+          "end": "receive $25.00 in cash, without interest.",
+          "distance": 889
+        }
+      ]
+    },
+    {
+      "id": "txn-2011-natsemi-close",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2011-09-23",
+      "title": "完成收购美国国家半导体（签约→交割闭环）",
+      "summary": "2011 年 9 月 23 日完成全部审批程序并正式交割收购 National Semiconductor，后者作为 TI 全资子公司并表运营。",
+      "quote": "On September 23, 2011, Texas Instruments Incorporated (“TI”) completed its previously announced acquisition of National Semiconductor Corporation (“National”).",
+      "impact": "交割历时仅五个半月，奠定德州仪器作为全球最大模拟半导体制造商的长期统治地位。",
+      "source": {
+        "doc": "2011-09-23 Form 8-K",
+        "ref": "id 0000097476-11-000041"
+      },
+      "citations": [
+        {
+          "label": "2011-09-23 8-K（完成收购 National Semiconductor）",
+          "short_label": "2011-09 8-K",
+          "announcement_id": "0000097476-11-000041",
+          "start": "completed its previously announced acquisition of National Semiconductor Corporation",
+          "end": "Merger Sub merged with and into National",
+          "distance": 185
+        }
+      ]
+    },
+    {
+      "id": "txn-2013-wireless-exit",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "date": "2013-02-22",
+      "title": "战略退出智能手机/平板无线芯片业务（原占营收约 11%）",
+      "summary": "FY2012 年报披露无线业务（OMAP 应用处理器、连接及基带，FY2012 营收约 $1.4B、占比约 11%）将不再作为消费手机平板重点投资，研发与资源全面转向工业与汽车嵌入式市场。",
+      "quote": "Sales of Wireless products generated about $1.4 billion, or about 11 percent, of our revenue for 2012, of which OMAP and connectivity products represented",
+      "impact": "精准避开苹果/高通/联发科主导的高迭代手机红海，将资本集中于客户粘性强、产品寿命长达 10–20 年的工业与汽车赛道。",
+      "source": {
+        "doc": "FY2012 Form 10-K",
+        "ref": "id 0000097476-13-000009"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（无线业务约 $1.4B / 11% 营收，收缩手机平板投入）",
+          "short_label": "FY2012 10-K",
+          "announcement_id": "0000097476-13-000009",
+          "start": "Sales of Wireless products generated about $1.4 billion, or about 11 percent",
+          "end": "OMAP and connectivity products represented",
+          "distance": 28
+        }
+      ]
+    },
+    {
+      "id": "txn-2017-lizardi-cfo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2017-02-23",
+      "title": "Rafael Lizardi 接替 Kevin March 出任 CFO（2017-02-01 生效）",
+      "summary": "FY2016 年报披露自 2017 年 2 月 1 日起 Rafael R. Lizardi 接替 Kevin P. March 出任 CFO，并于 3 月 1 日兼任首席会计官（CAO），开启长达九年半的 CFO 任期。",
+      "quote": "Effective February 1, 2017, Mr. Lizardi succeeded Mr. March as chief financial officer. Mr. Lizardi will assume the responsibilities of chief accounting officer effective March 1, 2017",
+      "impact": "延续德州仪器透明、可预测的资本配置披露框架与资产负债表纪律，主导后续六年 300mm CapEx 扩产周期融资。",
+      "source": {
+        "doc": "FY2016 Form 10-K",
+        "ref": "id 0001564590-17-002142"
+      },
+      "citations": [
+        {
+          "label": "FY2016 10-K（Rafael Lizardi 于 2017-02-01 接任 CFO）",
+          "short_label": "FY2016 10-K",
+          "announcement_id": "0001564590-17-002142",
+          "start": "Effective February 1, 2017, Mr. Lizardi succeeded Mr. March as chief financial officer.",
+          "end": "effective March 1, 2017",
+          "distance": 63
+        }
+      ]
+    },
+    {
+      "id": "txn-2018-crutcher-ceo-appoint",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2018-01-22",
+      "title": "任命 Brian Crutcher 为总裁兼 CEO（2018-06-01 生效）",
+      "summary": "董事会任命 Brian T. Crutcher 自 2018 年 6 月 1 日起接替 Richard K. Templeton 担任总裁兼 CEO，Templeton 保留董事长职务。",
+      "quote": "Board of Directors appointed Brian T. Crutcher to the position of President and Chief Executive Officer succeeding Richard K. Templeton. The appointment and transition will be effective June 1, 2018.",
+      "impact": "德州仪器首次尝试向内部新生代接班人交棒（但六周后即发生突发辞职事件）。",
+      "source": {
+        "doc": "2018-01-22 Form 8-K",
+        "ref": "id 0001564590-18-000680"
+      },
+      "citations": [
+        {
+          "label": "2018-01-22 8-K（任命 Brian Crutcher 为 CEO，6 月 1 日生效）",
+          "short_label": "2018-01 8-K",
+          "announcement_id": "0001564590-18-000680",
+          "start": "appointed Brian T. Crutcher to the position of President and Chief Executive Officer",
+          "end": "effective June 1, 2018.",
+          "distance": 62
+        }
+      ]
+    },
+    {
+      "id": "txn-2018-crutcher-resign",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2018-07-18",
+      "title": "CEO Brian Crutcher 履职仅 6 周辞职，Rich Templeton 重返 CEO（闭环）",
+      "summary": "2018 年 7 月 18 日董事会接受 Brian T. Crutcher 辞去总裁、CEO 及董事职务，并立即任命董事长 Richard K. Templeton 重返总裁兼 CEO 岗位以稳定战略执行。",
+      "quote": "accepted the resignation of Brian T. Crutcher as President and Chief Executive Officer and as a director of the Company, and appointed Richard K. Templeton, the Company’s Chairman, to serve as President and Chief Executive Officer",
+      "impact": "果断快速的治理纠偏机制避免公司陷入战略真空，Templeton 再度掌舵并启动 2020–2025 世纪级 300mm 扩产。",
+      "source": {
+        "doc": "2018-07-18 Form 8-K",
+        "ref": "id 0001193125-18-219973"
+      },
+      "citations": [
+        {
+          "label": "2018-07-18 8-K（接受 Crutcher 辞职，Templeton 重返 CEO）",
+          "short_label": "2018-07 8-K",
+          "announcement_id": "0001193125-18-219973",
+          "start": "accepted the resignation of Brian T. Crutcher as President and Chief Executive Officer",
+          "end": "appointed Richard K. Templeton, the Company’s Chairman",
+          "distance": 30
+        }
+      ]
+    },
+    {
+      "id": "txn-2022-rfab2-lfab-commit",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2022-02-04",
+      "ddl": "2023-06-30",
+      "resolved_date": "2023-02-03",
+      "title": "RFAB2 与犹他州 LFAB 两座 300mm 晶圆厂提前全面投产（超预期兑现）",
+      "summary": "FY2021 年报披露 RFAB2 预计 2022H2 投产、收购自美光的犹他州 Lehi 300mm 晶圆厂预计 2023 年初投产；FY2022 年报确认两座晶圆厂均已于 2022 年内启动生产，且 Sherman SM1/SM2 同步动工。",
+      "quote": "starting production in 300-mm wafer fabrication facility RFAB2 (Richardson, Texas); starting production in 300-mm wafer fabrication facility LFAB (Lehi, Utah); and starting construction on our next two 300-mm wafer fabrication facilities in Sherman, Texas, SM1 and SM2.",
+      "impact": "LFAB 较“2023 年初”指引提前投产，叠加 SM1/SM2 动工，确立未来 15 年美国本土 300mm 自主可控产能底座。",
+      "source": {
+        "doc": "FY2021 / FY2022 Form 10-K",
+        "ref": "id 0000097476-23-000007"
+      },
+      "citations": [
+        {
+          "label": "FY2021 10-K（RFAB2 拟 2022H2 投产、LFAB 拟 2023 初投产）",
+          "short_label": "FY2021 10-K",
+          "announcement_id": "0000097476-22-000009",
+          "start": "continuing construction of RFAB2 (Richardson, Texas)",
+          "end": "expected to begin production in early 2023;",
+          "distance": 205
+        },
+        {
+          "label": "FY2022 10-K（RFAB2 与 LFAB 均已在 2022 年内启动生产）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000097476-23-000007",
+          "start": "starting production in 300-mm wafer fabrication facility RFAB2",
+          "end": "starting construction on our next two 300-mm wafer fabrication facilities in Sherman, Texas, SM1 and SM2.",
+          "distance": 90
+        }
+      ]
+    },
+    {
+      "id": "txn-2022-buyback-15b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2022-10-26",
+      "title": "宣布季度股息上调 8% 并新增 $15B 股票回购授权",
+      "summary": "Q3 2022 季报确认，2022 年 9 月公司宣布股息提高 8%，同时追加 150 亿美元无到期日股票回购授权；截至 2022-09-30 手握现金及短期投资 $9.09B。",
+      "quote": "In September 2022, we announced we would increase our dividend rate by 8% and also increased our share repurchase authorizations by $15 billion.",
+      "impact": "在行业景气见顶与高 CapEx 投入启动前夜锁定长期弹性回购工具，奠定低谷护盘与牛市增厚每股收益的资本框架。",
+      "source": {
+        "doc": "Q3 2022 Form 10-Q",
+        "ref": "id 0000097476-22-000048"
+      },
+      "citations": [
+        {
+          "label": "Q3 2022 10-Q（2022-09 上调股息 8% 并新增 $15B 回购授权）",
+          "short_label": "2022Q3 10-Q",
+          "announcement_id": "0000097476-22-000048",
+          "start": "In September 2022, we announced we would increase our dividend rate by 8%",
+          "end": "repurchase authorizations by $15 billion.",
+          "distance": 24
+        }
+      ]
+    },
+    {
+      "id": "txn-2023-haviv-ilan-ceo",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2023-01-20",
+      "title": "任命 Haviv Ilan 为总裁兼 CEO（2023-04-01 生效）接替 Rich Templeton",
+      "summary": "2023 年 1 月 20 日董事会宣布任命 COO Haviv Ilan 自 2023 年 4 月 1 日起接任总裁兼 CEO，Templeton 继续担任董事长保障平稳过渡。",
+      "quote": "Board of Directors appointed Haviv Ilan to the position of President and Chief Executive Officer succeeding Richard K. Templeton. The appointment and transition will be effective April 1, 2023.",
+      "impact": "顺利完成“后 Templeton 时代”核心接班，新任 CEO 坚定推进 300mm 扩产与 CHIPS Act 落地，并主导后续收购 Silicon Labs。",
+      "source": {
+        "doc": "2023-01-20 Form 8-K",
+        "ref": "id 0001193125-23-011991"
+      },
+      "citations": [
+        {
+          "label": "2023-01-20 8-K（任命 Haviv Ilan 为总裁兼 CEO，2023-04-01 生效）",
+          "short_label": "2023-01 8-K",
+          "announcement_id": "0001193125-23-011991",
+          "start": "appointed Haviv Ilan to the position of President and Chief Executive Officer",
+          "end": "effective April 1, 2023.",
+          "distance": 62
+        }
+      ]
+    },
+    {
+      "id": "txn-2023-fy2022-peak",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2023-02-03",
+      "title": "FY2022 营收触及 $20.03B 周期高点，FCF $5.92B（29.6% 利润率）",
+      "summary": "受益于疫后工业/汽车缺芯景气高点，FY2022 营收达 $20,028M（其中 Analog $15,359M、Embedded $3,261M），经营现金流 $8,720M，资本开支 $2,797M，非 GAAP FCF 达 $5,923M。",
+      "quote": "Free cash flow (non-GAAP) | $5,923",
+      "impact": "构成 2023–2024 半导体大去库周期的比较高基数，此纪录直至 2026 Q3 TTM（$20.77B）才被正式突破。",
+      "source": {
+        "doc": "FY2022 Form 10-K",
+        "ref": "id 0000097476-23-000007"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（营收 $20,028M、CapEx $2,797M、FCF $5,923M）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000097476-23-000007",
+          "start": "Cash flow from operations (GAAP)",
+          "end": "Free cash flow as a percentage of revenue (non-GAAP)",
+          "distance": 160
+        }
+      ]
+    },
+    {
+      "id": "txn-2024-fy2023-capex-peak",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2024-02-02",
+      "title": "FY2023 周期下行叠加 CapEx 见顶 $5.07B，FCF 降至谷底 $1.35B（7.7%）",
+      "summary": "工业与汽车客户开启去库存，FY2023 营收同比回落 13% 至 $17,519M；同时逆周期资本开支攀升至峰值 $5,071M，导致非 GAAP FCF 骤降至 $1,349M（FCF 利润率 7.7%）。",
+      "quote": "Capital expenditures | (5,071) | (2,797) | Free cash flow (non-GAAP) | $1,349 | $5,923 | Revenue | $17,519",
+      "impact": "引发市场对 TI 长期自由现金流与资本配置纪律的激烈争论（及激进投资者施压），为 2026 年现金流反转埋下伏笔。",
+      "source": {
+        "doc": "FY2023 Form 10-K",
+        "ref": "id 0000097476-24-000007"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（营收 $17,519M、CapEx $5,071M、FCF 谷底 $1,349M）",
+          "short_label": "FY2023 10-K",
+          "announcement_id": "0000097476-24-000007",
+          "start": "Capital expenditures (5,071)",
+          "end": "Revenue $17,519",
+          "distance": 41
+        }
+      ]
+    },
+    {
+      "id": "txn-2025-fy2024-rev-trough",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2025-02-14",
+      "title": "FY2024 营收筑底 $15.64B（较峰值 -22%），CapEx 仍高达 $4.82B",
+      "summary": "FY2024 营收进一步下滑至 $15,641M（Analog $12,161M、Embedded $2,533M），CapEx 达 $4,820M；计入 $588M CHIPS Act ITC 税务抵减后，FCF 为 $1,498M（利润率 9.6%）。",
+      "quote": "Capital expenditures | (4,820) | (5,071) | Free cash flow (non-GAAP) | $1,498 | $1,349 | Revenue | $15,641",
+      "impact": "明确本轮工业/汽车模拟半导体周期营收最低谷，同时完成六年扩产周期最沉重的资本开支阶段。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0000097476-25-000007"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（营收筑底 $15,641M、CapEx $4,820M、FCF $1,498M）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000097476-25-000007",
+          "start": "Capital expenditures (4,820)",
+          "end": "Revenue $15,641",
+          "distance": 41
+        }
+      ]
+    },
+    {
+      "id": "txn-2025-chips-act-award",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "date": "2025-02-14",
+      "title": "签署美国 CHIPS Act 协议，获最高 $1.6B 直接拨款及至 2034 年 ITC 抵免",
+      "summary": "FY2024 年报确认已与美国商务部达成协议，为德州 Sherman 与犹他州 Lehi 三座大型 300mm 晶圆厂获取最高 16 亿美元里程碑直接资助，并在 2034 年前持续享受合格制造投资税收抵免（ITC，2026 年后投产资产提升至 35%）。",
+      "quote": "We have also entered into an agreement with the U.S. Department of Commerce to receive direct funding of up to $1.6 billion for our three large-scale 300mm wafer fabs currently under construction in Sherman, Texas, and Lehi, Utah.",
+      "impact": "显著降低本土 300mm 晶圆厂净建造成本并压缩折旧负担，截至 FY2025 末已冲减制造资产账面价值 $4.51B。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0000097476-25-000007"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（商务部最高 $1.6B 直接拨款协议与 2034 ITC 窗口）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000097476-25-000007",
+          "start": "entered into an agreement with the U.S. Department of Commerce to receive direct funding",
+          "end": "Sherman, Texas, and Lehi, Utah.",
+          "distance": 81
+        }
+      ]
+    },
+    {
+      "id": "txn-2025-sm1-production-met",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2023-02-03",
+      "ddl": "2025-12-31",
+      "resolved_date": "2026-02-06",
+      "title": "德州 Sherman SM1 300mm 晶圆厂如期启动认证与爬坡（按期兑现）",
+      "summary": "FY2022 年报承诺 Sherman 首座 300mm 晶圆厂 SM1 于 2025 年启动生产；FY2025 年报确认 Richardson、Sherman 与 Lehi 三地新建 300mm 晶圆厂均已进入认证及产能爬坡阶段。",
+      "quote": "We continued qualifying and ramping production at our newest 300mm wafer fabs in Richardson and Sherman, Texas, and Lehi, Utah.",
+      "impact": "如期解锁北美超大规模 300mm 自有产能，支撑老旧 150mm 产线退出及外部代工订单回流自有晶圆厂。",
+      "source": {
+        "doc": "FY2022 / FY2025 Form 10-K",
+        "ref": "id 0000097476-26-000059"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（承诺 SM1 预计 2025 年启动生产）",
+          "short_label": "FY2022 10-K",
+          "announcement_id": "0000097476-23-000007",
+          "start": "SM1 production is expected to begin in 2025.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 10-K（Richardson/Sherman/Lehi 三地新厂认证与量产爬坡）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000097476-26-000059",
+          "start": "continued qualifying and ramping production at our newest 300mm wafer fabs",
+          "end": "Sherman, Texas, and Lehi, Utah.",
+          "distance": 15
+        }
+      ]
+    },
+    {
+      "id": "txn-2025-150mm-closure-restruct",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "date": "2025-10-23",
+      "title": "关闭剩余两座超 50 年老旧 150mm 晶圆厂，FY2025 重组费用 $117M",
+      "summary": "2025 年 Q3 启动关闭 Sherman 与 Dallas 两座历史超 50 年的 150mm 晶圆厂（Q3 计提 $85M 重组费，FY2025 全年 Restructuring charges/other 合计 $117M，含定制 ASIC 商誉减值），产能迁移至 300mm 晶圆厂。",
+      "quote": "including the planned closures of our two remaining factories with 150mm production, as well as a non-cash goodwill impairment related to our custom ASIC products.",
+      "impact": "彻底出清低效率遗留产能，长期结构性抬升模拟与嵌入式业务毛利率中枢。",
+      "source": {
+        "doc": "Q3 2025 10-Q / FY2025 10-K",
+        "ref": "id 0000097476-26-000059"
+      },
+      "citations": [
+        {
+          "label": "Q3 2025 10-Q（关闭两座剩余 150mm 工厂，计提重组费用）",
+          "short_label": "2025Q3 10-Q",
+          "announcement_id": "0000097476-25-000060",
+          "start": "closures of our two remaining factories with 150mm production.",
+          "end": "segment reporting purposes.",
+          "distance": 88
+        },
+        {
+          "label": "FY2025 10-K（全年重组及其他费用 $117M 含 150mm 关闭与 ASIC 减值）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000097476-26-000059",
+          "start": "Restructuring charges/other was $117 million due to efforts to drive operational efficiencies",
+          "end": "custom ASIC products.",
+          "distance": 150
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-templeton-retire-chair",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2026-03-04",
+      "title": "Richard Templeton 卸任董事长及董事，Haviv Ilan 兼任董事长与 CEO",
+      "summary": "2026 年委托书披露 Richard Templeton 于 2025 年 12 月 31 日正式退休并卸任董事长及董事席位，董事会任命总裁兼 CEO Haviv Ilan 兼任董事长。",
+      "quote": "Effective December 31, 2025, Mr. Richard Templeton retired from his role as chairman and as a member of the board. The board appointed Mr. Ilan, the company’s president and chief executive officer, to serve as chair.",
+      "impact": "长达二十余年的 Templeton 时代正式圆满落幕，Haviv Ilan 全面执掌董事会与经营层。",
+      "source": {
+        "doc": "2026 DEF 14A",
+        "ref": "id 0000097476-26-000078"
+      },
+      "citations": [
+        {
+          "label": "2026 DEF 14A（Templeton 2025-12-31 退休，Ilan 兼任董事长）",
+          "short_label": "2026 DEF 14A",
+          "announcement_id": "0000097476-26-000078",
+          "start": "Effective December 31, 2025, Mr. Richard Templeton retired from his role as chairman",
+          "end": "to serve as chair.",
+          "distance": 94
+        }
+      ]
+    },
+    {
+      "id": "txn-2027h1-silicon-labs-close",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-02-04",
+      "ddl": "2027-06-30",
+      "title": "全现金收购 Silicon Labs（每股 $231 / EV 约 $7.5B），预计 2027H1 交割",
+      "summary": "2026 年 2 月 4 日宣布达成最终协议，以每股 $231.00 全现金收购无线连接芯片龙头 Silicon Labs（总企业价值约 $7.5B），配套 $5B 延迟提取定期贷款授信额度，预计 2027 年上半年完成监管审批与交割；9M 2026 已发生相关并购费用 $41M。",
+      "quote": "entered into a definitive agreement to acquire Silicon Labs for $231.00 per share in an all-cash transaction, representing a total enterprise value of approximately $7.5 billion... expected in the first half of 2027",
+      "impact": "自 2011 年收购国家半导体（$6.5B）以来最大规模并购！若顺利交割，将大幅强化 TI 在低功耗无线 IoT/嵌入式连接领域的组合并导入 300mm 自有产线。",
+      "source": {
+        "doc": "2026-02-04 Form 8-K / Q3 2026 10-Q",
+        "ref": "id 0000097476-26-000169"
+      },
+      "citations": [
+        {
+          "label": "2026-02-04 8-K（联合新闻稿宣布收购 Silicon Labs 最终协议）",
+          "short_label": "2026-02 8-K",
+          "announcement_id": "0001193125-26-036727",
+          "start": "definitive agreement under which Texas Instruments will acquire Silicon Labs",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q（每股 $231 / $7.5B EV、$5B 贷款、预计 2027H1 交割）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0000097476-26-000169",
+          "start": "9. Supplemental financial information Acquisition of Silicon Labs As announced on February 4, 2026",
+          "end": "expected in the first half of 2027",
+          "distance": 305
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-china-trade-risk",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "date": "2026-02-06",
+      "title": "披露中国营收敞口（终端总部 20% / 发货目的地 50%）与关税/管制风险",
+      "summary": "FY2025 年报披露：总部在中国的终端客户约占营收 20%，而产品实际发货至中国的比例约占营收 50%；同时警示地缘政治摩擦、特定产品关税及进出口管制等政策风险可能冲击运营及供应链。",
+      "quote": "Revenue from end customers headquartered in China represented about 20% of our revenue in 2025, while revenue from products shipped into China represented about 50% of our revenue in 2025.",
+      "impact": "中美贸易关税及本土模拟替代是德州仪器估值面临的核心外部折价因子，亦凸显“美国本土 300mm 产能+全球多地封装”双向布局的必要性。",
+      "source": {
+        "doc": "FY2025 Form 10-K",
+        "ref": "id 0000097476-26-000059"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（中国终端客户 20% / 发货目的地 50%）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000097476-26-000059",
+          "start": "Revenue from end customers headquartered in China represented about 20%",
+          "end": "shipped into China represented about 50% of our revenue in 2025.",
+          "distance": 43
+        },
+        {
+          "label": "FY2025 10-K（地缘政治、关税与进出口管制风险提示）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000097476-26-000059",
+          "start": "geopolitical tensions and administrative measures that affect global trade",
+          "end": "import or export restrictions, trade embargoes and sanctions",
+          "distance": 104
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-capex-taper-ddl",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-02-06",
+      "ddl": "2026-12-31",
+      "title": "2026 全年 CapEx 收敛至 $2B–$3B，结束六年 $24B 高投资周期",
+      "summary": "FY2025 年报及 Q3 2026 季报均重申 2026 年资本开支指引为 20–30 亿美元（此前六年累计投入约 $24B）。截至 9M 2026 实际支出仅 $1.65B（同比降 54%），全年达标确定性极高。",
+      "quote": "We are nearing the end of our six-year elevated capital expenditures cycle, and consistent with our capital management strategy, we are expecting to spend about $2 billion to $3 billion in 2026.",
+      "impact": "资本开支拐点是 2026 年 TI 自由现金流大幅反转的核心驱动力，后续 CapEx 将弹性挂钩营收增长预期。",
+      "source": {
+        "doc": "FY2025 Form 10-K / Q3 2026 10-Q",
+        "ref": "id 0000097476-26-000059"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（六年高 CapEx 周期近尾声，2026 指引 $2B–$3B）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0000097476-26-000059",
+          "start": "nearing the end of our six-year elevated capital expenditures cycle",
+          "end": "about $2 billion to $3 billion in 2026.",
+          "distance": 68
+        },
+        {
+          "label": "Q3 2026 10-Q（重申 2026 全年 CapEx $2B–$3B 指引）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0000097476-26-000169",
+          "start": "expect between $2 billion to $3 billion of capital expenditures in 2026.",
+          "end": "dependent on revenue and growth expectations.",
+          "distance": 36
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-cfo-knecht-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "date": "2026-06-02",
+      "title": "任命 Julie Knecht 接任 CFO（2026-08-01 生效），Lizardi 服务 25 年退休",
+      "summary": "2026 年 5 月 27 日董事会任命 Julie Knecht 为高级副总裁兼 CFO（兼任首席会计官），自 2026 年 8 月 1 日起生效，接替在 TI 服务 25 年后退休的 Rafael Lizardi（无任何会计或内控分歧）。",
+      "quote": "On May 27, 2026, the Board appointed Julie Knecht to become senior vice president and Chief Financial Officer (Chief Accounting Officer) of Texas Instruments Incorporated (the “Company”) effective August 1, 2026. Ms. Knecht will succeed Rafael Lizardi, who will retire after 25 years with the Company.",
+      "impact": "完成 CFO 职务平稳闭环交棒，新任 CFO 将主导 Silicon Labs $7.5B 收购融资整合与后扩产时代资本回报。",
+      "source": {
+        "doc": "2026-06-02 Form 8-K",
+        "ref": "id 0000950103-26-008325"
+      },
+      "citations": [
+        {
+          "label": "2026-06-02 8-K（Julie Knecht 于 2026-08-01 接任 CFO，Lizardi 退休）",
+          "short_label": "2026-06 8-K",
+          "announcement_id": "0000950103-26-008325",
+          "start": "appointed Julie Knecht to become senior vice president and Chief Financial Officer",
+          "end": "retire after 25 years with the Company.",
+          "distance": 131
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-dividend-23yrs",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-09-17",
+      "title": "季度股息上调 7% 至每股 $1.52，连续第 23 年提高股息",
+      "summary": "2026 年 9 月 17 日宣布计划将季度现金股息提升 7% 至每股 $1.52（年化 $6.08），实现连续 23 年股息增长；FY2025 末仍留有 $18.79B 无到期日回购授权。",
+      "quote": "In September 2026, we announced we would increase our quarterly cash dividend by 7% to $1.52 per share, marking 23 consecutive years of dividend increases.",
+      "impact": "增幅由 2025 年的 4% 提速至 7%，直接彰显管理层对 2026 自由现金流大幅修复与长期盈利能力的强信心。",
+      "source": {
+        "doc": "2026-09-17 8-K / Q3 2026 10-Q",
+        "ref": "id 0000950103-26-014118"
+      },
+      "citations": [
+        {
+          "label": "2026-09-17 8-K（宣布季度股息上调公告）",
+          "short_label": "2026-09 8-K",
+          "announcement_id": "0000950103-26-014118",
+          "start": "regarding a planned dividend increase",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q（股息上调 7% 至 $1.52，连续 23 年增长）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0000097476-26-000169",
+          "start": "increase our quarterly cash dividend by 7% to $1.52 per share",
+          "end": "23 consecutive years of dividend increases.",
+          "distance": 8
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-q3-ttm-breakout-fcf",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "date": "2026-10-23",
+      "title": "2026 Q3 营收破 $6.06B（+28% YoY），TTM FCF 暴增 249% 至 $8.42B（40.6%）",
+      "summary": "2026 Q3 单季营收 $6,055M（Analog $4,911M、Embedded $858M），9M 2026 营收 $16,343M（+23% YoY）；TTM 营收达 $20,766M 超越 FY2022 历史峰值（$20,028M）。受益于 CapEx 锐减及 CHIPS Act 现金收款 $1,104M，TTM 非 GAAP FCF 飙升至 $8,422M（+249% YoY，利润率 40.6%）。",
+      "quote": "Free cash flow (non-GAAP) | $8,422 | $2,415 | 249% | Revenue | $20,766 | $17,266 | Free cash flow as a percentage of revenue (non-GAAP) | 40.6% | 14.0%",
+      "impact": "六年逆周期重资产投入正式迎来“业绩复苏 + 折旧杠杆 + CapEx 骤降 + 补贴兑现”四重戴维斯共振，自由现金流盈利机器强势回归。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0000097476-26-000169"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（TTM 营收 $20,766M、CFO $9,896M、FCF $8,422M / 40.6%）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0000097476-26-000169",
+          "start": "Cash flow from operations (GAAP) * $9,896",
+          "end": "Free cash flow as a percentage of revenue (non-GAAP) 40.6%",
+          "distance": 199
+        }
+      ]
+    },
+    {
+      "id": "txn-2026-2b-senior-notes",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-11-09",
+      "title": "完成 $2.0B 四档优先票据发行（2028/2031/2033/2036，利率 5.00%–5.75%）",
+      "summary": "2026 年 11 月 9 日完成发行合计 20 亿美元优先票据（各 $500M：2028 年 5.000%、2031 年 5.350%、2033 年 5.500%、2036 年 5.750%），在 2026-09 偿还 $500M 到期债务后进一步优化债务期限结构并为潜在收购预备资金。",
+      "quote": "consummated the issuance and sale of $500,000,000 aggregate principal amount of its 5.000% Notes due 2028... 5.350% Notes due 2031... 5.500% Notes due 2033... 5.750% Notes due 2036",
+      "impact": "结合截至 Q3 2026 末 $8.14B 账面总现金及 $5B 收购备付定期贷款，为 Silicon Labs $7.5B 全现金收购与 2027 年 $1.15B 到期债券兑付提供充足安全垫。",
+      "source": {
+        "doc": "2026-11-09 Form 8-K",
+        "ref": "id 0001193125-26-453606"
+      },
+      "citations": [
+        {
+          "label": "2026-11-09 8-K（发行 $2.0B 优先票据，四档利率 5.00%–5.75%）",
+          "short_label": "2026-11 8-K",
+          "announcement_id": "0001193125-26-453606",
+          "start": "consummated the issuance and sale of $500,000,000 aggregate principal amount",
+          "end": "5.750% Notes due 2036",
+          "distance": 236
+        }
+      ]
+    },
+    {
+      "id": "txn-2034-chips-act-pending",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-02-14",
+      "ddl": "2034",
+      "title": "CHIPS Act 剩余约 $970M 直接拨款里程碑兑付及 35% ITC 税收抵免（至 2034）",
+      "summary": "截至 Q3 2026，最高 $1.6B 的 CHIPS Act 直接拨款已收到 $630M，仍余约 $970M 需按 Sherman 与 Lehi 三座 300mm 晶圆厂建设/产能里程碑分批兑现；2026 年起投产的合格资产还可享 35% 投资税收抵免（ITC 适用窗口至 2034 年）。",
+      "quote": "This includes the 35% ITC on qualifying manufacturing investments as well as direct funding of up to $1.6 billion, of which we have received $630 million, for our three large-scale 300mm wafer fabs located in Sherman, Texas, and Lehi, Utah.",
+      "impact": "未来数年的确定性非稀释现金流入来源；若未能履约里程碑或触发 clawback 条款，则存在拨款收回风险。",
+      "source": {
+        "doc": "Q3 2026 10-Q / FY2024 10-K",
+        "ref": "id 0000097476-26-000169"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（35% ITC + 上限 $1.6B 直接拨款已收 $630M）",
+          "short_label": "2026Q3 10-Q",
+          "announcement_id": "0000097476-26-000169",
+          "start": "includes the 35% ITC on qualifying manufacturing investments",
+          "end": "of which we have received $630 million",
+          "distance": 39
+        },
+        {
+          "label": "FY2024 10-K（ITC 合格制造投资适用至 2034 年）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0000097476-25-000007",
+          "start": "qualifying manufacturing investments through 2034.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}

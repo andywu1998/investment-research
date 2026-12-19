@@ -1,0 +1,18 @@
+{
+  "name_zh": "德州仪器",
+  "name_hans": "德州仪器",
+  "name_en": "TEXAS INSTRUMENTS INC",
+  "code": "TXN",
+  "exchange": "NASDAQ",
+  "sec_cik": "0000097476",
+  "industry": "模拟芯片与嵌入式处理器 / 汽车与工业半导体",
+  "website": "https://www.ti.com",
+  "ir_page": "https://www.ti.com",
+  "notes": "美股（TXN.US / NASDAQ）。SEC EDGAR CIK=0000097476。默认收录 1994-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "德州仪器",
+    "TXN",
+    "TXN.US",
+    "TEXAS INSTRUMENTS INC"
+  ]
+}
