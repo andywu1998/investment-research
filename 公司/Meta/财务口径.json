@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2023": 1349.02,
+    "FY2024": 1645.01,
+    "FY2025": 2009.66,
+    "9M 2025": 1410.73,
+    "9M 2026": 1817.12
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 200966,
+      "accession_number": "0001628280-26-003942",
+      "where": "FY2025 Form 10-K (Ended Dec 31, 2025) · p.89 Consolidated Statements of Income"
+    },
+    "FY2024": {
+      "value_million_usd": 164501,
+      "accession_number": "0001628280-26-003942",
+      "where": "FY2025 Form 10-K · p.89 Consolidated Statements of Income (comparative)"
+    },
+    "FY2023": {
+      "value_million_usd": 134902,
+      "accession_number": "0001628280-26-003942",
+      "where": "FY2025 Form 10-K · p.89 Consolidated Statements of Income (comparative)"
+    },
+    "9M 2026": {
+      "value_million_usd": 181712,
+      "accession_number": "0001628280-26-066773",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 30, 2026) · p.7 Condensed Consolidated Statements of Income"
+    },
+    "9M 2025": {
+      "value_million_usd": 141073,
+      "accession_number": "0001628280-26-066773",
+      "where": "Q3 2026 Form 10-Q · p.7 Condensed Consolidated Statements of Income (comparative)"
+    }
+  },
+  "comparability": "Meta Platforms, Inc.（META.US / NASDAQ）按自然年采用美国公认会计准则（US GAAP）以美元报告、美元计价，无需汇率换算。按两大分部拆分：1）Family of Apps（FoA：Facebook/Instagram/Messenger/WhatsApp 等）贡献绝大部分收入与全部营业利润：FY2023 营收 1,330.06 亿/营业利润 628.71 亿；FY2024 营收 1,623.55 亿/营业利润 871.09 亿；FY2025 营收 1,987.59 亿/营业利润 1,024.69 亿；9M 2025 营收 1,398.21 亿/营业利润 717.02 亿；9M 2026 营收 1,804.36 亿/营业利润 674.10 亿（单位：亿美元，下同）。2）Reality Labs（RL：VR/AR 硬件、软件与内容）持续大幅亏损：FY2023 营收 18.96 亿/营业亏损 161.20 亿；FY2024 营收 21.46 亿/营业亏损 177.29 亿；FY2025 营收 22.07 亿/营业亏损 191.93 亿；9M 2025 营收 12.52 亿/营业亏损 131.71 亿；9M 2026 营收 12.76 亿/营业亏损 127.75 亿。重大可比性事项：（a）AI 资本开支激增：含融资租赁本金偿还的 CapEx 由 FY2023 281.03 亿、FY2024 392.25 亿跃升至 FY2025 722.15 亿、9M 2026 858.24 亿，FY2026 全年指引已上调至 1,350–1,450 亿美元；截至 2026-09-30 尚有约 3,557.3 亿美元未起租租赁承诺及 4,545.2 亿美元不可撤销合同承诺。（b）一次性税负与诉讼费用扰动净利润：FY2025 净利润（604.58 亿美元）低于 FY2024（623.60 亿美元）主要因 Q3 2025 受美国《大而美法案》（OBBBA）影响确认 159.3 亿美元一次性所得税费用；9M 2026 营业利润（546.35 亿美元）同比下降主要因 Q3 2026 确认 98.9 亿美元（9M 2026 合计 118.9 亿美元）2026 年 8 月多州总检察长青少年心理健康和解相关费用及 AI 基础设施/云服务/第三方 Token 成本上升。"
+}

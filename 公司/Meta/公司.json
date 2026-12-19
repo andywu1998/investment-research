@@ -1,0 +1,18 @@
+{
+  "name_zh": "Meta",
+  "name_hans": "Meta",
+  "name_en": "Meta Platforms, Inc.",
+  "code": "META",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001326801",
+  "industry": "全球社交平台与数字广告 / AI 大模型（Llama）/ XR 与智能硬件",
+  "website": "https://about.meta.com",
+  "ir_page": "https://about.meta.com",
+  "notes": "美股（META.US / NASDAQ）。SEC EDGAR CIK=0001326801。默认收录 2011-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "Meta",
+    "META",
+    "META.US",
+    "Meta Platforms, Inc."
+  ]
+}

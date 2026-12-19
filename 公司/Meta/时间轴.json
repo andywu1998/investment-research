@@ -1,0 +1,1015 @@
+{
+  "company": {
+    "name": "Meta",
+    "code": "META.US",
+    "exchange": "NASDAQ",
+    "industry": "全球社交平台与数字广告 / AI 大模型（Llama）/ XR 与智能硬件"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "meta-2012-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2012-05-18",
+      "title": "完成纳斯达克 IPO 上市，双层股权奠定扎克伯格绝对控制权",
+      "summary": "Facebook（现 Meta）于 2012 年 5 月完成 IPO，发行价 38.00 美元/股，证券代码 FB，公司净募资 68 亿美元。双层股权架构（B 类股每股 10 票 vs A 类股每股 1 票）使创始人扎克伯格以少数经济权益持续掌握超 61% 总投票权（2026 DEF 14A）。",
+      "quote": "shares of our Class A common stock were sold in our IPO in May 2012 at a price of $38.00 per share... $6.8 billion of net proceeds from our IPO, which was completed in May 2012",
+      "impact": "双层投票权为 Meta 后续逆周期押注移动端、并购 WhatsApp、豪赌元宇宙与 AI 基建提供了高度战略定力，也埋下了 C 类股股东治理诉讼的长期隐患。",
+      "source": {
+        "doc": "FY2012 Form 10-K / 2026 DEF 14A",
+        "ref": "id 0001326801-13-000003"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（IPO 发行价 38.00 美元）",
+          "short_label": "FY12 10-K",
+          "announcement_id": "0001326801-13-000003",
+          "start": "sold in our IPO in May 2012 at a price of $38.00",
+          "end": "through December 31, 2012.",
+          "distance": 49
+        },
+        {
+          "label": "2026 DEF 14A（扎克伯格超 61% 投票权）",
+          "short_label": "2026委托书",
+          "announcement_id": "0001628280-26-025532",
+          "start": "control of more than 61% of the company’s total voting power",
+          "end": "14% of its economic interest.",
+          "distance": 18
+        }
+      ]
+    },
+    {
+      "id": "meta-2012-instagram",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2012-08",
+      "title": "收购移动端图片社交平台 Instagram（会计对价 5.21 亿美元）",
+      "summary": "2012 年 8 月完成收购 Instagram（含员工未归属激励外，公告口径会计对价 5.21 亿美元；市场熟知的约 10 亿美元含激励股权）。此举补齐移动端核心产品短板，成为公司日后最重要的增长与广告变现第二引擎。",
+      "quote": "In August 2012, we completed our acquisition of Instagram, Inc. (Instagram)... accounted for this transaction as a business acquisition for a total purchase price of $521 million.",
+      "impact": "科技史上回报率最高的并购之一，但亦直接成为 2020 年 FTC 反垄断诉讼要求拆分的核心标的之一。",
+      "source": {
+        "doc": "FY2012 Form 10-K",
+        "ref": "id 0001326801-13-000003"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（完成收购 Instagram 及 5.21 亿美元会计对价）",
+          "short_label": "FY12 10-K",
+          "announcement_id": "0001326801-13-000003",
+          "start": "In August 2012, we completed our acquisition of Instagram",
+          "end": "total purchase price of $521 million",
+          "distance": 268
+        }
+      ]
+    },
+    {
+      "id": "meta-2014-oculus-whatsapp",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2014-10-06",
+      "title": "交割 Oculus VR（7 月）与 WhatsApp（10 月），奠定未来十年业务版图",
+      "summary": "2014 年 7 月完成收购 Oculus VR（现金约 4 亿美元+2,300 万股 B 类股，会计公允对价 18.53 亿美元），切入 VR/AR 消费硬件；同年 2 月签约、10 月 6 日交割 WhatsApp（会计公允对价 171.93 亿美元，交易宣布时总估值约 190 亿美元），巩固全球即时通讯护城河。",
+      "quote": "in July 2014 we completed our acquisition of Oculus VR, Inc. (Oculus)... On October 6, 2014, Facebook, Inc. completed its previously announced acquisition of WhatsApp Inc.",
+      "impact": "WhatsApp 夯实全球通信网络效应（后成为 Business Messaging 增长点），Oculus 则演化为 Reality Labs（迄今累计投入超 700 亿美元但仍巨亏）。",
+      "source": {
+        "doc": "2014-02-19 / 2014-10-06 8-K & FY2014 10-K",
+        "ref": "id 0001326801-14-000037"
+      },
+      "citations": [
+        {
+          "label": "2014-02-19 8-K（签署 WhatsApp 合并协议）",
+          "short_label": "签约8-K",
+          "announcement_id": "0001326801-14-000010",
+          "start": "entered into an Agreement and Plan of Merger and Reorganization",
+          "end": "WhatsApp Inc.",
+          "distance": 250
+        },
+        {
+          "label": "2014-10-06 8-K（完成 WhatsApp 交割）",
+          "short_label": "交割8-K",
+          "announcement_id": "0001326801-14-000037",
+          "start": "completed its previously announced acquisition of WhatsApp Inc.",
+          "end": "Merger Agreement",
+          "distance": 112
+        },
+        {
+          "label": "FY2014 10-K（Oculus 7 月交割及两项公允对价）",
+          "short_label": "FY14 10-K",
+          "announcement_id": "0001326801-15-000006",
+          "start": "in July 2014 we completed our acquisition of Oculus VR, Inc.",
+          "end": "in October 2014, we acquired WhatsApp",
+          "distance": 235
+        }
+      ]
+    },
+    {
+      "id": "meta-2016-class-c-proposal",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2016-04-27",
+      "ddl": "2017-09-21",
+      "title": "首次推动无投票权 C 类股重组方案（遭股东诉讼后于 2017-09 放弃）",
+      "summary": "2016 年 4 月董事会提出「1 送 2」无投票权 C 类股重组方案并在 6 月股东大会通过，旨在允许扎克伯格减持套现公益同时不丧失控制权。遭机构股东在特拉华州衡平法院起诉后，公司于 2017 年 9 月 21 日宣布正式放弃该重组计划。",
+      "quote": "agreed to abandon the reclassification of the Company’s common stock... will not proceed with the dividend of Class C capital stock",
+      "impact": "首次 C 类股尝试败北为 2026 年 10 月第二次 C 类股重组及特拉华诉讼提供了极直接的治理先例参考。",
+      "source": {
+        "doc": "2016-04-27 & 2017-09-22 Form 8-K",
+        "ref": "id 0001326801-17-000042"
+      },
+      "citations": [
+        {
+          "label": "2016-04-27 8-K（提出 C 类股重组议案）",
+          "short_label": "提出8-K",
+          "announcement_id": "0001326801-16-000060",
+          "start": "known as the Class C capital stock, and potentially issue two shares",
+          "end": "Class B common stock (the \"Reclassification Proposal\").",
+          "distance": 88
+        },
+        {
+          "label": "2017-09-22 8-K（放弃 C 类股重组）",
+          "short_label": "放弃8-K",
+          "announcement_id": "0001326801-17-000042",
+          "start": "agreed to abandon the reclassification of the Company’s common stock",
+          "end": "dividend of Class C capital stock",
+          "distance": 161
+        }
+      ]
+    },
+    {
+      "id": "meta-2019-ftc-5b",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2019-07-24",
+      "title": "剑桥分析事件后与 FTC 达成 50 亿美元隐私和解（2020-04 生效支付）",
+      "summary": "2019 年 7 月与美国联邦贸易委员会（FTC）达成创纪录的 50 亿美元民事罚款和解协议，并被迫接受长达 20 年的强化隐私合规监管令。和解令于 2020 年 4 月经联邦法院批准生效并完成支付。",
+      "quote": "The settlement requires us to pay a penalty of $5.0 billion, which is included in accrued expenses and other current liabilities on our consolidated balance sheets.",
+      "impact": "虽以现金罚金了结短期风波，但强化隐私合规令及后续 FTC 修改令诉求（2023 年）持续约束平台商业化与青少年保护边界。",
+      "source": {
+        "doc": "FY2019 Form 10-K / Q3 2026 10-Q",
+        "ref": "id 0001326801-20-000013"
+      },
+      "citations": [
+        {
+          "label": "FY2019 10-K（50 亿美元 FTC 和解计提）",
+          "short_label": "FY19 10-K",
+          "announcement_id": "0001326801-20-000013",
+          "start": "The settlement requires us to pay a penalty of $5.0 billion",
+          "end": "accrued expenses and other current liabilities",
+          "distance": 18
+        },
+        {
+          "label": "Q3 2026 10-Q（2020-04 生效并支付 50 亿）",
+          "short_label": "Q3 26 10-Q",
+          "announcement_id": "0001628280-26-066773",
+          "start": "required us to pay a penalty of $5.0 billion which was paid in April 2020",
+          "end": "modified consent order.",
+          "distance": 25
+        }
+      ]
+    },
+    {
+      "id": "meta-2020-ftc-antitrust-suit",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2020-12-09",
+      "title": "FTC 提起反垄断诉讼，要求分拆剥离 Instagram 与 WhatsApp",
+      "summary": "2020 年 12 月 9 日 FTC 向哥伦比亚特区联邦地方法院起诉，指控公司通过收购 Instagram（2012）与 WhatsApp（2014）维持社交垄断，寻求永久禁令及剥离/重建两大核心平台。历经 2021 年驳回后重诉、2024 年部分简易判决，最终在 2025 年 4–5 月进入庭审。",
+      "quote": "On December 9, 2020, the FTC filed a complaint against us in the U.S. District Court for the District of Columbia... including divestiture or reconstruction of Instagram and WhatsApp.",
+      "impact": "长达五年的分拆悬顶风险严重压制估值倍数，直至 2025 年 11 月一审胜诉方才阶段性出清（2026-01 FTC 已上诉，闭环跟踪见后续节点）。",
+      "source": {
+        "doc": "FY2020 Form 10-K",
+        "ref": "id 0001326801-21-000014"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（2020-12-09 FTC 起诉详情）",
+          "short_label": "FY20 10-K",
+          "announcement_id": "0001326801-21-000014",
+          "start": "On December 9, 2020, the FTC filed a complaint",
+          "end": "divestiture or reconstruction",
+          "distance": 1017
+        }
+      ]
+    },
+    {
+      "id": "meta-2021-rebrand-rl",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2021-10-28",
+      "title": "更名 Meta Platforms 并拆分 Reality Labs 分部（2022-06 代码改 META）",
+      "summary": "2021 年 10 月 28 日公司正式更名为 Meta Platforms, Inc.，押注元宇宙愿景，并自 FY2021 起将财报拆分为 Family of Apps（FoA）与 Reality Labs（RL）两大分部。FY2021 RL 营业亏损达 101.93 亿美元，随后公司股票代码于 2022 年 6 月 9 日由 FB 改为 META。",
+      "quote": "changed its corporate name to Meta Platforms, Inc., pursuant to an amended and restated certificate of incorporation filed with the Delaware Secretary of State on October 28, 2021",
+      "impact": "分部拆分首次让市场清晰看到 FoA 极高盈利能力与 RL 巨额烧钱之间的巨大反差，成为 2022 年估值崩塌与 2023 年资本纪律重塑的导火索。",
+      "source": {
+        "doc": "2021-10-28 / 2022-05-31 8-K & FY2021 10-K",
+        "ref": "id 0001326801-21-000071"
+      },
+      "citations": [
+        {
+          "label": "2021-10-28 8-K（正式更名 Meta Platforms）",
+          "short_label": "更名8-K",
+          "announcement_id": "0001326801-21-000071",
+          "start": "changed its corporate name to Meta Platforms, Inc.",
+          "end": "October 28, 2021",
+          "distance": 95
+        },
+        {
+          "label": "2022-05-31 8-K（股票代码改为 META）",
+          "short_label": "改代码8-K",
+          "announcement_id": "0001326801-22-000070",
+          "start": "under the new ticker symbol 'META'",
+          "end": "June 9, 2022.",
+          "distance": 19
+        },
+        {
+          "label": "FY2021 10-K（两大分部 FoA / RL 架构）",
+          "short_label": "FY21 10-K",
+          "announcement_id": "0001326801-22-000018",
+          "start": "Family of Apps (FoA) and Reality Labs (RL).",
+          "end": "advertising placements to marketers.",
+          "distance": 56
+        }
+      ]
+    },
+    {
+      "id": "meta-2022-sandberg-exit",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2022-06-01",
+      "title": "二号人物 Sheryl Sandberg 辞任 COO，2024-01 退出董事会",
+      "summary": "执掌商业化 14 年的首席运营官 Sheryl Sandberg 于 2022 年 5 月 28 日通报辞任 COO，由 Javier Olivan 接棒；2024 年 1 月 16 日 Sandberg 进一步通报不再参选 2024 年股东大会董事连任，完成彻底退场。同期 CTO Mike Schroepfer 亦于 2021-09 辞任并由 Andrew Bosworth 接棒。",
+      "quote": "On May 28, 2022, Sheryl Sandberg informed Meta Platforms, Inc. of her decision to resign from her position as Chief Operating Officer... On January 16, 2024, Sheryl Sandberg notified Meta Platforms, Inc. that she has decided not to stand for re-election",
+      "impact": "标志着 Meta 创始高管时代落幕，公司组织权进一步向扎克伯格及新一代技术/财务高管团队（Olivan、Susan Li、Bosworth）集中。",
+      "source": {
+        "doc": "2022-06-01 & 2024-01-18 Form 8-K",
+        "ref": "id 0001326801-22-000073"
+      },
+      "citations": [
+        {
+          "label": "2022-06-01 8-K（Sandberg 辞任 COO）",
+          "short_label": "辞COO",
+          "announcement_id": "0001326801-22-000073",
+          "start": "Sheryl Sandberg informed Meta Platforms, Inc.",
+          "end": "Chief Operating Officer of the Company",
+          "distance": 52
+        },
+        {
+          "label": "2024-01-18 8-K（Sandberg 不再连任董事）",
+          "short_label": "退董8-K",
+          "announcement_id": "0001326801-24-000003",
+          "start": "Sheryl Sandberg notified Meta Platforms, Inc.",
+          "end": "stand for re-election to the Company",
+          "distance": 36
+        }
+      ]
+    },
+    {
+      "id": "meta-2022-cfo-transition",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2022-07-28",
+      "title": "CFO 交接：David Wehner 转岗，Susan Li 自 2022-11-01 出任 CFO",
+      "summary": "担任 CFO 逾 8 年的 David Wehner 转任公司战略职务，董事会任命内部培养 14 年的财务副总裁 Susan Li 自 2022 年 11 月 1 日起出任首席财务官（当时仅 36 岁）。",
+      "quote": "Board of Directors expects to appoint Susan Li as the Company’s Chief Financial Officer, effective as of November 1, 2022.",
+      "impact": "Susan Li 上任即主导「效率之年」费用纪律、首次分红与史上最大规模债股融资（2025–2026），成为 AI 资本周期的核心掌舵人之一。",
+      "source": {
+        "doc": "2022-07-28 Form 8-K",
+        "ref": "id 0001326801-22-000085"
+      },
+      "citations": [
+        {
+          "label": "2022-07-28 8-K（任命 Susan Li 为新任 CFO）",
+          "short_label": "CFO交接",
+          "announcement_id": "0001326801-22-000085",
+          "start": "expects to appoint Susan Li as the Company’s Chief Financial Officer",
+          "end": "effective as of November 1, 2022.",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "meta-2022-first-notes",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-08-09",
+      "title": "上市十年首次公开发行高级无担保债券 100 亿美元",
+      "summary": "Meta 于 2022 年 8 月 9 日完成上市以来首次投资级债券发行，合计本金 100 亿美元（票面利率 3.50%–4.65%，到期日跨越 2027–2062 年），结束长期零有息债务历史。此后于 2023-05 再发 85 亿、2024-08 再发 105 亿美元。",
+      "quote": "On August 9, 2022, the Company entered into an indenture... pursuant to which the Company issued $2.75 billion aggregate principal amount",
+      "impact": "首次发债优化资本结构并确立低成本投资级融资渠道，为 2025–2026 年数百亿美元级 AI 发债融资铺平信用道路。",
+      "source": {
+        "doc": "2022-08-09 Form 8-K / Q3 2026 10-Q",
+        "ref": "id 0000950103-22-013830"
+      },
+      "citations": [
+        {
+          "label": "2022-08-09 8-K（首次发行高级无担保债券）",
+          "short_label": "首债8-K",
+          "announcement_id": "0000950103-22-013830",
+          "start": "On August 9, 2022, the Company entered into an indenture",
+          "end": "issued $2.75 billion aggregate principal amount",
+          "distance": 200
+        },
+        {
+          "label": "Q3 2026 10-Q（债务明细表确认 2022-08 债总额 100 亿）",
+          "short_label": "债务表",
+          "announcement_id": "0001628280-26-066773",
+          "start": "August 2022 Notes 2027 - 2062 3.50% - 4.65%",
+          "end": "$10,000 May 2023 Notes",
+          "distance": 18
+        }
+      ]
+    },
+    {
+      "id": "meta-2022-rev-decline-layoffs",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2022-11-09",
+      "title": "上市首次年度营收下滑（1,166.09 亿美元），启动首轮 1.1 万人裁员",
+      "summary": "受宏观逆风与 Apple iOS 隐私政策导致的广告定向受限影响，FY2022 营收同比下滑 1.1% 至 1,166.09 亿美元（2021 年 1,179.29 亿），营业利润暴跌 38% 至 289.44 亿美元。2022 年 11 月 9 日宣布上市以来首次大规模裁员约 11,000 人（占员工总数约 13%）。",
+      "quote": "announced today, which is anticipated to impact approximately 11,000 of our employees across our Family of Apps and Reality Labs segments.",
+      "impact": "这是 Meta 从「无节制扩张」转向「资本效率优先」的生死转折点，股价也在 2022 年末见底后开启史诗级反转。",
+      "source": {
+        "doc": "2022-11-09 8-K & FY2022 Form 10-K",
+        "ref": "id 0001326801-22-000116"
+      },
+      "citations": [
+        {
+          "label": "2022-11-09 8-K（裁员约 11,000 人）",
+          "short_label": "裁员8-K",
+          "announcement_id": "0001326801-22-000116",
+          "start": "impact approximately 11,000 of our employees",
+          "end": "Family of Apps and Reality Labs segments.",
+          "distance": 9
+        },
+        {
+          "label": "FY2022 10-K（广告定向受限致营收下滑）",
+          "short_label": "FY22 10-K",
+          "announcement_id": "0001326801-23-000013",
+          "start": "limitations on our ad targeting and measurement tools",
+          "end": "contributed to a decline in our revenue.",
+          "distance": 19
+        }
+      ]
+    },
+    {
+      "id": "meta-2023-efficiency-opex",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2023-03-14",
+      "ddl": "2023-12-31",
+      "original_ddl": "2023-12-31",
+      "title": "「效率之年」第二轮裁员 1 万人，2023 全年费用指引下调至 860–920 亿（兑现）",
+      "summary": "2023 年 3 月 14 日公司宣布「效率之年」第二轮重组计划，将 2023 年全年总费用指引自 890–950 亿美元下调至 860–920 亿美元（含 30–50 亿重组费用）。最终 FY2023 实际总成本与费用为 881.51 亿美元，营业利润同比大增 62% 至 467.51 亿美元，完美兑现承诺。",
+      "quote": "we expect our full-year 2023 total expenses to be in the range of $86-92 billion, lowered from $89-95 billion previously.",
+      "impact": "证明管理层具备极强的费用刹车与利润率修复执行力，重新赢得华尔街信任并奠定高估值基础。",
+      "source": {
+        "doc": "2023-03-14 8-K & FY2023 Form 10-K",
+        "ref": "id 0001326801-23-000035"
+      },
+      "citations": [
+        {
+          "label": "2023-03-14 8-K（下调 2023 费用指引至 860–920 亿）",
+          "short_label": "指引8-K",
+          "announcement_id": "0001326801-23-000035",
+          "start": "expect our full-year 2023 total expenses to be in the range of $86-92 billion",
+          "end": "lowered from $89-95 billion previously.",
+          "distance": 1
+        },
+        {
+          "label": "FY2023 10-K（FY2023 实际总费用 881.51 亿）",
+          "short_label": "FY23 10-K",
+          "announcement_id": "0001326801-24-000012",
+          "start": "13% $88,151 $87,665",
+          "end": "Income (loss) from operations",
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "id": "meta-2023-gdpr-fine",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2023-05",
+      "title": "爱尔兰 DPC 依据 GDPR 重罚 12 亿欧元并责令整改欧美数据传输",
+      "summary": "2023 年 5 月爱尔兰数据保护委员会（IDPC）作出最终裁定，认定 Meta 欧盟至美国数据传输违反 GDPR，处以创欧洲纪录的 12 亿欧元行政罚款，并下达整改与暂停传输指令。",
+      "quote": "in May 2023, the IDPC issued a Final Decision... issued an administrative fine of EUR €1.2 billion as well as corrective orders",
+      "impact": "凸显欧洲数据监管合规成本与商业模式摩擦长期化，为后续 DMA 罚款埋下伏笔。",
+      "source": {
+        "doc": "FY2023 Form 10-K",
+        "ref": "id 0001326801-24-000012"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（IDPC 12 亿欧元 GDPR 罚款）",
+          "short_label": "FY23 10-K",
+          "announcement_id": "0001326801-24-000012",
+          "start": "European General Data Protection Regulation (GDPR). The IDPC issued an administrative fine of EUR €1.2 billion",
+          "end": "suspend the relevant",
+          "distance": 55
+        }
+      ]
+    },
+    {
+      "id": "meta-2024-dividend-buyback",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2024-02-01",
+      "title": "史上首次宣布季度现金分红（每股 $0.50）并新增 500 亿美元回购授权",
+      "summary": "伴随 FY2023 营业利润修复与充沛自由现金流，公司于 2024 年 2 月 1 日宣布史上首次派发季度现金股息（每股 0.50 美元，年化 2.00 美元，2024-03-26 首付），并新增 500 亿美元 A 类股回购授权。后续季度股息已小幅上调至 0.525 美元（2026 Q3 10-Q）。",
+      "quote": "This cash dividend of $0.50 per share of Class A common stock and Class B common stock is equivalent to $2.00 per share on an annual basis.",
+      "impact": "正式进入大型科技蓝筹股东回报行列，吸引股息偏好型长线机构资金；但在 2026 AI 投资潮下股票回购已阶段性暂停（9M 2026 为 $0），股息则维持发放。",
+      "source": {
+        "doc": "FY2023 Form 10-K / 2024-02-01 8-K",
+        "ref": "id 0001326801-24-000012"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（史上首次每股 0.50 美元季度分红）",
+          "short_label": "FY23 10-K",
+          "announcement_id": "0001326801-24-000012",
+          "start": "cash dividend of $0.50 per share of Class A common stock",
+          "end": "paid on March 26, 2024",
+          "distance": 116
+        },
+        {
+          "label": "2024-02-01 8-K（新增 500 亿美元回购授权）",
+          "short_label": "回购8-K",
+          "announcement_id": "0001326801-24-000010",
+          "start": "announced an increase of $50 billion",
+          "end": "repurchases under the program.",
+          "distance": 24
+        }
+      ]
+    },
+    {
+      "id": "meta-2024-capex-target",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2024-02-02",
+      "ddl": "2024-12-31",
+      "original_ddl": "2024-12-31",
+      "title": "FY2024 资本开支初始指引 300–370 亿美元（实际达 392.25 亿，超上限 22.25 亿）",
+      "summary": "FY2023 10-K 首次给出 FY2024 资本开支指引为 300–370 亿美元。随着 Llama 开源大模型训练与数据中心算力建设提速，FY2024 实际资本开支（含融资租赁本金偿还 19.69 亿 + 购建固定资产 372.56 亿）达 392.25 亿美元，超出年初指引上限。",
+      "quote": "We anticipate making capital expenditures of approximately $30 billion to $37 billion in 2024.",
+      "impact": "标志着 Meta 资本开支进入连续三年超预算上修的新一轮 AI 基础设施军备竞赛周期。",
+      "source": {
+        "doc": "FY2023 & FY2025 Form 10-K",
+        "ref": "id 0001326801-24-000012"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（FY2024 CapEx 初始指引 300–370 亿）",
+          "short_label": "FY23 10-K",
+          "announcement_id": "0001326801-24-000012",
+          "start": "anticipate making capital expenditures of approximately $30 billion to $37 billion in 2024.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 10-K（FY2024 实际购建固定资产 372.56 亿）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001628280-26-003942",
+          "start": "Cash flows from investing activities Purchases of property and equipment",
+          "end": "(37,256)",
+          "distance": 8
+        }
+      ]
+    },
+    {
+      "id": "meta-2025-capex-target",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2025-01-30",
+      "ddl": "2025-12-31",
+      "original_ddl": "2025-12-31",
+      "title": "FY2025 资本开支初始指引 600–650 亿美元（实际达 722.15 亿，超上限 72.15 亿）",
+      "summary": "FY2024 10-K 预计 2025 年资本开支 600–650 亿美元以支持核心业务与生成式 AI。实际 FY2025 资本开支（含融资租赁本金偿还 25.24 亿 + 购建固定资产 696.91 亿）飙升至 722.15 亿美元，较 FY2024 暴增 84.1%，大幅击穿年初指引上限。",
+      "quote": "We anticipate making capital expenditures of approximately $60 billion to $65 billion in 2025 to support our core business and generative AI efforts.",
+      "impact": "连续两年实际 CapEx 大幅超年初指引，显示 AI 算力投资已成刚性军备竞赛，并直接倒逼 2025 年末至 2026 年举债融资潮。",
+      "source": {
+        "doc": "FY2024 & FY2025 Form 10-K",
+        "ref": "id 0001326801-25-000017"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（FY2025 CapEx 初始指引 600–650 亿）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001326801-25-000017",
+          "start": "anticipate making capital expenditures of approximately $60 billion to $65 billion in 2025",
+          "end": "generative AI efforts.",
+          "distance": 27
+        },
+        {
+          "label": "FY2025 10-K（FY2025 实际 CapEx 722.15 亿）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001628280-26-003942",
+          "start": "$72.22 billion of capital expenditures, which includes purchases",
+          "end": "principal payments on finance leases",
+          "distance": 25
+        }
+      ]
+    },
+    {
+      "id": "meta-2025-eu-dma-fine",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-04",
+      "title": "欧盟依《数字市场法案》（DMA）对「付费去广告」模式罚款 2 亿欧元",
+      "summary": "2025 年 4 月欧盟委员会认定 Meta 在欧洲推出的「订阅去广告」模式违反 DMA 同意权条款，处以 2 亿欧元罚款。公司虽于 2024-11 推出低个性化广告（LPA），并于 2025 年 7 月 4 日正式提出上诉，但欧洲变现模式仍面临持续合规重构风险。",
+      "quote": "In April 2025, the European Commission issued a final decision that our \"subscription for no ads\" model does not comply with such requirements and imposed a fine of EUR €200 million.",
+      "impact": "金额相对营收不大，但若欧盟强制进一步弱化定向广告信号，将对欧洲地区 ARPU 与用户体验产生结构性负面影响。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066773"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（DMA 最终裁决及 2 亿欧元罚款）",
+          "short_label": "DMA裁决",
+          "announcement_id": "0001628280-26-066773",
+          "start": "imposed a fine of EUR €200 million.",
+          "end": "appealed the European Commission's decision on July 4, 2025",
+          "distance": 198
+        }
+      ]
+    },
+    {
+      "id": "meta-2025-scale-ai-jv",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025",
+      "title": "138 亿美元入股 Scale AI 并合资开发路易斯安那数据中心园区",
+      "summary": "FY2025 期间 Meta 完成对数据标注龙头 Scale AI 的 138.0 亿美元少数股权投资，并完成多笔合计 45.4 亿美元（现金 40.9 亿+股票 4.5 亿）的 AI 并购；同时于 2025 年 10 月设立路易斯安那州数据中心合资企业（Meta 持股 20% 权益法核算，截至 2026-09 未合并数据中心 VIE 最大风险敞口达 684.04 亿美元）。",
+      "quote": "minority investments in Scale AI for $13.80 billion, which was closed during 2025... In October 2025, we entered into an arrangement to co-develop a data center campus in Louisiana",
+      "impact": "反映 Meta 在自研 Llama 生态之外，开始通过巨额少数股权投资+表外合资园区模式加速抢占 AI 数据与算力制高点，但也显著推升表外残值担保风险（截至 2026-09 达 414.93 亿）。",
+      "source": {
+        "doc": "FY2025 Form 10-K / Q3 2026 10-Q",
+        "ref": "id 0001628280-26-003942"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（138 亿入股 Scale AI 与路易斯安那合资园区）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001628280-26-003942",
+          "start": "investments in Scale AI for $13.80 billion, which was closed during 2025",
+          "end": "co-develop a data center campus in Louisiana",
+          "distance": 223
+        },
+        {
+          "label": "Q3 2026 10-Q（未合并数据中心 VIE 最大敞口 684 亿）",
+          "short_label": "VIE敞口",
+          "announcement_id": "0001628280-26-066773",
+          "start": "Maximum residual value guarantees 41,493",
+          "end": "Total $68,404",
+          "distance": 6
+        }
+      ]
+    },
+    {
+      "id": "meta-2025-obbba-tax",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2025-09-30",
+      "title": "《大而美法案》（OBBBA）引发 159.3 亿美元一次性所得税费用",
+      "summary": "2025 年 7 月美国《大而美法案》（OBBBA）颁布后，公司在 Q3 2025 确认 159.3 亿美元一次性离散所得税费用（其中 140.3 亿美元为针对美国联邦递延所得税资产计提的估值备抵），导致 FY2025 营业利润虽大增 20% 至 832.76 亿美元，但净利润反降至 604.58 亿美元（同比 -3.1%）。",
+      "quote": "As a result, we recorded a $15.93 billion charge in the third quarter of 2025, of which $14.03 billion was a valuation allowance against our U.S. federal deferred tax assets",
+      "impact": "属于非经营性一次性会计税负冲击，但提醒投资者在估值与同业对比中须区分营业利润与表观净利润口径。",
+      "source": {
+        "doc": "FY2025 Form 10-K",
+        "ref": "id 0001628280-26-003942"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（OBBBA 159.3 亿美元一次性税负计提）",
+          "short_label": "FY25 10-K",
+          "announcement_id": "0001628280-26-003942",
+          "start": "As a result, we recorded a $15.93 billion charge in the third quarter of 2025",
+          "end": "U.S. federal deferred tax assets",
+          "distance": 53
+        }
+      ]
+    },
+    {
+      "id": "meta-2025-nov-notes-30b",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2025-11-03",
+      "title": "单次发行 300 亿美元高级债券（2030–2065），开启大规模举债周期",
+      "summary": "2025 年 11 月 3 日公司一次性发行六档合计 300 亿美元高级无担保票据（40 亿 2030、40 亿 2032、65 亿 2035、45 亿 2045、65 亿 2055、45 亿 2065，票面利率 4.200%–5.750%），净募资约 299.1 亿美元，单次规模是此前历次发债的约 3 倍。",
+      "quote": "On November 3, 2025, Meta Platforms, Inc. completed an offering of $4,000,000,000 aggregate principal amount of its 4.200% Senior Notes due 2030",
+      "impact": "在 AI 资本开支吞噬大部分经营现金流背景下，资产负债表正式由「极度保守净现金」转向「主动加杠杆支撑算力扩张」。",
+      "source": {
+        "doc": "2025-11-03 Form 8-K",
+        "ref": "id 0001193125-25-262593"
+      },
+      "citations": [
+        {
+          "label": "2025-11-03 8-K（六档合计 300 亿美元高级债）",
+          "short_label": "300亿债8-K",
+          "announcement_id": "0001193125-25-262593",
+          "start": "On November 3, 2025, Meta Platforms, Inc. (the “Company”) completed an offering of $4,000,000,000",
+          "end": "5.750% Senior Notes due 2065",
+          "distance": 452
+        }
+      ]
+    },
+    {
+      "id": "meta-2025-ftc-win-appeal",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2025-11-18",
+      "title": "FTC 反垄断案一审获判胜诉，FTC 已于 2026-01-20 提出上诉",
+      "summary": "在 2025 年 4 月 14 日至 5 月 27 日庭审后，哥伦比亚特区联邦地方法院于 2025 年 11 月 18 日作出有利于 Meta 的判决，暂免拆分 Instagram 与 WhatsApp 之虞；然而 FTC 已于 2026 年 1 月 20 日提交上诉通知，案件进入二审程序。",
+      "quote": "On November 18, 2025, the court granted judgment in our favor. On January 20, 2026, the FTC filed a notice of appeal of that ruling.",
+      "impact": "大幅缓解结构性分拆恐慌，构成核心反垄断诉讼生命周期的关键转折点，但上诉裁决前仍需保持跟踪。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066773"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（FTC 一审胜诉与上诉进展）",
+          "short_label": "FTC判决",
+          "announcement_id": "0001628280-26-066773",
+          "start": "On November 18, 2025, the court granted judgment in our favor.",
+          "end": "filed a notice of appeal of that ruling.",
+          "distance": 23
+        }
+      ]
+    },
+    {
+      "id": "meta-2026-dina-president",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-01-12",
+      "title": "Dina Powell McCormick 由董事转任公司总裁兼副董事长",
+      "summary": "前高盛合伙人及白宫副国安顾问 Dina Powell McCormick 于 2025 年 4 月加入董事会、2025 年 12 月 19 日辞任董事转任外部顾问，2026 年 1 月 12 日正式出任 Meta 总裁兼副董事长（年薪 100 万美元、签约奖金 200 万美元及目标 200% 奖金+RSU）。",
+      "quote": "The Board of Directors appointed Dina Powell McCormick, age 52, to serve as President and Vice Chairman of the Company, effective January 12, 2026",
+      "impact": "在高强度地缘监管、主权资金合作与 AI 资本开支时代，公司引入重量级华尔街与政界背景高管补强战略融资与政府事务能力。",
+      "source": {
+        "doc": "2025-04-11 / 2025-12-19 / 2026-01-16 Form 8-K",
+        "ref": "id 0001628280-26-002429"
+      },
+      "citations": [
+        {
+          "label": "2025-04-11 8-K（加入董事会）",
+          "short_label": "入董8-K",
+          "announcement_id": "0001326801-25-000027",
+          "start": "elected Dina Powell McCormick and Patrick Collison as members of the Board",
+          "end": "effective April 15, 2025.",
+          "distance": 1
+        },
+        {
+          "label": "2025-12-19 8-K（辞任董事）",
+          "short_label": "退董8-K",
+          "announcement_id": "0001628280-25-058337",
+          "start": "Dina Powell McCormick notified Meta Platforms, Inc.",
+          "end": "resign as a member of the Board",
+          "distance": 25
+        },
+        {
+          "label": "2026-01-16 8-K（任命为总裁兼副董事长）",
+          "short_label": "履新8-K",
+          "announcement_id": "0001628280-26-002429",
+          "start": "appointed Dina Powell McCormick, age 52, to serve as President and Vice Chairman",
+          "end": "effective January 12, 2026",
+          "distance": 13
+        }
+      ]
+    },
+    {
+      "id": "meta-2026-may-layoffs",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-05",
+      "title": "2026 年 5 月再裁约 8,000 人确认 11.8 亿美元遣散费",
+      "summary": "为腾挪空间加码 AI 算力开支，Meta 于 2026 年 5 月实施新一轮约 8,000 人裁员（波及 FoA 与 RL 两大分部），在 9M 2026 计提 11.8 亿美元遣散费；截至 2026 年 9 月 30 日全职员工降至 66,775 人，同比下降 15%。",
+      "quote": "includes $1.18 billion of severance expenses related to the May 2026 headcount reduction of approximately 8,000 employees which impacted both FoA and RL segments.",
+      "impact": "印证管理层持续用「人员精简」对冲 AI 折旧与基础设施/第三方云成本激增（9M 2026 营业利润率由上年 41.5% 降至 30.1%）。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066773"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（2026-05 裁员 8,000 人及 11.8 亿遣散费）",
+          "short_label": "裁员附注",
+          "announcement_id": "0001628280-26-066773",
+          "start": "$1.18 billion of severance expenses related to the May 2026 headcount reduction",
+          "end": "approximately 8,000 employees",
+          "distance": 2
+        },
+        {
+          "label": "Q3 2026 10-Q（员工降至 66,775 人，同比 -15%）",
+          "short_label": "员工数",
+          "announcement_id": "0001628280-26-066773",
+          "start": "Headcount was 66,775 as of September 30, 2026",
+          "end": "decrease of 15% year-over-year.",
+          "distance": 2
+        }
+      ]
+    },
+    {
+      "id": "meta-2026-ai-financing-wave",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-11-12",
+      "title": "2026 年密集股债融资超 620 亿美元并暂停股票回购以供血 AI 基建",
+      "summary": "为填补千亿美元级 CapEx 缺口，Meta 在 2026 年接连启动四轮巨额融资：5 月发行 250 亿美元高级债（2031–2066）、10 月底发行 125 亿美元 6.50% A 系列强制可转优先股（另附 18.75 亿超额配售权）、11 月 5 日发行 150 亿美元高级债（5.85%–7.50%）、11 月 12 日发行 90 亿欧元债券（4.30%–6.40%）。同期 9M 2026 股票回购归零（上年同期为 262.48 亿）。",
+      "quote": "On May 4, 2026, Meta Platforms, Inc. completed an offering of $3,000,000,000... (total $25B). On November 5, 2026... ($15B USD Notes). On November 12, 2026... (€9B EUR Notes).",
+      "impact": "叠加上年 11 月 300 亿美元发债，12 个月内合计融资超 900 亿美元，且最新美元债长端票息飙升至 7.50%，标志着资本市场对 Meta 杠杆与自由现金流压力开始要求更高风险溢价。",
+      "source": {
+        "doc": "2026-05-04 / 10-29 / 11-05 / 11-12 8-K",
+        "ref": "id 0001193125-26-458525"
+      },
+      "citations": [
+        {
+          "label": "2026-05-04 8-K（250 亿美元高级债）",
+          "short_label": "5月债250亿",
+          "announcement_id": "0001193125-26-204128",
+          "start": "On May 4, 2026, Meta Platforms, Inc. (the “Company”) completed an offering of $3,000,000,000",
+          "end": "6.450% Senior Notes due 2066",
+          "distance": 452
+        },
+        {
+          "label": "2026-10-29 8-K（125 亿美元强制可转优先股）",
+          "short_label": "优先股125亿",
+          "announcement_id": "0001193125-26-438017",
+          "start": "sell 250,000,000 Series A depositary shares",
+          "end": "6.50% Series A Mandatory Convertible Preferred Stock",
+          "distance": 65
+        },
+        {
+          "label": "2026-11-05 8-K（150 亿美元高级债）",
+          "short_label": "11月债150亿",
+          "announcement_id": "0001193125-26-450074",
+          "start": "On November 5, 2026, Meta Platforms, Inc. (the “Company”) completed an offering of $3,250,000,000",
+          "end": "7.500% Senior Notes due 2056",
+          "distance": 368
+        },
+        {
+          "label": "2026-11-12 8-K（90 亿欧元高级债）",
+          "short_label": "欧元债90亿",
+          "announcement_id": "0001193125-26-458525",
+          "start": "On November 12, 2026, Meta Platforms, Inc. (the “Company”) completed an offering of €1,750,000,000",
+          "end": "6.400% Senior Notes due 2065",
+          "distance": 452
+        }
+      ]
+    },
+    {
+      "id": "meta-2026-youth-nm-penalty",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-10-21",
+      "title": "青少年安全诉讼集中爆发：多州和解计提 118.9 亿，新墨西哥判罚 250 亿美元",
+      "summary": "2026 年 8 月与多州总检察长达成青少年心理健康诉讼和解协议（另含约 5 亿美元了结 49 州/地区隐私指控），导致 Q3 2026 单季计提 98.9 亿美元、9M 2026 累计计提 118.9 亿美元。此外 9 月 25 日新墨西哥州陪审团裁定逾 4,300 万项违规，法院于 10 月 21 日判处 250 亿美元巨额民事罚款（加 15% 判后利息），公司已计提或有损失准备并拟上诉。",
+      "quote": "charges related to the August 2026 multistate attorneys general agreement of $9.89 billion in the three months ended September 30, 2026 and $11.89 billion in the nine months... civil penalty in the amount of $25 billion",
+      "impact": "直接击穿 Q3 2026 单季营业利润（骤降至 129.88 亿美元，G&A 暴增 323%），且上诉期间可能需要提供保证金或担保品，形成罕见的重大现金流与治理尾部风险。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066773"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（多州和解 Q3 计提 98.9 亿/9M 计提 118.9 亿）",
+          "short_label": "多州和解",
+          "announcement_id": "0001628280-26-066773",
+          "start": "August 2026 multistate attorneys general agreement of $9.89 billion",
+          "end": "$11.89 billion in the nine months ended September 30, 2026.",
+          "distance": 40
+        },
+        {
+          "label": "Q3 2026 10-Q（新墨西哥州 250 亿美元罚单）",
+          "short_label": "新墨西哥罚单",
+          "announcement_id": "0001628280-26-066773",
+          "start": "issued an order imposing a civil penalty in the amount of $25 billion",
+          "end": "15% post-judgment interest",
+          "distance": 10
+        }
+      ]
+    },
+    {
+      "id": "meta-2026-bosworth-sec16",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-12-03",
+      "title": "CTO Andrew Bosworth 退出 Rule 16a-1(f)「执行官」认定名单（留任 CTO）",
+      "summary": "2026 年 12 月 3 日董事会基于战略优先级与组织架构审视，决定不再将 CTO Andrew Bosworth 列为《1934 年证券交易法》Rule 16a-1(f) 及 Rule 3b-7 意义上的「执行官」，即日起生效；但其继续履行 CTO 职责。这与其 2022 年接替 Mike Schroepfer 形成治理呼应。",
+      "quote": "On December 3, 2026, the Board determined that Andrew Bosworth, the Company’s Chief Technology Officer, is no longer required to be designated an “officer”",
+      "impact": "通常反映 Reality Labs / 硬件线在核心高管层战略权重上的再平衡（对比 AI 核心基础设施与商业化地位上升），需持续观察 RL 减亏节奏。",
+      "source": {
+        "doc": "2026-12-08 Form 8-K",
+        "ref": "id 0001628280-26-077948"
+      },
+      "citations": [
+        {
+          "label": "2026-12-08 8-K（Bosworth 退出 Section 16 高管认定）",
+          "short_label": "CTO调整",
+          "announcement_id": "0001628280-26-077948",
+          "start": "determined that Andrew Bosworth, the Company’s Chief Technology Officer",
+          "end": "continues his responsibilities as Chief Technology Officer.",
+          "distance": 111
+        }
+      ]
+    },
+    {
+      "id": "meta-2026-capex-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-01-29",
+      "original_ddl": "2026-12-31",
+      "ddl": "2026-12-31",
+      "title": "FY2026 资本开支指引三次上调至 1,350–1,450 亿美元（9M 已投 858.24 亿）",
+      "summary": "Meta 在 FY2025 10-K 中首予 2026 年 CapEx 指引 1,150–1,350 亿美元，随后 Q1（1,250–1,450 亿）、Q2（1,300–1,450 亿）、Q3（1,350–1,450 亿）连续三次收窄并上调下限。9M 2026 实际资本开支已达 858.24 亿美元（含融资租赁本金偿还 27.69 亿），意味着 Q4 单季需投入约 492–592 亿美元。",
+      "quote": "We anticipate making capital expenditures of approximately $135 billion to $145 billion in 2026 to support our AI efforts and core business.",
+      "impact": "FY2026 CapEx 接近上年（722 亿）两倍，直接吞噬经营现金流并决定 FY2026 自由现金流转正与否及 2027 年外部融资需求。",
+      "revisions": [
+        {
+          "date": "2026-01-29",
+          "from": "首次指引",
+          "to": "$115B–$135B",
+          "reason": "FY2025 10-K 发布年度指引"
+        },
+        {
+          "date": "2026-04-30",
+          "from": "$115B–$135B",
+          "to": "$125B–$145B",
+          "reason": "Q1 2026 10-Q 上调区间"
+        },
+        {
+          "date": "2026-07-30",
+          "from": "$125B–$145B",
+          "to": "$130B–$145B",
+          "reason": "Q2 2026 10-Q 上调下限"
+        },
+        {
+          "date": "2026-10-22",
+          "from": "$130B–$145B",
+          "to": "$135B–$145B",
+          "reason": "Q3 2026 10-Q 再次上调下限"
+        }
+      ],
+      "source": {
+        "doc": "FY2025 10-K & Q1–Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066773"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（初始指引 1,150–1,350 亿）",
+          "short_label": "初始指引",
+          "announcement_id": "0001628280-26-003942",
+          "start": "anticipate making capital expenditures of approximately $115 billion to $135 billion in 2026",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q1 2026 10-Q（上调至 1,250–1,450 亿）",
+          "short_label": "Q1上调",
+          "announcement_id": "0001628280-26-028526",
+          "start": "anticipate making capital expenditures of approximately $125 billion to $145 billion in 2026",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q2 2026 10-Q（上调至 1,300–1,450 亿）",
+          "short_label": "Q2上调",
+          "announcement_id": "0001628280-26-050705",
+          "start": "anticipate making capital expenditures of approximately $130 billion to $145 billion in 2026",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q（最新指引 1,350–1,450 亿）",
+          "short_label": "Q3最新",
+          "announcement_id": "0001628280-26-066773",
+          "start": "anticipate making capital expenditures of approximately $135 billion to $145 billion in 2026",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "meta-2027-class-c-litigation",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-21",
+      "ddl": "2027-04-19",
+      "title": "二度推出无投票权 C 类股遭股东起诉，暂缓发行静待 2027-04-19 开庭",
+      "summary": "2026 年 10 月 19 日董事会批准创设无投票权 C 类普通股并拟「1 送 1」派发股票股利（原定章程 2027-01-19 生效）。随即引发股东向特拉华州衡平法院起诉（Consol. C.A. No. 2026-1413-KSJM），公司于 11 月 18 日承诺在庭前及审理期间不发行任何 C 类股，扎克伯格亦豁免相关契约要求，案件定于 2027 年 4 月 19 日开庭。",
+      "quote": "trial scheduled to begin April 19, 2027, the Company has agreed that it will not issue any shares of Class C common stock... during the pendency of the pre-trial and trial proceedings",
+      "impact": "与 2016–2017 年 C 类股挫败如出一辙；若胜诉则扎克伯格可解锁无投票权股权融资/减持灵活性，若败诉则治理折价与股东摩擦持续。",
+      "source": {
+        "doc": "2026-10-21 & 2026-11-23 Form 8-K",
+        "ref": "id 0001628280-26-075541"
+      },
+      "citations": [
+        {
+          "label": "2026-10-21 8-K（批准创设无投票权 C 类股及 1 送 1 派息）",
+          "short_label": "设立8-K",
+          "announcement_id": "0001628280-26-066700",
+          "start": "new class of non-voting Class C common stock",
+          "end": "effective date of January 19, 2027.",
+          "distance": 242
+        },
+        {
+          "label": "2026-11-23 8-K（暂缓发行并定于 2027-04-19 开庭）",
+          "short_label": "诉讼8-K",
+          "announcement_id": "0001628280-26-075541",
+          "start": "trial scheduled to begin April 19, 2027",
+          "end": "will not issue any shares of Class C common stock",
+          "distance": 26
+        }
+      ]
+    },
+    {
+      "id": "meta-2027-commitments-wall",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-22",
+      "ddl": "2027-12-31",
+      "title": "8,102.5 亿美元表外 AI 基建承诺压顶（2027 年到期合同达 1,214.1 亿）",
+      "summary": "截至 2026 年 9 月 30 日，除资产负债表内 809.22 亿长期债务（不含 11 月新债）外，Meta 尚有约 3,557.3 亿美元未起租数据中心/能源租赁承诺（2026–2036 陆续起租，最长达 30 年）及 4,545.2 亿美元不可撤销合同承诺（其中 2026 年到期 458.5 亿、2027 年到期高达 1,214.1 亿），合计达 8,102.5 亿美元。",
+      "quote": "lease obligations were approximately $355.73 billion... had $454.52 billion of non-cancelable contractual commitments... approximately $45.85 billion and $121.41 billion due in 2026 and 2027, respectively.",
+      "impact": "规模远超同期英伟达等同行，是决定 Meta 未来 3–5 年 ROIC、折旧爬坡及再融资风险的最核心硬约束指标。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066773"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（未起租租赁 3,557.3 亿与不可撤销承诺 4,545.2 亿）",
+          "short_label": "表外承诺",
+          "announcement_id": "0001628280-26-066773",
+          "start": "approximately $355.73 billion, consisting of data centers",
+          "end": "approximately $45.85 billion and $121.41 billion due in 2026 and 2027",
+          "distance": 504
+        }
+      ]
+    },
+    {
+      "id": "meta-2029-preferred-conversion",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-29",
+      "ddl": "2029-08-15",
+      "title": "125 亿美元 6.50% A 系列强制可转优先股将于 2029-08-15 强制转股",
+      "summary": "2026 年 10 月 29 日交割的 2.5 亿份存托股（对应 6.50% A 系列强制可转优先股，清算面值 1,000 美元/股）将于 2027-02-15 起按季派息，并须于 2029 年 8 月 15 日左右按股价表现自动转换为每份 0.0681–0.0800 股 A 类股（对应约 1,702 万–2,000 万股，不含超额配售）。",
+      "quote": "automatically convert for settlement on or about August 15, 2029, into between 1.3620 and 1.6000 shares of Class A Common Stock",
+      "impact": "虽暂缓了当期直接摊薄与债务评级压力，但在 2029 年中形成确定性股本摊薄，且此前每年增加约 8.13 亿美元现金/股票优先股股息负担。",
+      "source": {
+        "doc": "2026-10-29 Form 8-K",
+        "ref": "id 0001193125-26-438017"
+      },
+      "citations": [
+        {
+          "label": "2026-10-29 8-K（2029-08-15 强制转股条款）",
+          "short_label": "转股条款",
+          "announcement_id": "0001193125-26-438017",
+          "start": "automatically convert for settlement on or about August 15, 2029",
+          "end": "between 0.0681 and 0.0800 shares of Class A Common Stock",
+          "distance": 120
+        }
+      ]
+    }
+  ]
+}
