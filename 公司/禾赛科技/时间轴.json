@@ -1,0 +1,706 @@
+{
+  "company": {
+    "name": "禾赛科技",
+    "code": "HSAI.US / 02525.HK",
+    "exchange": "NASDAQ / HKEX",
+    "industry": "车载激光雷达（LiDAR）/ 机器人与 Physical AI 基础设施"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "hsai-2026-lidar-shipment-target",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-03-24",
+      "ddl": "2026-12-31",
+      "original_ddl": "2026-12-31",
+      "title": "2026 年全年激光雷达出货量目标 300–350 万台（截至 9M 已交付 182.97 万台，Q4 承压）",
+      "summary": "公司在 2026-03-24 发布的 Q4 & FY2025 业绩新闻稿（Exhibit 99.1）中将 2026 年全年激光雷达出货展望上调至 300–350 万台（FY2025 实绩为 162.04 万台）。但 2026Q1–Q3 实际出货分别为 47.17 万台、62.83 万台、72.97 万台，9M 2026 累计 182.97 万台；若要达成 300 万台下限，2026Q4 需单季交付约 117.03 万台（较 Q3 再增 60%），存在显著兑现压力。",
+      "quote": "2026 marks a bold new chapter for Hesai. We are raising our outlook for lidar shipments to 3 to 3.5 million units.",
+      "impact": "出货量是核心激光雷达现金牛的规模锚点；Q3 业绩新闻稿未重申亦未正式下调 300–350 万台目标，需重点盯防 FY2026 年报对账时是否出现 MISS。",
+      "revisions": [
+        {
+          "date": "2026-03-24",
+          "note": "Q4 & FY2025 业绩发布会上调 2026 全年出货展望至 300–350 万台"
+        },
+        {
+          "date": "2026-11-10",
+          "note": "Q3 2026 业绩披露单季出货 729,673 台（9M 累计 1,829,671 台），未重申全年台数区间"
+        }
+      ],
+      "source": {
+        "doc": "Q4 & FY2025 / Q3 2026 Form 6-K (Exhibit 99.1)",
+        "ref": "id 0001104659-26-033591 / 0001104659-26-125142"
+      },
+      "citations": [
+        {
+          "label": "2026-03-24 Q4 & FY2025 6-K（封面及 Exhibit 99.1 索引）",
+          "short_label": "FY25 6-K",
+          "announcement_id": "0001104659-26-033591",
+          "start": "Reports Fourth Quarter and Full Year 2025 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2026-11-10 Q3 2026 6-K（封面及 Exhibit 99.1 索引）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-125142",
+          "start": "Reports Third Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-etx-sop",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-24",
+      "ddl": "2026-12-31",
+      "original_ddl": "2026-12-31",
+      "title": "超远距舱内激光雷达 ETX 定档 2026 年底量产与交付",
+      "summary": "FY2025 Form 20-F 披露：面向 L3/L4 的新一代长距舱内前挡风玻璃后激光雷达 ETX 搭载自研光矢量芯片，10% 反射率下测距达 400 米、最高 2,160 线、窗高仅 32mm、功耗 11W、重 600g，已斩获欧洲顶级车企多年期定点，预期于 2026 年底实现量产和交付。",
+      "quote": "We expect mass production and delivery by the end of 2026, and ETX has already secured multi-year design wins from top European automakers.",
+      "impact": "ETX 代表禾赛从中国量产 ADAS 走向欧洲 L3/L4 高附加值前装平台的核心技术代差，若按期 SOP 有望在 2027 年拉动海外毛利与单车价值量。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "id 0001104659-26-048025 · Business / Products"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（ETX 预期 2026 年底量产交付，已获欧洲顶级车企定点）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "We expect mass production and delivery by the end of 2026, and ETX has already secured multi-year design wins",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-q4-rev-sgi-guidance",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-10",
+      "ddl": "2026-12-31",
+      "original_ddl": "2026-12-31",
+      "title": "Q4 2026 营收指引 11.0–11.5 亿元，并重申全年 SGI 收入指引 2–3 亿元",
+      "summary": "Q3 2026 业绩新闻稿（Exhibit 99.1）给出 2026Q4 净营收指引 RMB 1,100M–1,150M（US$164M–$172M，同比 +10% 至 +15%），并重申全年战略增长业务（SGI：Kosmo 3D 世界数据引擎 + 机器人执行器模组）收入指引 RMB 200M–300M（9M 2026 已达 RMB 135.5M，Q4 需实现 RMB 64.5M–164.5M）。",
+      "quote": "For the fourth quarter of 2026, the Company expects net revenues to be between RMB1,100 million (US$164 million) and RMB1,150 million (US$172 million)... reaffirmed 2026 SGI revenue guidance of RMB200 million to RMB300 million.",
+      "impact": "验证 Q3 单季破 10 亿元后营收中枢是否稳步上移至 11 亿元+，以及 SGI 第二增长曲线能否在 Q4 继续放量。",
+      "source": {
+        "doc": "Q3 2026 Form 6-K (Exhibit 99.1)",
+        "ref": "id 0001104659-26-125142"
+      },
+      "citations": [
+        {
+          "label": "2026-11-10 Q3 2026 6-K（封面及 Exhibit 99.1 索引）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-125142",
+          "start": "Reports Third Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-buyback-program",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-18",
+      "ddl": "2027-11-17",
+      "original_ddl": "2027-11-17",
+      "title": "启动最高 1 亿美元股票回购计划（12 个月窗口，拟注销增厚 EPS）",
+      "summary": "董事会批准自 2026-11-18 起 12 个月内使用自有现金回购最高 1 亿美元 B 类普通股及/或 ADS（1 ADS = 8 股 B 类普通股），回购股份预期予以注销。按 2026Q3 末现金、受限资金及短期投资合计 RMB 70.06 亿元（约 10.45 亿美元）计，回购上限约占账面资金 9.6%、约占当前总市值 4.0%。",
+      "quote": "authorized a share repurchase program, under which the Company may repurchase up to US$100 million of its Class B ordinary shares and/or ADSs over the 12-month period commencing on November 18, 2026.",
+      "impact": "港股二次上市融资充实资产负债表后首次推出大额回购注销计划，体现管理层对现金流与估值的信心；需跟踪后续港股翌日披露报表（Next Day Disclosure Return）实际回购执行进度。",
+      "source": {
+        "doc": "2026-11-18 Form 6-K (Exhibit 99.1)",
+        "ref": "id 0001104659-26-129356"
+      },
+      "citations": [
+        {
+          "label": "2026-11-18 6-K（宣布 1 亿美元股票回购计划）",
+          "short_label": "2026-11 6-K",
+          "announcement_id": "0001104659-26-129356",
+          "start": "Announces US$100 Million Share Repurchase Program",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2027-actuator-six-digits",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-11-10",
+      "ddl": "2027-12-31",
+      "original_ddl": "2027-12-31",
+      "title": "机器人执行器模组 2027 年全年出货量目标达十万台级（six digits）",
+      "summary": "Q3 2026 业绩新闻稿披露：公司机器人执行器模组（通常占人形机器人 BOM 成本超 50%）已扩展至全身模组量产，Q3 交付 23,405 台（环比 +97%），截至 9 月底累计交付 35,295 台，月产能扩至 10,000 台，管理层预计 2027 年全年出货达到十万台级（six digits）。",
+      "quote": "monthly capacity scaled to 10,000 units. Annual shipments are expected to reach six digits in 2027.",
+      "impact": "若能兑现十万台级交付，将证明禾赛从感知器件向具身智能动力总成跨界成功，打开非车载市场长期空间；同时需关注 SGI 投入对合并营业利润率的短期摊薄。",
+      "source": {
+        "doc": "Q3 2026 Form 6-K (Exhibit 99.1)",
+        "ref": "id 0001104659-26-125142"
+      },
+      "citations": [
+        {
+          "label": "2026-11-10 Q3 2026 6-K（封面及 Exhibit 99.1 索引）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-125142",
+          "start": "Reports Third Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-sgi-original-100m-beat",
+      "type": "commitment",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2026-08-18",
+      "ddl": "2026-12-31",
+      "original_ddl": "2026-12-31",
+      "title": "2026 年 SGI 战略增长业务原定 1 亿元全年收入目标提前一季度超额达成",
+      "summary": "CFO 范鹏在 Q3 2026 业绩稿（Exhibit 99.1）中披露，SGI（战略增长业务：Kosmo 3D 世界数据引擎 + 机器人执行器模组）前 9 个月收入达 RMB 135.45M（Q2 为 RMB 44.94M、Q3 跃升至 RMB 90.51M 环比倍增），已提前一个季度超额突破最初设定的 RMB 100M 全年目标。",
+      "quote": "SGI is scaling ahead of plan, with revenues for the first nine months already surpassing our original full-year target of RMB100 million.",
+      "impact": "证明非激光雷达新业务已从概念验证进入规模化收入贡献阶段，公司遂将全年 SGI 目标锚定在 RMB 200M–300M。",
+      "source": {
+        "doc": "Q2 & Q3 2026 Form 6-K (Exhibit 99.1)",
+        "ref": "id 0001104659-26-098050 / 0001104659-26-125142"
+      },
+      "citations": [
+        {
+          "label": "2026-08-18 Q2 2026 6-K（首次披露 SGI 分部收入）",
+          "short_label": "Q2 26 6-K",
+          "announcement_id": "0001104659-26-098050",
+          "start": "Reports Second Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2026-11-10 Q3 2026 6-K（9M SGI 收入超 1 亿元原目标）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-125142",
+          "start": "Reports Third Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2025-gaap-profit-target-beat",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-03-11",
+      "ddl": "2025-12-31",
+      "original_ddl": "2025-12-31",
+      "title": "FY2025 全年 GAAP 扭亏目标提前一季达成，营收 30.28 亿元、净利润 4.36 亿元",
+      "summary": "2025-03-11 给出 FY2025 净营收指引 RMB 3.0B–3.5B 并设定全年盈利目标；2025Q3 单季实现净利润 RMB 256.2M 即宣布提前一季度完成全年净利润目标；FY2025 经审计实绩：净营收 RMB 3,027.6M（US$432.9M，同比 +45.8%，达标）、出货 1,620,406 台（同比 +223%）、毛利率 41.8%、GAAP 净利润 RMB 435.9M（Non-GAAP 净利 RMB 551M），成为全球首家实现全年 GAAP 盈利的激光雷达企业。",
+      "quote": "hitting our full-year net income target a quarter ahead of schedule... Our net income was RMB435.9 million (US$62.3 million) for the full year of 2025.",
+      "impact": "根本性扭转市场对激光雷达行业“增收不增利、烧钱换量”的质疑，奠定 2025 年港股上市与 2026 年回购的财务基础。",
+      "revisions": [
+        {
+          "date": "2025-03-11",
+          "note": "FY2024 业绩公布 FY2025 营收指引 RMB 3.0B–3.5B"
+        },
+        {
+          "date": "2025-11-12",
+          "note": "Q3 2025 业绩宣布单季净利 2.56 亿元，提前一季达成全年净利润目标"
+        },
+        {
+          "date": "2026-03-24",
+          "note": "Q4 & FY2025 业绩确认全年营收 30.28 亿元、GAAP 净利 4.36 亿元（FY2025 20-F 审计确认）"
+        }
+      ],
+      "source": {
+        "doc": "FY2025 Form 20-F & 2025-03 / 2025-11 / 2026-03 6-K",
+        "ref": "id 0001104659-26-048025"
+      },
+      "citations": [
+        {
+          "label": "2025-03-11 FY2024 6-K（给出 FY2025 营收指引）",
+          "short_label": "FY24 6-K",
+          "announcement_id": "0001104659-25-022416",
+          "start": "Reports Fourth Quarter and Full Year 2024 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2025-11-12 Q3 2025 6-K（提前达成全年盈利目标）",
+          "short_label": "Q3 25 6-K",
+          "announcement_id": "0001104659-25-109629",
+          "start": "Reports Third Quarter 2025 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（经审计 FY2025 出货 162.04 万台、净利润 4.359 亿元）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "We recognized revenues from approximately 222,100, 501,900 and 1,620,400 shipped LiDAR units",
+          "end": "net income was RMB435.9 million",
+          "distance": 187
+        }
+      ]
+    },
+    {
+      "id": "hsai-2024-icfr-remediation-met",
+      "type": "commitment",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-04-01",
+      "ddl": "2025-12-31",
+      "original_ddl": "2025-12-31",
+      "title": "FY2024 财报 US GAAP 财务报告内控重大缺陷（Material Weakness）于 2025 年底前完成整改",
+      "summary": "FY2024 Form 20-F 披露德勤审计发现一项财务报告内部控制重大缺陷：缺乏足够精通 US GAAP 与 SEC 报告要求的会计人才。随后公司通过扩充财务团队、实施持续培训、完善期末关账流程并聘请第三方机构评审，FY2025 Form 20-F 确认该缺陷截至 2025-12-31 已完全整改，德勤对财报及内控均出具无保留意见。",
+      "quote": "As the result of these measures, the material weakness in our internal control over financial reporting identified had been fully remedied as of December 31, 2025.",
+      "impact": "消除美股与港股双重监管下的财报治理隐患，提升机构投资者对财报质量的信任度。",
+      "source": {
+        "doc": "FY2024 & FY2025 Form 20-F",
+        "ref": "Item 15 Controls and Procedures"
+      },
+      "citations": [
+        {
+          "label": "FY2024 20-F（披露 US GAAP 人员不足重大缺陷）",
+          "short_label": "FY24 20-F",
+          "announcement_id": "0001410578-25-000614",
+          "start": "material weakness identified relates to lack of sufficient skilled staff with U.S. GAAP knowledge",
+          "end": "remediated timely",
+          "distance": 97
+        },
+        {
+          "label": "FY2025 20-F（确认截至 2025-12-31 完全整改）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "material weakness in our internal control over financial reporting identified had been fully remedied as of December 31, 2025",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2023-guidance-beat",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2024-01-12",
+      "ddl": "2023-12-31",
+      "original_ddl": "2023-12-31",
+      "title": "FY2023 营收与出货量双双超额达成指引（首次突破 18 亿元 / 22 万台）",
+      "summary": "2024-01-12 发布预告称 FY2023 净营收将超越 18 亿元（$250M）目标、总出货超越 22 万台指引（2023 年 12 月单月交付超 5 万台）。2024-03-12 业绩确认实绩：FY2023 净营收 RMB 1,877.0M（同比 +56.1%）、总出货 222,116 台（同比 +176.1%），双双超额达成（beat）。",
+      "quote": "Expects FY2023 total lidar shipments to exceed the guidance of 220,000 units... net revenues to exceed its target of RMB1.8 billion (US$250 million).",
+      "impact": "上市首年即验证前装 ADAS 放量曲线，确立国内长距车载激光雷达规模领先地位。",
+      "source": {
+        "doc": "2024-01-12 / 2024-03-12 Form 6-K",
+        "ref": "id 0001104659-24-003484 / 0001104659-24-033242"
+      },
+      "citations": [
+        {
+          "label": "2024-01-12 6-K（预告 FY2023 营收与出货量超指引）",
+          "short_label": "2024-01 6-K",
+          "announcement_id": "0001104659-24-003484",
+          "start": "Announces Certain Preliminary Fourth Quarter and Full Year 2023 Revenues",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2024-03-12 6-K（正式披露 FY2023 业绩）",
+          "short_label": "FY23 6-K",
+          "announcement_id": "0001104659-24-033242",
+          "start": "Reports Fourth Quarter and Full Year 2023 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2023-nasdaq-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2023-02-09",
+      "title": "纳斯达克上市（HSAI），IPO 募资净额约 1.745 亿美元",
+      "summary": "2023 年 2 月 9 日禾赛科技 ADS 在纳斯达克全球精选市场挂牌交易（代码 HSAI），成为中国激光雷达美股第一股；连同部分行使超额配售权共募资净额约 1.745 亿美元。FY2022 全年净营收 RMB 1,202.7M（US$174.4M）。",
+      "quote": "In February 2023, we completed our initial public offering and listed our ADSs on the Nasdaq Global Select Market under the symbol “HSAI.” We raised approximately US$174.5 million in net proceeds.",
+      "impact": "为 AT128 扩产、自研 ASIC 迭代与全球化布局提供首批公募资金，并建立美股定期披露机制。",
+      "source": {
+        "doc": "FY2022 & FY2025 Form 20-F",
+        "ref": "id 0001104659-23-047439 / 0001104659-26-048025"
+      },
+      "citations": [
+        {
+          "label": "FY2022 20-F（确认 2023-02-09 纳斯达克上市）",
+          "short_label": "FY22 20-F",
+          "announcement_id": "0001104659-23-047439",
+          "start": "listed on the Nasdaq Global Select Market under the symbol",
+          "end": "since February 9, 2023",
+          "distance": 6
+        },
+        {
+          "label": "FY2025 20-F（IPO 募资净额约 1.745 亿美元）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "completed our initial public offering and listed our ADSs on the Nasdaq Global Select Market",
+          "end": "US$174.5 million in net proceeds",
+          "distance": 42
+        }
+      ]
+    },
+    {
+      "id": "hsai-2023-pacella-class-action",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2023-04-07",
+      "title": "IPO 证券集体诉讼 Pacella 案立案，2026-02 法院部分驳回撤诉动议",
+      "summary": "2023-04-07 原告就 2023 年 2 月美股 IPO 招股书提起证券集体诉讼（Pacella v. Hesai Group），指控违反《证券法》第 11、12(a)(2)、15 条；2024-02 移送纽约南区法院；2025-11-03 指定首席原告、11-13 提交修正诉状；2025-12-29 公司提交驳回动议；2026-02-18 法院部分批准、部分驳回撤诉动议。案件仍处早期阶段，潜在赔偿金额无法预测。",
+      "quote": "On February 18, 2026, the Court denied in part and granted in part the motion to dismiss. As the case is still in its preliminary stage, we cannot predict its timing, outcome, potential damages.",
+      "impact": "持续存在潜在和解或抗辩法务费用风险，尚未结案，需在后续 20-F 法律诉讼章节继续追踪。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "Item 8 Legal Proceedings · Class Action"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（Pacella 集体诉讼完整时间线及 2026-02 裁定）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "captioned Pacella v. Hesai Group, et al., (Case No. 1:23-cv-02634)",
+          "end": "denied in part and granted in part the motion to dismiss",
+          "distance": 687
+        }
+      ]
+    },
+    {
+      "id": "hsai-2023-ouster-litigation-closure",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2025-09-15",
+      "title": "Ouster 专利诉讼与 ITC 337 调查全面胜诉闭环，获赔约 640 万美元仲裁费",
+      "summary": "2023-04-11 美国竞争对手 Ouster 同时在特拉华联邦法院及 ITC 提起专利侵权诉讼与 337 调查；2023-05-12 禾赛依托 2020-06-24 与 Velodyne 签署的全球专利交叉许可协议提起 JAMS 仲裁反击；2023-10-10 ITC 终局终止调查；2025-05 特拉华法院无条件驳回诉请（无赔偿无禁令）；2025-09-15 JAMS 作出终局裁决并判令 Ouster 赔偿禾赛约 640 万美元费用，禾赛于 2025Q4 全额收款，历时两年半彻底闭环。",
+      "quote": "On September 15, 2025, the arbitral tribunal issued a confidential final decision confirming its interim decision and awarding the Company approximately US$6.4 million in costs and fees.",
+      "impact": "彻底扫除核心专利壁垒争议与北美禁令隐患，并巩固了禾赛在激光雷达全球知识产权体系中的防守优势。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "Item 8 Legal Proceedings · Ouster vs. Hesai"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（2023-04 Ouster 起诉及 ITC 调查终止）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "Ouster, Inc. filed a complaint against Hesai Group and Hesai Technology Co., Ltd.",
+          "end": "terminate the ITC investigation",
+          "distance": 1085
+        },
+        {
+          "label": "FY2025 20-F（2025-09 JAMS 终局胜诉获赔约 $6.4M）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "arbitral tribunal issued a confidential final decision confirming its interim decision",
+          "end": "fourth quarter of 2025. Class Action",
+          "distance": 104
+        }
+      ]
+    },
+    {
+      "id": "hsai-2024-dod-1260h-litigation",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2024-01-31",
+      "title": "美国国防部（DoD）1260H 清单反复列名与上诉诉讼（2026-03 已完成上诉口辩，待裁决）",
+      "summary": "2024-01-31 美国国防部将禾赛列入 Section 1260H「中国军事企业清单」；2024-05-13 禾赛起诉 DoD；2024-10-15 DoD 移除后同日依据新理由重列；2024-11-15 禾赛修正诉状；2025-07-11 哥伦比亚特区联邦地院裁定维持列名；2025-07-13 禾赛提起上诉（07-15 发 6-K 公告）；2026-03-19 联邦上诉法院在华盛顿举行口头辩论。截至 FY2025 20-F 披露日，禾赛仍处清单中，上诉结果待决。",
+      "quote": "On July 11, 2025, the U.S. District Court for the District of Columbia issued a decision upholding the DoD’s designation... On March 19, 2026, the U.S. Court of Appeals held an oral argument in our appeal.",
+      "impact": "地缘政治与监管的核心外部风险变量，持续影响北美客户采购意愿、声誉及美股估值折价；上诉终审裁决是未来关键催化剂或风险点。",
+      "source": {
+        "doc": "FY2025 Form 20-F & 2025-07-15 Form 6-K",
+        "ref": "Item 8 Legal Proceedings · DoD Litigation"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（1260H 一审维持列名、上诉及 2026-03 口头辩论）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "On July 11, 2025, the U.S. District Court for the District of Columbia issued a decision upholding",
+          "end": "held an oral argument in our appeal",
+          "distance": 246
+        },
+        {
+          "label": "2025-07-15 6-K（就 DoD 判决提起上诉）",
+          "short_label": "2025-07 6-K",
+          "announcement_id": "0001104659-25-067911",
+          "start": "Hesai Notices an Appeal",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2024-cfo-chairman-changes",
+      "type": "fact",
+      "category": "高管治理与内控审计",
+      "source_trust": "official",
+      "date": "2024-05-13",
+      "title": "CFO 与董事长交接：谢东萤辞任、前图达通 CFO 范鹏履新、李一帆兼任董事长",
+      "summary": "2024-05-13 全球 CFO 兼董事谢东萤（Louis T. Hsieh）因个人与家庭原因辞任，财务总监 Norman Fan 暂代财务职责；2024-11 公司正式任命曾任竞争对手图达通（Seyond/Innovusion）CFO 的范鹏（Peng Fan）出任 CFO；2025-09 联合创始人兼 CEO 李一帆（Dr. Yifan Li）正式兼任董事会主席。",
+      "quote": "Mr. Peng Fan has been serving as our chief financial officer since November 2024... Dr. Li has also been serving as our chairman of the board since September 2025.",
+      "impact": "引入深谙激光雷达行业资本运作与 US GAAP 的 CFO 并同步完成港股双重上市与内控缺陷整改；董事长兼 CEO 强化战略转型执行集中度。",
+      "source": {
+        "doc": "2024-05-13 Form 6-K & FY2025 Form 20-F",
+        "ref": "Item 6 Directors & Senior Management"
+      },
+      "citations": [
+        {
+          "label": "2024-05-13 6-K（谢东萤辞任 CFO 及董事）",
+          "short_label": "2024-05 6-K",
+          "announcement_id": "0001104659-24-060672",
+          "start": "Announces Management and Board Changes",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（范鹏 2024-11 起出任 CFO）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "Mr. Peng Fan has been serving as our chief financial officer since November 2024",
+          "end": "Seyond Holdings Ltd.",
+          "distance": 216
+        },
+        {
+          "label": "FY2025 20-F（李一帆 2025-09 起兼任董事长）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "serving as our chairman of the board since September 2025",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2025-atx-jt-thailand-ramp",
+      "type": "fact",
+      "category": "业务与产品",
+      "source_trust": "official",
+      "date": "2025-01-01",
+      "title": "ATX 与 JT 系列 2025 年 1 月同步量产，泰国 Galileo 工厂落地分散地缘产能",
+      "summary": "超紧凑高性价比 ADAS 长距雷达 ATX（2024-04 发布、探测距离 300 米）与机器人 3D 雷达 JT 系列于 2025 年 1 月同步进入量产交付（SOP），带动 FY2025 出货量由 50.19 万台暴增至 162.04 万台；同时公司在泰国建设 Galileo 海外制造中心（截至 2026Q1 投入支持生产），增强全球交付韧性。",
+      "quote": "ATX. First released in April 2024 and commenced SOP in January 2025... maximum detection range of 300 meters.",
+      "impact": "ATX 加速激光雷达向平价乘用车下沉（覆盖比亚迪、长城、长安、奇瑞等），JT 开拓割草机/消费机器人增量市场，泰国工厂对冲潜在关税壁垒。",
+      "source": {
+        "doc": "FY2025 Form 20-F",
+        "ref": "Item 4 Information on the Company · Products & Facilities"
+      },
+      "citations": [
+        {
+          "label": "FY2025 20-F（ATX 于 2025-01 实现 SOP）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "ATX. First released in April 2024 and commenced SOP in January 2025",
+          "end": "maximum detection range of 300 meters",
+          "distance": 317
+        },
+        {
+          "label": "FY2025 20-F（泰国 Galileo 新制造基地）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "Thailand for Galileo Factory, our new manufacturing facility",
+          "end": "currently under renovation",
+          "distance": 8
+        }
+      ]
+    },
+    {
+      "id": "hsai-2025-blue-orca-short-seller",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "date": "2025-03-20",
+      "title": "Blue Orca Capital 发布沽空报告，公司发 6-K 严正否认指控",
+      "summary": "2025 年 3 月做空机构 Blue Orca Capital 发布针对禾赛的沽空报告并引发 ADS 股价波动；2025-03-20 公司通过 Form 6-K（Exhibit 99.1）强烈反对相关指控，称报告毫无依据（without merit），并重申严格遵守商业道德与合规标准。",
+      "quote": "In March 2025, Blue Orca Capital issued a short seller report that made certain allegations against us... We strongly disagree with the allegations in the report and believe that the report is without merit.",
+      "impact": "短期扰动市场情绪，但后续公司如期在 2025 年 9 月完成港股上市并经德勤无保留审计确认全年盈利，负面冲击逐步消化。",
+      "source": {
+        "doc": "2025-03-20 Form 6-K & FY2025 Form 20-F",
+        "ref": "id 0001104659-25-025922"
+      },
+      "citations": [
+        {
+          "label": "2025-03-20 6-K（回应沽空报告）",
+          "short_label": "2025-03 6-K",
+          "announcement_id": "0001104659-25-025922",
+          "start": "Responds to Short-Seller Report",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（披露 Blue Orca 报告及公司立场）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "In March 2025, Blue Orca Capital issued a short seller report",
+          "end": "report is without merit",
+          "distance": 141
+        }
+      ]
+    },
+    {
+      "id": "hsai-2025-hkex-dual-listing",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2025-09-16",
+      "title": "港交所主板双重主要上市（02525.HK），全额超配募资净额约 6.14 亿美元",
+      "summary": "2025-09-08 启动香港全球发售、09-11 确定发售价、09-16 正式在港交所主板实现双重主要上市（代码 2525.HK）。发行并全额行使超额配售权合计 22,482,500 股 B 类普通股，募资净额约 6.14 亿美元，为美股 IPO 净额的 3.5 倍。",
+      "quote": "In September 2025, we completed our dual primary listing on the Main Board of the Hong Kong Stock Exchange under the stock code “2525.” We raised approximately US$614 million in net proceeds.",
+      "impact": "显著降低单一美股地缘退市风险、引入亚太及港股通潜在流动性，并将公司现金储备推升至超 10 亿美元量级（2026Q3 末达 70.06 亿元）。",
+      "source": {
+        "doc": "2025-09 Form 6-K & FY2025 Form 20-F",
+        "ref": "id 0001104659-25-087969 / 0001410578-25-002020 / 0001104659-26-048025"
+      },
+      "citations": [
+        {
+          "label": "2025-09-08 6-K（启动全球发售）",
+          "short_label": "2025-09 6-K",
+          "announcement_id": "0001104659-25-087969",
+          "start": "Launches Global Offering",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2025-09-11 6-K（公布全球发售定价）",
+          "short_label": "2025-09 6-K",
+          "announcement_id": "0001410578-25-002020",
+          "start": "Announces Pricing of Global Offering",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（募资净额约 6.14 亿美元）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "completed our dual primary listing on the Main Board of the Hong Kong Stock Exchange under the stock code",
+          "end": "US$614 million in net proceeds",
+          "distance": 28
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-sharpa-connected-tx",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-03-25",
+      "title": "披露与联创关联 AI 机器人公司 Sharpa 的持续关连交易",
+      "summary": "2026-03-25 公司发布 6-K（Exhibit 99.2）披露与 Sharpa 的持续关连交易（Continuing Connected Transactions）；FY2025 20-F 显示 CEO 李一帆自 2026 年 1 月起兼任由禾赛联合创始人共同创立的 AI 机器人公司 Sharpa Group 董事。2026Q3 资产负债表亦首次单列关联方应收款 RMB 164.3M（US$24.5M）。",
+      "quote": "Announcement—Continuing Connected Transactions with Sharpa... Dr. Li has served as the director of Sharpa Group, an AI robotics company co-founded by our co-founders, since January 2026.",
+      "impact": "强化了具身智能/机器人执行器生态协同，但亦需持续跟踪关联交易公允性、定价及应收账款回收周期（2026Q3 关联方应收达 1.64 亿元）。",
+      "source": {
+        "doc": "2026-03-25 Form 6-K & FY2025 Form 20-F",
+        "ref": "id 0001104659-26-034221"
+      },
+      "citations": [
+        {
+          "label": "2026-03-25 6-K（披露与 Sharpa 持续关连交易）",
+          "short_label": "2026-03 6-K",
+          "announcement_id": "0001104659-26-034221",
+          "start": "Continuing Connected Transactions with Sharpa",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 20-F（李一帆任 Sharpa Group 董事披露）",
+          "short_label": "FY25 20-F",
+          "announcement_id": "0001104659-26-048025",
+          "start": "Dr. Li has served as the director of Sharpa Group, an AI robotics company co-founded by our co-founders",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-share-split-hstech",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "date": "2026-07-10",
+      "title": "股份拆分生效（1 ADS = 8 股 B 类普通股），年底正式纳入恒生科技指数",
+      "summary": "2026-07-10 股份拆分正式生效（并同步调整未行权期权与 RSU），每份 ADS 对应 8 股 B 类普通股，降低港股每手入场门槛；2026-11-23 公告获恒生指数公司选定纳入恒生科技指数（50 只成份股），于 2026-12-07 正式生效。",
+      "quote": "Share Subdivision Becoming Effective on July 10, 2026... Inclusion of the Company as a Constituent Stock of the Hang Seng TECH Index.",
+      "impact": "股份拆分与入指恒科显著提升港股 02525.HK 的零售与被动 ETF 配置流动性，强化港美双市场定价锚。",
+      "source": {
+        "doc": "2026-07-10 & 2026-11-23 Form 6-K",
+        "ref": "id 0001104659-26-082435 / 0001104659-26-130777"
+      },
+      "citations": [
+        {
+          "label": "2026-07-10 6-K（股份拆分生效及激励计划调整）",
+          "short_label": "2026-07 6-K",
+          "announcement_id": "0001104659-26-082435",
+          "start": "Share Subdivision Becoming Effective on July 10, 2026",
+          "end": "Adjustments to Outstanding Share Options",
+          "distance": 7
+        },
+        {
+          "label": "2026-11-23 6-K（纳入恒生科技指数成份股）",
+          "short_label": "2026-11 6-K",
+          "announcement_id": "0001104659-26-130777",
+          "start": "Inclusion of the Company as a Constituent Stock of the Hang Seng TECH Index",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "hsai-2026-physical-ai-q3-1b",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "date": "2026-11-10",
+      "title": "转型 Physical AI 基础设施：Q3 2026 单季营收首破 10 亿元（10.68 亿），连续 6 季 GAAP 盈利",
+      "summary": "2026Q1 公司获梅赛德斯-奔驰 L3 车型激光雷达战略供应商确认，并确立向空间智能与 Physical AI 基础设施转型；2026 年 10 月全球发布 3D 世界数据引擎 Kosmo 并获皮克斯 RenderMan 商用。2026Q3 营收首破 10 亿元达 RMB 1,068.3M（US$159.3M，同比 +34.3%），毛利率 41.0%，GAAP 净利润 RMB 80.8M（Non-GAAP RMB 119.0M），实现连续 6 个季度 GAAP 盈利；核心激光雷达分部营业利润 RMB 145.5M（同比 +88%），SGI 分部营收 RMB 90.5M。",
+      "quote": "Quarterly net revenues were RMB1,068.3 million (US$159.3 million)... sixth consecutive quarter of GAAP profitability. Our core lidar business reported income from operations of RMB145 million, up 88% YoY.",
+      "impact": "确立“核心激光雷达现金牛 + SGI 第二增长曲线（Kosmo + 执行器模组）”的双轮结构，但 SGI 研发与爬坡费用已导致合并营业利润同比微降（62.6M vs 77.4M），需跟踪投入产出比。",
+      "source": {
+        "doc": "Q1 / Q2 / Q3 2026 Form 6-K (Exhibit 99.1)",
+        "ref": "id 0001104659-26-063803 / 0001104659-26-125142"
+      },
+      "citations": [
+        {
+          "label": "2026-05-19 Q1 2026 6-K（确认奔驰 L3 战略合作及空间智能转型）",
+          "short_label": "Q1 26 6-K",
+          "announcement_id": "0001104659-26-063803",
+          "start": "Reports First Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2026-11-10 Q3 2026 6-K（Q3 营收破 10 亿、连续 6 季 GAAP 盈利）",
+          "short_label": "Q3 26 6-K",
+          "announcement_id": "0001104659-26-125142",
+          "start": "Reports Third Quarter 2026 Unaudited Financial Results",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    }
+  ]
+}

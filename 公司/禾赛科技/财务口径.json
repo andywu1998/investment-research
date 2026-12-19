@@ -1,0 +1,82 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 20-F / 6-K（Exhibit 99.1），单位亿美元（USD 100M，采用各期官方便利折算美元数）。禾赛科技本位币为人民币（RMB），各期原始人民币金额与便利折算汇率均列于 sources 与 comparability 中。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2022": 1.7437,
+    "FY2023": 2.6437,
+    "FY2024": 2.8457,
+    "FY2025": 4.3294,
+    "Q4 2025": 1.4307,
+    "Q1 2026": 0.9866,
+    "Q2 2026": 1.2687,
+    "Q3 2026": 1.5934
+  },
+  "ttm": {
+    "formula": "Q4 2025 + Q1 2026 + Q2 2026 + Q3 2026（四期官方 6-K Exhibit 99.1 季报美元便利折算之和）",
+    "components": [
+      "Q4 2025",
+      "Q1 2026",
+      "Q2 2026",
+      "Q3 2026"
+    ]
+  },
+  "sources": {
+    "FY2022": {
+      "value_thousand_rmb": 1202670,
+      "value_thousand_usd": 174371,
+      "accession_number": "0001104659-23-047439",
+      "where": "FY2022 Form 20-F (2023-04-20) · Consolidated Statements of Operations (Ended Dec 31, 2022)"
+    },
+    "FY2023": {
+      "value_thousand_rmb": 1876989,
+      "value_thousand_usd": 264368,
+      "fx_rate": 7.0999,
+      "accession_number": "0001104659-24-051452",
+      "where": "FY2023 Form 20-F (2024-04-25) · Consolidated Statements of Operations (Ended Dec 31, 2023, US$1=RMB7.0999)"
+    },
+    "FY2024": {
+      "value_thousand_rmb": 2077157,
+      "value_thousand_usd": 284569,
+      "fx_rate": 7.2993,
+      "accession_number": "0001410578-25-000614",
+      "where": "FY2024 Form 20-F (2025-04-01) · Consolidated Statements of Operations (Ended Dec 31, 2024, US$1=RMB7.2993)"
+    },
+    "FY2025": {
+      "value_thousand_rmb": 3027573,
+      "value_thousand_usd": 432937,
+      "fx_rate": 6.9931,
+      "accession_number": "0001104659-26-048025",
+      "where": "FY2025 Form 20-F (2026-04-24) · Consolidated Statements of Operations (Ended Dec 31, 2025, US$1=RMB6.9931)"
+    },
+    "Q4 2025": {
+      "value_thousand_rmb": 1000488,
+      "value_thousand_usd": 143068,
+      "fx_rate": 6.9931,
+      "accession_number": "0001104659-26-033591",
+      "where": "Q4 & FY2025 Form 6-K (2026-03-24) · Exhibit 99.1 (tm269592d1_ex99-1.htm) Unaudited Condensed Consolidated Statements of Operations (US$1=RMB6.9931)"
+    },
+    "Q1 2026": {
+      "value_thousand_rmb": 680555,
+      "value_thousand_usd": 98660,
+      "fx_rate": 6.898,
+      "accession_number": "0001104659-26-063803",
+      "where": "Q1 2026 Form 6-K (2026-05-19) · Exhibit 99.1 (tm2615071d1_ex99-1.htm) Unaudited Condensed Consolidated Statements of Operations (US$1=RMB6.8980)"
+    },
+    "Q2 2026": {
+      "value_thousand_rmb": 860827,
+      "value_thousand_usd": 126870,
+      "fx_rate": 6.7851,
+      "accession_number": "0001104659-26-098050",
+      "where": "Q2 2026 Form 6-K (2026-08-18) · Exhibit 99.1 (tm2623467d1_ex99-1.htm) Unaudited Condensed Consolidated Statements of Operations (US$1=RMB6.7851)"
+    },
+    "Q3 2026": {
+      "value_thousand_rmb": 1068293,
+      "value_thousand_usd": 159340,
+      "fx_rate": 6.7045,
+      "accession_number": "0001104659-26-125142",
+      "where": "Q3 2026 Form 6-K (2026-11-10) · Exhibit 99.1 (tm2629463d1_ex99-1.htm) Unaudited Condensed Consolidated Statements of Operations (US$1=RMB6.7045)"
+    }
+  },
+  "comparability": "禾赛科技财年为自然年（12月31日止），采用 US GAAP，记账与列报本位币为人民币（RMB）。TTM 人民币营收核对：FY2025 (3,027,573) − 9M 2025 (2,027,085) + 9M 2026 (2,609,675) = 3,610,163 千元（36.1016 亿元），与 Q4 2025 + Q1–Q3 2026 之和完全一致（0 误差）。美元口径按本仓美股中概 FPI 统一规则汇总各期 6-K Exhibit 99.1 官方便利折算美元值，TTM = 1.4307 + 0.9866 + 1.2687 + 1.5934 = 5.2794 亿美元（$527,938K）；因人民币兑美元自 2025-12-31 的 6.9931 升值至 2026-09-30 的 6.7045，若统一按期末汇率 6.7045 折算 TTM RMB 约为 5.3847 亿美元（高约 2.0%）。注意：2026Q2 起公司新增披露 SGI（战略增长业务：Kosmo 3D 世界数据引擎 + 机器人执行器模组）分部收入（2026Q2 为 4,494.3 万元，2026Q3 为 9,050.9 万元，9M 2026 合计 1.3545 亿元，占 9M 总营收 5.2%），整体毛利率结构仍以核心激光雷达业务为主。"
+}

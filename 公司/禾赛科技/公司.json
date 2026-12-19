@@ -1,0 +1,20 @@
+{
+  "name_zh": "禾赛科技",
+  "name_hans": "禾赛科技",
+  "name_en": "Hesai Group",
+  "code": "HSAI",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001861737",
+  "industry": "车载激光雷达（LiDAR）/ 机器人与 Physical AI 基础设施",
+  "website": "https://www.hesaitech.com",
+  "ir_page": "https://www.hesaitech.com",
+  "notes": "美股（HSAI.US / NASDAQ）与港股（02525.HK / HKEX，2025-09-16 双重主要上市）。SEC EDGAR CIK=0001861737，外国私人发行人（FPI），核心申报文件为 F-1/20-F/6-K，保留英文原文；本仓 6-K 的 md 为封面及附件索引，关键季报数据已逐份核验 SEC 官方 Exhibit 99.1。",
+  "aliases": [
+    "禾赛科技",
+    "HSAI",
+    "HSAI.US",
+    "Hesai Group",
+    "2525.HK",
+    "02525.HK"
+  ]
+}
