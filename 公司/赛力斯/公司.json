@@ -1,0 +1,20 @@
+{
+  "name_zh": "赛力斯",
+  "name_hans": "赛力斯",
+  "name_en": "Seres Group Co., Ltd.",
+  "code": "601127",
+  "exchange": "SSE",
+  "cninfo_org_id": "9900024265",
+  "cninfo_column": "sse",
+  "listing_date": "2016-06-15",
+  "industry": "智能电动汽车 / 问界（华为智选/乾崑智驾核心载体）",
+  "website": "https://www.seres.cn",
+  "ir_page": "https://www.seres.cn",
+  "notes": "A 股（601127.SH）。巨潮资讯网内部 orgId=9900024265，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2016-01-01 至今的全部官方公告。",
+  "aliases": [
+    "赛力斯",
+    "601127",
+    "601127.SH",
+    "Seres Group Co., Ltd."
+  ]
+}

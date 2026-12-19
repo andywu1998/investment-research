@@ -1,0 +1,2707 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>赛力斯 (601127.SH) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "赛力斯",
+    "code": "601127.SH",
+    "exchange": "SSE",
+    "industry": "智能电动汽车 / 问界（A+H：601127.SH / 09927.HK）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "seres-2026-egm-rpt-2027-2029",
+      "type": "commitment",
+      "category": "监管与风险",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-11",
+      "ddl": "2026-12-30",
+      "title": "2026年第三次临时股东会审议2027–2029年引望关联采购上限（300/350/370亿元）",
+      "summary": "公司定于2026年12月30日召开2026年第三次临时股东会，审议2027–2029年度日常关联交易预计。其中向深圳引望智能技术有限公司采购商品上限由2026年的260亿元（1–10月实际168.49亿元）大幅上调至2027年300亿元、2028年350亿元、2029年370亿元，占同类业务比例预计达87.41% / 97.84% / 97.83%。",
+      "impact": "距离投票日仅余11天。核心看点在于股东会表决结果，以及赛力斯未来三年对华为/引望单一关联供应链的高度集中度与议价权约束。",
+      "source": {
+        "doc": "关于召开2026年第三次临时股东会的通知 / 关于预计2027-2029年度日常关联交易的公告",
+        "ref": "id 1225719627 · p1；id 1225719631 · p2-p4"
+      },
+      "citations": [
+        {
+          "label": "2026年第三次临时股东会通知（2026-12-30召开）",
+          "short_label": "临时股东会通知",
+          "announcement_id": "1225719627",
+          "start": "召开的日期时间：2026年12月30日",
+          "file": "公司/赛力斯/公告/markdown/2026/1211_1225719627_关于召开2026年第三次临时股东会的通知.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719627.PDF"
+        },
+        {
+          "label": "2027-2029年度日常关联交易预计（引望上限300/350/370亿）",
+          "short_label": "关联交易上限",
+          "announcement_id": "1225719631",
+          "start": "引望智能技术有限公司3,000,000",
+          "end": "3,700,00097.83",
+          "distance": 19,
+          "file": "公司/赛力斯/公告/markdown/2026/1211_1225719631_关于预计2027-2029年度日常关联交易的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719631.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2027-controlling-shareholder-increase",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-07-14",
+      "ddl": "2027-01-13",
+      "title": "控股股东小康控股1.5–3.0亿元A股增持计划到期",
+      "summary": "2026年7月14日，控股股东重庆小康控股公告自披露日起6个月内（至2027年1月13日）以自有资金增持A股1.5亿–3.0亿元，并承诺增持期及法定期限内不减持。截至2026年11月20日已累计增持622.35万股（其中A股303.11万股、1.57亿元，另增持H股319.24万股、1.10亿港元），A股已越过下限。",
+      "impact": "距离到期日约25天，增持承诺下限已基本锁定，需核验2027年1月届满前是否进一步向3.0亿元上限靠近及最终实施结果公告。",
+      "revisions": [
+        {
+          "date": "2026-07-14",
+          "note": "小康控股宣布6个月内增持A股1.5亿–3.0亿元"
+        },
+        {
+          "date": "2026-11-21",
+          "note": "披露截至2026-11-20已增持A股1.57亿元（另增持H股1.10亿港元）"
+        }
+      ],
+      "source": {
+        "doc": "关于控股股东增持计划的公告 / 关于股份回购及增持进展公告",
+        "ref": "id 1225422588 · p1；id 1225680763 · p1"
+      },
+      "citations": [
+        {
+          "label": "控股股东1.5-3.0亿元A股增持计划",
+          "short_label": "07-14增持计划",
+          "announcement_id": "1225422588",
+          "start": "小康控股计划自本公告披露之日起6个月内",
+          "end": "不超过人民币3.0亿元。",
+          "distance": 52,
+          "file": "公司/赛力斯/公告/markdown/2026/0714_1225422588_关于控股股东增持计划的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-14/1225422588.PDF"
+        },
+        {
+          "label": "截至2026-11-20增持进展（A股1.57亿+H股1.10亿港元）",
+          "short_label": "11-21增持进展",
+          "announcement_id": "1225680763",
+          "start": "控股股东已累计增持公司股票6,223,466股",
+          "end": "109,726,046.00港元。",
+          "distance": 58,
+          "file": "公司/赛力斯/公告/markdown/2026/1121_1225680763_关于股份回购及增持进展公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225680763.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2027-buyback-2b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-03-31",
+      "ddl": "2027-04-21",
+      "title": "10–20亿元A股注销式回购方案实施期满",
+      "summary": "2026年3月30日董事会、4月22日股东会审议通过10亿–20亿元自有资金A股回购方案，全部用于注销并减少注册资本，初始价格上限150元/股（2025年度分红后调至149.2元/股），期限至2027年4月21日。截至2026年12月2日累计回购1,795.57万股（占总股本1.03%）、耗资10.01亿元，价格区间40.45–91.00元/股，已触及下限。",
+      "impact": "实实在在的注销式股东回报，在2026年股价回落期间逆势落地；后续需关注剩余4个多月是否向20亿元上限推进。",
+      "revisions": [
+        {
+          "date": "2026-03-31",
+          "note": "董事会披露10–20亿元注销式回购预案，价格上限150元/股"
+        },
+        {
+          "date": "2026-04-22",
+          "note": "2025年年度股东会通过，12个月回购期起算至2027-04-21"
+        },
+        {
+          "date": "2026-12-02",
+          "note": "累计回购1,795.57万股（1.03%），成交10.01亿元，触及下限"
+        }
+      ],
+      "source": {
+        "doc": "关于股份回购进展公告",
+        "ref": "id 1225699564 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026年回购方案实施期限（至2027-04-21）",
+          "short_label": "回购期限",
+          "announcement_id": "1225699564",
+          "start": "回购方案实施期限2026年4月22日~2027年4月21日",
+          "end": "预计回购金额10亿元~20亿元",
+          "distance": 0,
+          "file": "公司/赛力斯/公告/markdown/2026/1202_1225699564_关于股份回购进展公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699564.PDF"
+        },
+        {
+          "label": "截至2026-12-02累计回购10.01亿元（1.03%）",
+          "short_label": "12-02回购进展",
+          "announcement_id": "1225699564",
+          "start": "累计已回购股数17,955,670股",
+          "end": "1,000,539,888.78元",
+          "distance": 25,
+          "file": "公司/赛力斯/公告/markdown/2026/1202_1225699564_关于股份回购进展公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699564.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2027-quality-return-2-0",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-11",
+      "ddl": "2027-12-31",
+      "title": "2027年度“提质增效重回报”2.0方案落地（分红≥30%与平台化降费）",
+      "summary": "2026年12月11日发布2.0行动方案，披露问界累计交付已突破120万辆（M5/M6/M7/M8/M9全矩阵）、2026前三季度总研发投入103.89亿元，并明确在满足分红条件下全年累计现金分红不低于当年归母净利润的30%（2024/2025年度已分别现金分红20.84亿元、18.99亿元），同时依托魔方技术平台降低后续研发费用率。",
+      "impact": "鉴于2026前三季度归母净利转亏（-2.97亿元）、扣非亏损-37.44亿元，2027年方案能否兑现取决于新品周期放量、毛利率修复及费用率收敛。",
+      "source": {
+        "doc": "2027年度“提质增效重回报”2.0行动方案",
+        "ref": "id 1225719626 · p1, p3-p4"
+      },
+      "citations": [
+        {
+          "label": "2027行动方案分红承诺（≥30%归母净利）",
+          "short_label": "分红承诺≥30%",
+          "announcement_id": "1225719626",
+          "start": "累计分红总额不低于当年归母净利润的30%",
+          "file": "公司/赛力斯/公告/markdown/2026/1211_1225719626_2027年度“提质增效重回报”2.0行动方案.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719626.PDF"
+        },
+        {
+          "label": "问界累计交付突破120万辆",
+          "short_label": "累计交付120万+",
+          "announcement_id": "1225719626",
+          "start": "目前问界累计交付突破120万辆",
+          "file": "公司/赛力斯/公告/markdown/2026/1211_1225719626_2027年度“提质增效重回报”2.0行动方案.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719626.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2025-hshare-ipo-delayed",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2021-10-19",
+      "ddl": "2025-11-05",
+      "resolved_date": "2025-11-05",
+      "title": "H股境外上市计划（2022年1月暂缓，历时近4年重启并于2025年11月挂牌09927.HK）",
+      "summary": "公司最早于2021年10月启动发行H股并在港交所主板上市筹备（聘请德勤香港为申报会计师），但2022年1月27日宣布暂缓；直至2025年4月重启H股上市筹划、4月底递表、9月获证监会备案、10月通过聆讯，最终于2025年11月5日正式挂牌港交所主板（09927.HK），全球发售1.0862亿股，发售价131.50港元/股，募资净额约140.16亿港元（稳价期结束超额配售权失效）。",
+      "impact": "大幅增厚货币资金（2025年末货币资金飙升至872.87亿元）并打通国际资本平台，但较2021年首次筹划延迟近4年；2025年11月高位发行亦恰好锁定在2026年行业景气转弱前。",
+      "revisions": [
+        {
+          "date": "2021-10-19",
+          "note": "首次启动H股发行上市筹备，聘请德勤香港为申报会计师"
+        },
+        {
+          "date": "2022-01-27",
+          "note": "公告暂缓发行H股并在香港联交所上市"
+        },
+        {
+          "date": "2025-04-01",
+          "note": "重启筹划H股上市并修订上市后适用章程"
+        },
+        {
+          "date": "2025-09-26",
+          "note": "获得中国证监会H股发行备案"
+        },
+        {
+          "date": "2025-11-05",
+          "note": "09927.HK正式挂牌主板，募资净额约140.16亿港元"
+        },
+        {
+          "date": "2025-12-02",
+          "note": "稳价期结束，超额配售权失效（未行使）"
+        }
+      ],
+      "source": {
+        "doc": "关于暂缓发行H股公告 / 关于H股挂牌并上市交易公告 / 稳价及超额配售权失效公告",
+        "ref": "id 1212288596 · p1；id 1224789545 · p1；id 1224841861 · p1"
+      },
+      "citations": [
+        {
+          "label": "2022年1月暂缓发行H股",
+          "short_label": "2022暂缓H股",
+          "announcement_id": "1212288596",
+          "start": "暂缓发行H股股票并在香港联交所上市",
+          "file": "公司/赛力斯/公告/markdown/2022/0127_1212288596_关于暂缓发行H股股票并在香港联交所上市的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-01-27/1212288596.PDF"
+        },
+        {
+          "label": "2025年11月5日H股挂牌募资约140.16亿港元",
+          "short_label": "09927.HK挂牌",
+          "announcement_id": "1224789545",
+          "start": "本次全球发售H股总数为108,619,000股",
+          "end": "估计约为140.16亿港元。",
+          "distance": 174,
+          "file": "公司/赛力斯/公告/markdown/2025/1106_1224789545_关于H股挂牌并上市交易的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-11-06/1224789545.PDF"
+        },
+        {
+          "label": "稳价期结束及超额配售权失效",
+          "short_label": "稳价期结束",
+          "announcement_id": "1224841861",
+          "start": "超额配售权已于2025年11月30日",
+          "file": "公司/赛力斯/公告/markdown/2025/1202_1224841861_关于H股发行稳定价格行动、稳定价格期结束及超额配售权失效的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-12-02/1224841861.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2025-yinwang-payment-complete",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2024-08-26",
+      "ddl": "2025-09-30",
+      "resolved_date": "2025-09-30",
+      "title": "收购华为引望10%股权三期共115亿元现金对价全额结清",
+      "summary": "2024年8月赛力斯汽车签约以115亿元现金收购华为持有的深圳引望智能技术有限公司10%股权，约定分三期付款。FY2024支付第一期23亿元，2025年4月1日前付清第二期57.50亿元并完成工商过户，2025年9月30日支付完毕第三期34.50亿元尾款，全额结清115亿元交易对价。",
+      "impact": "以百亿级真金白银深度绑定华为乾崑智驾/鸿蒙座舱核心底座，从单纯车型合作升级为股权共同体。",
+      "revisions": [
+        {
+          "date": "2024-08-26",
+          "note": "披露重大资产购买草案，作价115亿元现金分三期支付"
+        },
+        {
+          "date": "2025-04-01",
+          "note": "已付第一期23亿元及第二期57.50亿元，完成10%股权工商过户"
+        },
+        {
+          "date": "2025-09-30",
+          "note": "支付第三期尾款34.50亿元，全部115亿元对价结清"
+        }
+      ],
+      "source": {
+        "doc": "关于重大资产购买的进展公告",
+        "ref": "id 1224693705 · p2"
+      },
+      "citations": [
+        {
+          "label": "引望第三期34.5亿元付清（总计115亿元结清）",
+          "short_label": "尾款结清",
+          "announcement_id": "1224693705",
+          "start": "已向转让方支付完毕《股权转让协议》约定的第三笔转让价款",
+          "end": "全部对价。",
+          "distance": 23,
+          "file": "公司/赛力斯/公告/markdown/2025/0930_1224693705_关于重大资产购买的进展公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-09-30/1224693705.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2025h1-guidance-met",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-07-11",
+      "ddl": "2025-08-30",
+      "resolved_date": "2025-08-30",
+      "title": "2025年半年度业绩预增指引精准兑现（实际归母净利29.41亿元）",
+      "summary": "2025年7月11日发布2025H1业绩预增公告，预计归母净利27.00亿–32.00亿元（同比+66.20%至+96.98%）、扣非净利22.30亿–27.30亿元。8月30日披露的半年报实际营收624.02亿元、归母净利29.41亿元、扣非净利24.74亿元，精准落入指引区间中枢。",
+      "impact": "问界M8/M9高端大单品放量驱动盈利兑现度高，验证了高端SUV盈利模型的可持续性（直至2026年遭遇周期逆风）。",
+      "source": {
+        "doc": "2025年半年度业绩预增公告 / 2025年半年度报告摘要",
+        "ref": "id 1224131009 · p1；id 1224629059 · p2-p3"
+      },
+      "citations": [
+        {
+          "label": "2025H1业绩预增（归母27-32亿元、扣非22.3-27.3亿元）",
+          "short_label": "25H1预增",
+          "announcement_id": "1224131009",
+          "start": "预计2025年半年度实现归属于上市公司股东的净利润为27.00亿元",
+          "end": "27.30亿元",
+          "distance": 81,
+          "file": "公司/赛力斯/公告/markdown/2025/0711_1224131009_2025年半年度业绩预增公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-07-11/1224131009.PDF"
+        },
+        {
+          "label": "2025H1实际归母29.41亿元（营收624.02亿元）",
+          "short_label": "25H1中报",
+          "announcement_id": "1224629059",
+          "start": "营业收入62,401,722,813.80",
+          "end": "2,940,890,216.11",
+          "distance": 77,
+          "file": "公司/赛力斯/公告/markdown/2025/0830_1224629059_2025年半年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224629059.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2024-fy-turnaround-guidance",
+      "type": "commitment",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2025-01-22",
+      "ddl": "2025-04-01",
+      "resolved_date": "2025-04-01",
+      "title": "2024年度扭亏为盈业绩预盈指引高段兑现（归母59.46亿元、营收1,451.76亿元）",
+      "summary": "2025年1月22日预告2024年度营收1,442–1,467亿元（同比+302%至+309%）、归母净利55.0–60.0亿元、扣非净利51.5–56.5亿元。4月1日年报实绩为营收1,451.76亿元、归母净利59.46亿元、扣非净利55.73亿元，均落入区间高段，较2023年（-24.50亿元）实现历史性V型大反转。",
+      "impact": "赛力斯发展史上最具分水岭意义的估值重塑节点：全年问界交付38.7万辆、综合毛利率跃升至26.15%，一举跨入盈利造车新势力第一梯队。",
+      "source": {
+        "doc": "2024年年度业绩预盈公告 / 2024年年度报告摘要",
+        "ref": "id 1222389966 · p1；id 1222976131 · p5"
+      },
+      "citations": [
+        {
+          "label": "2024年年度业绩预盈（归母55-60亿元）",
+          "short_label": "24年预盈",
+          "announcement_id": "1222389966",
+          "start": "预计2024年度实现营业收入1,442.00亿元到1,467.00亿元",
+          "end": "56.50亿元。",
+          "distance": 124,
+          "file": "公司/赛力斯/公告/markdown/2025/0122_1222389966_2024年年度业绩预盈公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-01-22/1222389966.PDF"
+        },
+        {
+          "label": "2024年报实绩营收1,451.76亿元、归母59.46亿元",
+          "short_label": "24年报实绩",
+          "announcement_id": "1222976131",
+          "start": "145,175,822,053.79",
+          "end": "5,945,945,362.82",
+          "distance": 50,
+          "file": "公司/赛力斯/公告/markdown/2025/0401_1222976131_2024年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222976131.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2023-buyback-met",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2022-10-25",
+      "ddl": "2023-10-24",
+      "resolved_date": "2023-10-25",
+      "title": "2022年2–4亿元A股回购方案如期兑现（实际耗资2.05亿元）",
+      "summary": "2022年10月24日董事会通过以自有资金2亿–4亿元回购股份（上限91元/股，期限12个月），用于员工持股计划或股权激励。截至2023年10月24日完成回购383.91万股（占总股本0.25%），成交区间41.16–85.45元/股，使用资金总额2.05亿元，贴合下限如期完成。",
+      "impact": "在公司2022–2023年深度亏损期仍兑现回购下限，用于后续员工持股计划绑定核心团队。",
+      "source": {
+        "doc": "关于以集中竞价交易方式回购股份方案的公告 / 关于回购股份实施结果的公告",
+        "ref": "id 1214884685 · p1；id 1218138366 · p2"
+      },
+      "citations": [
+        {
+          "label": "2022年回购方案（2-4亿元，12个月）",
+          "short_label": "回购方案",
+          "announcement_id": "1214884685",
+          "start": "不低于人民币20,000万元（含）且不超过人民币40,000万元",
+          "end": "12个月内。",
+          "distance": 29,
+          "file": "公司/赛力斯/公告/markdown/2022/1025_1214884685_关于以集中竞价交易方式回购股份方案的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-10-25/1214884685.PDF"
+        },
+        {
+          "label": "2023-10-24回购完成383.91万股、2.05亿元",
+          "short_label": "回购结果",
+          "announcement_id": "1218138366",
+          "start": "已实际回购公司股份3,839,100股",
+          "end": "20,523.6387万元（不含交易费用）。",
+          "distance": 63,
+          "file": "公司/赛力斯/公告/markdown/2023/1025_1218138366_关于回购股份实施结果的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218138366.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2016-a-share-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2016-06-15",
+      "title": "小康股份（601127.SH）在上交所主板IPO上市，募资净额7.38亿元",
+      "summary": "公司前身重庆小康工业集团股份有限公司于2016年6月15日在上海证券交易所主板挂牌，发行价5.81元/股，公开发行1.425亿股（发行后总股本8.925亿股），募集资金净额7.38亿元，开启资本市场平台。",
+      "impact": "奠定从传统微车/零部件制造商向新能源汽车转型的初始上市融资平台。",
+      "source": {
+        "doc": "首次公开发行A股股票上市公告书",
+        "ref": "id 1202367377"
+      },
+      "citations": [
+        {
+          "label": "2016年IPO上市日期与发行总股本",
+          "short_label": "IPO上市",
+          "announcement_id": "1202367377",
+          "start": "2、上市时间：2016年6月15日",
+          "end": "14,250万股",
+          "distance": 60,
+          "file": "公司/赛力斯/公告/markdown/2016/0614_1202367377_首次公开发行A股股票上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2016-06-14/1202367377.PDF"
+        },
+        {
+          "label": "2016年IPO募集资金净额7.38亿元",
+          "short_label": "IPO募资",
+          "announcement_id": "1202367377",
+          "start": "募集资金净额：73,845.10万元。",
+          "file": "公司/赛力斯/公告/markdown/2016/0614_1202367377_首次公开发行A股股票上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2016-06-14/1202367377.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2017-convertible-bond",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2017-11-17",
+      "title": "发行15亿元“小康转债”（113016）加码新能源早期投入",
+      "summary": "公司于2017年11月公开发行可转换公司债券150,000万元（150万手，原股东优先配售89.30%），转股期自2018年5月11日至2023年11月5日，成为上市后首笔大规模公开债务融资。",
+      "impact": "为早期金康新能源纯电乘用车工厂建设提供关键过桥资金，后伴随2021年行情上涨完成转股/退出。",
+      "source": {
+        "doc": "可转换公司债券上市公告书",
+        "ref": "id 1204145610"
+      },
+      "citations": [
+        {
+          "label": "小康转债发行总额15亿元及配售比例",
+          "short_label": "小康转债发行",
+          "announcement_id": "1204145610",
+          "start": "本次可转换公司债券发行总额为150,000万元",
+          "end": "89.30%",
+          "distance": 36,
+          "file": "公司/赛力斯/公告/markdown/2017/1117_1204145610_可转换公司债券上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2017-11-17/1204145610.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2018-sse-inquiry-strategic",
+      "type": "fact",
+      "category": "监管与风险",
+      "source_trust": "official",
+      "event_date": "2018-04-10",
+      "title": "回复上交所关于签署战略合作协议事项的问询函",
+      "summary": "2018年4月公司与北京百度网讯签署自动驾驶战略合作协议后，次日即收到上交所《问询函》（上证公函【2018】），公司于4月10日就合作细节、履约风险及跨界转型不确定性作出逐项回复。",
+      "impact": "反映早期传统微车企业切入智能网联汽车领域时的监管审慎关注；后续公司转向华为智选合作方跑通商业闭环。",
+      "source": {
+        "doc": "关于回复上海证券交易所《关于对重庆小康工业集团股份有限公司签署战略合作协议有关事项的问询函》的公告",
+        "ref": "id 1204596410 · p1"
+      },
+      "citations": [
+        {
+          "label": "回复上交所战略合作问询函",
+          "short_label": "上交所问询回复",
+          "announcement_id": "1204596410",
+          "start": "关于回复上海证券交易所《关于对重庆小康工业集团股份有限公司签署战略合作协议有关事项的问询函》",
+          "file": "公司/赛力斯/公告/markdown/2018/0410_1204596410_关于回复上海证券交易所《关于对重庆小康工业集团股份有限公司签署战略合作协议有关事.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2018-04-10/1204596410.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2020-dongfeng-xiaokang-50",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "event_date": "2020-04-21",
+      "title": "发行股份购买东风小康50%股权完成，东风集团成为第二大股东",
+      "summary": "公司通过发行股份向东风汽车集团有限公司收购东风小康50%股权，交易对价38.50亿元，发行3.2738亿股。交易完成后东风小康成为全资子公司，东风汽车集团直接持股约18%–26%成为重要战略股东（截至2026Q3持股18.79%）。",
+      "impact": "完成燃油商用车/SUV基本盘整合，同时引入央企东风集团作为长期稳定战略股东，稳固治理底盘。",
+      "source": {
+        "doc": "发行股份购买资产暨关联交易之实施情况暨新增股份上市公告书",
+        "ref": "id 1207543570"
+      },
+      "citations": [
+        {
+          "label": "收购东风小康50%股权发行3.27亿股",
+          "short_label": "东风小康并表",
+          "announcement_id": "1207543570",
+          "start": "50.00%385,000327,380,952",
+          "file": "公司/赛力斯/公告/markdown/2020/0421_1207543570_发行股份购买资产暨关联交易之实施情况暨新增股份上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-04-21/1207543570.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2020-chairman-handover",
+      "type": "fact",
+      "category": "高管与治理",
+      "source_trust": "official",
+      "event_date": "2020-11-06",
+      "title": "治理交接（一）：创始人张兴海辞任董事长改任名誉董事长，张正萍接任",
+      "summary": "2020年10月24日公告创始人张兴海因集中精力统筹智能网联新能源汽车战略申请辞去董事长、董事及总裁职务，拟任名誉董事长；2020年11月6日第四届董事会第五次会议选举张正萍为第四届董事长（2023年5月连任第五届董事长）。",
+      "impact": "开启二代接班与“全力押注新能源”的战略统筹期（并与2026年4月张兴海重返董事长构成完整治理闭环）。",
+      "source": {
+        "doc": "关于董事长辞职及拟任名誉董事长的公告 / 董事会第四届第五次会议决议公告",
+        "ref": "id 1208608068 · p1；id 1208698954 · p1"
+      },
+      "citations": [
+        {
+          "label": "张兴海辞任董事长并拟任名誉董事长",
+          "short_label": "10-24张兴海辞任",
+          "announcement_id": "1208608068",
+          "start": "张兴海先生申请辞去公司董事长",
+          "end": "战略委员会主任委员及总裁职务。",
+          "distance": 7,
+          "file": "公司/赛力斯/公告/markdown/2020/1024_1208608068_关于董事长辞职及拟任名誉董事长的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-10-24/1208608068.PDF"
+        },
+        {
+          "label": "选举张正萍为第四届董事会董事长",
+          "short_label": "11-06张正萍接任",
+          "announcement_id": "1208698954",
+          "start": "会议选举张正萍先生为公司第四届董事会董事长",
+          "file": "公司/赛力斯/公告/markdown/2020/1106_1208698954_董事会第四届第五次会议决议公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2020-11-06/1208698954.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2021-private-placement",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2021-06-30",
+      "title": "完成非公开发行A股（46.00元/股、5,636.89万股），募资约25.93亿元",
+      "summary": "公司于2021年6月28日完成非公开发行A股股份登记，发行价格46.00元/股，发行数量56,368,913股，合计募集资金约25.93亿元，用于SERES智能网联新能源系列车型开发及营销渠道建设。",
+      "impact": "踩中2021年新能源估值窗口高位定增补血，为随后问界M5/M7/M9研发与交付爬坡提供弹药。",
+      "source": {
+        "doc": "非公开发行股票发行结果暨股本变动公告",
+        "ref": "id 1210364916 · p1"
+      },
+      "citations": [
+        {
+          "label": "2021年定增发行数量及价格（46元/股）",
+          "short_label": "定增结果",
+          "announcement_id": "1210364916",
+          "start": "发行数量：56,368,913股",
+          "end": "发行价格：46.00元/股",
+          "distance": 0,
+          "file": "公司/赛力斯/公告/markdown/2021/0630_1210364916_非公开发行股票发行结果暨股本变动公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2021-06-30/1210364916.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2021-sf5-and-m5-launch",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "event_date": "2021-12-23",
+      "title": "赛力斯SF5上市与问界M5首发，正式切入华为智选高端新能源赛道",
+      "summary": "2021年4月赛力斯SF5在上海车展正式上市并进驻华为渠道；2021年12月23日，双方联合打造的旗舰中型豪华SUV——AITO问界M5首次亮相，并于2022年3月5日开启全国交付，拉开“问界”现象级放量序幕。",
+      "impact": "完成商业模式从传统制造向“华为技术赋能+赛力斯智造”智选车范式的历史性跃迁。",
+      "source": {
+        "doc": "2021年年度报告",
+        "ref": "id 1213270793"
+      },
+      "citations": [
+        {
+          "label": "2021年报回顾SF5上市与问界M5首发交付",
+          "short_label": "SF5与问界M5",
+          "announcement_id": "1213270793",
+          "start": "公司旗下赛力斯SF5于2021年4月19日",
+          "end": "2022年3月5日开启全国交付。",
+          "distance": 61,
+          "file": "公司/赛力斯/公告/markdown/2022/0430_1213270793_2021年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213270793.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2022-rename-seres",
+      "type": "fact",
+      "category": "高管与治理",
+      "source_trust": "official",
+      "event_date": "2022-08-02",
+      "title": "正式由“小康股份”更名为“赛力斯”，全面确立新能源汽车主业定位",
+      "summary": "经第四届董事会第二十六次会议审议，公司于2022年8月2日正式将证券简称由“小康股份”变更为“赛力斯”（代码601127不变），全面匹配以DE-i纯电驱智能增程平台与高端智能电动汽车为核心的战略转型。",
+      "impact": "资本市场认知锚点正式从微车/零部件切换至新能源整车科技企业。",
+      "source": {
+        "doc": "关于变更证券简称的实施公告",
+        "ref": "id 1214147048 · p1"
+      },
+      "citations": [
+        {
+          "label": "证券简称变更为“赛力斯”（2022-08-02实施）",
+          "short_label": "更名赛力斯",
+          "announcement_id": "1214147048",
+          "start": "变更后的证券简称：赛力斯",
+          "end": "变更日期：2022年8月2日",
+          "distance": 5,
+          "file": "公司/赛力斯/公告/markdown/2022/0728_1214147048_关于变更证券简称的实施公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2022-07-28/1214147048.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2023-loss-peak-and-m9",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "event_date": "2024-04-30",
+      "title": "2021–2023连续三年亏损（2023扣非-48.17亿元），新M7/M9完成破局蓄势",
+      "summary": "2021–2023年公司归母净利分别为-18.24亿元、-38.32亿元、-24.50亿元（2023年扣非净利扩大至-48.17亿元、营收358.42亿元、新能源汽车销量15.09万辆、重分类后综合毛利率9.86%），处于高强度研发投入期（2023研发投入占营收12.38%）；同期问界M5智驾版、新M7及旗舰M9陆续推出，Q4经营现金流大幅转正至全年63.98亿元。",
+      "impact": "构成2024年爆发式扭亏前的最后低谷，产品矩阵成功站稳30万–50万元级高端价格带。",
+      "source": {
+        "doc": "2023年年度报告摘要 / 2023年年度报告",
+        "ref": "id 1219922824；id 1219922831"
+      },
+      "citations": [
+        {
+          "label": "2023年报摘要营收358.42亿元、扣非-48.17亿元",
+          "short_label": "23年报数据",
+          "announcement_id": "1219922824",
+          "start": "营业收入35,841,957,866.81",
+          "end": "-4,816,609,379.47",
+          "distance": 207,
+          "file": "公司/赛力斯/公告/markdown/2024/0430_1219922824_2023年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922824.PDF"
+        },
+        {
+          "label": "2023年陆续推出M5智驾版、新M7及M9",
+          "short_label": "M7/M9推出",
+          "announcement_id": "1219922831",
+          "start": "2023年陆续推出AITO问界M5智驾版、新M7及M9",
+          "file": "公司/赛力斯/公告/markdown/2024/0430_1219922831_2023年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922831.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2024-aito-trademark-25b",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "event_date": "2024-07-03",
+      "title": "斥资25亿元向华为收购919项“问界”等商标及44项外观设计专利",
+      "summary": "2024年7月2日董事会审议通过，赛力斯汽车以自筹资金25亿元收购华为持有的已注册或申请中的919项问界、AITO等系列文字和图形商标及44项汽车外观设计专利，进一步厘清品牌知识产权归属。",
+      "impact": "彻底消除外界对“问界品牌归属不确定性”的最大估值折价担忧，确立赛力斯作为AITO问界商标独占持有方。",
+      "source": {
+        "doc": "关于购买资产的公告",
+        "ref": "id 1220521974 · p1"
+      },
+      "citations": [
+        {
+          "label": "25亿元收购华为919项问界商标及44项专利",
+          "short_label": "问界商标收购",
+          "announcement_id": "1220521974",
+          "start": "919项问界等系列文字和图形商标",
+          "end": "收购价款合计25亿元。",
+          "distance": 15,
+          "file": "公司/赛力斯/公告/markdown/2024/0703_1220521974_关于购买资产的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2024-07-03/1220521974.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2025-longsheng-acquisition-close",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "event_date": "2025-04-01",
+      "title": "发行股份收购龙盛新能源（超级工厂）完成过户，增发1.24亿股",
+      "summary": "公司自2024年4月筹划的发行股份购买重庆两江新区龙盛新能源科技有限责任公司（问界超级工厂资产主体）交易完成落地，新增股份123,583,893股于2025年3月27日完成登记，发行价格66.06元/股（总作价约81.64亿元）。",
+      "impact": "将核心整车超级工厂由租赁转为自有，每年节省大额租金支出并强化资产完整性与制造自主权，同时引进重庆产投等地方国资长期持股。",
+      "source": {
+        "doc": "发行股份购买资产实施情况暨新增股份上市公告书（摘要）",
+        "ref": "id 1222976159 · p3"
+      },
+      "citations": [
+        {
+          "label": "龙盛新能源收购增发1.24亿股（66.06元/股）",
+          "short_label": "龙盛过户",
+          "announcement_id": "1222976159",
+          "start": "本次发行新增股份上市数量为123,583,893股",
+          "end": "发行价格为66.06元/股。",
+          "distance": 22,
+          "file": "公司/赛力斯/公告/markdown/2025/0401_1222976159_发行股份购买资产实施情况暨新增股份上市公告书（摘要）.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222976159.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2025-yinwang-10pct-close",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "event_date": "2025-04-01",
+      "title": "115亿元现金收购引望10%股权完成工商过户，张兴海出任董事",
+      "summary": "2025年4月1日公告标的资产深圳引望智能技术有限公司10.00%股权已全部完成工商变更登记至赛力斯汽车名下。引望董事会由7名董事组成，赛力斯实控人张兴海担任引望董事及审计委员会副主任。",
+      "impact": "标志华为车BU独立化平台“引望”股权绑定正式落袋，形成长期战略投资收益与核心智能驾驶协同双重抓手。",
+      "source": {
+        "doc": "关于重大资产购买之标的资产完成过户的公告",
+        "ref": "id 1222976146 · p1"
+      },
+      "citations": [
+        {
+          "label": "引望10%股权工商过户完成及张兴海任职",
+          "short_label": "引望过户",
+          "announcement_id": "1222976146",
+          "start": "标的公司10.00%股权已登记至赛力斯汽车名下",
+          "end": "审计委员会副主任。",
+          "distance": 93,
+          "file": "公司/赛力斯/公告/markdown/2025/0401_1222976146_关于重大资产购买之标的资产完成过户的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222976146.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2025-auditor-deloitte",
+      "type": "fact",
+      "category": "高管与治理",
+      "source_trust": "official",
+      "event_date": "2025-12-13",
+      "title": "A+H上市后改聘德勤华永/德勤香港担任2025年度境内外审计机构",
+      "summary": "因2025年11月5日H股挂牌后需同时按中国准则及国际准则编制财报，公司改聘德勤华永会计师事务所、德勤·关黄陈方会计师行分别担任境内、境外审计机构，接替原审计师大信会计师事务所；前后任沟通无异议，2025年报获标准无保留意见。",
+      "impact": "完成审计体系向国际四大的升级衔接，提升A+H两地财报公信力与内控透明度。",
+      "source": {
+        "doc": "关于聘任会计师事务所的公告",
+        "ref": "id 1224876011 · p1"
+      },
+      "citations": [
+        {
+          "label": "改聘德勤华永/德勤香港接替大信",
+          "short_label": "变更审计师",
+          "announcement_id": "1224876011",
+          "start": "拟聘任的境内会计师事务所名称：德勤华永",
+          "end": "原聘任的会计师事务所名称：大信会计师事务所",
+          "distance": 66,
+          "file": "公司/赛力斯/公告/markdown/2025/1213_1224876011_关于聘任会计师事务所的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2025-12-13/1224876011.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2026-fy2025-scale-and-supplier-risk",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "event_date": "2026-03-31",
+      "title": "FY2025营收创新高1,650.54亿元、毛利率29.14%，同时引望采购达223.35亿元",
+      "summary": "2025年公司营收1,650.54亿元（+13.69%）、新能源汽车销量47.23万辆（问界42.6万辆、成交均价39.1万元，M9蝉联50万级销冠、M8居40万级销冠）、归母净利59.57亿元（扣非51.36亿元）、综合毛利率升至29.14%、货币资金872.87亿元。同时披露前五名供应商采购额967.72亿元（占58.31%），其中向关联方引望采购达223.35亿元（占13.46%）。",
+      "impact": "创下A+H双上市后的业绩与现金峰值，亦同步暴露头部供应链高度集中风险及对单一技术伙伴的强依赖特征。",
+      "source": {
+        "doc": "2025年年度报告摘要 / 2025年年度报告",
+        "ref": "id 1225052750 · p7；id 1225053031 · p23"
+      },
+      "citations": [
+        {
+          "label": "2025年报摘要营收1,650.54亿元、归母59.57亿元",
+          "short_label": "25年报业绩",
+          "announcement_id": "1225052750",
+          "start": "营业收入165,053,636,639.13",
+          "end": "5,956,787,449.91",
+          "distance": 108,
+          "file": "公司/赛力斯/公告/markdown/2026/0331_1225052750_2025年年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225052750.PDF"
+        },
+        {
+          "label": "2025年前五名供应商采购占比58.31%（引望223.35亿）",
+          "short_label": "供应商集中度",
+          "announcement_id": "1225053031",
+          "start": "前五名供应商采购额967.72亿元",
+          "end": "占年度采购总额13.46%。",
+          "distance": 42,
+          "file": "公司/赛力斯/公告/markdown/2026/0331_1225053031_2025年年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225053031.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2026-zhangxinghai-returns",
+      "type": "fact",
+      "category": "高管与治理",
+      "source_trust": "official",
+      "event_date": "2026-04-23",
+      "title": "治理交接（二）：第六届董事会换届，创始人张兴海重返董事长、尹先知任总裁",
+      "summary": "2026年4月22日第六届董事会第一次会议选举创始人张兴海先生重返公司董事长并担任战略决策委员会主任委员，同时聘任尹先知先生为公司总裁（及港交所授权代表、财报法定公司负责人），原董事长张正萍未再担任董事会职务。",
+      "impact": "与2020年11月交班形成完整治理闭环：在2026年行业竞争加剧与成本承压拐点前夕，创始人亲自回归一线掌舵，强化战略决断。",
+      "source": {
+        "doc": "第六届董事会第一次会议决议公告",
+        "ref": "id 1225157668 · p1"
+      },
+      "citations": [
+        {
+          "label": "选举张兴海为第六届董事长",
+          "short_label": "张兴海回归",
+          "announcement_id": "1225157668",
+          "start": "会议选举张兴海先生为公司第六届董事会董事长",
+          "file": "公司/赛力斯/公告/markdown/2026/0423_1225157668_第六届董事会第一次会议决议公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225157668.PDF"
+        },
+        {
+          "label": "聘任尹先知为公司总裁",
+          "short_label": "尹先知任总裁",
+          "announcement_id": "1225157668",
+          "start": "聘任尹先知先生为公司总裁",
+          "file": "公司/赛力斯/公告/markdown/2026/0423_1225157668_第六届董事会第一次会议决议公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-04-23/1225157668.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2026-saidou-deconsolidation",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "event_date": "2026-07-31",
+      "title": "子公司重庆赛豆科技增资扩股完成出表，核算由成本法转权益法",
+      "summary": "2026年4月披露并引入多家产业战略投资方（问鼎投资、博俊科技、星宇股份等）对下属子公司重庆赛豆科技有限公司增资扩股，7月31日公告交易履行完毕，标的公司不再纳入合并报表范围，核算方式由成本法变更为权益法。",
+      "impact": "直接带来2026Q3高达26.06亿元的非流动性资产处置损益，使Q3账面归母净利扭正至14.20亿元（但扣非仍亏-13.65亿元），阅读2026年利润表必须剥离该一次性收益。",
+      "source": {
+        "doc": "关于子公司增资扩股的进展公告",
+        "ref": "id 1225449025 · p1"
+      },
+      "citations": [
+        {
+          "label": "重庆赛豆科技出表并改按权益法核算",
+          "short_label": "赛豆出表",
+          "announcement_id": "1225449025",
+          "start": "标的公司不再纳入公司合并报表范围",
+          "end": "由成本法变更为权益法",
+          "distance": 16,
+          "file": "公司/赛力斯/公告/markdown/2026/0731_1225449025_关于子公司增资扩股的进展公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-31/1225449025.PDF"
+        }
+      ]
+    },
+    {
+      "id": "seres-2026-q3-swing-to-loss",
+      "type": "fact",
+      "category": "经营与财务拐点",
+      "source_trust": "official",
+      "event_date": "2026-10-31",
+      "title": "2026前三季度由盈转亏（扣非-37.44亿元、经营现金流-145.11亿元），11月销量承压",
+      "summary": "受车型迭代过渡、电池/芯片/碳酸锂等核心原材料涨价及资产减值（19.14亿元）叠加研发高强度投入（费用化56.89亿元、总投入103.89亿元）影响，继7月发布2026H1预亏公告（-18亿至-15亿元）后，2026Q1-Q3营收降至855.73亿元（-22.58%）、综合毛利率回落至22.55%、归母净利-2.97亿元（扣非-37.44亿元）、货币资金降至405.37亿元（现金及等价物108.97亿元）。最新2026年11月产销快报显示1–11月新能源累计销量30.55万辆（-25.71%），11月单月同比-56.36%。",
+      "impact": "高端新能源盈利周期出现剧烈反转，市场焦点从“高速增长溢价”全面转向“毛利率修复、现金流安全垫与下一代车型周期兑现”。",
+      "source": {
+        "doc": "2026年半年度业绩预亏公告 / 2026年第三季度报告 / 2026年11月份产销快报",
+        "ref": "id 1225420563 · p1；id 1225649690 · p1；id 1225699509 · p1"
+      },
+      "citations": [
+        {
+          "label": "2026H1业绩预亏（-18至-15亿元）",
+          "short_label": "26H1预亏",
+          "announcement_id": "1225420563",
+          "start": "预计2026年半年度实现归属于上市公司股东的净利润为-18.00亿元到-15.00亿元",
+          "file": "公司/赛力斯/公告/markdown/2026/0713_1225420563_2026年半年度业绩预亏公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-13/1225420563.PDF"
+        },
+        {
+          "label": "2026Q3报告营收855.73亿、扣非-37.44亿",
+          "short_label": "26Q3季报",
+          "announcement_id": "1225649690",
+          "start": "营业收入28,080,315,477.39",
+          "end": "-3,743,821,120.37",
+          "distance": 171,
+          "file": "公司/赛力斯/公告/markdown/2026/1031_1225649690_2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649690.PDF"
+        },
+        {
+          "label": "2026年11月产销快报（累计30.55万辆，-25.71%）",
+          "short_label": "11月产销快报",
+          "announcement_id": "1225699509",
+          "start": "新能源汽车24,784-55.00%307,555-26.38%24,093-56.36%305,535-25.71%",
+          "file": "公司/赛力斯/公告/markdown/2026/1202_1225699509_2026年11月份产销快报.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699509.PDF"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
