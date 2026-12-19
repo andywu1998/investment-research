@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-19T15:23:22+08:00",
+  "stock": {
+    "code": "02533.HK",
+    "name": "黑芝麻智能",
+    "name_hans": "黑芝麻智能",
+    "name_en": "Black Sesame International Holding Limited"
+  },
+  "records": 127,
+  "date_range": [
+    "2024-03-22",
+    "2026-12-04"
+  ],
+  "by_year": {
+    "2024": 22,
+    "2025": 44,
+    "2026": 61
+  },
+  "by_theme": {
+    "业绩与财报": 15,
+    "融资与股本运作": 13,
+    "股本结构月报": 28,
+    "股权激励": 6,
+    "股东会与通函": 12,
+    "治理与合规": 14,
+    "关联交易": 0,
+    "上市与招股文件": 9,
+    "其他公告": 30
+  },
+  "by_category": {
+    "公告及通告": 62,
+    "月報表": 28,
+    "翌日披露報表": 9,
+    "申請版本、整體協調人公告及聆訊後資料集": 5,
+    "財務報表/環境、社會及管治資料": 5,
+    "委任代表表格": 3,
+    "展示文件": 2,
+    "憲章文件": 2,
+    "通函": 2,
+    "上市文件": 1,
+    "(Cancelled since Headlines Superseded and Replaced) Announcements and Notices": 1,
+    "(取消 - 標題已被取代及更換) 公告及通告": 1,
+    "(Headlines Revised) Announcements and Notices": 1,
+    "(修改後標題) 公告及通告": 1,
+    "(Cancelled since Headlines Superseded and Replaced) Circulars": 1,
+    "(取消 - 標題已被取代及更換) 通函": 1,
+    "(Headlines Revised) Circulars": 1,
+    "(修改後標題) 通函": 1
+  },
+  "bytes": 169283879,
+  "pages": 5022,
+  "markdown_converted": 125
+}

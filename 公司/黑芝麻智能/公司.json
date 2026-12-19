@@ -1,0 +1,20 @@
+{
+  "name_zh": "黑芝麻智能",
+  "name_hans": "黑芝麻智能",
+  "name_en": "Black Sesame International Holding Limited",
+  "code": "02533",
+  "exchange": "HKEX",
+  "hkex_stock_id": "",
+  "listing_date": "2024-08-08",
+  "industry": "车规级自动驾驶计算芯片（华山/武当系列）/ 具身智能算力平台",
+  "website": "https://www.blacksesame.com",
+  "ir_page": "https://www.blacksesame.com",
+  "notes": "港股（02533.HK / HKEX，上市日 2024-08-08）。默认抓取 2024-01-01 至今全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "黑芝麻智能",
+    "黑芝麻",
+    "02533",
+    "02533.HK",
+    "Black Sesame"
+  ]
+}
