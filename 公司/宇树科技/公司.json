@@ -1,0 +1,20 @@
+{
+  "name_zh": "宇树科技",
+  "name_hans": "宇树科技",
+  "name_en": "Unitree Robotics Co., Ltd.",
+  "code": "688836",
+  "exchange": "SSE",
+  "cninfo_org_id": "9920000091",
+  "cninfo_column": "sse",
+  "listing_date": "2026-08-19",
+  "industry": "通用人形机器人 / 四足机器人 / 机器人核心组件",
+  "website": "https://www.unitree.com",
+  "ir_page": "https://www.unitree.com",
+  "notes": "A 股（688836.SH）。巨潮资讯网内部 orgId=9920000091，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2026-01-01 至今的全部官方公告。",
+  "aliases": [
+    "宇树科技",
+    "688836",
+    "688836.SH",
+    "Unitree Robotics Co., Ltd."
+  ]
+}
