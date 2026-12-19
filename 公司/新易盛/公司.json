@@ -1,0 +1,20 @@
+{
+  "name_zh": "新易盛",
+  "name_hans": "新易盛",
+  "name_en": "Eoptolink Technology Inc., Ltd.",
+  "code": "300502",
+  "exchange": "SZSE",
+  "cninfo_org_id": "9900026455",
+  "cninfo_column": "szse",
+  "listing_date": "2016-03-03",
+  "industry": "高速数通光模块（400G/800G/1.6T / AI 算力互联）",
+  "website": "https://www.eoptolink.com",
+  "ir_page": "https://www.eoptolink.com",
+  "notes": "A 股（300502.SZ）。巨潮资讯网内部 orgId=9900026455，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2015-01-01 至今的全部官方公告。",
+  "aliases": [
+    "新易盛",
+    "300502",
+    "300502.SZ",
+    "Eoptolink Technology Inc., Ltd."
+  ]
+}
