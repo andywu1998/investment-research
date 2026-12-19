@@ -1,0 +1,2604 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231d4ed8'/><path d='M18 32h28M32 18v28' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>" />
+<title>长鑫科技 (688825.SH) · 公司时间轴与承诺对账</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.16);
+
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #fecaca;
+    --red-text: #991b1b;
+
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-text: #92400e;
+
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #a7f3d0;
+    --green-text: #065f46;
+
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --blue-border: #bfdbfe;
+    --blue-text: #1e40af;
+
+    --slate: #475569;
+    --slate-bg: #f1f5f9;
+    --slate-border: #cbd5e1;
+    --slate-text: #334155;
+
+    --accent: #1d4ed8;
+    --radius: 12px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-subtle: #1e293b;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
+
+    --red: #f87171;
+    --red-bg: rgba(220, 38, 38, 0.14);
+    --red-border: rgba(248, 113, 113, 0.35);
+    --red-text: #fca5a5;
+
+    --amber: #fbbf24;
+    --amber-bg: rgba(217, 119, 6, 0.14);
+    --amber-border: rgba(251, 191, 36, 0.35);
+    --amber-text: #fde68a;
+
+    --green: #34d399;
+    --green-bg: rgba(5, 150, 105, 0.14);
+    --green-border: rgba(52, 211, 153, 0.35);
+    --green-text: #6ee7b7;
+
+    --blue: #60a5fa;
+    --blue-bg: rgba(37, 99, 235, 0.15);
+    --blue-border: rgba(96, 165, 250, 0.35);
+    --blue-text: #93c5fd;
+
+    --slate: #94a3b8;
+    --slate-bg: rgba(148, 163, 184, 0.12);
+    --slate-border: rgba(148, 163, 184, 0.25);
+    --slate-text: #cbd5e1;
+
+    --accent: #60a5fa;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 20px 80px;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .header-left h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .code-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid var(--blue-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .date-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  .date-control input {
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    outline: none;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 900px) {
+    .kpi-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .kpi-card { grid-column: span 2; padding: 10px 10px; }
+    .kpi-card.danger,
+    .kpi-card.warning { grid-column: span 3; order: -1; padding: 11px 12px; }
+    .kpi-value { font-size: 21px; }
+    .kpi-sub { font-size: 11px; line-height: 1.35; }
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+  .kpi-card.active {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .kpi-card.danger {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .kpi-card.warning {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .kpi-card.danger .kpi-label { color: var(--red-text); }
+  .kpi-card.warning .kpi-label { color: var(--amber-text); }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .kpi-card.danger .kpi-value { color: var(--red); }
+  .kpi-card.warning .kpi-value { color: var(--amber); }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  /* Alert Spotlight */
+  .alert-panel {
+    background: var(--surface);
+    border: 1px solid var(--red-border);
+    border-left: 4px solid var(--red);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .alert-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--red-text);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .alert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  .alert-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .alert-item:hover {
+    border-color: var(--red);
+    transform: translateY(-1px);
+  }
+  .alert-item.is-missed, .alert-item.is-delayed {
+    background: var(--red-bg);
+    border-color: var(--red-border);
+  }
+  .alert-item.is-due-soon {
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+  .alert-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .alert-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .alert-item-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  /* Filter Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: 4px;
+  }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .pill.danger-pill.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #ffffff;
+  }
+  .view-switch {
+    display: inline-flex;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .view-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+  }
+  .search-input {
+    min-width: 220px;
+    flex: 1;
+    max-width: 320px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--accent);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-missed { background: var(--red); color: #fff; }
+  .badge-delayed { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+  .badge-due_soon { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+  .badge-pending { background: var(--blue-bg); color: var(--blue-text); border: 1px solid var(--blue-border); }
+  .badge-met { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+  .badge-beat { background: var(--green); color: #fff; }
+  .badge-fact { background: var(--slate-bg); color: var(--slate-text); border: 1px solid var(--slate-border); }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-subtle);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .trust-official { background: rgba(37,99,235,0.08); color: var(--blue-text); border-color: var(--blue-border); }
+  .trust-management { background: rgba(124,58,237,0.09); color: #6d28d9; border-color: rgba(124,58,237,0.28); }
+  [data-theme="dark"] .trust-management { color: #c4b5fd; }
+  .trust-broker { background: rgba(217,119,6,0.09); color: var(--amber-text); border-color: var(--amber-border); }
+  .trust-third_party { background: var(--slate-bg); color: var(--slate-text); border-color: var(--slate-border); }
+
+  /* Timeline View */
+  .timeline-wrap {
+    position: relative;
+    padding-left: 144px;
+  }
+  .timeline-wrap::before {
+    content: "";
+    position: absolute;
+    left: 124px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .timeline-wrap { padding-left: 24px; }
+    .timeline-wrap::before { left: 8px; }
+  }
+
+  .section-banner {
+    position: relative;
+    margin: 6px 0 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-banner::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .today-divider {
+    position: relative;
+    margin: 26px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .today-divider::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px var(--blue-bg);
+  }
+  @media (max-width: 720px) {
+    .today-divider::before { left: -22px; }
+  }
+  .today-pill {
+    background: var(--accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm);
+    white-space: nowrap;
+  }
+  .today-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -25px;
+    top: 20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--surface);
+    background: var(--slate);
+    box-shadow: 0 0 0 2px var(--border-strong);
+  }
+  @media (max-width: 720px) {
+    .tl-dot { left: -21px; }
+  }
+  .tl-item.status-missed .tl-dot,
+  .tl-item.status-delayed .tl-dot {
+    background: var(--red);
+    box-shadow: 0 0 0 3px var(--red-border);
+  }
+  .tl-item.status-due_soon .tl-dot {
+    background: var(--amber);
+    box-shadow: 0 0 0 3px var(--amber-border);
+  }
+  .tl-item.status-pending .tl-dot {
+    background: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-border);
+  }
+  .tl-item.status-met .tl-dot,
+  .tl-item.status-beat .tl-dot {
+    background: var(--green);
+    box-shadow: 0 0 0 3px var(--green-border);
+  }
+
+  .tl-date {
+    position: absolute;
+    left: -144px;
+    top: 14px;
+    width: 108px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .tl-date-main {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tl-date-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .tl-date-sub.overdue { color: var(--red); font-weight: 700; }
+  .tl-date-sub.soon { color: var(--amber); font-weight: 700; }
+  @media (max-width: 720px) {
+    .tl-date {
+      position: static;
+      width: auto;
+      text-align: left;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  .tl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .tl-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+  .tl-item.status-missed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+    background: linear-gradient(90deg, var(--red-bg) 0%, var(--surface) 24%);
+  }
+  .tl-item.status-delayed .tl-card {
+    border-color: var(--red-border);
+    border-left: 4px solid var(--red);
+  }
+  .tl-item.status-due_soon .tl-card {
+    border-color: var(--amber-border);
+    border-left: 4px solid var(--amber);
+  }
+  .tl-item.status-beat .tl-card,
+  .tl-item.status-met .tl-card {
+    border-left: 4px solid var(--green);
+  }
+  .tl-item.status-pending .tl-card {
+    border-left: 4px solid var(--blue);
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 4px 0 6px;
+  }
+  .card-summary {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  .track-strip {
+    margin-top: 10px;
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-subtle);
+    border: 1px dashed var(--border-strong);
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-strip del {
+    color: var(--red);
+    opacity: 0.85;
+  }
+  .card-foot {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Reconciliation Table View */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+  tbody tr {
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  tbody tr:hover {
+    background: var(--surface-subtle);
+  }
+  tbody tr.row-missed, tbody tr.row-delayed {
+    background: var(--red-bg);
+  }
+  tbody tr.row-due_soon {
+    background: var(--amber-bg);
+  }
+
+  /* Drawer Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 90;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(560px, 100vw);
+    height: 100vh;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    padding: 24px 24px 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    color: var(--text);
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 6px;
+  }
+  .quote-box {
+    margin: 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-subtle);
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .rev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rev-item {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 13px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+  }
+  .footer-note {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Mobile Reconciliation Cards (hidden on desktop) */
+  .mobile-table-cards { display: none; }
+  .drawer-handle {
+    display: none;
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border-strong);
+    margin: -8px auto 6px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 680px) {
+    .container {
+      padding: 14px 12px calc(56px + env(safe-area-inset-bottom));
+    }
+    .header {
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+    }
+    .header-left h1 {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .subtitle {
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .header-controls {
+      width: 100%;
+      gap: 6px;
+    }
+    .btn, .date-control {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    .alert-panel {
+      padding: 12px 13px;
+      margin-bottom: 14px;
+    }
+    .alert-title {
+      font-size: 13.5px;
+    }
+    .alert-item {
+      padding: 10px 11px;
+    }
+    .alert-item-title {
+      font-size: 13.5px;
+    }
+    .toolbar {
+      padding: 11px 12px;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+    .toolbar-row {
+      gap: 8px;
+    }
+    .pill-group {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+      padding-bottom: 2px;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill, .pill-label { flex-shrink: 0; }
+    .view-switch {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .view-btn { text-align: center; padding: 7px 10px; }
+    .search-input {
+      max-width: none;
+      width: 100%;
+      min-width: 0;
+      padding: 8px 11px;
+      font-size: 14px; /* prevent iOS auto-zoom */
+    }
+    .tl-card {
+      padding: 12px 13px;
+    }
+    .card-title {
+      font-size: 14.5px;
+    }
+    .card-summary {
+      font-size: 13px;
+    }
+    .track-strip {
+      padding: 7px 9px;
+      font-size: 12px;
+      gap: 5px;
+    }
+    .today-divider {
+      margin: 18px 0;
+    }
+    .today-pill {
+      font-size: 12px;
+      padding: 4px 11px;
+    }
+    /* Switch desktop table to stacked mobile cards */
+    .table-wrap { display: none; }
+    .mobile-table-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .m-rec-card.row-missed,
+    .m-rec-card.row-delayed {
+      border-color: var(--red-border);
+      border-left: 4px solid var(--red);
+      background: linear-gradient(180deg, var(--red-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-due_soon {
+      border-color: var(--amber-border);
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(180deg, var(--amber-bg) 0%, var(--surface) 42%);
+    }
+    .m-rec-card.row-beat,
+    .m-rec-card.row-met {
+      border-left: 4px solid var(--green);
+    }
+    .m-rec-card.row-pending {
+      border-left: 4px solid var(--blue);
+    }
+    .m-rec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 9px;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+    }
+    .m-rec-k {
+      color: var(--text-muted);
+      font-size: 10.5px;
+      margin-bottom: 2px;
+    }
+    .m-rec-v {
+      font-weight: 700;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-word;
+    }
+    /* Bottom sheet drawer on mobile */
+    .drawer-backdrop {
+      align-items: flex-end;
+    }
+    .drawer {
+      width: 100vw;
+      height: 84vh;
+      border-radius: 16px 16px 0 0;
+      padding: 18px 16px calc(28px + env(safe-area-inset-bottom));
+      overscroll-behavior: contain;
+    }
+    .drawer-handle {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <h1>
+        <span id="companyName"></span>
+        <span class="code-pill" id="companyCode"></span>
+      </h1>
+      <p class="subtitle" id="companySubtitle"></p>
+    </div>
+    <div class="header-controls">
+      <a class="btn" id="backLink" href="./README.html" style="display:none;">← 返回公司总览</a>
+      <label class="date-control" title="修改基准日可模拟未来某天哪些 DDL 会自动转红为 MISS">
+        <span>基准日</span>
+        <input type="date" id="asOfDate" />
+      </label>
+      <button class="btn" id="themeToggle" type="button">🌙 深色</button>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="alert-panel" id="alertPanel" style="display:none;">
+    <div class="alert-header" id="alertToggle">
+      <div class="alert-title">
+        <span>🚨 重点警示看板（已 MISS / 延期展期 / 临近 DDL）</span>
+      </div>
+      <span style="font-size:12px;color:var(--text-muted);" id="alertToggleHint">点击收起</span>
+    </div>
+    <div class="alert-list" id="alertList"></div>
+  </section>
+
+  <section class="toolbar">
+    <div class="toolbar-row">
+      <div class="pill-group" id="categoryPills"></div>
+      <div class="view-switch">
+        <button class="view-btn active" data-view="timeline" type="button">纵轴时间线</button>
+        <button class="view-btn" data-view="table" type="button">承诺对账表</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="pill-group" id="typePills"></div>
+      <div class="pill-group" id="trustPills"></div>
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索事件、原话、车型、公告ID..." />
+    </div>
+  </section>
+
+  <main id="mainContent"></main>
+
+  <footer class="footer-note" id="footerNote"></footer>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop">
+  <aside class="drawer" id="drawerContent"></aside>
+</div>
+
+<script id="timeline-data" type="application/json">{
+  "company": {
+    "name": "长鑫科技",
+    "code": "688825.SH",
+    "exchange": "SSE",
+    "industry": "DRAM 动态随机存取存储器芯片（IDM / 国产存储龙头）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "cxmt-2016-founding-governance",
+      "type": "fact",
+      "category": "治理与股权",
+      "source_trust": "official",
+      "announced_date": "2016-06-13",
+      "ddl": "2016-06-13",
+      "title": "设立与治理架构：朱一明任董事长、赵纶任总经理，无实控人并表两座合资晶圆厂",
+      "summary": "公司前身设立于 2016-06-13，2023-06-27 整体变更为股份公司。朱一明（兆易创新创始人、董事长）2020-05 至 2023-04 任 CEO、2021-02 至今任董事长；赵纶（原大唐微电子高管）2022-10 至今任总经理、法定代表人。公司无控股股东、无实际控制人（上市前前五大股东为清辉集电 21.67%、长鑫集成 11.71%、大基金二期 8.73%、合肥集鑫 8.37%、安徽省投 7.91%）。核心产能主体长鑫新桥（直接持股 30.68%、一致行动控制 73.01% 表决权）与长鑫集电（直接持股 31.72%、一致行动控制 75.32% 表决权）均通过一致行动协议并表，造成少数股东损益占比极高。",
+      "quote": "朱一明……2020年5月至2023年4月，任发行人首席执行官；2021年2月至今，任发行人董事长。……发行人及子企业直接持有长鑫新桥30.68%的股权，并通过与鑫益合升、合肥产投一致行动协议控制长鑫新桥42.33%的表决权，合计控制长鑫新桥73.01%的表决权。",
+      "impact": "理解长鑫科技估值的第一前提：（1）无实控人+产业国资多方制衡；（2）一致行动协议长期有效但少数股东权益占比约 1/3（2026 前三季度少数股东损益 644.92 亿元，占合并净利 32.81%），必须严格区分合并口径与归母口径。",
+      "source": {
+        "doc": "2026-07-22 首次公开发行股票并在科创板上市招股说明书",
+        "ref": "id 1225435990 · p22-24, p113, p131"
+      },
+      "citations": [
+        {
+          "label": "整体变更为股份公司日期",
+          "short_label": "招股书-设立",
+          "announcement_id": "1225435990",
+          "start": "整体变更为股份公司日期2023年6月27日",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        },
+        {
+          "label": "朱一明履历（CEO / 董事长）",
+          "short_label": "招股书-朱一明",
+          "announcement_id": "1225435990",
+          "start": "2020年5月至2023年4月，任发行人首席执行官；2021年2月至今，任发行人董事长",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        },
+        {
+          "label": "赵纶履历（总经理）",
+          "short_label": "招股书-赵纶",
+          "announcement_id": "1225435990",
+          "start": "2022年10月至今，任发行人总经理",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        },
+        {
+          "label": "长鑫新桥一致行动协议与少数股东表决权",
+          "short_label": "招股书-新桥并表",
+          "announcement_id": "1225435990",
+          "start": "直接持有长鑫新桥30.68%的股权，并通过与鑫益合升、合肥产投一致行动协议控制长鑫新桥42.33%的表决权",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2019-ddr4-breakthrough",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "announced_date": "2019-09",
+      "ddl": "2019-09",
+      "title": "自主 8Gb DDR4 量产实现从零到一，合肥与北京 3 座 12 英寸晶圆厂跃居全球第四",
+      "summary": "2019 年 9 月推出自主设计生产的 8Gb DDR4，实现中国大陆 DRAM 产业“从零到一”。随后采取“跳代研发”策略完成第一代至第四代工艺技术平台量产：2023 年量产 LPDDR5、2024 年底量产 DDR5、2025 年量产 LPDDR5X。截至招股书签署日，公司在合肥与北京两地共拥有 3 座 12 英寸 DRAM 晶圆厂，据 Omdia 数据按产能、出货量与销售额均位列中国第一、全球第四。FY2025 服务器应用收入占比从 FY2023 的 4.60% 跃升至 26.51%（CAGR 536.24%）。",
+      "quote": "公司在合肥、北京两地共拥有3座12英寸DRAM晶圆厂，根据Omdia的数据，按照产能、出货量和销售额统计，公司已成为中国第一、全球第四的DRAM厂商。",
+      "impact": "确立“本土唯一全产品线 DRAM IDM”稀缺卡位，产品代际迅速追平国际巨头 DDR5/LPDDR5X；但招股书与 2026 定期报告均未披露 HBM 产品或收入，AI 高带宽内存仍是潜在观察点。",
+      "source": {
+        "doc": "2026-07-22 招股说明书",
+        "ref": "id 1225435990 · p59-60, p250-251"
+      },
+      "citations": [
+        {
+          "label": "产品矩阵迭代至 LPDDR4X / DDR5 / LPDDR5/5X",
+          "short_label": "招股书-产品迭代",
+          "announcement_id": "1225435990",
+          "start": "截至2025年12月31日，已完成LPDDR4X、DDR5和LPDDR5/5X的开发与量产",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        },
+        {
+          "label": "合肥、北京 3 座 12 英寸晶圆厂与全球第四地位",
+          "short_label": "招股书-晶圆厂",
+          "announcement_id": "1225435990",
+          "start": "公司在合肥、北京两地共拥有3座12英寸DRAM晶圆厂，根据Omdia的数据，按照产能、出货量和销售额统计",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2023-2025-cycle-turnaround",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "beat",
+      "announced_date": "2025-09",
+      "ddl": "2026-12-31",
+      "title": "盈利拐点承诺：原预计 2026 年扭亏，实际提前于 FY2025 实现全面盈利",
+      "summary": "基于此前谨慎价格假设（假设 2026 年均价低于 2025 年 9 月实际价），公司原预计 2026 年实现归母盈利。得益于 DDR5/LPDDR5X 快速放量及 2025H2 以来全球 AI 算力拉动 DRAM 供不应求、Q4 单价逐月跳升，公司提前一年于 FY2025 扭亏为盈：营收由 FY2023 的 90.87 亿元增至 FY2024 的 241.78 亿元、FY2025 的 617.99 亿元（CAGR 160.78%）；综合毛利率从 -1.93%（转销前 -112.71%）→ 5.58%（转销前 -4.03%）→ 40.99%（转销前 37.81%）；合并净利润 -192.25 → -90.51 → +71.44 亿元（归母 -163.40 → -71.45 → +18.75 亿元，扣非归母 +53.16 亿元）。",
+      "quote": "原预计公司2026年实现盈利。……2025年下半年以来，在全球DRAM产品供不应求，价格呈现大幅上涨趋势的行业背景下……公司较前期预测提前于2025年度实现了扭亏为盈。",
+      "impact": "DRAM 极高经营杠杆的教科书式体现：在年折旧与研发高达数百亿元的成本底座上，价格拐点叠加产能爬坡带来爆发式利润弹性，但也警示下行周期同样具备同等杀伤力（参考 FY2023 存货跌价 115 亿元）。",
+      "revisions": [
+        {
+          "date": "2025-09",
+          "note": "招股书敏感性分析基准：假设 2026 年均价低于 2025-09，原预计 2026 年实现归母盈利"
+        },
+        {
+          "date": "2025-12-31",
+          "note": "Q4 DRAM 价格持续快涨，提前一年实现 FY2025 合并净利 71.44 亿元、归母 18.75 亿元、扣非归母 53.16 亿元"
+        }
+      ],
+      "source": {
+        "doc": "2026-07-22 招股说明书",
+        "ref": "id 1225435990 · p62, p209, p258, p270-271"
+      },
+      "citations": [
+        {
+          "label": "原预计 2026 年实现盈利",
+          "short_label": "招股书-原盈利预测",
+          "announcement_id": "1225435990",
+          "start": "原预计公司2026年实现盈利",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        },
+        {
+          "label": "提前于 2025 年度实现扭亏为盈",
+          "short_label": "招股书-提前扭亏",
+          "announcement_id": "1225435990",
+          "start": "公司较前期预测提前于2025年度实现了扭亏为盈",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-1260h-risk",
+      "type": "fact",
+      "category": "监管与风险",
+      "source_trust": "official",
+      "announced_date": "2026-06-08",
+      "ddl": "2026-06-08",
+      "title": "外部监管风险：美国国防部将子公司长鑫存储列入 1260H 清单；目前无重大未决诉讼",
+      "summary": "美国当地时间 2026-06-08，美国国防部依据《2021 财年国防授权法》第 1260H 条将公司核心子公司长鑫存储列入“中国军事企业清单”（公司评估不会对日常生产经营和持续经营能力造成重大不利影响）。截至招股书签署日，公司未披露 BIS 实体清单事件，亦不存在重大未决诉讼与仲裁事项，但特别提示国际贸易摩擦、出口管制升级及知识产权保护/纠纷风险。",
+      "quote": "美国当地时间2026年6月8日，依据《2021财年国防授权法》第1260H条的规定，美国国防部发布了新一轮“中国军事企业清单”，公司子公司长鑫存储被列入上述清单，但上述事项不会对公司日常生产经营活动和持续经营能力造成重大不利影响。",
+      "impact": "1260H 清单虽不直接等同于出口禁令，但提高美国企业/机构合作摩擦并强化市场对后续设备/材料管制加码的关注。须持续跟踪美国半导体出口管制政策、国产设备/材料替代率与海外专利合规。",
+      "source": {
+        "doc": "2026-07-22 招股说明书",
+        "ref": "id 1225435990 · p21, p69, p336"
+      },
+      "citations": [
+        {
+          "label": "长鑫存储被列入美国国防部 1260H 清单",
+          "short_label": "招股书-1260H清单",
+          "announcement_id": "1225435990",
+          "start": "美国当地时间2026年6月8日，依据《2021财年国防授权法》第1260H条的规定",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        },
+        {
+          "label": "无重大未决诉讼与仲裁事项",
+          "short_label": "招股书-诉讼核查",
+          "announcement_id": "1225435990",
+          "start": "截至本招股说明书签署日，公司不存在重大未决诉讼与仲裁事项",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0722_1225435990_长鑫科技首次公开发行股票并在科创板上市招股说明书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-ipo-greenshoe",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-07-09",
+      "ddl": "2026-08-26",
+      "title": "科创板 IPO 上市及绿鞋全额行使：募资净额 663.10 亿元（超募 368.10 亿元）",
+      "summary": "2026-07-27 于上交所科创板上市，发行价 8.66 元/股，初始发行 66.88 亿股；因上市后股价持续高于发行价，主承销商中金公司未进行稳定操作，于 2026-08-26 全额行使 15% 超额配售选择权（增发 10.03 亿股，对应 86.88 亿元）。最终合计发行 76.91 亿股（占总股本 11.33%），总股本升至 678.84 亿股，募集资金总额 666.07 亿元、净额 663.10 亿元（较原募投计划 295.00 亿元超募 368.10 亿元）。",
+      "quote": "最终募集资金总额为6,660,667.19万元，扣除发行费用（不含增值税，含印花税）29,627.82万元后，最终募集资金净额为6,631,039.38万元。",
+      "impact": "科创板史诗级 IPO 补充巨额低成本权益资本，叠加 2026 前三季度 2,547.51 亿元经营现金流，彻底重塑资产负债表（截至 Q3 末货币资金 + 交易性金融资产高达 3,536.22 亿元）。",
+      "revisions": [
+        {
+          "date": "2026-07-09",
+          "note": "披露招股意向书，计划募投 295.00 亿元（总投资 345.00 亿元）"
+        },
+        {
+          "date": "2026-07-27",
+          "note": "正式在科创板挂牌上市，发行价 8.66 元/股，初始流通盘 45.03 亿股（6.73%）"
+        },
+        {
+          "date": "2026-08-26",
+          "note": "绿鞋全额行使并划付 86.88 亿元，总股本增至 678.84 亿股，最终净额 663.10 亿元"
+        }
+      ],
+      "source": {
+        "doc": "2026-07-24 上市公告书 / 2026-08-29 超额配售选择权实施结果公告",
+        "ref": "id 1225439534 · p2；id 1225529556 · p1-2"
+      },
+      "citations": [
+        {
+          "label": "上市日期 2026-07-27",
+          "short_label": "上市公告书",
+          "announcement_id": "1225439534",
+          "start": "股票将于2026年7月27日在上海证券交易所科创板上市",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0724_1225439534_长鑫科技首次公开发行股票科创板上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225439534.PDF"
+        },
+        {
+          "label": "绿鞋全额行使后最终募资净额 663.10 亿元",
+          "short_label": "绿鞋结果公告",
+          "announcement_id": "1225529556",
+          "start": "最终募集资金净额为6,631,039.38万元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529556_关于超额配售选择权实施结果的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529556.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-h1-breakout",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "announced_date": "2026-08-29",
+      "ddl": "2026-08-29",
+      "title": "2026H1 营收飙升至 1,503.10 亿元（+873.64%），LPDDR6 芯片送样关键客户",
+      "summary": "上市后首份半年报业绩炸裂：2026H1 营收 1,503.10 亿元（+873.64%）、归母净利润 776.05 亿元（上年同期 -23.32 亿元）、扣非归母 787.93 亿元、经营现金流 1,311.56 亿元（+2,985.64%）；主营业务毛利率飙升至 84.84%（综合 84.74%），固定资产折旧单期 145.10 亿元（+27.85%）。技术端，自研 LPDDR6 芯片（峰值速率 12800Mbps、最高容量 16GB）已向关键客户送样验证。",
+      "quote": "公司自主研发的LPDDR6芯片性能较上一代LPDDR5X实现全面跃升……峰值速率达12800Mbps，芯片最高容量16GB。目前该产品已向关键客户送样验证，正加速推进量产。",
+      "impact": "验证全球 DRAM 缺货涨价周期从 2025Q4 进入主升浪，同时单半年折旧 145.10 亿元凸显重资产底座，LPDDR6 送样标志着产品研发进入全球第一梯队。",
+      "source": {
+        "doc": "2026年半年度报告 / 摘要",
+        "ref": "id 1225529534 · p3；id 1225529543 · p12, p29"
+      },
+      "citations": [
+        {
+          "label": "2026H1 营业收入 1,503.10 亿元（+873.64%）",
+          "short_label": "26半年报摘要",
+          "announcement_id": "1225529534",
+          "start": "150,310,076,758.0015,437,924,611.51873.64",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529534_2026年半年度报告摘要.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529534.PDF"
+        },
+        {
+          "label": "LPDDR6（12800Mbps / 16GB）已送样关键客户",
+          "short_label": "26半年报-LPDDR6",
+          "announcement_id": "1225529543",
+          "start": "峰值速率达12800Mbps，芯片最高容量16GB。目前该产品已向关键客户送样验证",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529543_2026年半年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-g5-mass-prod",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-08-29",
+      "ddl": "2026-09-20",
+      "title": "第五代工艺技术平台：由客户认证（2026H1）顺利转入正式量产（2026-09-20）",
+      "summary": "2026-08-29 半年报披露第五代工艺技术平台“正在进行客户认证”。仅 22 天后，公司于 2026-09-20 世界制造业大会宣布第五代工艺技术平台正式实现量产，并同步展出大容量 LPDDR5X 产品。公司提示当前尚未形成规模销售，良率爬坡与客户导入仍需周期。",
+      "quote": "2026年9月20日，公司在2026世界制造业大会上宣布，公司第五代工艺技术平台正式实现量产，并同步展出基于该平台打造的大容量LPDDR5X产品。",
+      "impact": "代际迭代闭环兑现；后续关键跟踪点从“是否量产”转为“良率爬坡斜率”与“基于第五代平台的 DDR5/LPDDR5X 放量节奏及单位成本下降幅度”。",
+      "revisions": [
+        {
+          "date": "2026-08-29",
+          "note": "半年报披露第五代工艺技术平台正在进行客户认证"
+        },
+        {
+          "date": "2026-09-20",
+          "note": "世界制造业大会宣布正式量产，并同步展出大容量 LPDDR5X"
+        }
+      ],
+      "source": {
+        "doc": "2026年半年度报告 / 2026-09-21 第五代工艺平台量产自愿披露公告",
+        "ref": "id 1225529543；id 1225573617 · p1"
+      },
+      "citations": [
+        {
+          "label": "半年报披露第五代平台客户认证中",
+          "short_label": "26半年报-G5认证",
+          "announcement_id": "1225529543",
+          "start": "目前，第五代工艺技术平台正在进行客户认证",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529543_2026年半年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF"
+        },
+        {
+          "label": "9 月 20 日宣布第五代平台正式量产",
+          "short_label": "G5量产公告",
+          "announcement_id": "1225573617",
+          "start": "2026年9月20日，公司在2026世界制造业大会上宣布，公司第五代工艺技术平台正式实现量产",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0921_1225573617_关于第五代工艺技术平台实现量产的自愿性披露公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-21/1225573617.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-rpt-gigadevice",
+      "type": "fact",
+      "category": "治理与股权",
+      "source_trust": "official",
+      "announced_date": "2026-09-29",
+      "ddl": "2026-09-29",
+      "title": "修订章程及治理制度体系；调增 2026 年与兆易创新日常关联交易额度至 78.54 亿元",
+      "summary": "2026-09-28 第二届董事会第六/七次会议集中审议上市后治理配套文件（章程修订、独董/信息披露/关联交易/募集资金等制度），并将 2026 年度与关联方兆易创新的日常关联交易额度增加 21.43 亿元至 78.54 亿元（同时预计 2027 年 1–4 月额度），该等议案已于 2026-10-19 第二次临时股东会通过。",
+      "quote": "公司将增加2026年与关联方兆易创新科技集团股份有限公司及其控股子公司（以下合并简称“兆易创新”）的日常关联交易额度21.43亿元人民币，本次增加额度后，公司与兆易创新2026年度的日常关联交易额度为78.54亿元人民币",
+      "impact": "反映董事长朱一明体系下长鑫与兆易创新（利基 DRAM 代工/销售协同）业务往来随景气大幅放量，需持续关注关联交易定价公允性与股东会回避表决执行。",
+      "source": {
+        "doc": "2026-09-29 关联交易公告 / 修订章程公告",
+        "ref": "id 1225586341 · p1；id 1225586346 · p1"
+      },
+      "citations": [
+        {
+          "label": "兆易创新 2026 日常关联交易额度增至 78.54 亿元",
+          "short_label": "关联交易公告",
+          "announcement_id": "1225586341",
+          "start": "本次增加额度后，公司与兆易创新2026年度的日常关联交易额度为78.54亿元人民币",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0929_1225586341_关于增加2026年度日常关联交易预计额度及预计2027年1-4月日常关联交易额度.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225586341.PDF"
+        },
+        {
+          "label": "第二届董事会第七次会议审议章程及治理制度修订",
+          "short_label": "章程修订公告",
+          "announcement_id": "1225586346",
+          "start": "于2026年9月28日召开第二届董事会第七次会议，审议通过了",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0929_1225586346_关于修订《公司章程》并办理工商变更登记及修订、制定部分公司治理制度的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225586346.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-super-raised-projects",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-29",
+      "ddl": "2029-10",
+      "title": "动用 180 亿元超募资金新建技术研发项目（30 个月）与合肥后道测试基地二期（37 个月）",
+      "summary": "IPO 超募资金总额 368.10 亿元。公司宣布动用 180.00 亿元投资两大新项目（2026-10-19 第二次临时股东会通过）：（1）技术研发项目，总投资 241.00 亿元，使用超募 130.00 亿元，实施于合肥新桥 12 英寸基地内，建设期 30 个月；（2）长鑫产品合肥存储器晶圆后道测试基地二期项目，总投资 108.00 亿元，使用超募 50.00 亿元，建设期 37 个月（按 2026-09 启动测算预计至 2029 年 10 月前后）。剩余超募资金 188.10 亿元待后续安排。",
+      "quote": "超募资金金额3,681,039.38万元……技术研发项目，项目投资总额241.00亿元，其中拟使用超募资金投入金额为130.00亿元……长鑫存储产品（合肥）有限公司存储器晶圆后道测试基地二期项目，项目投资总额108.00亿元，其中拟使用超募资金投入金额为50.00亿元",
+      "impact": "在行业暴利期加码研发与后道测试产能，中长期强化 IDM 护城河；但 349 亿元总投资落地后亦将进一步推高未来折旧成本底座。",
+      "revisions": [
+        {
+          "date": "2026-09-29",
+          "note": "第二届董事会第六次会议审议通过，同步披露调整部分原募投项目实施主体及内部结构"
+        },
+        {
+          "date": "2026-10-19",
+          "note": "2026 年第二次临时股东会正式审议通过"
+        }
+      ],
+      "source": {
+        "doc": "2026-09-29 关于使用部分超募资金投资建设新项目的公告",
+        "ref": "id 1225586345 · p1-4"
+      },
+      "citations": [
+        {
+          "label": "超募资金总额 368.10 亿元",
+          "short_label": "超募公告-总额",
+          "announcement_id": "1225586345",
+          "start": "超募资金金额3,681,039.38万元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0929_1225586345_关于使用部分超募资金投资建设新项目的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF"
+        },
+        {
+          "label": "130 亿元超募投向技术研发项目",
+          "short_label": "超募公告-研发",
+          "announcement_id": "1225586345",
+          "start": "拟使用超募资金人民币130.00亿元投资新建技术研发项目",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0929_1225586345_关于使用部分超募资金投资建设新项目的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF"
+        },
+        {
+          "label": "技术研发项目建设期 30 个月",
+          "short_label": "超募公告-30个月",
+          "announcement_id": "1225586345",
+          "start": "本项目投资建设期为30个月",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0929_1225586345_关于使用部分超募资金投资建设新项目的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF"
+        },
+        {
+          "label": "后道测试基地二期建设期 37 个月",
+          "short_label": "超募公告-37个月",
+          "announcement_id": "1225586345",
+          "start": "本项目投资建设期为37个月",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0929_1225586345_关于使用部分超募资金投资建设新项目的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-q3-preannounce-met",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2026-10-17",
+      "ddl": "2026-10-31",
+      "title": "Q3 业绩预告兑现：前三季度营收 2,690.24 亿、归母 1,320.40 亿，毛利率冲上 89.53%",
+      "summary": "2026-10-17 自愿预告前三季度营收 2,650–2,700 亿元、归母净利 1,310–1,325 亿元；2026-10-31 三季报实际落地营收 2,690.24 亿元（+738.51%）、归母净利 1,320.40 亿元（靠区间上沿）、扣非归母 1,340.30 亿元，经营现金流 2,547.51 亿元。Q3 单季营收 1,187.14 亿元（环比 +19.30%）、综合毛利率达 89.53%（环比 +1.94 pct）。未分配利润由 2025 年末 -366.50 亿元彻底转正为 +953.90 亿元！同时前三季度少数股东损益高达 644.92 亿元。",
+      "quote": "公司2026年第三季度（7-9月）实现营业收入约1,187.14亿元，环比增长约19.30%……公司第三季度毛利率约为89.53%，较上季度增长约1.94个百分点。",
+      "impact": "TTM 营收达 2,987.40 亿元、净现金极厚（货币资金 + 交易性金融资产 3,536.22 亿 vs 有息借款 1,376.70 亿）；未分配利润转正扫清未来现金分红法律障碍。但需高度警惕 89.53% 超级毛利率的周期极值属性。",
+      "revisions": [
+        {
+          "date": "2026-10-17",
+          "note": "自愿性业绩预告：前三季度营收 2,650–2,700 亿元、归母 1,310–1,325 亿元"
+        },
+        {
+          "date": "2026-10-31",
+          "note": "正式三季报兑现：营收 2,690.24 亿元、归母 1,320.40 亿元，未分配利润转正为 +953.90 亿元"
+        }
+      ],
+      "source": {
+        "doc": "2026-10-17 前三季度业绩预告 / 2026-10-31 第三季度报告",
+        "ref": "id 1225609860 · p1；id 1225649723 · p2, p8, p10"
+      },
+      "citations": [
+        {
+          "label": "Q3 业绩预告区间（2,650–2,700 亿元）",
+          "short_label": "Q3业绩预告",
+          "announcement_id": "1225609860",
+          "start": "预计营业收入约为人民币2,650.00亿元至2,700.00亿元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1017_1225609860_2026年前三季度业绩预告的自愿性披露公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609860.PDF"
+        },
+        {
+          "label": "Q3 单季营收 1,187.14 亿元",
+          "short_label": "26三季报-Q3营收",
+          "announcement_id": "1225649723",
+          "start": "公司2026年第三季度（7-9月）实现营业收入约1,187.14亿元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1031_1225649723_2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+        },
+        {
+          "label": "Q3 单季毛利率 89.53%",
+          "short_label": "26三季报-毛利率",
+          "announcement_id": "1225649723",
+          "start": "公司第三季度毛利率约为89.53%，较上季度增长约1.94个百分点",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1031_1225649723_2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+        },
+        {
+          "label": "少数股东损益 644.92 亿元",
+          "short_label": "26三季报-少数股东",
+          "announcement_id": "1225649723",
+          "start": "2.少数股东损益（净亏损以“-”号64,492,234,770.45",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1031_1225649723_2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+        },
+        {
+          "label": "未分配利润转正至 953.90 亿元",
+          "short_label": "26三季报-未分配利润",
+          "announcement_id": "1225649723",
+          "start": "95,389,632,973.21",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1031_1225649723_2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-g6-sample",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "announced_date": "2026-10-31",
+      "ddl": "2026-10-31",
+      "title": "第六代工艺技术平台 DRAM 完成工程样片验证（研发投入前三季度增 73.03%）",
+      "summary": "2026 前三季度研发投入合计达 110.71 亿元（+73.03%，含费用化 87.31 亿与资本化 23.40 亿）。三季报同时披露，基于第六代工艺技术平台开发的 DRAM 产品已完成工程样片验证，距第五代平台正式量产仅隔一个多月。",
+      "quote": "报告期内，公司在新产品推出方面有突破性进展，基于第六代技术平台开发的DRAM产品已完成工程样片的验证。",
+      "impact": "研发梯队清晰（G4 主力出货 → G5 量产爬坡 → G6 工程样片验证），后续关注 G6 风险试产、良率与客户认证节奏，以及资本化研发支出占比变化（前三季度开发支出余额 23.40 亿元）。",
+      "source": {
+        "doc": "2026年第三季度报告",
+        "ref": "id 1225649723 · p2"
+      },
+      "citations": [
+        {
+          "label": "第六代工艺技术平台 DRAM 完成工程样片验证",
+          "short_label": "26三季报-G6样片",
+          "announcement_id": "1225649723",
+          "start": "基于第六代技术平台开发的DRAM产品已完成工程样片的验证",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1031_1225649723_2026年第三季度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649723.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2026-impairment-note",
+      "type": "fact",
+      "category": "监管与风险",
+      "source_trust": "official",
+      "announced_date": "2026-10-31",
+      "ddl": "2026-10-31",
+      "title": "周期高点下的资产风险底账：前三季度计提减值 9.21 亿元，2026H1 单期折旧 145.10 亿元",
+      "summary": "尽管行业高度景气，2026 前三季度仍计提资产及信用减值损失合计 9.21 亿元（其中资产减值 8.83 亿元、信用减值 0.38 亿元），较 2026H1 的 3.00 亿元明显扩大。截至 Q3 末，存货账面价值 392.27 亿元（较年初 +37.31%），固定资产 1,849.00 亿元、在建工程 442.35 亿元；2026H1 单期计提固定资产折旧即达 145.10 亿元。",
+      "quote": "本期计提及确认的减值损失总额为920,820,520.75元……报告期内计提固定资产折旧额为145.10亿元，同比增加27.85%。",
+      "impact": "提示投资者在高景气阶段仍须盯紧存货周转、减值计提与转固折旧曲线：DRAM 行业一旦供需逆转，近 400 亿存货与每年 ~300 亿量级折旧将瞬间压缩毛利率并放大盈利波动。",
+      "source": {
+        "doc": "2026-10-31 计提资产减值准备公告 / 2026年半年度报告",
+        "ref": "id 1225649689 · p1；id 1225529543"
+      },
+      "citations": [
+        {
+          "label": "2026 前三季度计提减值损失 9.21 亿元",
+          "short_label": "前三季减值公告",
+          "announcement_id": "1225649689",
+          "start": "本期计提及确认的减值损失总额为920,820,520.75元",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1031_1225649689_关于2026年前三季度计提资产减值准备的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649689.PDF"
+        },
+        {
+          "label": "2026H1 计提固定资产折旧 145.10 亿元",
+          "short_label": "26半年报-折旧",
+          "announcement_id": "1225529543",
+          "start": "报告期内计提固定资产折旧额为145.10亿元，同比增加27.85%",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529543_2026年半年度报告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2027-lockup-6m",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "due_soon",
+      "announced_date": "2026-07-24",
+      "ddl": "2027-01-27",
+      "title": "首批大额解禁窗口：网下配售 70%（15.21 亿股，占初期流通盘 33.8%）解禁",
+      "summary": "上市公告书及绿鞋结果公告明确，网下投资者最终获配股份的 70%（152,119.79 万股，占总股本 2.24%）限售期为自上市日（2026-07-27）起 6 个月，即 2027-01-27 迎来解禁。由于上市初期无限售流通盘仅 45.03 亿股（6.63%），此次解禁相当于流通盘一次性扩容约 33.8%，且同期回购注销/激励部分也在满 6 个月后启动窗口。",
+      "quote": "网下投资者最终获配股份数量的70%限售期为6个月……本次新股上市初期的无限售流通股数量为450,303.8971万股，占本次发行后总股本的比例为6.73%（超额配售选择权行使前）、6.63%（超额配售选择权全额行使后）。",
+      "impact": "距离 2026-12-19 仅余 39 天！网下机构浮盈丰厚，2027-01-27 解禁对短期流动性与筹码面形成明显考验，观察公司“维护价值回购”能否形成有效对冲。",
+      "source": {
+        "doc": "2026-07-24 上市公告书",
+        "ref": "id 1225439534 · p4"
+      },
+      "citations": [
+        {
+          "label": "网下获配 70% 限售期 6 个月",
+          "short_label": "上市公告书-限售",
+          "announcement_id": "1225439534",
+          "start": "网下投资者最终获配股份数量的70%限售期为6个月",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0724_1225439534_长鑫科技首次公开发行股票科创板上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225439534.PDF"
+        },
+        {
+          "label": "上市初期无限售流通股 45.03 亿股",
+          "short_label": "上市公告书-流通盘",
+          "announcement_id": "1225439534",
+          "start": "本次新股上市初期的无限售流通股数量为450,303.8971万股",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0724_1225439534_长鑫科技首次公开发行股票科创板上市公告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-07-24/1225439534.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2027-buyback-3m",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-17",
+      "ddl": "2027-03-09",
+      "title": "25–50 亿回购加码兑现（3 个月期）：维护公司价值并注销 15–30 亿元",
+      "summary": "董事长朱一明先后两次提议并经董事会及股东会批准，将回购总额从 10–20 亿元大幅加码至 25–50 亿元（回购价上限 63.78 元/股）。其中“维护公司价值及股东权益并注销”部分为 15–30 亿元，实施期限自 2026-12-09 第三次临时股东会审议通过之日起 3 个月内（DDL 2027-03-09）。",
+      "quote": "回购股份金额：不低于人民币25亿元（含），不超过人民币50亿元（含）。……用于维护公司价值及股东权益的回购金额不低于人民币150,000万元（含），不超过人民币300,000万元（含），该部分回购股份将在回购完成之后予以注销并减少注册资本。",
+      "impact": "在 2027-01-27 首批大额解禁前祭出护盘回购并直接注销减资，向市场传递强烈底部信心。核心跟踪指标：股价是否持续低于 63.78 元/股上限，以及 2027-03-09 前实际成交金额是否靠近 30 亿元上沿。",
+      "revisions": [
+        {
+          "date": "2026-10-17",
+          "note": "董事长朱一明首次提议回购公司股份"
+        },
+        {
+          "date": "2026-10-31",
+          "note": "第二届董事会第八次会议通过初始 10–20 亿元回购方案"
+        },
+        {
+          "date": "2026-11-04",
+          "note": "朱一明提议将回购金额上调至 25–50 亿元"
+        },
+        {
+          "date": "2026-11-20",
+          "note": "第二届董事会第九次会议通过调整后 25–50 亿元方案（上限 63.78 元/股）"
+        },
+        {
+          "date": "2026-12-09",
+          "note": "2026 年第三次临时股东会审议通过（12-10 披露决议，12-16 发布回购报告书）"
+        }
+      ],
+      "source": {
+        "doc": "2026-10-17/11-04 董事长提议公告；2026-12-16 回购报告书",
+        "ref": "id 1225609861；id 1225656614；id 1225729052 · p1"
+      },
+      "citations": [
+        {
+          "label": "10 月 16 日朱一明首次提议回购",
+          "short_label": "提议回购公告1",
+          "announcement_id": "1225609861",
+          "start": "于2026年10月16日收到公司董事长朱一明先生",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1017_1225609861_关于收到公司董事长提议回购公司股份的提示性公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609861.PDF"
+        },
+        {
+          "label": "11 月 4 日提议将 10–20 亿上调至 25–50 亿",
+          "short_label": "提议增额公告",
+          "announcement_id": "1225656614",
+          "start": "提议将回购金额由“不低于人民币10亿元（含），不超过人民币20亿元（含）”增加至",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1104_1225656614_关于收到公司董事长提议增加回购股份金额的提示性公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656614.PDF"
+        },
+        {
+          "label": "最终回购金额 25–50 亿元",
+          "short_label": "回购报告书-金额",
+          "announcement_id": "1225729052",
+          "start": "●回购股份金额：不低于人民币25亿元（含），不超过人民币50亿元（含）",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1216_1225729052_关于以集中竞价交易方式回购公司股份的回购报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729052.PDF"
+        },
+        {
+          "label": "回购价格上限 63.78 元/股（前 30 日均价 150%）",
+          "short_label": "回购报告书-限价",
+          "announcement_id": "1225729052",
+          "start": "该回购价格不超过公司董事会通过本次回购方案决议前30个交易日",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1216_1225729052_关于以集中竞价交易方式回购公司股份的回购报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729052.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2027-lockup-12m",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-29",
+      "ddl": "2027-07-27",
+      "title": "上市满 12 个月限售股解禁（含兆易创新 10.86 亿股、招银云亭、北京峰益等）",
+      "summary": "绿鞋实施结果公告显示，兆易创新（108,567.24 万股，1.60%）、招银云亭（95,209.89 万股，1.40%）、北京峰益（90,131.42 万股，1.33%）及部分 12 个月期战略配售投资者限售股将于上市满一年（2027-07-27）到期解禁。",
+      "quote": "兆易创新 108,567.2415万股（1.60%）……自上市之日起12个月。",
+      "impact": "产业与财务股东一年期解禁规模显著大于网下 6 个月解禁，是 2027 年下半年股价与筹码供给的核心日历节点。",
+      "source": {
+        "doc": "2026-08-29 关于超额配售选择权实施结果的公告",
+        "ref": "id 1225529556 · p3-4"
+      },
+      "citations": [
+        {
+          "label": "兆易创新 10.86 亿股（1.60%）锁定 12 个月",
+          "short_label": "绿鞋结果-12M限售",
+          "announcement_id": "1225529556",
+          "start": "兆易创新108,567.24151.62108,567.24151.60",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529556_关于超额配售选择权实施结果的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529556.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2027-buyback-12m",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-16",
+      "ddl": "2027-12-09",
+      "title": "回购 12 个月期部分：注销减资（5–10 亿）+ 股权激励/员工持股（5–10 亿）",
+      "summary": "25–50 亿元回购方案中，剩余用于注销减资（5–10 亿元）及股权激励/员工持股（5–10 亿元）的两部分，需待上市满 6 个月（2027-01-27）后方可启动，实施期限自 2026-12-09 股东会审议通过起 12 个月内（DDL 2027-12-09）。同时公司于 2026-12-16 发布减资通知债权人公告（债权人自公告日起 45 日内，即至 2027-01-30 有权申报）。",
+      "quote": "本次股份回购用于股权激励/员工持股计划及注销并减少公司注册资本部分实施期限为自公司股东会审议通过本次回购方案之日起12个月内，且需在公司股票上市满6个月后方可实施。",
+      "impact": "结合 2027-01-27 解禁节点与股权激励规划，观察公司是否同步推出上市后首期股权激励计划并完成剩余 10–20 亿元回购承诺。",
+      "source": {
+        "doc": "2026-12-16 回购报告书 / 减资通知债权人公告",
+        "ref": "id 1225729052 · p1；id 1225729053 · p1"
+      },
+      "citations": [
+        {
+          "label": "12 个月回购部分须满上市 6 个月后实施",
+          "short_label": "回购报告书-12M期限",
+          "announcement_id": "1225729052",
+          "start": "●回购股份期限：本次股份回购用于股权激励/员工持股计划及注销并减少公司注册资本部分实施期限",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1216_1225729052_关于以集中竞价交易方式回购公司股份的回购报告书.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729052.PDF"
+        },
+        {
+          "label": "债权人 45 日内申报期限",
+          "short_label": "通知债权人公告",
+          "announcement_id": "1225729053",
+          "start": "自本公告披露之日起45日内",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/1216_1225729053_关于回购股份部分用于注销并减少注册资本暨通知债权人的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729053.PDF"
+        }
+      ]
+    },
+    {
+      "id": "cxmt-2029-lockup-36m",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-08-29",
+      "ddl": "2029-07-27",
+      "title": "上市满 36 个月核心股东锁定期满（清辉集电 19.21%、长鑫集成 10.38%、大基金二期 7.74% 等）",
+      "summary": "绿鞋行使完成后，前五大股东清辉集电（130.44 亿股，19.21%）、长鑫集成（70.48 亿股，10.38%）、大基金二期（52.56 亿股，7.74%）、合肥集鑫（50.37 亿股，7.42%）、安徽省投（47.60 亿股，7.01%）以及产投壹号（11.11 亿股，1.64%）合计占总股本超 53.4%，均承诺自上市日（2026-07-27）起锁定 36 个月，至 2029-07-27 到期（阿里云计算 3.42% 为上市 12 个月及取得新增股份 36 个月孰晚）。",
+      "quote": "清辉集电 1,304,375.4927万股（19.21%）……自上市之日起36个月。",
+      "impact": "未来 3 年内公司股权底座高度锁定，无实控人结构下大股东减持冲击最早在 2029 年下半年显现。",
+      "source": {
+        "doc": "2026-08-29 关于超额配售选择权实施结果的公告",
+        "ref": "id 1225529556 · p3"
+      },
+      "citations": [
+        {
+          "label": "清辉集电 130.44 亿股（19.21%）锁定 36 个月",
+          "short_label": "绿鞋结果-36M限售",
+          "announcement_id": "1225529556",
+          "start": "清辉集电1,304,375.492719.501,304,375.492719.21",
+          "end": "",
+          "distance": 0,
+          "file": "公司/长鑫科技/公告/markdown/2026/0829_1225529556_关于超额配售选择权实施结果的公告.md",
+          "pdf": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529556.PDF"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+(() => {
+  const RAW = JSON.parse(document.getElementById("timeline-data").textContent);
+
+  const STATUS_META = {
+    missed:   { label: "🔴 MISS · 已逾期", short: "MISS", cls: "badge-missed", order: 1 },
+    delayed:  { label: "🔴 已延期 / 展期", short: "延期", cls: "badge-delayed", order: 2 },
+    due_soon: { label: "🟠 临近 DDL", short: "临近DDL", cls: "badge-due_soon", order: 3 },
+    pending:  { label: "🔵 进行中 · 待验证", short: "进行中", cls: "badge-pending", order: 4 },
+    beat:     { label: "🟢 提前兑现 · BEAT", short: "提前兑现", cls: "badge-beat", order: 5 },
+    met:      { label: "🟢 按期兑现 · MET", short: "按期兑现", cls: "badge-met", order: 6 },
+    fact:     { label: "⚪ 客观事实", short: "事实", cls: "badge-fact", order: 7 }
+  };
+
+  const TRUST_META = {
+    official:    { label: "🏛️ 官方公告/财报", cls: "trust-official" },
+    management:  { label: "🎙️ 管理层公开表态", cls: "trust-management" },
+    broker:      { label: "📊 券商研报/纪要", cls: "trust-broker" },
+    third_party: { label: "📈 三方/行业数据", cls: "trust-third_party" }
+  };
+
+  const CATEGORIES = ["全部", "产品与量产", "客户与订单", "资本与股本", "业绩与指引", "治理与关联", "竞争与外部"];
+
+  const state = {
+    asOf: new Date().toISOString().slice(0, 10),
+    view: "timeline",
+    category: "全部",
+    typeFilter: "all", // all | commitments | alerts | facts | due_soon | pending
+    trust: "all",
+    search: "",
+    alertCollapsed: false
+  };
+
+  // Show back link when served over http(s)
+  if (location.protocol.startsWith("http")) {
+    const back = document.getElementById("backLink");
+    back.href = "./README";
+    back.style.display = "inline-flex";
+  }
+
+  const asOfInput = document.getElementById("asOfDate");
+  asOfInput.value = state.asOf;
+  asOfInput.addEventListener("change", () => {
+    if (asOfInput.value) {
+      state.asOf = asOfInput.value;
+      renderAll();
+    }
+  });
+
+  // Theme toggle
+  const themeBtn = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("timeline-theme");
+  if (savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeBtn.textContent = "☀️ 浅色";
+  }
+  themeBtn.addEventListener("click", () => {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (isDark) {
+      document.documentElement.removeAttribute("data-theme");
+      localStorage.setItem("timeline-theme", "light");
+      themeBtn.textContent = "🌙 深色";
+    } else {
+      document.documentElement.setAttribute("data-theme", "dark");
+      localStorage.setItem("timeline-theme", "dark");
+      themeBtn.textContent = "☀️ 浅色";
+    }
+  });
+
+  function parseLooseDate(str, endOfPeriod = false) {
+    if (!str) return null;
+    const s = String(str).trim();
+    let m;
+    if ((m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/))) {
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    }
+    if ((m = s.match(/^(\d{4})-(\d{2})$/))) {
+      const y = Number(m[1]), mo = Number(m[2]);
+      return endOfPeriod ? new Date(y, mo, 0) : new Date(y, mo - 1, 1);
+    }
+    if ((m = s.match(/^(\d{4})Q([1-4])$/i))) {
+      const y = Number(m[1]), q = Number(m[2]);
+      return endOfPeriod ? new Date(y, q * 3, 0) : new Date(y, (q - 1) * 3, 1);
+    }
+    if ((m = s.match(/^(\d{4})H([12])$/i))) {
+      const y = Number(m[1]), h = Number(m[2]);
+      return endOfPeriod ? new Date(y, h * 6, 0) : new Date(y, (h - 1) * 6, 1);
+    }
+    if ((m = s.match(/^(\d{4})$/))) {
+      const y = Number(m[1]);
+      return endOfPeriod ? new Date(y, 11, 31) : new Date(y, 0, 1);
+    }
+    return null;
+  }
+
+  function diffDays(a, b) {
+    const ms = 24 * 60 * 60 * 1000;
+    const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
+    const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((ua - ub) / ms);
+  }
+
+  function fmtDate(d) {
+    if (!d) return "";
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function enrichItems() {
+    const asOfDate = parseLooseDate(state.asOf, false) || new Date();
+    return RAW.events.map((ev) => {
+      const isCommitment = ev.type === "commitment";
+      let computedStatus = ev.type === "fact" ? "fact" : (ev.status || "pending");
+      let ddlDate = isCommitment ? parseLooseDate(ev.ddl, true) : null;
+      let daysToDdl = ddlDate ? diffDays(ddlDate, asOfDate) : null;
+      let autoUpgraded = false;
+
+      if (isCommitment && computedStatus === "pending" && ddlDate) {
+        if (daysToDdl < 0) {
+          computedStatus = "missed";
+          autoUpgraded = true;
+        } else if (daysToDdl <= 45) {
+          computedStatus = "due_soon";
+          autoUpgraded = true;
+        }
+      } else if (isCommitment && computedStatus === "delayed" && ddlDate && daysToDdl < 0) {
+        // Delayed item whose new DDL ALSO passed
+        computedStatus = "missed";
+        autoUpgraded = true;
+      }
+
+      // Determine timeline placement & sort date
+      let anchorStr = ev.event_date || ev.actual_date || ev.ddl || ev.announced_date;
+      let anchorDate = null;
+      let isFutureSlot = false;
+
+      if (isCommitment && (computedStatus === "pending" || computedStatus === "due_soon")) {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = true;
+      } else if (isCommitment && computedStatus === "missed") {
+        anchorStr = ev.ddl;
+        anchorDate = ddlDate;
+        isFutureSlot = false;
+      } else if (isCommitment && computedStatus === "delayed") {
+        anchorStr = ev.event_date || ev.announced_date;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else if (isCommitment && (computedStatus === "met" || computedStatus === "beat")) {
+        anchorStr = ev.actual_date || ev.event_date || ev.ddl;
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = false;
+      } else {
+        anchorDate = parseLooseDate(anchorStr, false);
+        isFutureSlot = anchorDate ? diffDays(anchorDate, asOfDate) > 0 : false;
+      }
+
+      return {
+        ...ev,
+        computedStatus,
+        ddlDate,
+        daysToDdl,
+        autoUpgraded,
+        anchorStr,
+        anchorDate: anchorDate || new Date(2000, 0, 1),
+        isFutureSlot
+      };
+    });
+  }
+
+  function renderHeader() {
+    document.getElementById("companyName").textContent = `${RAW.company.name} · 公司时间轴`;
+    document.getElementById("companyCode").textContent = RAW.company.code;
+    document.getElementById("companySubtitle").textContent =
+      `${RAW.company.industry || ""} ｜ 事实记录 × 承诺与 DDL 对账 ｜ 数据更新至 ${RAW.updated_at}`;
+    document.getElementById("footerNote").textContent =
+      `数据源：公司/${RAW.company.name}/时间轴.json ｜ 基准日 ${state.asOf}（超期未落地承诺由前端自动标红为 MISS）`;
+  }
+
+  function renderKpis(items) {
+    const commitments = items.filter((i) => i.type === "commitment");
+    const resolved = commitments.filter((i) => ["met", "beat", "missed", "delayed"].includes(i.computedStatus));
+    const metOrBeat = commitments.filter((i) => ["met", "beat"].includes(i.computedStatus));
+    const alerts = commitments.filter((i) => ["missed", "delayed"].includes(i.computedStatus));
+    const dueSoon = commitments.filter((i) => i.computedStatus === "due_soon");
+    const pending = commitments.filter((i) => i.computedStatus === "pending");
+    const rate = resolved.length ? `${Math.round((metOrBeat.length / resolved.length) * 100)}%` : "—";
+
+    const cards = [
+      {
+        key: "all",
+        label: "全部时间轴节点",
+        value: items.length,
+        sub: `事实 ${items.length - commitments.length} · 承诺/节点 ${commitments.length}`,
+        cls: ""
+      },
+      {
+        key: "commitments",
+        label: "已考核承诺兑现率",
+        value: rate,
+        sub: `兑现 ${metOrBeat.length} / 已考核 ${resolved.length}（含提前 ${commitments.filter(i=>i.computedStatus==='beat').length}）`,
+        cls: ""
+      },
+      {
+        key: "alerts",
+        label: "🔴 MISS / 已延期",
+        value: alerts.length,
+        sub: alerts.length ? "点击聚焦全部逾期与展期项" : "暂无逾期或延期",
+        cls: "danger"
+      },
+      {
+        key: "due_soon",
+        label: "🟠 临近 DDL（≤45天）",
+        value: dueSoon.length,
+        sub: dueSoon.length ? "即将迎来验证窗口" : "近期无到期节点",
+        cls: "warning"
+      },
+      {
+        key: "pending",
+        label: "🔵 远期未到期 DDL",
+        value: pending.length,
+        sub: "未来催化、解禁与到期日",
+        cls: ""
+      }
+    ];
+
+    const grid = document.getElementById("kpiGrid");
+    grid.innerHTML = cards.map((c) => `
+      <div class="kpi-card ${c.cls} ${state.typeFilter === c.key ? "active" : ""}" data-kpi="${c.key}">
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-value">${c.value}</div>
+        <div class="kpi-sub">${c.sub}</div>
+      </div>
+    `).join("");
+
+    grid.querySelectorAll(".kpi-card").forEach((el) => {
+      el.addEventListener("click", () => {
+        const k = el.getAttribute("data-kpi");
+        state.typeFilter = state.typeFilter === k && k !== "all" ? "all" : k;
+        renderAll();
+      });
+    });
+  }
+
+  function renderAlertPanel(items) {
+    const panel = document.getElementById("alertPanel");
+    const list = document.getElementById("alertList");
+    const focus = items
+      .filter((i) => ["missed", "delayed", "due_soon"].includes(i.computedStatus))
+      .sort((a, b) => STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order);
+
+    if (!focus.length) {
+      panel.style.display = "none";
+      return;
+    }
+    panel.style.display = "block";
+    list.style.display = state.alertCollapsed ? "none" : "grid";
+    document.getElementById("alertToggleHint").textContent = state.alertCollapsed
+      ? `展开 ${focus.length} 条警示`
+      : "点击收起";
+
+    list.innerHTML = focus.map((item) => {
+      const st = STATUS_META[item.computedStatus];
+      const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+      let timing = "";
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 已逾期 ${Math.abs(item.daysToDdl)} 天`;
+      } else if (item.computedStatus === "delayed") {
+        timing = `原DDL ${esc(item.original_ddl || "—")} → 新DDL ${esc(item.ddl)}`;
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        timing = `DDL ${esc(item.ddl)} · 剩余 ${item.daysToDdl} 天`;
+      }
+      return `
+        <div class="alert-item is-${item.computedStatus.replace("_", "-")}" data-id="${esc(item.id)}">
+          <div class="alert-item-top">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <div class="alert-item-title">${esc(item.title)}</div>
+          <div class="alert-item-meta">${timing}</div>
+        </div>
+      `;
+    }).join("");
+
+    list.querySelectorAll(".alert-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), items));
+    });
+  }
+
+  document.getElementById("alertToggle").addEventListener("click", () => {
+    state.alertCollapsed = !state.alertCollapsed;
+    renderAll();
+  });
+
+  function renderToolbar() {
+    const catEl = document.getElementById("categoryPills");
+    catEl.innerHTML = `<span class="pill-label">维度</span>` + CATEGORIES.map((cat) => `
+      <button class="pill ${state.category === cat ? "active" : ""}" data-cat="${cat}" type="button">${cat}</button>
+    `).join("");
+    catEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.category = b.getAttribute("data-cat");
+        renderAll();
+      });
+    });
+
+    const typeOpts = [
+      { k: "all", l: "全部类型" },
+      { k: "commitments", l: "仅承诺/DDL" },
+      { k: "alerts", l: "🔴 仅MISS/延期", danger: true },
+      { k: "due_soon", l: "🟠 临近DDL" },
+      { k: "facts", l: "仅客观事实" }
+    ];
+    const typeEl = document.getElementById("typePills");
+    typeEl.innerHTML = `<span class="pill-label">状态</span>` + typeOpts.map((o) => `
+      <button class="pill ${o.danger ? "danger-pill" : ""} ${state.typeFilter === o.k ? "active" : ""}" data-type="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    typeEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.typeFilter = b.getAttribute("data-type");
+        renderAll();
+      });
+    });
+
+    const trustOpts = [
+      { k: "all", l: "全部来源" },
+      { k: "official", l: "官方公告" },
+      { k: "management", l: "管理层表态" },
+      { k: "broker", l: "券商研报" },
+      { k: "third_party", l: "三方数据" }
+    ];
+    const trustEl = document.getElementById("trustPills");
+    trustEl.innerHTML = `<span class="pill-label">来源</span>` + trustOpts.map((o) => `
+      <button class="pill ${state.trust === o.k ? "active" : ""}" data-trust="${o.k}" type="button">${o.l}</button>
+    `).join("");
+    trustEl.querySelectorAll(".pill").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.trust = b.getAttribute("data-trust");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll(".view-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-view") === state.view);
+    });
+  }
+
+  document.querySelectorAll(".view-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.view = b.getAttribute("data-view");
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    state.search = e.target.value.trim().toLowerCase();
+    renderAll();
+  });
+
+  function filterItems(items) {
+    return items.filter((item) => {
+      if (state.category !== "全部" && item.category !== state.category) return false;
+      if (state.trust !== "all" && item.source_trust !== state.trust) return false;
+      if (state.typeFilter === "commitments" && item.type !== "commitment") return false;
+      if (state.typeFilter === "facts" && item.type !== "fact") return false;
+      if (state.typeFilter === "alerts" && !["missed", "delayed"].includes(item.computedStatus)) return false;
+      if (state.typeFilter === "due_soon" && item.computedStatus !== "due_soon") return false;
+      if (state.typeFilter === "pending" && item.computedStatus !== "pending") return false;
+      if (state.search) {
+        const hay = [
+          item.title, item.summary, item.quote, item.impact,
+          item.category, item.source?.doc, item.source?.ref, item.ddl, item.announced_date
+        ].join(" ").toLowerCase();
+        if (!hay.includes(state.search)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTrackStrip(item) {
+    if (item.type !== "commitment") return "";
+    const parts = [];
+    if (item.announced_date) parts.push(`<strong>发声</strong> ${esc(item.announced_date)}`);
+    if (item.original_ddl && item.original_ddl !== item.ddl) {
+      parts.push(`<strong>原DDL</strong> <del>${esc(item.original_ddl)}</del> → <strong>现DDL</strong> ${esc(item.ddl)}`);
+    } else if (item.ddl) {
+      parts.push(`<strong>DDL</strong> ${esc(item.ddl)}`);
+    }
+    if (item.actual_date) {
+      parts.push(`<strong>实际落地</strong> ${esc(item.actual_date)}`);
+    } else if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天未见落地</strong>`);
+    } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+      parts.push(`<strong style="color:var(--amber);">距DDL仅剩 ${item.daysToDdl} 天</strong>`);
+    }
+    return `<div class="track-strip">${parts.join(" <span>·</span> ")}</div>`;
+  }
+
+  function buildViewerUrl(cite, item, citeIdx) {
+    if (!cite || !cite.file) return cite?.pdf || "";
+    const isGhPages = location.pathname.startsWith("/investment-research/");
+    const viewerBase = isGhPages ? "/investment-research/viewer.html" : "/viewer.html";
+    const qs = new URLSearchParams({
+      file: cite.file,
+      company: RAW.company.name || "",
+      eventId: item.id || "",
+      eventTitle: item.title || "",
+      citeIdx: String(citeIdx),
+      back: location.pathname + location.search
+    });
+    if (cite.pdf) qs.set("pdf", cite.pdf);
+    if (cite.start) qs.set("hlStart", cite.start);
+    if (cite.end) qs.set("hlEnd", cite.end);
+    if (cite.distance !== undefined && cite.distance !== null && cite.distance !== "") {
+      qs.set("hlDist", String(cite.distance));
+    }
+    return `${viewerBase}?${qs.toString()}`;
+  }
+
+  function shortCiteLabel(cite, idx, total) {
+    if (cite.short_label) return cite.short_label;
+    const lbl = String(cite.label || "").replace(/（[^）]*）/g, "").replace(/\([^)]*\)/g, "").trim();
+    if (total <= 1) return "原文划线";
+    return lbl.length > 10 ? lbl.slice(0, 10) + "…" : (lbl || `出处${idx + 1}`);
+  }
+
+  function renderCitePills(item) {
+    const cites = (Array.isArray(item.citations) ? item.citations : []).filter((c) => c && c.file);
+    if (!cites.length) return "";
+    return cites.map((c, idx) => `
+      <a class="cite-jump-link" href="${esc(buildViewerUrl(c, item, idx))}" onclick="event.stopPropagation()" title="${esc(c.label || '')}" style="display:inline-flex;align-items:center;gap:2px;padding:2px 7px;border-radius:999px;background:rgba(234,88,12,0.09);border:1px solid rgba(234,88,12,0.28);color:#ea580c;font-size:11.5px;font-weight:700;text-decoration:none;white-space:nowrap;">📌 ${esc(shortCiteLabel(c, idx, cites.length))} ↗</a>
+    `).join("");
+  }
+
+  function renderTimelineCard(item) {
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+    let dateSub = "";
+    let dateSubCls = "";
+    if (item.type === "commitment") {
+      if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+        dateSub = `逾期 ${Math.abs(item.daysToDdl)} 天`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+        dateSub = `剩 ${item.daysToDdl} 天`;
+        dateSubCls = "soon";
+      } else if (item.computedStatus === "pending" && item.daysToDdl !== null) {
+        dateSub = `DDL · 剩 ${item.daysToDdl} 天`;
+      } else if (item.computedStatus === "delayed") {
+        dateSub = `延至 ${item.ddl}`;
+        dateSubCls = "overdue";
+      } else if (item.computedStatus === "beat") {
+        dateSub = "提前落地";
+      } else if (item.computedStatus === "met") {
+        dateSub = "如期落地";
+      }
+    }
+
+    return `
+      <article class="tl-item status-${item.computedStatus}" data-id="${esc(item.id)}">
+        <div class="tl-dot"></div>
+        <div class="tl-date">
+          <div class="tl-date-main">${esc(item.anchorStr)}</div>
+          ${dateSub ? `<div class="tl-date-sub ${dateSubCls}">${esc(dateSub)}</div>` : ""}
+        </div>
+        <div class="tl-card">
+          <div class="card-head">
+            <div class="card-badges">
+              <span class="badge ${st.cls}">${st.label}</span>
+              <span class="tag">${esc(item.category)}</span>
+              <span class="tag ${trust.cls}">${trust.label}</span>
+            </div>
+          </div>
+          <div class="card-title">${esc(item.title)}</div>
+          <p class="card-summary">${esc(item.summary)}</p>
+          ${renderTrackStrip(item)}
+          <div class="card-foot">
+            <span>出处：${esc(item.source?.doc || "")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}</span>
+            <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              ${renderCitePills(item)}
+              <span style="color:var(--accent);font-weight:600;">详情 →</span>
+            </span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTimeline(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    if (!filtered.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的时间轴记录，试试清空关键词或切换筛选。</div>`;
+      return;
+    }
+
+    const future = filtered
+      .filter((i) => i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+    const past = filtered
+      .filter((i) => !i.isFutureSlot)
+      .sort((a, b) => b.anchorDate - a.anchorDate);
+
+    let htmlStr = `<div class="timeline-wrap">`;
+    if (future.length) {
+      htmlStr += `<div class="section-banner">未来 DDL 与待验证催化（${future.length} 项）</div>`;
+      htmlStr += future.map(renderTimelineCard).join("");
+    }
+    htmlStr += `
+      <div class="today-divider">
+        <span class="today-pill">📍 今天 · 基准日 ${esc(state.asOf)}</span>
+        <div class="today-line"></div>
+      </div>
+    `;
+    if (past.length) {
+      htmlStr += `<div class="section-banner">历史事实、已兑现与已逾期/延期记录（${past.length} 项）</div>`;
+      htmlStr += past.map(renderTimelineCard).join("");
+    }
+    htmlStr += `</div>`;
+
+    main.innerHTML = htmlStr;
+    main.querySelectorAll(".tl-item").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function renderTable(filtered, allItems) {
+    const main = document.getElementById("mainContent");
+    const rows = filtered
+      .filter((i) => i.type === "commitment")
+      .sort((a, b) => {
+        const diff = STATUS_META[a.computedStatus].order - STATUS_META[b.computedStatus].order;
+        return diff !== 0 ? diff : b.anchorDate - a.anchorDate;
+      });
+
+    if (!rows.length) {
+      main.innerHTML = `<div class="empty-state">当前筛选下没有「承诺/DDL」条目。切换到「全部类型」或「仅承诺/DDL」查看对账表。</div>`;
+      return;
+    }
+
+    main.innerHTML = `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>承诺 / 关键节点</th>
+              <th>发声日</th>
+              <th>原 DDL</th>
+              <th>现 DDL / 实际落地</th>
+              <th>来源等级与出处</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((item) => {
+              const st = STATUS_META[item.computedStatus];
+              const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+              let actualCol = item.actual_date || item.ddl || "—";
+              if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+                actualCol = `<strong style="color:var(--red);">已逾期 ${Math.abs(item.daysToDdl)} 天</strong>`;
+              } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+                actualCol = `${esc(item.ddl)} <strong style="color:var(--amber);">(剩${item.daysToDdl}天)</strong>`;
+              } else if (item.computedStatus === "delayed") {
+                actualCol = `<strong style="color:var(--red);">延至 ${esc(item.ddl)}</strong>`;
+              }
+              return `
+                <tr class="row-${item.computedStatus}" data-id="${esc(item.id)}">
+                  <td><span class="badge ${st.cls}">${st.short}</span></td>
+                  <td>
+                    <div style="font-weight:700;margin-bottom:3px;">${esc(item.title)}</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">${esc(item.summary)}</div>
+                  </td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.announced_date || "—")}</td>
+                  <td style="white-space:nowrap;font-family:monospace;">${esc(item.original_ddl || item.ddl || "—")}</td>
+                  <td style="white-space:nowrap;">${actualCol}</td>
+                  <td>
+                    <span class="tag ${trust.cls}" style="margin-bottom:4px;">${trust.label}</span>
+                    <div style="font-size:12px;color:var(--text-muted);margin-bottom:5px;">${esc(item.source?.doc || "")} ${esc(item.source?.ref || "")}</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item)}</div>
+                  </td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      </div>
+      <div class="mobile-table-cards">
+        ${rows.map((item) => {
+          const st = STATUS_META[item.computedStatus];
+          const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+          let actualCol = esc(item.actual_date || item.ddl || "—");
+          if (item.computedStatus === "missed" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--red);">逾期 ${Math.abs(item.daysToDdl)}天</span>`;
+          } else if (item.computedStatus === "due_soon" && item.daysToDdl !== null) {
+            actualCol = `<span style="color:var(--amber);">剩 ${item.daysToDdl}天</span>`;
+          } else if (item.computedStatus === "delayed") {
+            actualCol = `<span style="color:var(--red);">延至 ${esc(item.ddl)}</span>`;
+          }
+          return `
+            <article class="m-rec-card row-${item.computedStatus}" data-id="${esc(item.id)}">
+              <div class="card-head">
+                <div class="card-badges">
+                  <span class="badge ${st.cls}">${st.label}</span>
+                  <span class="tag ${trust.cls}">${trust.label}</span>
+                </div>
+              </div>
+              <div class="card-title">${esc(item.title)}</div>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="m-rec-grid">
+                <div><div class="m-rec-k">发声日</div><div class="m-rec-v">${esc(item.announced_date || "—")}</div></div>
+                <div><div class="m-rec-k">原 DDL</div><div class="m-rec-v">${esc(item.original_ddl || item.ddl || "—")}</div></div>
+                <div><div class="m-rec-k">现状 / 落地</div><div class="m-rec-v">${actualCol}</div></div>
+              </div>
+              <div class="card-foot">
+                <span style="display:inline-flex;flex-wrap:wrap;gap:5px;">${renderCitePills(item) || esc(item.source?.doc || "")}</span>
+                <span style="color:var(--accent);font-weight:600;">详情 →</span>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `;
+
+    main.querySelectorAll("tbody tr, .m-rec-card").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id"), allItems));
+    });
+  }
+
+  function openDrawer(id, allItems) {
+    const item = allItems.find((i) => i.id === id);
+    if (!item) return;
+    const st = STATUS_META[item.computedStatus];
+    const trust = TRUST_META[item.source_trust] || TRUST_META.official;
+
+    const revHtml = Array.isArray(item.revisions) && item.revisions.length
+      ? `
+        <div>
+          <h4 class="drawer-section-title">变更与兑现追踪链（防静默改口）</h4>
+          <ul class="rev-list">
+            ${item.revisions.map((r) => `
+              <li class="rev-item">
+                <strong style="font-family:monospace;">${esc(r.date)}</strong> · ${esc(r.note)}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `
+      : "";
+
+    const citations = Array.isArray(item.citations) ? item.citations : [];
+    const citeLinksHtml = citations.length
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+          ${citations.map((c, idx) => {
+            const vUrl = buildViewerUrl(c, item, idx);
+            const hasAnchor = Boolean(c.start);
+            return `
+              <div style="padding:10px 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);display:flex;flex-direction:column;gap:6px;">
+                <div style="font-size:13px;font-weight:700;color:var(--text);">${esc(c.label || c.file || "关联原文")}</div>
+                ${hasAnchor ? `<div style="font-size:11.5px;color:var(--text-muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">锚点：${esc(c.start)}${c.end ? " … " + esc(c.end) + `（距${c.distance ?? "?"}字）` : ""}</div>` : ""}
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  ${c.file ? `<a class="btn" href="${esc(vUrl)}" style="border-color:#ea580c;color:#ea580c;font-weight:600;">📌 直达原文并划线 ↗</a>` : ""}
+                  ${c.pdf ? `<a class="btn" href="${esc(c.pdf)}" target="_blank" rel="noopener">官方 PDF ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : (item.source?.url ? `<a class="btn" href="${esc(item.source.url)}" target="_blank" rel="noopener">打开原文链接 ↗</a>` : "");
+
+    document.getElementById("drawerContent").innerHTML = `
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <div>
+          <div class="card-badges" style="margin-bottom:8px;">
+            <span class="badge ${st.cls}">${st.label}</span>
+            <span class="tag">${esc(item.category)}</span>
+            <span class="tag ${trust.cls}">${trust.label}</span>
+          </div>
+          <h2 style="margin:0;font-size:19px;line-height:1.35;">${esc(item.title)}</h2>
+        </div>
+        <button class="drawer-close" id="drawerCloseBtn" type="button">×</button>
+      </div>
+      ${renderTrackStrip(item)}
+      <div>
+        <h4 class="drawer-section-title">事件摘要</h4>
+        <p style="margin:0;font-size:14px;">${esc(item.summary)}</p>
+      </div>
+      ${item.quote ? `
+        <div>
+          <h4 class="drawer-section-title">原文 / 管理层原话摘录</h4>
+          <blockquote class="quote-box">${esc(item.quote)}</blockquote>
+        </div>
+      ` : ""}
+      ${item.impact ? `
+        <div>
+          <h4 class="drawer-section-title">投资含义与跟踪要点</h4>
+          <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(item.impact)}</p>
+        </div>
+      ` : ""}
+      ${revHtml}
+      <div>
+        <h4 class="drawer-section-title">出处核验与原文划线</h4>
+        <p style="margin:0 0 8px;font-size:13.5px;color:var(--text-secondary);">
+          ${esc(item.source?.doc || "未标注")}${item.source?.ref ? " · " + esc(item.source.ref) : ""}
+        </p>
+        ${citeLinksHtml}
+      </div>
+    `;
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    backdrop.classList.add("open");
+    document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+  }
+
+  function closeDrawer() {
+    document.getElementById("drawerBackdrop").classList.remove("open");
+  }
+  document.getElementById("drawerBackdrop").addEventListener("click", (e) => {
+    if (e.target.id === "drawerBackdrop") closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
+
+  function renderAll() {
+    const items = enrichItems();
+    renderHeader();
+    renderKpis(items);
+    renderAlertPanel(items);
+    renderToolbar();
+    const filtered = filterItems(items);
+    if (state.view === "timeline") {
+      renderTimeline(filtered, items);
+    } else {
+      renderTable(filtered, items);
+    }
+  }
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

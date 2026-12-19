@@ -1,0 +1,20 @@
+{
+  "name_zh": "长鑫科技",
+  "name_hans": "长鑫科技",
+  "name_en": "ChangXin Memory Technologies Group Co., Ltd.",
+  "code": "688825",
+  "exchange": "SSE",
+  "cninfo_org_id": "9920000008",
+  "cninfo_column": "sse",
+  "listing_date": "2026-07-27",
+  "industry": "DRAM 动态随机存取存储器芯片（国产存储龙头）",
+  "website": "https://www.cxmt.com",
+  "ir_page": "https://www.cxmt.com",
+  "notes": "A 股（688825.SH）。巨潮资讯网内部 orgId=9920000008，column=sse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 2026-01-01 至今的全部官方公告。",
+  "aliases": [
+    "长鑫科技",
+    "688825",
+    "688825.SH",
+    "ChangXin Memory Technologies Group Co., Ltd."
+  ]
+}
