@@ -1,0 +1,20 @@
+{
+  "name_zh": "優必選",
+  "name_hans": "优必选",
+  "name_en": "UBTECH Robotics Corp Ltd",
+  "code": "09880",
+  "exchange": "HKEX",
+  "hkex_stock_id": "",
+  "listing_date": "2023-12-29",
+  "industry": "人形机器人与智能服务机器人及解决方案",
+  "website": "https://www.ubtrobot.com",
+  "ir_page": "https://www.ubtrobot.com",
+  "notes": "港股（09880.HK / HKEX，上市日 2023-12-29）。默认抓取 2023-01-01 至今全部港交所披露（含招股与上市文件）。",
+  "aliases": [
+    "优必选",
+    "優必選",
+    "09880",
+    "09880.HK",
+    "UBTECH"
+  ]
+}
