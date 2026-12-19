@@ -1,0 +1,46 @@
+{
+  "_note": "财务口径的唯一出处：scripts/valuation.py 只读这里。数字全部取自 SEC EDGAR 官方 10-K / 10-Q，单位亿美元（USD 100M）。",
+  "currency": "USD",
+  "unit": "亿美元",
+  "revenue": {
+    "FY2023": 967.73,
+    "FY2024": 976.9,
+    "FY2025": 948.27,
+    "9M 2025": 699.26,
+    "9M 2026": 786.69
+  },
+  "ttm": {
+    "formula": "FY2025(10-K) − 9M 2025(10-Q) + 9M 2026(10-Q)",
+    "fy": "FY2025",
+    "current": "9M 2026",
+    "prior": "9M 2025"
+  },
+  "sources": {
+    "FY2025": {
+      "value_million_usd": 94827,
+      "accession_number": "0001628280-26-003952",
+      "where": "FY2025 Form 10-K (Ended Dec 31, 2025) · p.50 Consolidated Statements of Operations"
+    },
+    "FY2024": {
+      "value_million_usd": 97690,
+      "accession_number": "0001628280-26-003952",
+      "where": "FY2025 Form 10-K · p.50 comparative (matches FY2024 10-K 0001628280-25-003063)"
+    },
+    "FY2023": {
+      "value_million_usd": 96773,
+      "accession_number": "0001628280-26-003952",
+      "where": "FY2025 Form 10-K · p.50 comparative (matches FY2024 10-K 0001628280-25-003063)"
+    },
+    "9M 2026": {
+      "value_million_usd": 78669,
+      "accession_number": "0001628280-26-066775",
+      "where": "Q3 2026 Form 10-Q (Ended Sep 30, 2026) · p.5 Consolidated Statements of Operations"
+    },
+    "9M 2025": {
+      "value_million_usd": 69926,
+      "accession_number": "0001628280-26-066775",
+      "where": "Q3 2026 Form 10-Q · p.5 comparative (matches Q3 2025 10-Q 0001628280-25-045968)"
+    }
+  },
+  "comparability": "Tesla, Inc.（TSLA.US）按自然年报告，美元报告、美元计价，无需汇率换算。按损益表列示口径拆解（百万美元）：(1) 汽车总收入（含销售/监管积分/租赁）：FY2023 82,419 / FY2024 77,070 / FY2025 69,526（9M 2025: 51,833 → 9M 2026: 57,310）；其中监管积分 FY2023 1,790 / FY2024 2,763 / FY2025 1,993 / 9M 2026 639。(2) 发电与储能（Energy generation and storage）：FY2023 6,035 / FY2024 10,086 / FY2025 12,771（9M 2025: 8,934 → 9M 2026: 8,428，Q3 2026 因退还客户 IEEPA 关税冲减收入 3.39 亿美元）。(3) 服务及其他（Services and other，含超充、维修、保险、二手车等）：FY2023 8,319 / FY2024 10,534 / FY2025 12,530（9M 2025: 9,159 → 9M 2026: 12,931，+41.2%）。按分部报告（Note 14），仅设两大可报告分部：Automotive 分部（合并汽车总收入+服务及其他）与 Energy generation and storage 分部。盈利参考（百万美元）：毛利润 FY23 17,660 (18.2%) / FY24 17,450 (17.9%) / FY25 17,094 (18.0%) / 9M26 14,965 (19.0%)；营业利润 FY23 8,891 (9.2%) / FY24 7,076 (7.2%) / FY25 4,355 (4.6%) / 9M26 2,057 (2.6%，研发费用由 9M25 的 4,628 激增至 7,078)；归母净利润 FY23 14,997（含递延税资产估值备抵释放一次性收益）/ FY24 7,091 / FY25 3,794 / 9M26 2,378。TTM 收入 = 948.27 − 699.26 + 786.69 = 1,035.70 亿美元（103,570 百万美元）。"
+}

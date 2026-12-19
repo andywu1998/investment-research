@@ -1,0 +1,1223 @@
+{
+  "company": {
+    "name": "特斯拉",
+    "code": "TSLA.US",
+    "exchange": "NASDAQ",
+    "industry": "智能电动汽车 / FSD 自动驾驶与 Robotaxi / 储能 / 人形机器人"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "tsla-2010-ipo",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2010-06-29",
+      "title": "纳斯达克 IPO 上市（发行价 $17.00/股，拆股前）",
+      "summary": "特斯拉于 2010-06-28 以每股 $17.00 定价 IPO，2010-06-29 在 NASDAQ 正式挂牌（代码 TSLA），成为 1956 年福特以来首家上市的美国汽车制造商，募资支持 Model S 研发与 Fremont 工厂改造。",
+      "impact": "打通公开市场权益融资通道，奠定随后十余年通过资本市场支撑重资产产能扩张与垂直整合的基石。",
+      "source": {
+        "doc": "FY2011 Form 10-K",
+        "ref": "id 0001193125-12-081990"
+      },
+      "citations": [
+        {
+          "label": "FY2011 10-K（2010-06-28 定价 $17.00、2010-06-29 上市交易）",
+          "short_label": "FY11 10-K",
+          "announcement_id": "0001193125-12-081990",
+          "start": "it began trading on June 29, 2010. Our initial public offering was priced at $17.00 per share on June 28, 2010.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2012-model-s-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2012-06-22",
+      "title": "Model S 开启交付（年内交付约 2,650 辆，达年化 2 万辆产能）",
+      "summary": "2012 年 6 月启动第二款车型、旗舰豪华纯电轿车 Model S 交付；截至 2012-12-31 累计生产逾 3,100 辆、交付约 2,650 辆，并于 2012 年 12 月达到年化 20,000 辆稳态产能。",
+      "impact": "成功实现从低量小众跑车 Roadster 向主流高端纯电轿车的商业化跨越，荣膺《Motor Trend》2013 年度车。",
+      "source": {
+        "doc": "FY2012 Form 10-K",
+        "ref": "id 0001193125-13-096241"
+      },
+      "citations": [
+        {
+          "label": "FY2012 10-K（2012 年 6 月 Model S 交付及年底 2 万辆年化产能）",
+          "short_label": "FY12 10-K",
+          "announcement_id": "0001193125-13-096241",
+          "start": "began shipments of our second vehicle, the Model S sedan, in June 2012.",
+          "end": "steady-state production run rate of 20,000 vehicles per year in December 2012.",
+          "distance": 212
+        }
+      ]
+    },
+    {
+      "id": "tsla-2015-model-x-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2015-09-29",
+      "title": "Model X 开启交付（累计交付破 10.7 万辆）",
+      "summary": "2015 年 9 月正式启动旗舰纯电 SUV Model X 客户交付；截至 2015 年末特斯拉历史累计交付量突破 107,000 辆，并同步预告 2016 年 Q1 亮相大众市场轿车 Model 3。",
+      "impact": "补齐高端纯电 SUV 产品线，同时复杂的鹰翼门爬坡经验为后续 Model 3/Y 大规模精益制造敲响警钟。",
+      "source": {
+        "doc": "FY2015 Form 10-K",
+        "ref": "id 0001564590-16-013195"
+      },
+      "citations": [
+        {
+          "label": "FY2015 10-K（2015 年 9 月 Model X 交付及累计逾 10.7 万辆）",
+          "short_label": "FY15 10-K",
+          "announcement_id": "0001564590-16-013195",
+          "start": "We commenced customer deliveries of our Model X in September 2015 and are currently ramping production.",
+          "end": "delivered over 107,000 vehicles through December 31, 2015.",
+          "distance": 6
+        }
+      ]
+    },
+    {
+      "id": "tsla-2016-solarcity-acquisition",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2016-08-01",
+      "ddl": "2016-11-21",
+      "title": "全股票并购 SolarCity（收购日对价 21 亿美元，已完成交割）",
+      "summary": "2016-07-31/08-01 签署并购协议，以每 1 股 SolarCity 换 0.110 股特斯拉股票完成收购；2016-11-21 正式交割，收购日公允价值对价 21 亿美元，将光伏发电并入 Tesla Energy 板块。",
+      "impact": "正式构建“造车+储能+光伏”可持续能源生态，但也因 CEO 关联方身份与债务承担引发长达数年的股东诉讼争议。",
+      "source": {
+        "doc": "2016-08-01 8-K / FY2016 Form 10-K",
+        "ref": "id 0001193125-16-665620；id 0001564590-17-003118"
+      },
+      "citations": [
+        {
+          "label": "2016-08-01 8-K（签署收购 SolarCity 并购协议）",
+          "short_label": "2016-08 8-K",
+          "announcement_id": "0001193125-16-665620",
+          "start": "SolarCity Corporation (“SolarCity”) and D Subsidiary, Inc., a wholly owned subsidiary of Tesla",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2016 10-K Note 3（2016-11-21 完成交割，收购对价 21 亿美元）",
+          "short_label": "FY16 10-K",
+          "announcement_id": "0001564590-17-003118",
+          "start": "On November 21, 2016 (the “Acquisition Date”), we completed our acquisition of SolarCity.",
+          "end": "consideration transferred totaled $2.1 billion",
+          "distance": 573
+        }
+      ]
+    },
+    {
+      "id": "tsla-2017-model3-5k-ramp",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "delayed",
+      "announced_date": "2017-08-04",
+      "original_ddl": "2017-12-31",
+      "ddl": "2018-06-30",
+      "title": "Model 3 周产 5,000 辆目标（两次延期 6 个月后于 2018 年 6 月底达标）",
+      "summary": "2017 Q2 10-Q 承诺 2017 年底实现 Model 3 周产 5,000 辆；因电池模组与总装“产能地狱”，先后在 2017 Q3 10-Q 延期至 2018 Q1 末、在 FY2017 10-K 再次延期至 2018 Q2 末，最终于 2018 年 6 月最后一周正式突破周产 5,000 辆。",
+      "quote": "We produced more than 5,000 Model 3 vehicles during the last week of June 2018, and repeated the production of approximately 5,000 Model 3 vehicles in a week multiple times during July 2018.",
+      "impact": "特斯拉历史上最著名的“产能地狱”爬坡战：虽然较原定目标延期约半年，但最终成功跨越生死线并奠定大众市场规模效应基础。",
+      "revisions": [
+        {
+          "date": "2017-08-04",
+          "note": "2017 Q2 10-Q：承诺 2017 年底达到周产 5,000 辆"
+        },
+        {
+          "date": "2017-11-03",
+          "note": "2017 Q3 10-Q：首次延期至 2018 Q1 末"
+        },
+        {
+          "date": "2018-02-23",
+          "note": "FY2017 10-K：二次延期至 2018 Q2 末（Q1 末目标 2,500 辆/周）"
+        },
+        {
+          "date": "2018-05-07",
+          "note": "2018 Q1 10-Q：维持 2018 年 7 月初前后周产约 5,000 辆"
+        },
+        {
+          "date": "2018-08-06",
+          "note": "2018 Q2 10-Q：确认 2018 年 6 月最后一周突破 5,000 辆/周并多次复现"
+        }
+      ],
+      "source": {
+        "doc": "2017 Q2/Q3 10-Q、FY2017 10-K、2018 Q2 10-Q",
+        "ref": "id 0001564590-17-015705；id 0001564590-18-019254"
+      },
+      "citations": [
+        {
+          "label": "2017 Q2 10-Q（原目标：2017 年底周产 5,000 辆）",
+          "short_label": "17Q2 原DDL",
+          "announcement_id": "0001564590-17-015705",
+          "start": "expect to achieve a rate of 5,000 Model 3 vehicles per week by the end of 2017.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2017 Q3 10-Q（首次延期至 2018 Q1 末）",
+          "short_label": "17Q3 延期",
+          "announcement_id": "0001564590-17-021343",
+          "start": "expect to achieve a production rate of 5,000 Model 3 vehicles per week by the end of the first quarter of 2018",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2017 10-K（二次延期至 2018 Q2 末）",
+          "short_label": "FY17 延期",
+          "announcement_id": "0001564590-18-002956",
+          "start": "2,500 Model 3 vehicles per week by the end of the first quarter of 2018 and 5,000 Model 3 vehicles per week by the end of the second quarter.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2018 Q2 10-Q（2018 年 6 月末正式达成周产超 5,000 辆）",
+          "short_label": "18Q2 兑现",
+          "announcement_id": "0001564590-18-019254",
+          "start": "We produced more than 5,000 Model 3 vehicles during the last week of June 2018",
+          "end": "multiple times during July 2018.",
+          "distance": 66
+        }
+      ]
+    },
+    {
+      "id": "tsla-2018-500k-annual-target",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2017-08-04",
+      "original_ddl": "2018-12-31",
+      "ddl": "2018-12-31",
+      "title": "2018 年内实现 Model 3 周产 1 万辆及年化 50 万辆产能目标（未如期兑现）",
+      "summary": "2017 Q2 10-Q 曾预期在 2018 年某个时点达成 Model 3 周产 10,000 辆及全系年化产能超 50 万辆；实际受爬坡制约未在 2018 年达成，直到 FY2020 全年才首次实现产车 509,737 辆、交付 499,647 辆（延迟约两年）。",
+      "impact": "凸显早期特斯拉对新车型产能爬坡斜率的高估惯性，是评估公司后续 Robotaxi/Optimus/Cybercab 量产时间表的重要历史折现因子。",
+      "revisions": [
+        {
+          "date": "2017-08-04",
+          "note": "2017 Q2 10-Q：预期 2018 年内达成周产 1 万辆及年产超 50 万辆"
+        },
+        {
+          "date": "2021-02-08",
+          "note": "FY2020 10-K：实际于 FY2020 首次全年产量突破 50 万辆（509,737 辆）"
+        }
+      ],
+      "source": {
+        "doc": "2017 Q2 10-Q / FY2020 Form 10-K",
+        "ref": "id 0001564590-17-015705；id 0001564590-21-004599"
+      },
+      "citations": [
+        {
+          "label": "2017 Q2 10-Q（预期 2018 年内周产 1 万辆及年化 50 万辆）",
+          "short_label": "17Q2 10-Q",
+          "announcement_id": "0001564590-17-015705",
+          "start": "We expect to further ramp to a rate of 10,000 Model 3 vehicles per week, and an annual Tesla vehicle production rate in excess of 500,000, at some point in 2018.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2020 10-K（2020 年实际产车 509,737 辆、交付 499,647 辆）",
+          "short_label": "FY20 10-K",
+          "announcement_id": "0001564590-21-004599",
+          "start": "In 2020, we produced 509,737 vehicles and delivered 499,647 vehicles.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2018-taking-private-sec-settlement",
+      "type": "commitment",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "status": "missed",
+      "announced_date": "2018-08-07",
+      "original_ddl": "2018-08-24",
+      "ddl": "2018-09-29",
+      "title": "2018 私有化风波（放弃）与 SEC 和解（罚款 2,000 万美元、独立董事长上任）",
+      "summary": "2018-08-07 马斯克发文称考虑将特斯拉私有化引发股价剧震及 SEC 调查，随后放弃私有化并引发集体证券诉讼；2018-09-29 与 SEC 达成和解：公司支付 2,000 万美元民事罚款、卸任董事长改由独立董事 Robyn Denholm 接任、增补两名独立董事并强化信披内控。",
+      "impact": "特斯拉治理史标志性转折点：虽保留马斯克 CEO 职务但强制引入独立董事长机制与信披监管约束，相关证券诉讼延续多年。",
+      "revisions": [
+        {
+          "date": "2018-08-07",
+          "note": "马斯克公开发表考虑私有化声明（“taking Tesla private”）"
+        },
+        {
+          "date": "2018-08-24",
+          "note": "私有化计划终止，维持上市公司地位"
+        },
+        {
+          "date": "2018-09-29",
+          "note": "与 SEC 达成和解，罚款 2,000 万美元并要求增设独立董事长与内控"
+        },
+        {
+          "date": "2018-11-07",
+          "note": "独立董事 Robyn Denholm 接任董事长（2019 DEF 14A 披露）"
+        }
+      ],
+      "source": {
+        "doc": "2018 Q3 10-Q / FY2018 10-K / 2019 DEF 14A",
+        "ref": "id 0001564590-18-026353；id 0001564590-19-003165"
+      },
+      "citations": [
+        {
+          "label": "2018 Q3 10-Q（8 月 7 日私有化推文引发联邦证券法集体诉讼）",
+          "short_label": "18Q3 10-Q",
+          "announcement_id": "0001564590-18-026353",
+          "start": "Musk’s August 7, 2018 Twitter post that he was considering taking Tesla private.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2018 10-K（SEC 和解：罚款 2,000 万美元、独立董事长及内控升级）",
+          "short_label": "FY18 10-K",
+          "announcement_id": "0001564590-19-003165",
+          "start": "relating to Mr. Musk’s statement on August 7, 2018 that he was considering taking Tesla private.",
+          "end": "enhancements to our disclosure controls and other corporate governance-related matters.",
+          "distance": 192
+        },
+        {
+          "label": "2019 DEF 14A（Robyn Denholm 接任独立董事长）",
+          "short_label": "2019 DEF14A",
+          "announcement_id": "0001564590-19-014268",
+          "start": "Ms. Denholm, who now has such responsibilities as part of her role as independent Chair of the Board.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2019-cfo-ahuja-to-kirkhorn",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2019-01-30",
+      "title": "CFO 交接：Deepak Ahuja 退休，Zachary Kirkhorn 接任",
+      "summary": "2019-01-30 公告自 2008 年起担任 CFO（仅中断 14 个月）的老将 Deepak Ahuja 计划退休，由自 2010 年加入特斯拉、主导 Gigafactory 1 选址与 Model X/3 成本管理的财务副总裁 Zachary Kirkhorn 接任。",
+      "impact": "开启特斯拉财务纪律与成本控制黄金四年（Kirkhorn 任内实现首次全年盈利、毛利率冲至 25.6% 巅峰并清零绝大部分高息债）。",
+      "source": {
+        "doc": "2019-02-01 Form 8-K",
+        "ref": "id 0001564590-19-001597"
+      },
+      "citations": [
+        {
+          "label": "2019-02-01 8-K（Deepak Ahuja 退休、Zachary Kirkhorn 接任 CFO）",
+          "short_label": "2019-02 8-K",
+          "announcement_id": "0001564590-19-001597",
+          "start": "As announced on January 30, 2019, Deepak Ahuja intends to retire",
+          "end": "appoint Zachary Kirkhorn, Tesla’s current Vice President, Finance, Financial Planning and Business Operations, to replace Mr. Ahuja",
+          "distance": 313
+        }
+      ]
+    },
+    {
+      "id": "tsla-2019-gigafactory-shanghai",
+      "type": "commitment",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2019-03-07",
+      "ddl": "2019-12-31",
+      "title": "上海超级工厂一年内建成投产 Model 3（2019 年 12 月按期实现）",
+      "summary": "2019-03-01 特斯拉中国子公司与银团签署 35 亿元人民币 12 个月无担保信贷用于上海超级工厂建设；2019 年 12 月上海工厂即正式启动 Model 3 投产，建成初期年产能达 150,000 辆并同步启动 Model Y 二期扩建。",
+      "impact": "打破汽车制造业建厂速度纪录，依托中国本土供应链大幅降本并规避进口关税，成为特斯拉全球利润与出口核心引擎。",
+      "source": {
+        "doc": "2019-03-07 8-K / FY2019 Form 10-K",
+        "ref": "id 0001564590-19-006788；id 0001564590-20-004475"
+      },
+      "citations": [
+        {
+          "label": "2019-03-07 8-K（35 亿元人民币银团贷款建设上海超级工厂）",
+          "short_label": "2019-03 8-K",
+          "announcement_id": "0001564590-19-006788",
+          "start": "unsecured 12-month term facility of up to RMB 3.5 billion, to be used in connection with our Gigafactory Shanghai.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2019 10-K（2019 年 12 月上海工厂投产 Model 3，初期年产 15 万辆）",
+          "short_label": "FY19 10-K",
+          "announcement_id": "0001564590-20-004475",
+          "start": "In December 2019, we commenced production of Model 3 vehicles at Gigafactory Shanghai",
+          "end": "installed annual production capacity for 150,000 Model 3",
+          "distance": 234
+        }
+      ]
+    },
+    {
+      "id": "tsla-2020-model-y-feb-offering",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2020-02-19",
+      "title": "Model Y Q1 2020 启动量产，同步完成 265 万股公开发行储备现金",
+      "summary": "Fremont 工厂于 2020 Q1 正式启动主力 SUV Model Y 制造（随后成为全球销冠车型）；同月 2020-02-13 特斯拉与高盛/摩根士丹利签署承销协议发行 265 万股普通股（拆股前），在疫情冲击前显著充实流动资金。",
+      "impact": "Model Y 开启特斯拉最黄金的单品放量周期，配合疫情前融资筑牢现金安全垫。",
+      "source": {
+        "doc": "FY2019 Form 10-K / 2020-02-19 Form 8-K",
+        "ref": "id 0001564590-20-004475；id 0001564590-20-005288"
+      },
+      "citations": [
+        {
+          "label": "FY2019 10-K（Model Y 于 2020 Q1 在 Fremont 投产）",
+          "short_label": "FY19 Model Y",
+          "announcement_id": "0001564590-20-004475",
+          "start": "for Model Y, which we commenced manufacturing at the Fremont Factory in the first quarter of 2020.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2020-02-19 8-K（承销协议发行 265 万股普通股）",
+          "short_label": "2020-02 增发",
+          "announcement_id": "0001564590-20-005288",
+          "start": "to issue and sell 2,650,000 shares of common stock, par value $0.001 per share",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2020-split-and-atm",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2020-08-11",
+      "title": "宣布 1 拆 5 拆股，并借高估值连续完成两轮各 50 亿美元 ATM 增发",
+      "summary": "2020-08-11 董事会宣布以股票股利形式执行 1 拆 5 拆股（8 月底生效）；趁股价飙升与纳入标普前夕，特斯拉先后于 2020-09-04 与 2020-12-09 完成两轮各 50 亿美元（合计 100 亿美元，扣佣前）ATM 市价发行募资。",
+      "impact": "在公司最需要流动性与全球建厂弹药的节点锁定百亿美元低成本股权资金，彻底扭转资产负债表安全垫。",
+      "source": {
+        "doc": "2020-08-11 / 09-08 / 12-10 Form 8-K",
+        "ref": "id 0001564590-20-039353；042696；056725"
+      },
+      "citations": [
+        {
+          "label": "2020-08-11 8-K（董事会宣布 1 拆 5 拆股）",
+          "short_label": "1拆5 8-K",
+          "announcement_id": "0001564590-20-039353",
+          "start": "board of directors has declared a five-for-one split of Tesla’s common stock in the form of a stock dividend.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2020-09-08 8-K（完成首轮 50 亿美元 ATM 增发）",
+          "short_label": "9月50亿ATM",
+          "announcement_id": "0001564590-20-042696",
+          "start": "completed the sale of $5.0 billion (before commissions) of its common stock through its “at-the-market” offering program",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2020-12-10 8-K（完成次轮 50 亿美元 ATM 增发）",
+          "short_label": "12月50亿ATM",
+          "announcement_id": "0001564590-20-056725",
+          "start": "On December 9, 2020, Tesla, Inc. completed the sale of $5.0 billion (before commissions) of its common stock",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2020-first-gaap-profit",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2021-02-08",
+      "title": "FY2020 首次实现全年 GAAP 盈利（归母净利 7.21 亿美元，营收 315.4 亿美元）",
+      "summary": "受益于 Fremont Model Y Q1 投产及上海工厂放量，FY2020 总营收 315.36 亿美元、毛利率 21.0%、营业利润率 6.3%（同比 +6.6pct），归母净利润 7.21 亿美元（FY2019 亏损 8.62 亿美元），首次实现全年 GAAP 盈利。",
+      "impact": "正式走出烧钱求存阶段，迈入自我造血的规模化盈利通道，并直接触发纳入 S&P 500 指数的盈利门槛。",
+      "source": {
+        "doc": "FY2020 Form 10-K / FY2022 Form 10-K",
+        "ref": "id 0001564590-21-004599；id 0000950170-23-001409"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（归母净利 7.21 亿美元、营业利润率 6.3%）",
+          "short_label": "FY20 10-K",
+          "announcement_id": "0001564590-21-004599",
+          "start": "In 2020, our net income attributable to common stockholders was $721 million",
+          "end": "our operating margin was 6.3%, representing a favorable change of 6.6%",
+          "distance": 73
+        },
+        {
+          "label": "FY2019 10-K（对比：FY2019 归母净亏损 8.62 亿美元）",
+          "short_label": "FY19 亏损",
+          "announcement_id": "0001564590-20-004475",
+          "start": "Net loss attributable to common stockholders $(862)",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2021-bitcoin-purchase",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2021-02-08",
+      "title": "购入 15 亿美元比特币并变更头衔（后于 2022 年抛售收回 9.36 亿美元）",
+      "summary": "2021-02-08 FY2020 10-K 披露调整投资政策并斥资 15.0 亿美元购入比特币；2021-03-15 8-K 将马斯克与 Kirkhorn 头衔分别增设为 Technoking 与 Master of Coin。2022 年面临流动性与宏观波动压力，出售数字资产回收现金 9.36 亿美元。",
+      "impact": "开启美股大型非金融企业将加密资产纳入资产负债表的先例，但也为损益表引入无形资产减值与公允价值波动噪声。",
+      "source": {
+        "doc": "FY2020 10-K / 2021-03-15 8-K / FY2022 10-K",
+        "ref": "id 0001564590-21-004599；012981；id 0000950170-23-001409"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（斥资 15.0 亿美元购入比特币）",
+          "short_label": "FY20 比特币",
+          "announcement_id": "0001564590-21-004599",
+          "start": "Thereafter, we invested an aggregate $1.50 billion in bitcoin under this policy",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "2021-03-15 8-K（Technoking 与 Master of Coin 头衔变更）",
+          "short_label": "2021-03 8-K",
+          "announcement_id": "0001564590-21-012981",
+          "start": "Elon Musk and Zach Kirkhorn have changed to Technoking of Tesla and Master of Coin, respectively.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2022 10-K（2022 年出售数字资产流入 9.36 亿美元）",
+          "short_label": "FY22 抛售",
+          "announcement_id": "0000950170-23-001409",
+          "start": "cash inflows related to sales of digital assets were $936 million in the year ended December 31, 2022",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2021-scale-inflection",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2022-02-07",
+      "title": "FY2021 规模跃迁（交付 93.6 万辆、营收 538.2 亿 +71%、净利 55.2 亿）",
+      "summary": "克服全球缺芯扰动，FY2021 产车 930,422 辆、交付 936,222 辆（近翻倍增长）；总营收飙升 71% 至 538.23 亿美元，毛利润翻倍至 136.06 亿美元（25.3%），营业利润 65.23 亿，归母净利润 55.19 亿美元（较 FY2020 的 7.21 亿暴增 665%）。",
+      "impact": "验证上海工厂+Model Y 组合的极致盈利弹性，推动公司市值在 2021 年历史性跨入万亿美元俱乐部。",
+      "source": {
+        "doc": "FY2021 Form 10-K / FY2022 Form 10-K",
+        "ref": "id 0000950170-22-000796；id 0000950170-23-001409"
+      },
+      "citations": [
+        {
+          "label": "FY2021 10-K（2021 全年产车 930,422 辆、交付 936,222 辆）",
+          "short_label": "FY21 交付",
+          "announcement_id": "0000950170-22-000796",
+          "start": "In 2021, we produced 930,422 vehicles and delivered 936,222 vehicles.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2021 10-K（总营收 538.23 亿美元，同比 +71%）",
+          "short_label": "FY21 营收",
+          "announcement_id": "0000950170-22-000796",
+          "start": "Total revenues $53,823 $31,536 $24,578",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2022-berlin-texas-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2022-03-22",
+      "title": "柏林与得州两大超级工厂投产，交付量破 131 万辆",
+      "summary": "2022 年 Q1 末柏林超级工厂（Gigafactory Berlin-Brandenburg）与随后得州超级工厂（Gigafactory Texas）相继进入投产及交付阶段，同年 Semi 电动重卡启动早期交付；FY2022 全年产车 136.96 万辆、交付 131.39 万辆。",
+      "impact": "构建横跨北美（Fremont/Texas）、欧洲（Berlin）、亚洲（Shanghai）的三大洲本土化制造版图。",
+      "source": {
+        "doc": "FY2022 Form 10-K",
+        "ref": "id 0000950170-23-001409"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（2022 Q1 末柏林投产、得州预生产）",
+          "short_label": "FY22 工厂",
+          "announcement_id": "0000950170-23-001409",
+          "start": "pre-production phase at Gigafactory Texas and started production at Gigafactory Berlin-Brandenburg only closer to the end of the first quarter of 2022.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2022 10-K（2022 全年产量 136.96 万辆、交付 131.39 万辆）",
+          "short_label": "FY22 交付",
+          "announcement_id": "0000950170-23-001409",
+          "start": "In 2022, we produced 1,369,611 consumer vehicles and delivered 1,313,851 consumer vehicles",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2022-stock-split-3for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2022-08-05",
+      "title": "第二次拆股：执行 1 拆 3 股票股利",
+      "summary": "继 2022-08-04 股东大会批准扩大法定股本后，2022-08-05 董事会宣布以股票股利形式实施 1 拆 3 拆股（两年内第二次拆股，累计拆分倍数达 15 倍）。",
+      "impact": "进一步降低散户与员工期权交易门槛，提升二级市场流动性。",
+      "source": {
+        "doc": "2022-08-05 Form 8-K",
+        "ref": "id 0001564590-22-028207"
+      },
+      "citations": [
+        {
+          "label": "2022-08-05 8-K（董事会宣布 1 拆 3 拆股）",
+          "short_label": "1拆3 8-K",
+          "announcement_id": "0001564590-22-028207",
+          "start": "board of directors has declared a three-for-one split of Tesla’s common stock in the form of a stock dividend.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2022-peak-margin",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2023-01-31",
+      "title": "FY2022 盈利能力见顶（营收 814.6 亿美元、毛利率 25.6%、营业利润 136.6 亿美元）",
+      "summary": "在缺芯溢价与 Model Y 全球放量共振下，FY2022 营收跃升至 814.62 亿美元（较 FY2021 的 538.23 亿 +51%），毛利润 208.53 亿美元（综合毛利率 25.6%），营业利润 136.56 亿美元（营业利润率 16.8%），归母净利润 125.56 亿美元（+128%）。",
+      "impact": "创下特斯拉汽车主业周期性毛利率与营业利润率的最高历史锚点，成为后续价格战压缩幅度的比较基准。",
+      "source": {
+        "doc": "FY2022 Form 10-K",
+        "ref": "id 0000950170-23-001409"
+      },
+      "citations": [
+        {
+          "label": "FY2022 10-K（总毛利润 208.53 亿美元、综合毛利率 25.6%）",
+          "short_label": "FY22 毛利率",
+          "announcement_id": "0000950170-23-001409",
+          "start": "Total gross profit $20,853 $13,606 $6,630 Total gross margin 25.6% 25.3% 21.0%",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2022 10-K（营业利润 136.56 亿、归母净利 125.56 亿美元）",
+          "short_label": "FY22 净利",
+          "announcement_id": "0000950170-23-001409",
+          "start": "Income from operations 13,656 6,523 1,994",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2022 10-K（归母净利 125.56 亿美元，FY2021 为 55.19 亿）",
+          "short_label": "FY22 归母",
+          "announcement_id": "0000950170-23-001409",
+          "start": "Net income attributable to common stockholders $12,556 $5,519 $721",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2023-cfo-kirkhorn-to-taneja",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2023-08-04",
+      "title": "CFO 交接：Zachary Kirkhorn 卸任，首席会计官 Vaibhav Taneja 兼任 CFO",
+      "summary": "在特斯拉任职 13 年、担任 CFO 约 4 年后，Zachary Kirkhorn 于 2023-08-04 卸任；董事会任命首席会计官（CAO）Vaibhav Taneja 接任 CFO 并兼任 CAO。",
+      "impact": "保持内部财务团队连续性，但核心二号位更迭叠加 2023 利润率下行周期一度引发市场对治理稳定性的短期关注。",
+      "source": {
+        "doc": "2023-08-07 Form 8-K",
+        "ref": "id 0000950170-23-038779"
+      },
+      "citations": [
+        {
+          "label": "2023-08-07 8-K（任命 Vaibhav Taneja 接替 Zachary Kirkhorn 出任 CFO）",
+          "short_label": "2023-08 8-K",
+          "announcement_id": "0000950170-23-038779",
+          "start": "appointed Vaibhav Taneja as Chief Financial Officer in addition to his current role as Chief Accounting Officer, to succeed Zachary Kirkhorn.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2023-cybertruck-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2023-11-30",
+      "title": "Cybertruck 首批交付，正式进入全尺寸皮卡市场",
+      "summary": "2023 年 11 月于得州超级工厂启动不锈钢外骨骼电动皮卡 Cybertruck 首批交付；同年特斯拉总产车 184.60 万辆、交付 180.86 万辆，创当时年度交付新高。",
+      "impact": "切入北美利润最丰厚的皮卡细分市场，同时 48V 低压架构与线控转向等工程突破为后续 Cybercab 奠定技术底座。",
+      "source": {
+        "doc": "FY2023 Form 10-K",
+        "ref": "id 0001628280-24-002390"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（2023 年 11 月 Cybertruck 首批交付）",
+          "short_label": "FY23 Cybertruck",
+          "announcement_id": "0001628280-24-002390",
+          "start": "In November 2023, we entered the consumer pickup truck market with first deliveries of the Cybertruck",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2023 10-K（2023 全年交付 180.86 万辆）",
+          "short_label": "FY23 交付",
+          "announcement_id": "0001628280-24-002390",
+          "start": "In 2023, we produced 1,845,985 consumer vehicles and delivered 1,808,581 consumer vehicles.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2023-price-war-margin-compression",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2024-01-29",
+      "title": "FY2023 价格战压缩利润率（毛利率骤降至 18.2%，账面净利含一次性税收益）",
+      "summary": "全球降价保量导致 FY2023 综合毛利率从 25.6% 大跌 7.4pct 至 18.2%、营业利润从 136.56 亿下滑至 88.91 亿美元（营业利润率 9.2%）；表观归母净利润 149.97 亿美元实则包含释放 65.4 亿美元美国递延税资产估值备抵（其中 59.3 亿计入未来年度）带来的 50.01 亿美元所得税收益。",
+      "impact": "标志着特斯拉从“供不应求高毛利造车”切换至“利率高企与全球电动价格战”阶段，估值锚开始被迫向 AI/FSD 与储能重塑。",
+      "source": {
+        "doc": "FY2023 Form 10-K / FY2025 Form 10-K",
+        "ref": "id 0001628280-24-002390；id 0001628280-26-003952"
+      },
+      "citations": [
+        {
+          "label": "FY2023 10-K（综合毛利率 18.2%）",
+          "short_label": "FY23 毛利率",
+          "announcement_id": "0001628280-24-002390",
+          "start": "Total gross margin 18.2%",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2023 10-K（释放 65.4 亿美元递延税资产估值备抵）",
+          "short_label": "FY23 税务释放",
+          "announcement_id": "0001628280-24-002390",
+          "start": "we released $6.54 billion of our valuation allowance associated with the U.S. federal and state deferred tax assets",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 10-K（对比表：FY23 营业利润 88.91 亿、所得税收益 50.01 亿）",
+          "short_label": "FY25 对比表",
+          "announcement_id": "0001628280-26-003952",
+          "start": "Provision for (benefit from) income taxes 1,423 1,837 (5,001)",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2024-tornetta-rescission",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2024-01-30",
+      "title": "特拉华州法院判决撤销 2018 CEO 薪酬方案（12 月驳回重审并判付 3.45 亿律师费）",
+      "summary": "2024-01-30 特拉华州衡平法院在 Tornetta v. Musk 案中裁定撤销马斯克 2018 年 100% 绩效期权薪酬包；尽管股东于 6 月二次批准，法院于 2024-12-02 仍驳回修改动议并判原告律师获赔 3.45 亿美元，特斯拉向特拉华州最高法院提起上诉。",
+      "impact": "引发特斯拉历史上最剧烈的公司治理与注册地危机，直接促成公司迁册得州并推动 2025 年临时及长期新薪酬方案落地。",
+      "source": {
+        "doc": "FY2024 Form 10-K",
+        "ref": "id 0001628280-25-003063"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（2024-01-30 裁定撤销 2018 薪酬案及 12-02 判赔 3.45 亿美元）",
+          "short_label": "FY24 10-K",
+          "announcement_id": "0001628280-25-003063",
+          "start": "On January 30, 2024, the Court issued an opinion finding that the 2018 CEO Performance Award should be rescinded.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2024 10-K（2024-12-02 驳回重审并判原告律师费 3.45 亿美元）",
+          "short_label": "12月裁定",
+          "announcement_id": "0001628280-25-003063",
+          "start": "On December 2, 2024, the Court issued an opinion denying the motion to revise the Court’s January 30, 2024 opinion and awarded Plaintiff’s counsel fees in the amount of $345 million.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2024-restructuring-baglino",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-04-15",
+      "title": "全球裁员超 10%，18 年元老动力与能源 SVP Andrew Baglino 离职",
+      "summary": "2024-04-14 动力总成与能源工程高级副总裁 Andrew Baglino 辞职（任职 18 年）；2024-04-15 公司宣布全球裁员超 10% 以消除岗位重叠、降本增效并重注汽车/能源/AI 下一阶段增长。",
+      "impact": "反映管理层面对销量见顶主动进入“收缩费用、聚焦 AI/自动驾驶”的战略转型期，FY2024/FY2025 分别产生 6.84 亿及 4.94 亿美元重组费用。",
+      "source": {
+        "doc": "2024-04-16 Form 8-K",
+        "ref": "id 0000950170-24-044588"
+      },
+      "citations": [
+        {
+          "label": "2024-04-16 8-K（Andrew Baglino 辞职 + 全球裁员超 10%）",
+          "short_label": "2024-04 8-K",
+          "announcement_id": "0000950170-24-044588",
+          "start": "Andrew Baglino, Senior Vice President, Powertrain and Energy Engineering of Tesla, Inc.",
+          "end": "reduces our headcount by more than 10% globally.",
+          "distance": 411
+        }
+      ]
+    },
+    {
+      "id": "tsla-2024-texas-reincorporation",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2024-06-13",
+      "title": "股东大会批准迁册得克萨斯州，并以高票二次追认 2018 CEO 薪酬方案",
+      "summary": "2024-06-13 年度股东大会上，Proposal 3（注册地从特拉华州迁至得克萨斯州）获非关联股东约 84% 赞成通过（当日即完成变更）；Proposal 4（重新批准 2018 年 100% 绩效期权薪酬包）同步高票通过。",
+      "impact": "美国大型科技/制造业标杆公司离开特拉华州的里程碑事件（“Dexit”），彻底改写公司治理适用法域与董事会抗诉空间。",
+      "source": {
+        "doc": "2024-06-14 Form 8-K",
+        "ref": "id 0001104659-24-071439"
+      },
+      "citations": [
+        {
+          "label": "2024-06-14 8-K（迁册得州获约 84% 非关联股东支持，并批准追认 2018 薪酬）",
+          "short_label": "2024-06 8-K",
+          "announcement_id": "0001104659-24-071439",
+          "start": "constituted approximately 84% of the total votes of shares of Tesla common stock not owned, directly or indirectly, by Elon Musk or Kimbal Musk",
+          "end": "Proposal 4 was a management proposal to ratify the 100% performance-based stock option award",
+          "distance": 87
+        }
+      ]
+    },
+    {
+      "id": "tsla-2025-fy24-fy25-energy-surge",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-01-29",
+      "title": "FY2024–FY2025 汽车交付两连降，储能业务翻倍成长突破 127.7 亿美元",
+      "summary": "汽车交付由 FY2023 的 180.9 万辆连续回落至 FY2024 的约 178.9 万辆、FY2025 的约 164 万辆；FY2025 总营收同比 -2.9% 至 948.27 亿美元，营业利润降至 43.55 亿美元（4.6%）。但发电与储能收入由 FY2023 的 60.35 亿激增至 FY2024 的 100.86 亿及 FY2025 的 127.71 亿美元（两年翻倍）。",
+      "impact": "特斯拉基本面从单一汽车公司正式进化为“汽车+高毛利储能（FY25 毛利率 29.8%）+服务+AI”多轮驱动结构，储能成为核心利润缓冲垫。",
+      "source": {
+        "doc": "FY2024 / FY2025 Form 10-K",
+        "ref": "id 0001628280-25-003063；id 0001628280-26-003952"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（2025 全年产量约 166 万辆、交付约 164 万辆）",
+          "short_label": "FY25 交付",
+          "announcement_id": "0001628280-26-003952",
+          "start": "In 2025, we produced approximately 1.66 million consumer vehicles and delivered approximately 1.64 million consumer vehicles.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2025 10-K（三年损益表：储能 60.35→100.86→127.71 亿；总营收 948.27 亿）",
+          "short_label": "FY25 损益表",
+          "announcement_id": "0001628280-26-003952",
+          "start": "Energy generation and storage 12,771 10,086 6,035",
+          "end": "Total revenues 94,827 97,690 96,773",
+          "distance": 33
+        }
+      ]
+    },
+    {
+      "id": "tsla-2025-robotaxi-launch",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2025-06-22",
+      "title": "正式上线 Robotaxi 自动驾驶出行服务（初期以 Model Y 运营）",
+      "summary": "FY2025 10-K 披露，特斯拉于 2025 年 6 月正式推出 Robotaxi 自动驾驶出行平台（初期使用 Model Y 车队运营，后续将纳入专用无方向盘车型 Cybercab），标志商业模式由一次性卖车向软件订阅与出行车队服务延伸。",
+      "impact": "兑现公司多年自动驾驶叙事的首个商业化落地节点，但同时引发针对 FSD 与 Robotaxi 宣传真实性的证券集体诉讼（涵盖 2023-04-19 至 2025-06-22）。",
+      "source": {
+        "doc": "FY2025 Form 10-K / Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-003952；id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "FY2025 10-K（2025 年 6 月上线 Robotaxi 自动驾驶出行服务）",
+          "short_label": "FY25 Robotaxi",
+          "announcement_id": "0001628280-26-003952",
+          "start": "In June 2025, we launched our Robotaxi service, an autonomous ride-hailing platform",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q（涉及 Autopilot/FSD/Robotaxi 的证券集体诉讼期间）",
+          "short_label": "Q3 26 诉讼",
+          "announcement_id": "0001628280-26-066775",
+          "start": "Full-Self-Driving (Supervised), and Robotaxi.",
+          "end": "between April 19, 2023, and June 22, 2025.",
+          "distance": 85
+        }
+      ]
+    },
+    {
+      "id": "tsla-2025-ceo-interim-award-forfeited",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-03-18",
+      "title": "特拉华最高法院推翻撤销恢复 2018 薪酬方案，9,600 万股临时奖触发没收",
+      "summary": "2025-08-03 董事会为防范“无激励风险”曾临时授予马斯克 9,600 万股限制性股票（约定若 2018 方案恢复则立即没收）。特拉华州最高法院推翻撤销令并于 2026-03-18 由衡平法院录入终局裁定恢复 2018 方案；2026-04-21 董事会确认触发“不重复获益（no double dip）”条款，立即没收 9,600 万股临时奖。",
+      "impact": "历时两年的特拉华薪酬司法悬念尘埃落定，避免双重股本摊薄，同时马斯克通过实施协议行权约 3.04 亿份期权（净额结算 1,750 万股）。",
+      "revisions": [
+        {
+          "date": "2025-08-03",
+          "note": "2025-08-04 8-K：授予 9,600 万股 2025 CEO 临时限制性股票奖（购买价 $23.34/股）"
+        },
+        {
+          "date": "2026-03-18",
+          "note": "特拉华州衡平法院依据最高法院判决录入恢复 2018 薪酬方案的终局令"
+        },
+        {
+          "date": "2026-04-21",
+          "note": "董事会认定触发 Tornetta Decision Event，立即没收 9,600 万股临时奖并签署 2026 实施协议"
+        },
+        {
+          "date": "2026-Q2",
+          "note": "马斯克行权约 3.04 亿份 2018 期权（净结算行权价约 1,750 万股），转为 2028-01-19 归属受限股"
+        }
+      ],
+      "source": {
+        "doc": "2025-08-04 Form 8-K / Q3 2026 Form 10-Q Note 9",
+        "ref": "id 0001104659-25-073263；id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "2025-08-04 8-K（授予 9,600 万股临时限制性股票奖及防重复条款）",
+          "short_label": "25-08 临时奖",
+          "announcement_id": "0001104659-25-073263",
+          "start": "approved an award of 96 million shares of restricted stock (the “2025 CEO Interim Award”)",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q Note 9（最高法院推翻撤销，2026-04-21 没收 9,600 万股）",
+          "short_label": "Q3 26 Note 9",
+          "announcement_id": "0001628280-26-066775",
+          "start": "Following the Delaware Supreme Court’s decision reversing the Court of Chancery’s rescission order",
+          "end": "immediate forfeiture of the 96 million shares associated with the 2025 CEO Interim Award.",
+          "distance": 468
+        }
+      ]
+    },
+    {
+      "id": "tsla-2028-2018-award-vesting",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-21",
+      "ddl": "2028-01-19",
+      "title": "2018 期权行权受限股持续服务归属节点（2028-01-19）",
+      "summary": "依据 2026-04-21 签署的《2026 实施协议》，马斯克在 2026 Q2 行权约 3.04 亿份 2018 期权（净额结算行权价约 1,750 万股）所得受限股附加了服务归属条件：须持续担任 CEO 或获准的产品开发/运营高管至 2028-01-19 方可归属，且归属后需锁仓 5 年。",
+      "quote": "requiring him to remain in continuous service as CEO or as an executive officer responsible for product development or operations (as approved by the Board’s disinterested directors) through January 19, 2028",
+      "impact": "以契约形式锁定马斯克至 2028 年初的核心领导力稳定，同时未产生额外股权激励会计费用。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q Note 9",
+        "ref": "id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q Note 9（行权 3.04 亿份并锁定服务至 2028-01-19）",
+          "short_label": "2026 实施协议",
+          "announcement_id": "0001628280-26-066775",
+          "start": "exercised approximately 304.0 million of the stock options underlying the 2018 CEO Performance Award",
+          "end": "through January 19, 2028 (the “scheduled vesting date”)",
+          "distance": 427
+        }
+      ]
+    },
+    {
+      "id": "tsla-2035-2025-ceo-award",
+      "type": "commitment",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-11-06",
+      "ddl": "2035-09-03",
+      "title": "2025 CEO 十年期超长绩效奖（4.237 亿股，最高冲刺 8.5 万亿美元市值）",
+      "summary": "2025-09-03 董事会授予、2025-11-06 股东大会批准 2025 CEO 绩效奖，合计约 4.237 亿股（分 12 档），挂钩市值里程碑（2.0 万亿至 8.5 万亿美元）与 12 项运营里程碑（累计交付 2,000 万辆车、1,000 万 FSD 活跃订阅、100 万台机器人、100 万辆商业化 Robotaxi 及最高 4,000 亿美元 Adj. EBITDA），未赚取股数于授予 10 周年失效。",
+      "impact": "史上最大规模上市企业 CEO 薪酬激励绑定方案，将公司未来十年估值叙事彻底锚定在 Robotaxi、Optimus 人形机器人与超级智能（SI）生态上。",
+      "source": {
+        "doc": "2025-11-07 Form 8-K / Q3 2026 Form 10-Q Note 9",
+        "ref": "id 0001104659-25-108507；id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q Note 9（4.237 亿股、2025-11-06 股东批准）",
+          "short_label": "4.24亿股激励",
+          "announcement_id": "0001628280-26-066775",
+          "start": "consisting of approximately 423.7 million shares of performance-based restricted stock to our CEO, which was approved on November 6, 2025 by our shareholders",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q Note 9（12 项运营里程碑含 100 万机器人与 100 万 Robotaxi）",
+          "short_label": "运营里程碑",
+          "announcement_id": "0001628280-26-066775",
+          "start": "20 million Tesla vehicles delivered",
+          "end": "1 million Robotaxis in commercial operation",
+          "distance": 55
+        },
+        {
+          "label": "2025-11-07 8-K（2025 年度股东大会批准 2025 CEO 绩效奖）",
+          "short_label": "25-11 8-K",
+          "announcement_id": "0001104659-25-108507",
+          "start": "On September 3, 2025, Tesla granted Elon Musk, Tesla’s Chief Executive Officer, a performance-based restricted stock award",
+          "end": "On November 6, 2025, Tesla’s shareholders",
+          "distance": 66
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-spacex-investment",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "event_date": "2026-03-31",
+      "title": "斥资 20.0 亿美元战略入股 SpaceX（原 xAI 优先股投资转换）",
+      "summary": "2026 年 1 月协议对 xAI 进行少数股权投资；获监管批准后于 2026 年 3 月实际完成对 SpaceX 普通股的 20.00 亿美元（现金流量表 20.02 亿美元）投资，持股比例不足 1%，并因关联关系按 ASC 825 公允价值期权计量。同期 9M 2026 特斯拉亦向 SpaceX 销售 Megapack 确认收入 6.26 亿美元。",
+      "impact": "在法律与资产层面首次将特斯拉与马斯克航天/AI 核心私营资产深度绑定，但也加剧投资者对关联交易定价公允性的审视。",
+      "source": {
+        "doc": "FY2025 Form 10-K / Q3 2026 Form 10-Q Note 13",
+        "ref": "id 0001628280-26-003952；id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q Note 13（2026-03 投资 20 亿美元 SpaceX 普通股，原 xAI 优先股）",
+          "short_label": "20亿投SpaceX",
+          "announcement_id": "0001628280-26-066775",
+          "start": "the Company invested $2.00 billion in SpaceX common stock (formerly a preferred share investment in xAI)",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q Note 13（9M 2026 向 SpaceX 销售 Megapack 确认 6.26 亿美元收入）",
+          "short_label": "Megapack关联",
+          "announcement_id": "0001628280-26-066775",
+          "start": "we recognized $221 million and $626 million of revenues, respectively",
+          "end": "from SpaceX for its purchase of our Megapack products",
+          "distance": 59
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-cybercab-semi-houston",
+      "type": "fact",
+      "category": "产品与量产",
+      "source_trust": "official",
+      "event_date": "2026-07-23",
+      "title": "Cybercab 与 Tesla Semi 启动量产交付推进，休斯敦 Megafactory 投产",
+      "summary": "2026 Q2 10-Q 确认上半年正式启动专用自动驾驶出租车 Cybercab 生产；Q3 2026 10-Q 披露 Q3 推进 Cybercab 与 Tesla Semi 上市节奏，同时休斯敦附近新 Megafactory 于 Q3 2026 投产并交付首台搭载内华达本土制造 LFP 电芯的 Megapack。",
+      "impact": "特斯拉下一代核心硬件矩阵（Cybercab + Semi + 本土 LFP 储能工厂）在 2026 年集中跨过量产拐点。",
+      "source": {
+        "doc": "Q2 2026 / Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-049270；id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q2 2026 10-Q（2026 上半年启动 Cybercab 生产）",
+          "short_label": "Cybercab量产",
+          "announcement_id": "0001628280-26-049270",
+          "start": "In the first half of 2026, we made significant progress towards these objectives as we began production of Cybercab",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q（休斯敦 Megafactory Q3 2026 投产 + 内华达 LFP Megapack 首航）",
+          "short_label": "休斯敦储能厂",
+          "announcement_id": "0001628280-26-066775",
+          "start": "new Megafactory near Houston, Texas, which began production in the third quarter of 2026.",
+          "end": "first Megapack with LFP cells manufactured at Gigafactory Nevada",
+          "distance": 403
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-ieepa-tariff-refund-obbba",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-10-22",
+      "title": "美国最高法院裁定部分 IEEPA 关税无效（Q3 确认 7.86 亿美元退税），OBBBA 带来成本逆风",
+      "summary": "2026 年 2 月美国最高法院推翻部分依据 IEEPA 征收的关税；Q3 2026 特斯拉因此冲减储能成本 5.26 亿美元、汽车成本 2.60 亿美元（合计 7.86 亿），同时将应退客户部分 3.39 亿美元冲减储能收入。公司同时警示《大而美法案》（OBBBA）及进口关税可能显著抬升电芯成本并压制终端需求。",
+      "impact": "短期关税退税显著托举 Q3 2026 综合毛利率至 19.6%，但中期贸易政策与美国 EV/储能税收激励变化仍为核心外部变量。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（最高法院推翻部分 IEEPA 关税，确认 7.86 亿退税及 3.39 亿冲减）",
+          "short_label": "IEEPA 退税",
+          "announcement_id": "0001628280-26-066775",
+          "start": "In February 2026, the U.S. Supreme Court issued a ruling invalidating certain tariffs previously imposed under the International Emergency Economic Powers Act",
+          "end": "$339 million for the three months ended September 30, 2026, as a reduction to energy generation and storage revenue",
+          "distance": 307
+        },
+        {
+          "label": "Q3 2026 10-Q（OBBBA 及进口关税风险提示）",
+          "short_label": "OBBBA 风险",
+          "announcement_id": "0001628280-26-066775",
+          "start": "import tariffs by the US government and the provisions of the One Big Beautiful Bill Act (the “OBBBA”)",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-crd-discrimination-trial",
+      "type": "fact",
+      "category": "竞争与外部",
+      "source_trust": "official",
+      "event_date": "2026-09-21",
+      "title": "加州民权部（CRD）种族歧视诉讼进入第一阶段法官庭审",
+      "summary": "继 2022-02-09 加州民权部（CRD，原 DFEH）就系统性种族歧视与薪酬公平等主张提起民事诉讼后，Q3 2026 10-Q 披露该案第一阶段公平救济庭审已于 2026-09-21 开庭，计划审理至 2026-10-30；后续损害赔偿请求仍构成潜在诉讼风险。",
+      "impact": "持续跟踪北美工厂用工合规与 ESG 声誉风险敞口。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（CRD 诉讼第一阶段庭审 2026-09-21 开庭）",
+          "short_label": "CRD 庭审",
+          "announcement_id": "0001628280-26-066775",
+          "start": "filed a civil complaint against Tesla in Alameda County, California Superior Court",
+          "end": "began on September 21, 2026, and is scheduled to proceed until October 30, 2026.",
+          "distance": 222
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-30b-credit-facilities",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-09-29",
+      "ddl": "2029-09-29",
+      "title": "签署 300 亿美元无担保银团授信矩阵（200 亿 DDTL 将于 2029-09-29 到期）",
+      "summary": "面对重资产 AI/SI 算力与半导体/太阳能/Optimus 扩张，2026-09-29 特斯拉签署三项合计 300 亿美元高级无担保信贷协议：(1) 200 亿美元三年期延迟提款定期贷款（DDTL，2029-09-29 到期）；(2) 80 亿美元五年期循环授信（2031-09-29 到期）；(3) 20 亿美元 364 天循环授信。",
+      "impact": "在手握 454.5 亿美元现金与短期投资的基础上再备 300 亿美元债务授信弹药，标志特斯拉由轻杠杆阶段迈入“百亿美元级 AI 基建资本军备竞赛”。",
+      "source": {
+        "doc": "2026-09-29 Form 8-K",
+        "ref": "id 0001628280-26-063820"
+      },
+      "citations": [
+        {
+          "label": "2026-09-29 8-K（200 亿美元三年期 DDTL 及 100 亿循环授信）",
+          "short_label": "300亿授信",
+          "announcement_id": "0001628280-26-063820",
+          "start": "$20.0 billion senior unsecured three-year delayed draw term loan facility",
+          "end": "$8.0 billion senior unsecured five-year revolving facility",
+          "distance": 233
+        },
+        {
+          "label": "2026-09-29 8-K（DDTL 到期日 2029-09-29）",
+          "short_label": "DDTL到期",
+          "announcement_id": "0001628280-26-063820",
+          "start": "Loans outstanding under the Term Loan Facility will mature on September 29, 2029.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-q3-ttm-100b-inflection",
+      "type": "fact",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "event_date": "2026-10-22",
+      "title": "9M 2026 营收重回 +12.5% 增长，TTM 突破千亿美元；研发同比激增 53%",
+      "summary": "Q3 2026 10-Q 显示，9M 2026 总营收达 786.69 亿美元（同比 +12.5%），推动 TTM 营收首次突破千亿美元至 1,035.70 亿美元；其中服务及其他飙升 41.2% 至 129.31 亿。但受 SI/算力/Cybercab/Optimus 投入拖累，9M 研发费用激增 52.9% 至 70.78 亿，营业利润率压缩至 2.6%（20.57 亿）。",
+      "impact": "营收曲线重拾增长且现金储备高达 454.5 亿美元，但利润率处于重投入低谷，公司正式步入“用当期经营现金流换未来 SI 生态期权”的战略窗口。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（9M 2026 营收 786.69 亿、研发 70.78 亿、营业利润 20.57 亿）",
+          "short_label": "9M26 损益表",
+          "announcement_id": "0001628280-26-066775",
+          "start": "Services and other 4,605 3,475 12,931 9,159",
+          "end": "Total revenues 28,046 28,095 78,669 69,926",
+          "distance": 0
+        },
+        {
+          "label": "Q3 2026 10-Q（9M 2026 研发激增至 70.78 亿美元、营业利润 20.57 亿）",
+          "short_label": "9M26 R&D",
+          "announcement_id": "0001628280-26-066775",
+          "start": "Research and development 2,761 1,630 7,078 4,628",
+          "end": "Income from operations 718 1,624 2,057 2,946",
+          "distance": 124
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-capex-20b-guidance",
+      "type": "commitment",
+      "category": "业绩与指引",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-22",
+      "ddl": "2026-12-31",
+      "title": "FY2026 全年资本开支指引超 200 亿美元（9M 实际已达 130.1 亿）",
+      "summary": "Q3 2026 10-Q 披露 9M 2026 资本开支已达 130.14 亿美元（去年同期仅 61.34 亿，同比翻倍有余），管理层明确预期 2026 全年资本开支将超过 200 亿美元，主要用于 Cortex 等算力数据中心、半导体与太阳能制造、Cybercab/Optimus 产线及 Robotaxi 车队基建。",
+      "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our SI initiatives, including investments in compute infrastructure and data centers",
+      "impact": "创特斯拉史上最高单年 CapEx 强度（超营收近两成），意味着 Q4 2026 单季资本开支需超 70 亿美元，将直接检验公司自由现金流韧性。",
+      "source": {
+        "doc": "Q3 2026 Form 10-Q",
+        "ref": "id 0001628280-26-066775"
+      },
+      "citations": [
+        {
+          "label": "Q3 2026 10-Q（9M 2026 CapEx 130.14 亿，指引全年超 200 亿美元）",
+          "short_label": "2026 CapEx指引",
+          "announcement_id": "0001628280-26-066775",
+          "start": "We currently expect our capital expenditures to be in excess of $20 billion in 2026",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "tsla-2026-spacex-merger-terminated",
+      "type": "fact",
+      "category": "治理与关联",
+      "source_trust": "official",
+      "event_date": "2026-12-07",
+      "title": "因估值分歧终止与 SpaceX 潜在业务合并谈判，解散特别委员会",
+      "summary": "继此前设立特别委员会探索与 SpaceX 深化关系（包括潜在业务合并）后，2026-12-07 特斯拉公告双方特别委员会未能在估值等核心条款上达成一致，已正式终止潜在合并谈判，并解散特斯拉特别委员会及终止相关顾问聘用。",
+      "impact": "消除短期内特斯拉与 SpaceX 合并带来的巨额估值折溢价博弈与治理不确定性，双方回归既有少数股权持股及 Megapack 商业合作关系。",
+      "source": {
+        "doc": "2026-12-07 Form 8-K",
+        "ref": "id 0001628280-26-077532"
+      },
+      "citations": [
+        {
+          "label": "2026-12-07 8-K（未能就估值等条款达成一致，终止与 SpaceX 合并谈判并解散特委会）",
+          "short_label": "终止SpaceX合并",
+          "announcement_id": "0001628280-26-077532",
+          "start": "negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation.",
+          "end": "the Tesla Special Committee has been dissolved",
+          "distance": 88
+        }
+      ]
+    }
+  ]
+}

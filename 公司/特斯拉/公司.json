@@ -1,0 +1,18 @@
+{
+  "name_zh": "特斯拉",
+  "name_hans": "特斯拉",
+  "name_en": "Tesla, Inc.",
+  "code": "TSLA",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001318605",
+  "industry": "智能电动汽车 / FSD 自动驾驶与 Robotaxi / 储能 / 人形机器人",
+  "website": "https://www.tesla.com",
+  "ir_page": "https://www.tesla.com",
+  "notes": "美股（TSLA.US / NASDAQ）。SEC EDGAR CIK=0001318605。默认收录 2009-01-01 至今的核心 SEC 申报文件（10-K/10-Q/8-K/DEF 14A），保留英文原文。",
+  "aliases": [
+    "特斯拉",
+    "TSLA",
+    "TSLA.US",
+    "Tesla, Inc."
+  ]
+}
