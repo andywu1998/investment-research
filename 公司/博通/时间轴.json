@@ -1,0 +1,794 @@
+{
+  "company": {
+    "name": "博通",
+    "code": "AVGO.US",
+    "exchange": "NASDAQ",
+    "industry": "AI 定制 ASIC 与高速网络交换芯片 / 基础设施软件（VMware）"
+  },
+  "updated_at": "2026-12-19",
+  "events": [
+    {
+      "id": "avgo-2018-redomiciliation",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "announced_date": "2018-04-04",
+      "title": "完成从新加坡迁册至美国特拉华州（CIK 0001730168 档案起点）",
+      "summary": "Broadcom Limited（新加坡）完成公司架构重组，将最终母公司迁册至美国特拉华州并更名为 Broadcom Inc.（2018-04-04 生效），沿袭 HP/AT&T/LSI/Avago/Broadcom 逾 50 年半导体血脉，并开启纳入标普/美国监管主体的新时代。注：此前 2018 年 3 月美国总统令叫停收购高通事件发生于新加坡主体时期，未在当前美股 CIK 文件中单独存档。",
+      "quote": "Broadcom Inc., or Broadcom, is the successor to Broadcom Limited, a company organized under the laws of the Republic of Singapore, or Broadcom-Singapore, as a result of our redomiciliation to the United States on April 4, 2018.",
+      "impact": "迁册美国扫清了后续在美国本土开展千亿美元级并购及纳入主要美股指数的监管障碍，使公司资本运作平台彻底本地化。",
+      "source": {
+        "doc": "FY2018 10-K / 2018-03-26 8-K",
+        "ref": "id 0001730168-18-000084"
+      },
+      "citations": [
+        {
+          "label": "FY2018 10-K（2018-04-04 迁册至美国特拉华州生效）",
+          "short_label": "FY2018 10-K",
+          "announcement_id": "0001730168-18-000084",
+          "start": "as a result of our redomiciliation to the United States on April 4, 2018.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "8-K（2018-03-26 董事会批准新加坡迁册美国重组）",
+          "short_label": "2018-03 8-K",
+          "announcement_id": "0001193125-18-095153",
+          "start": "decided to restructure its corporate group to cause the parent company",
+          "end": "Delaware corporation",
+          "distance": 15
+        }
+      ]
+    },
+    {
+      "id": "avgo-2018-ca-tech",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2018-07-12",
+      "ddl": "2018-11-05",
+      "resolved_date": "2018-11-05",
+      "title": "收购 CA Technologies（$44.50/股全现金，实付约 187 亿美元），迈出软件转型第一步",
+      "summary": "2018-07-11 博通签署并购协议，以每股 $44.50 全现金收购大型机软件巨头 CA, Inc.（市场按企业价值常称约 189 亿美元）；2018-11-05 如期完成交割，实际合并总对价约 187 亿美元，以无担保债务加账面现金支付，正式开辟基础设施软件第二曲线。",
+      "quote": "The aggregate consideration for the acquisition was approximately $18.7 billion",
+      "impact": "在收购高通受阻后，陈福阳果断转向高粘性、高毛利的企业基础软件赛道，奠定了“半导体现金牛+垄断性基础设施软件”的双轮并购范式。",
+      "source": {
+        "doc": "8-K（CA 并购签约与交割）",
+        "ref": "id 0001193125-18-216419 / 0001193125-18-317917"
+      },
+      "citations": [
+        {
+          "label": "8-K（2018-07-12 CA 并购协议，$44.50/股全现金）",
+          "short_label": "2018-07 8-K",
+          "announcement_id": "0001193125-18-216419",
+          "start": "automatically converted into the right to receive $44.50 in cash",
+          "end": "without interest",
+          "distance": 1
+        },
+        {
+          "label": "8-K（2018-11-05 CA 正式交割，总对价约 187 亿美元）",
+          "short_label": "2018-11 8-K",
+          "announcement_id": "0001193125-18-317917",
+          "start": "completed its acquisition of CA.",
+          "end": "approximately $18.7 billion",
+          "distance": 218
+        }
+      ]
+    },
+    {
+      "id": "avgo-2019-ec-antitrust-probe",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "announced_date": "2019-06-26",
+      "title": "欧盟委员会启动反垄断调查并拟对机顶盒与宽带调制解调器合同采取临时措施",
+      "summary": "欧盟委员会（EC）宣布对博通在机顶盒与宽带调制解调器芯片销售中的客户合同条款启动正式反垄断调查，指部分条款具有排他性诱导特征，并拟采取临时措施暂停相关排他条款执行（不影响产品继续销售）。",
+      "quote": "the European Commission (“Commission”) announced that it has opened proceedings against Broadcom to investigate certain contracting practices in the sale of set-top box and broadband modem products.",
+      "impact": "凸显博通强硬绑定式商业条款在欧美反垄断框架下的合规边界，成为后续大型并购（如 VMware）接受全球严格行为救济审查的先声。",
+      "source": {
+        "doc": "8-K（欧盟反垄断调查）",
+        "ref": "id 0001193125-19-181599"
+      },
+      "citations": [
+        {
+          "label": "8-K（2019-06-26 欧盟启动反垄断程序并拟实施临时措施）",
+          "short_label": "2019-06 8-K",
+          "announcement_id": "0001193125-19-181599",
+          "start": "opened proceedings against Broadcom to investigate certain contracting practices",
+          "end": "interim measures that would preclude Broadcom",
+          "distance": 277
+        }
+      ]
+    },
+    {
+      "id": "avgo-2019-symantec",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2019-08-09",
+      "ddl": "2019-11-04",
+      "resolved_date": "2019-11-04",
+      "title": "107 亿美元全现金收购赛门铁克企业安全业务并如期交割",
+      "summary": "2019-08-08 博通签署资产购买协议，以 107 亿美元全现金（无现金无负债口径）收购 Symantec 企业安全业务；2019-11-04 顺利完成交割，FY2020 订阅与服务营收由 FY2018 的 10.9 亿美元跃升至 64.5 亿美元。",
+      "quote": "On November 4, 2019, we completed the purchase of certain assets and assumed certain liabilities of the Symantec Corporation Enterprise Security business (the “Symantec Business”) for $10.7 billion in cash, on a cash-free, debt-free basis.",
+      "impact": "验证了博通快速切入并重构成熟企业软件利润率（砍非核心研发与渠道、聚焦头部大客户）的可复制 playbook，为两年后鲸吞 VMware 积累了整合信心。",
+      "source": {
+        "doc": "8-K / FY2020 10-K",
+        "ref": "id 0001193125-19-217369 / 0001730168-20-000226"
+      },
+      "citations": [
+        {
+          "label": "8-K（2019-08-09 宣布 107 亿美元收购赛门铁克企业安全）",
+          "short_label": "2019-08 8-K",
+          "announcement_id": "0001193125-19-217369",
+          "start": "Symantec’s Enterprise Security business",
+          "end": "$10.7 billion in cash, on a cash-free, debt-free basis",
+          "distance": 34
+        },
+        {
+          "label": "FY2020 10-K（2019-11-04 完成 107 亿美元交割）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0001730168-20-000226",
+          "start": "On November 4, 2019, we completed the purchase of certain assets",
+          "end": "for $10.7 billion in cash, on a cash-free, debt-free basis.",
+          "distance": 101
+        }
+      ]
+    },
+    {
+      "id": "avgo-2020-apple-sow",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2020-01-23",
+      "ddl": "2023-06",
+      "resolved_date": "2023-05-23",
+      "title": "签署苹果 2020 多年度无线/射频 SOW（预计合计创收约 150 亿美元），2023 年顺利续约",
+      "summary": "2020-01-23 博通宣布与苹果达成两份新多年度工作说明书（2020 SOWs），叠加 2019 SOW 覆盖 2020 年 1 月起三年半内推出的苹果产品，预计合计带来约 150 亿美元营收；2023-05-23 双方再签两份多年度 2023 SOWs 延续射频与无线模块供应合作。",
+      "quote": "the 2020 SOWs and the remaining portion of the 2019 SOW could, collectively, generate aggregate total future revenue associated with the Covered Products of approximately $15 billion for the Company.",
+      "impact": "锁定了 5G 周期苹果主力高端射频前端（FBAR）与无线连接芯片订单，为博通并购转型期提供了极具确定性的自由现金流压舱石。",
+      "source": {
+        "doc": "8-K（2020 / 2023 Apple SOWs）",
+        "ref": "id 0001193125-20-013100 / 0001730168-23-000054"
+      },
+      "citations": [
+        {
+          "label": "8-K（2020-01-23 苹果多年度 SOW 预计创收约 150 亿美元）",
+          "short_label": "2020-01 8-K",
+          "announcement_id": "0001193125-20-013100",
+          "start": "generate aggregate total future revenue associated with the Covered Products",
+          "end": "approximately $15 billion for the Company.",
+          "distance": 2
+        },
+        {
+          "label": "8-K（2023-05-23 与苹果续签两份多年度 2023 SOWs）",
+          "short_label": "2023-05 8-K",
+          "announcement_id": "0001730168-23-000054",
+          "start": "entered into two separate multi-year statements of work",
+          "end": "high-performance RF and wireless components and modules",
+          "distance": 83
+        }
+      ]
+    },
+    {
+      "id": "avgo-2020-cfo-spears-coo-kawwas",
+      "type": "fact",
+      "category": "高管治理",
+      "source_trust": "official",
+      "announced_date": "2020-12-10",
+      "title": "内部晋升高管换阵：Kirsten Spears 任 CFO，Charlie Kawwas 升任 COO",
+      "summary": "董事会于 2020-12-10 生效关键高管任命：原首席会计官兼主计长 Kirsten M. Spears（源自 LSI 体系）接任副总裁、CFO 兼首席会计官（接替转任软件集团总裁的 Tom Krause）；原首席销售官 Charlie B. Kawwas 博士出任 COO，巩固“半导体+软件”双线运营架构。",
+      "quote": "Kirsten M. Spears, age 56, has been appointed Vice President, Chief Financial Officer and Chief Accounting Officer.",
+      "impact": "Spears 在随后近六年主导了 VMware 巨额债务融资、10-for-1 拆股及高速去杠杆周期；Kawwas 则成长为半导体解决方案集团核心掌舵人。",
+      "source": {
+        "doc": "8-K（Item 5.02 高管任命）",
+        "ref": "id 0001193125-20-315010"
+      },
+      "citations": [
+        {
+          "label": "8-K（2020-12-10 Kirsten Spears 任 CFO、Charlie Kawwas 任 COO）",
+          "short_label": "2020-12 8-K",
+          "announcement_id": "0001193125-20-315010",
+          "start": "Kirsten M. Spears, age 56, has been appointed Vice President, Chief Financial Officer",
+          "end": "Chief Accounting Officer.",
+          "distance": 3
+        }
+      ]
+    },
+    {
+      "id": "avgo-2020-huawei-tariff-risk",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "announced_date": "2020-12-18",
+      "title": "美国对华为出口管制与台积电产能挤兑冲击供应链，关税摩擦成常态化风险",
+      "summary": "FY2020 10-K 披露，受美国出口管制限制影响，华为及其众多供应商大幅增加向台积电（TSMC）的晶圆下单，导致全球半导体供应链出现错配与产能紧张风险；同时中美贸易摩擦与加征关税持续影响中国市场业务布局。",
+      "quote": "Huawei Technologies Co. Ltd. (“Huawei”), as well as many of its suppliers, have significantly increased their wafer orders from TSMC due to certain U.S. export restrictions on sales to Huawei.",
+      "impact": "直接推动博通加速向北美超大规模云厂商与定制 AI ASIC 客户倾斜，降低单一地缘监管风险对半导体业务增长曲线的扰动。",
+      "source": {
+        "doc": "FY2020 10-K（风险因素）",
+        "ref": "id 0001730168-20-000226"
+      },
+      "citations": [
+        {
+          "label": "FY2020 10-K（美国对华为出口管制引发台积电晶圆供应链错配）",
+          "short_label": "FY2020 10-K",
+          "announcement_id": "0001730168-20-000226",
+          "start": "Huawei Technologies Co. Ltd. (“Huawei”), as well as many of its suppliers",
+          "end": "some dislocations in the semiconductor supply chain",
+          "distance": 137
+        }
+      ]
+    },
+    {
+      "id": "avgo-2022-vmware-announce",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2022-05-26",
+      "ddl": "2023-11-22",
+      "resolved_date": "2023-11-22",
+      "title": "宣布世纪并购 VMware（$142.50 现金或 0.2520 股 AVGO，50%/50% 对价机制）",
+      "summary": "2022-05-26 博通签署合并协议收购多云虚拟化龙头 VMware，每股 VMware 可选择 $142.50 现金或 0.25200 股博通普通股（总体按 50% 现金、50% 股票比例配售）。历经约 18 个月欧盟、英国、中国等全球多法域反垄断审查后，于 2023-11-22 成功交割。",
+      "quote": "(a) $142.50 per share in cash, without interest, or (b) 0.25200 shares of common stock, par value $0.001 per share, of Broadcom",
+      "impact": "科技史上最具里程碑意义的并购之一，彻底将博通从“半导体+边缘软件”重构为“AI 算力互连+企业级私有云底座”的超级基础设施平台。",
+      "source": {
+        "doc": "8-K（VMware 合并协议）",
+        "ref": "id 0001193125-22-161016"
+      },
+      "citations": [
+        {
+          "label": "8-K（2022-05-26 VMware 合并协议现金/换股对价条款）",
+          "short_label": "2022-05 8-K",
+          "announcement_id": "0001193125-22-161016",
+          "start": "(a) $142.50 per share in cash, without interest, or (b) 0.25200 shares of common stock",
+          "end": "equal to 50% of the aggregate number",
+          "distance": 303
+        }
+      ]
+    },
+    {
+      "id": "avgo-2022-krause-resign",
+      "type": "fact",
+      "category": "高管治理",
+      "source_trust": "official",
+      "announced_date": "2022-07-11",
+      "title": "软件集团总裁 Tom Krause（前 CFO）辞任，VMware 交割前关键高管离队",
+      "summary": "在宣布收购 VMware 不足两月后，前 CFO、现任博通软件集团总裁 Thomas H. Krause 于 2022-07-06 通知辞职（2022-07-15 生效），转投一家私营企业软件公司（无任何分歧）。这与 2020-12 内部轮岗形成完整高管生命周期闭环。",
+      "quote": "On July 6, 2022, Thomas H. Krause, President of the Broadcom Software Group of Broadcom Inc. (the “Company”), notified the Company that he has decided to resign, effective July 15, 2022",
+      "impact": "引发市场对 VMware 后续整合核心人手的短期关注，但也加速了陈福阳本人亲自挂帅 VMware 商业化重构与订阅制转型的进程。",
+      "source": {
+        "doc": "8-K（Item 5.02 高管辞任）",
+        "ref": "id 0001140361-22-025654"
+      },
+      "citations": [
+        {
+          "label": "8-K（2022-07-11 Tom Krause 辞任软件集团总裁）",
+          "short_label": "2022-07 8-K",
+          "announcement_id": "0001140361-22-025654",
+          "start": "Thomas H. Krause, President of the Broadcom Software Group",
+          "end": "resign, effective July 15, 2022",
+          "distance": 65
+        }
+      ]
+    },
+    {
+      "id": "avgo-2022-tan-2023-psu",
+      "type": "commitment",
+      "category": "高管治理",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2022-11-02",
+      "ddl": "2027-10-31",
+      "title": "Hock Tan 五年股价挂钩 PSU（拆股前 $825/$950/$1,125，服务期至 FY2027 末）",
+      "summary": "董事会于 2022-10-31 授予 CEO 陈福阳最高 100 万股（拆股前）五年期业绩股（PSU），同时授予 Charlie Kawwas 最高 30 万股；须在五年内达到拆股前均价 $825/$950/$1,125 里程碑（拆股后对应 $82.5/$95/$112.5）并持续服务至 FY2027 末方可归属。2025-09 陈福阳进一步同意将税后获授股份锁定至 2030-11-03。",
+      "quote": "if the Average Stock Price equals or exceeds $825, 333,333 Shares will vest; (ii) if the Average Stock Price equals or exceeds $950, another 333,334 Shares will vest; and (iii) if the Average Stock Price equals or exceeds $1,125, another 333,333 Shares will vest",
+      "impact": "以激进股价对赌将 CEO 与核心半导体掌舵人长期利益深度绑定，尽管股价里程碑已大幅跨越，但服务期归属与额外锁股约定确保核心团队在 2027–2030 年保持稳定。",
+      "source": {
+        "doc": "8-K（2022-11-02 / 2025-09-09 PSU）",
+        "ref": "id 0001730168-22-000101 / 0001193125-25-199281"
+      },
+      "citations": [
+        {
+          "label": "8-K（2022-11-02 Hock Tan 100 万股 PSU 股价门槛表）",
+          "short_label": "2022-11 8-K",
+          "announcement_id": "0001730168-22-000101",
+          "start": "Average Stock Price equals or exceeds $825",
+          "end": "another 333,333 Shares will vest",
+          "distance": 150
+        },
+        {
+          "label": "8-K（2025-09-09 约定 2023 PSU 税后股份锁股至 2030-11-03）",
+          "short_label": "2025-09 8-K",
+          "announcement_id": "0001193125-25-199281",
+          "start": "hold the Non-Transferable Shares through November 3, 2030",
+          "end": "extend through October 31, 2032",
+          "distance": 90
+        }
+      ]
+    },
+    {
+      "id": "avgo-2023-vmware-close",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "announced_date": "2023-11-22",
+      "title": "VMware 正式交割并表（实付总对价 862.9 亿美元，因股价上涨较官宣时大幅溢价）",
+      "summary": "2023-11-22 博通完成对 VMware 的收购。受交割前博通股价大涨影响，会计入账总对价达 862.90 亿美元（显著高于 2022 年官宣口径 610 亿股权价值）：包含约 307.88 亿美元现金（主要来自 304 亿美元定期贷款）及 5.44 亿股（拆股调整后）公允价值 533.98 亿美元的博通普通股。",
+      "quote": "on November 22, 2023, the Company completed the acquisition of VMware LLC for total consideration of $86,290 million.",
+      "impact": "账面商誉跃升至近 980 亿美元、总债务一度攀升超 700 亿美元，但也为博通注入了 VCF 私有云高毛利订阅现金流，重写公司营收与估值锚。",
+      "source": {
+        "doc": "8-K / FY2024 10-K / FY2026 10-K",
+        "ref": "id 0001140361-23-054354 / 0001730168-24-000139"
+      },
+      "citations": [
+        {
+          "label": "8-K（2023-11-22 VMware 正式完成交割）",
+          "short_label": "2023-11 8-K",
+          "announcement_id": "0001140361-23-054354",
+          "start": "On November 22, 2023, Broadcom Inc. (“Broadcom”) completed its acquisition of VMware",
+          "end": "Agreement and Plan of Merger",
+          "distance": 28
+        },
+        {
+          "label": "FY2024 10-K（VMware 收购会计入账总对价 862.90 亿美元）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0001730168-24-000139",
+          "start": "completed the acquisition of VMware LLC for total consideration of $86,290 million.",
+          "end": "",
+          "distance": 0
+        }
+      ]
+    },
+    {
+      "id": "avgo-2024-kenneth-hao-board",
+      "type": "fact",
+      "category": "高管治理",
+      "source_trust": "official",
+      "announced_date": "2024-02-05",
+      "title": "银湖资本董事长 Kenneth Y. Hao 出任独立董事，VMware 核心战投进入董事会",
+      "summary": "董事会于 2024-02-05 扩编至 10 名董事，任命 Silver Lake（银湖资本，VMware 原重要股东）董事长兼管理合伙人 Kenneth Y. Hao 为独立董事。另注：2026-04 股东大会后因 Eddy Hartenstein 年满 75 岁退休，董事会缩编至 8 人，PwC 自 2006 年起持续担任独立审计师。",
+      "quote": "appointed Kenneth Y. Hao, Chairman and Managing Partner of Silver Lake, as an independent member of the Board.",
+      "impact": "在博通吸收 863 亿美元超级并购后，引入顶级科技 PE 操盘手强化资本配置与战略并购治理监督；2026 年股东大会上多数董事获高票连任（Harry L. You 反对票达 26% 值得跟踪）。",
+      "source": {
+        "doc": "8-K（Item 5.02 董事任命 / 2026 AGM）",
+        "ref": "id 0001140361-24-006724 / 0001730168-26-000039"
+      },
+      "citations": [
+        {
+          "label": "8-K（2024-02-09 任命银湖资本 Kenneth Y. Hao 为独立董事）",
+          "short_label": "2024-02 8-K",
+          "announcement_id": "0001140361-24-006724",
+          "start": "appointed Kenneth Y. Hao, Chairman and Managing Partner of Silver Lake",
+          "end": "independent",
+          "distance": 5
+        },
+        {
+          "label": "FY2026 10-K（PwC 连续担任独立审计师自 2006 年起）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "PricewaterhouseCoopers LLP",
+          "end": "served as the Company’s auditor since 2006",
+          "distance": 116789
+        }
+      ]
+    },
+    {
+      "id": "avgo-2024-euc-divestiture",
+      "type": "fact",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "announced_date": "2024-07-01",
+      "title": "以 35 亿美元向 KKR 剥离 VMware 终端用户计算（EUC）非核心业务",
+      "summary": "在 VMware 交割仅 7 个月后，博通于 2024-07-01 以 35 亿美元现金对价（经营运资金调整后）向 KKR & Co. Inc. 出售 VMware 终端用户计算（EUC）业务，果断聚焦高毛利核心云平台 VCF（VMware Cloud Foundation）。",
+      "quote": "On July 1, 2024, we sold VMware’s end-user computing (“EUC”) business to KKR & Co. Inc. for cash consideration of $3.5 billion, after working capital adjustments.",
+      "impact": "完美兑现陈福阳“收购后迅速砍掉非战略边缘业务、回笼现金减债”的经典动作，加快资产负债表修复并提升软件业务整体盈利质量。",
+      "source": {
+        "doc": "FY2024 10-K",
+        "ref": "id 0001730168-24-000139"
+      },
+      "citations": [
+        {
+          "label": "FY2024 10-K（2024-07-01 以 35 亿美元向 KKR 剥离 EUC 业务）",
+          "short_label": "FY2024 10-K",
+          "announcement_id": "0001730168-24-000139",
+          "start": "On July 1, 2024, we sold VMware’s end-user computing",
+          "end": "cash consideration of $3.5 billion",
+          "distance": 31
+        }
+      ]
+    },
+    {
+      "id": "avgo-2024-stock-split-10for1",
+      "type": "fact",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "announced_date": "2024-07-12",
+      "title": "完成 10-for-1 正向拆股（2024-06-12 宣布，7 月中旬生效）",
+      "summary": "继 2024-06-12 宣布后，博通于 2024-07-12 向特拉华州务卿提交章程修正案，正式实施普通股 10-for-1 正向拆股，并按比例调增法定股本至 290 亿股；所有历史股本、股权激励与每股数据均追溯调整。",
+      "quote": "On June 12, 2024, Broadcom Inc. (the “Company”) announced a ten-for-one forward stock split (the “Stock Split”) of the Company’s common stock",
+      "impact": "在 AI 叙事推动股价突破 1,700 美元后实施十拆一，大幅提升散户流动性与员工股权激励颗粒度，成为博通迈入“万亿俱乐部”行情的关键催化。",
+      "source": {
+        "doc": "8-K（10-for-1 拆股章程修正）",
+        "ref": "id 0001140361-24-033072"
+      },
+      "citations": [
+        {
+          "label": "8-K（2024-07-12 提交章程修正实施 10-for-1 正向拆股）",
+          "short_label": "2024-07 8-K",
+          "announcement_id": "0001140361-24-033072",
+          "start": "announced a ten-for-one forward stock split",
+          "end": "to effect the Stock Split",
+          "distance": 229
+        }
+      ]
+    },
+    {
+      "id": "avgo-2024-fy24-vmware-jump",
+      "type": "fact",
+      "category": "经营与财务",
+      "source_trust": "official",
+      "announced_date": "2024-12-20",
+      "title": "FY2024 营收破 515.7 亿美元（+44%），基础设施软件跃升至 214.8 亿（占比 42%）",
+      "summary": "在 VMware 首年并表与早期 AI 半导体需求共振下，FY2024（截至 2024-11-03，53 周）总营收跃升至 515.74 亿美元（FY2023 为 358.19 亿美元，+44.0%）。半导体解决方案营收 300.96 亿（营业利润 167.59 亿），基础设施软件营收 214.78 亿（营业利润 139.77 亿，利润率 65.1%）。",
+      "quote": "Semiconductor solutions Revenue $30,096 / Operating income $16,759; Infrastructure software Revenue $21,478 / Operating income $13,977 (FY2024)",
+      "impact": "公司体量跨越 500 亿美元台阶并实现“半导体+软件”均衡双支柱结构，经营现金流达 199.6 亿美元，为 2025 年闪电去杠杆奠定基础。",
+      "source": {
+        "doc": "FY2026 10-K（FY2024 比较数）",
+        "ref": "id 0001730168-26-000094"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Note 13（FY2024–FY2026 两大分部营收与营业利润）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "Semiconductor solutions: Revenue $74,897",
+          "end": "$25,712 $20,765 $13,977",
+          "distance": 336
+        }
+      ]
+    },
+    {
+      "id": "avgo-2025-vmware-loan-repaid",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "met",
+      "announced_date": "2023-08-16",
+      "ddl": "2025-07-11",
+      "resolved_date": "2025-07-11",
+      "title": "交割后不到 20 个月全额清偿 304 亿美元 VMware 并购定期贷款",
+      "summary": "2023-08-15 博通签署最高 304 亿美元无担保定期贷款信贷协议用以筹措 VMware 现金对价；依托强劲自由现金流与分批低息再融资，博通于 2025-07-11 一次性清偿该信贷协议项下全部未偿债务并终止协议。至 FY2026 末短期债务归零、现金升至 286.2 亿美元、总债务降至 572.2 亿美元（账面净负债仅 286 亿美元）。",
+      "quote": "On July 11, 2025, Broadcom Inc. (the “Company”) repaid all outstanding obligations under the credit agreement, dated as of August 15, 2023... originally provided for a $30.4 billion term loan credit facility.",
+      "impact": "用硬核现金流兑现了并购后极速去杠杆承诺，彻底打消市场对高息周期债务再融资风险的顾虑，为 FY2026 重启 200 亿美元大额回购扫清障碍。",
+      "source": {
+        "doc": "8-K（信贷协议签约与全额清偿）",
+        "ref": "id 0001140361-23-040084 / 0001193125-25-158202"
+      },
+      "citations": [
+        {
+          "label": "8-K（2023-08-16 签署 304 亿美元 VMware 并购贷款协议）",
+          "short_label": "2023-08 8-K",
+          "announcement_id": "0001140361-23-040084",
+          "start": "On August 15, 2023 (the “Effective Date”), Broadcom Inc.",
+          "end": "entered into a Credit Agreement",
+          "distance": 34
+        },
+        {
+          "label": "8-K（2025-07-11 全额偿还 304 亿美元并购定期贷款并终止协议）",
+          "short_label": "2025-07 8-K",
+          "announcement_id": "0001193125-25-158202",
+          "start": "repaid all outstanding obligations under the credit agreement, dated as of August 15, 2023",
+          "end": "$30.4 billion term loan credit facility.",
+          "distance": 247
+        }
+      ]
+    },
+    {
+      "id": "avgo-2025-tan-ai-psu-2030",
+      "type": "commitment",
+      "category": "高管治理",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2025-09-09",
+      "ddl": "2030-11",
+      "title": "Hock Tan 延任至 FY2030 的 AI 营收对赌 PSU（目标 $900 亿，封顶 ≥$1,200 亿）",
+      "summary": "董事会于 2025-09-03 授予 CEO 陈福阳 610,521 股目标 PSU（Tan PSU Award），激励其延任至 FY2030 末。归属完全挂钩 FY2028–FY2030 期间任意连续四个季度最高 AI 产品总营收：≤$600 亿归零（0%）、$900 亿按 100% 发放、$1,050 亿按 200% 发放、≥$1,200 亿封顶 300%。",
+      "quote": "Maximum 300% ≥$120 billion | Stretch 200% $105 billion | Target 100% $90 billion | Threshold 0% ≤$60 billion",
+      "impact": "这是全球半导体史上最具透明度、量化最清晰的 CEO 长期 AI 营收军令状，直接给出了博通管理层对 2028–2030 年年化 AI 营收向千亿美元冲刺的官方锚点。",
+      "source": {
+        "doc": "8-K（Tan PSU Award）",
+        "ref": "id 0001193125-25-199281"
+      },
+      "citations": [
+        {
+          "label": "8-K（2025-09-09 陈福阳延任至 FY2030 的 AI 营收 PSU 目标表）",
+          "short_label": "2025-09 8-K",
+          "announcement_id": "0001193125-25-199281",
+          "start": "The target number of Shares subject to the Tan PSU Award is 610,521 Shares",
+          "end": "Threshold 0% ≤$60 billion",
+          "distance": 318
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-cfo-amie-thuener",
+      "type": "fact",
+      "category": "高管治理",
+      "source_trust": "official",
+      "announced_date": "2026-04-02",
+      "title": "CFO 重磅交棒：Kirsten Spears 退休，挖角 Alphabet 首席会计官 Amie Thuener 接任",
+      "summary": "2026-03-30 CFO 兼首席会计官 Kirsten M. Spears 宣布退休（2026-06-12 生效，并担任顾问过渡至 2027-03-15）；同日董事会任命前 Alphabet Inc. 副总裁、企业主计长兼首席会计官 Amie Thuener（2018 年起任职 Alphabet）于 2026-06-12 接任 CFO（与 2020-12 Spears 任命形成生命周期闭环）。",
+      "quote": "Ms. Thuener, age 51, has served as Vice President, Corporate Controller and Chief Accounting Officer of Alphabet Inc. since 2018.",
+      "impact": "就在与谷歌签署至 2031 年 TPU 长约的前四天官宣挖角 Alphabet 核心财务高管，强烈映射出博通与第一大 AI 定制芯片生态客户深度协同及应对超大规模合同会计复杂化的战略考量。",
+      "source": {
+        "doc": "8-K（Item 5.02 CFO 交接）",
+        "ref": "id 0001193125-26-140574"
+      },
+      "citations": [
+        {
+          "label": "8-K（2026-04-02 Spears 退休、前 Alphabet 首席会计官 Thuener 任 CFO）",
+          "short_label": "2026-04 8-K",
+          "announcement_id": "0001193125-26-140574",
+          "start": "appointed Amie Thuener to succeed Ms. Spears as the Chief Financial Officer",
+          "end": "Chief Accounting Officer of Alphabet Inc. since 2018.",
+          "distance": 265
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-google-anthropic-lta",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-04-06",
+      "ddl": "2031",
+      "title": "与谷歌签署至 2031 年定制 TPU 长约，并自 2027 年起向 Anthropic 交付约 3.5GW 算力",
+      "summary": "博通与 Google LLC 签署长期协议（LTA），开发并供应谷歌未来多代定制 TPU 及下一代 AI 机柜网络与核心组件（供应保障协议最远覆盖至 2031 年）；同时博通、谷歌与 Anthropic 扩大战略合作，Anthropic 将自 2027 年起通过博通获取约 3.5GW 下一代 TPU AI 算力（实际消耗视其商业化进展而定）。",
+      "quote": "Broadcom, Google and Anthropic PBC (“Anthropic”) have expanded their current strategic collaboration under which Anthropic, beginning in 2027, will access through Broadcom approximately 3.5 gigawatts",
+      "impact": "这是 AI 定制 ASIC 行业史无前例的订单确定性背书，直接解释了博通 FY2026 采购承诺暴增至 1,305 亿美元及引入 SPE 租赁机柜模式的底层商业逻辑。",
+      "source": {
+        "doc": "8-K（Google LTA & Anthropic 3.5GW）",
+        "ref": "id 0001193125-26-144028"
+      },
+      "citations": [
+        {
+          "label": "8-K（2026-04-06 谷歌 TPU 长约至 2031 年与 Anthropic 3.5GW 算力合作）",
+          "short_label": "2026-04 8-K",
+          "announcement_id": "0001193125-26-144028",
+          "start": "develop and supply custom Tensor Processing Units",
+          "end": "approximately 3.5 gigawatts",
+          "distance": 334
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-vcf-contract-shift",
+      "type": "fact",
+      "category": "经营与财务",
+      "source_trust": "official",
+      "announced_date": "2026-05",
+      "title": "取消软件新签/续签合同「便利终止权」，推动软件分部营业利润率飙至 81.3%",
+      "summary": "FY2026 10-K 披露，自 2026 年 5 月起（截至 2026-08-02 季度），博通绝大多数新签及续签软件合同取消了客户「便利终止权」（termination for convenience），带动 VCF 订阅合同中软件许可部分按确认规则加速计入当期营收，但也令未来单季软件收入确认节奏波动加大。",
+      "quote": "Beginning in May 2026, our new and renewed software contracts generally do not permit termination for convenience and the accounting for such contracts can cause material variations in revenue recognized in each period",
+      "impact": "一方面将基础设施软件 FY2026 分部营业利润率推高至惊人的 81.3%（营业利润 257.1 亿 / 营收 316.3 亿），另一方面分析软件分部同比增速时必须剔除确认节奏前移的会计效应。",
+      "source": {
+        "doc": "FY2026 10-K（MD&A 与风险因素）",
+        "ref": "id 0001730168-26-000094"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（2026 年 5 月起取消新签软件合同便利终止权）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "Beginning in May 2026, our new and renewed software contracts generally do not permit termination",
+          "end": "fluctuate from time to time.",
+          "distance": 130
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-apple-asic-2031",
+      "type": "commitment",
+      "category": "业务与并购",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-07-06",
+      "ddl": "2031",
+      "title": "与苹果扩签至 2031 年多代定制 ASIC 芯片长期合作协议",
+      "summary": "继 2020/2023 年多年度射频无线 SOW 后，博通与苹果于 2026-07-06 宣布将长期技术合作扩展至 2031 年，签署新多年度长期协议，由博通为多代苹果产品开发并供应一系列定制 ASIC 硅片产品。",
+      "quote": "expand their long-standing technology collaboration through 2031 by entering into new multi-year long-term agreements for Broadcom to develop and supply a range of custom ASIC silicon products",
+      "impact": "不仅成功对冲苹果自研基带/无线替代担忧，更将合作重心从射频前端升级延伸至定制 ASIC 领域，锁定至 2031 年的苹果生态份额。",
+      "source": {
+        "doc": "8-K（Apple 2031 定制 ASIC 协议）",
+        "ref": "id 0001193125-26-295589"
+      },
+      "citations": [
+        {
+          "label": "8-K（2026-07-06 与苹果签署至 2031 年定制 ASIC 长约）",
+          "short_label": "2026-07 8-K",
+          "announcement_id": "0001193125-26-295589",
+          "start": "expand their long-standing technology collaboration through 2031",
+          "end": "custom ASIC silicon products",
+          "distance": 83
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-ai-rack-spe-backstop",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-10-27",
+      "ddl": "2028-05",
+      "title": "设立 AI 机柜租赁 SPE 残值担保，最高或有敞口 430 亿美元（FY28Q2 拟达峰 400 亿）",
+      "summary": "2026-10-26 博通安排金融合作伙伴承接部分搭载自研定制 AI 加速器的 AI 机柜采购与五年期租赁协议，并向新设特殊目的实体（SPE/VIE）提供残值担保（Backstop，违约时承担租赁余值 72.5% 与机柜处置价值之差）、最高 15 亿美元贷款额度及最高 55 亿美元利率互换信用担保。担保最高封顶 430 亿美元，预计 FY2028Q2 随部署进度达峰 400 亿美元（截至 2026-11-01 尚未部署）。",
+      "quote": "The maximum potential liability under the RVGs is capped at $43 billion. Our contingent liability increases as AI racks are deployed... and is estimated to reach a maximum of $40 billion in the second quarter of our fiscal year 2028.",
+      "impact": "这是博通从纯轻资产芯片商迈向 AI 机柜系统级融资赋能的标志性动作，虽未并表但引入了显著的 AI 客户信用周期与资产残值下行风险敞口，务必逐季跟踪部署与回款进展。",
+      "source": {
+        "doc": "8-K / FY2026 10-K Note 14",
+        "ref": "id 0001193125-26-434271 / 0001730168-26-000094"
+      },
+      "citations": [
+        {
+          "label": "8-K（2026-10-27 披露约 430 亿美元 AI 机柜 SPE 残值担保）",
+          "short_label": "2026-10 8-K",
+          "announcement_id": "0001193125-26-434271",
+          "start": "maximum potential liability under the Backstop upon the deployment",
+          "end": "approximately $43 billion.",
+          "distance": 37
+        },
+        {
+          "label": "FY2026 10-K Note 14（RVG 封顶 430 亿、FY28Q2 达峰 400 亿）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "maximum potential liability under the RVGs is capped at $43 billion.",
+          "end": "second quarter of our fiscal year 2028.",
+          "distance": 155
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-dividend-buyback-20b",
+      "type": "commitment",
+      "category": "资本与股本",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-09",
+      "ddl": "2027-12-31",
+      "title": "季息提至 $0.72/股（年化 $2.88）+ 新批 200 亿美元股票回购（有效期至 2027 末）",
+      "summary": "2026-12-07 董事会宣派季度现金股息 $0.72/股（2026-12-31 派发，较 FY2026 全年 $2.60/股、FY2025 $2.36/股、FY2024 $2.105/股持续双位数增长）；同期董事会批准新一项最高 200 亿美元的股票回购授权，有效期至 2027-12-31（接棒 2026-03 批准的 100 亿美元回购计划，截至 2026-11-01 剩余 101 亿美元）。",
+      "quote": "In December 2026, our Board of Directors authorized share repurchases of up to $20 billion of our common stock through December 31, 2027",
+      "impact": "在保持 42.5% 超高自由现金流率的同时持续加码分红与回购，凸显管理层对 AI 爆发期现金回笼能力与内生价值的强劲信心。",
+      "source": {
+        "doc": "8-K / FY2026 10-K",
+        "ref": "id 0001730168-26-000089 / 0001730168-26-000094"
+      },
+      "citations": [
+        {
+          "label": "8-K（2026-12-09 宣派季息 $0.72/股）",
+          "short_label": "2026-12 8-K",
+          "announcement_id": "0001730168-26-000089",
+          "start": "quarterly cash dividend on the Company’s common stock of $0.72 per share.",
+          "end": "",
+          "distance": 0
+        },
+        {
+          "label": "FY2026 10-K（2026 年 12 月新批 200 亿美元股票回购授权）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "In December 2026, our Board of Directors authorized share repurchases of up to $20 billion",
+          "end": "held by employees. Equity Incentive",
+          "distance": 200
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-fy26-106b-ai-inflection",
+      "type": "fact",
+      "category": "经营与财务",
+      "source_trust": "official",
+      "announced_date": "2026-12-16",
+      "title": "FY2026 营收历史性突破千亿达 1,065.3 亿美元（+66.7%），FCF 达 452.8 亿",
+      "summary": "FY2026（截至 2026-11-01）总营收飙升 66.7% 至 1,065.31 亿美元（Q4 隐含单季 354.42 亿，同比 +96.7%），其中半导体解决方案翻倍至 748.97 亿（+103%，占比升至 70%，台湾交付地营收暴增 300% 至 257.93 亿），基础设施软件达 316.34 亿（+17%）。归母净利润翻倍至 454.66 亿（EPS $9.31），经营现金流 472.39 亿，CapEx 仅 19.58 亿，自由现金流 452.81 亿美元（FCF 率 42.5%）。",
+      "quote": "Total revenue 106,531 ... Semiconductor solutions $74,897 (+103%) ... Net income $45,466 ... Net cash provided by operating activities 47,239",
+      "impact": "博通正式成为继英伟达之后全球第二家营收破千亿美元、且兼具超高 FCF 转化率的纯正 AI 基础设施半导体与软件超级龙头。",
+      "source": {
+        "doc": "FY2026 10-K（利润表/分部/现金流）",
+        "ref": "id 0001730168-26-000094"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K（利润表：总营收 1,065.31 亿、净利润 454.66 亿、EPS $9.31）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "Total revenue 106,531 63,887 51,574",
+          "end": "Net income $45,466",
+          "distance": 788
+        },
+        {
+          "label": "FY2026 10-K（分部表：半导体 748.97 亿 +103%、软件 316.34 亿 +17%）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "Revenue by Segment November 1, 2026",
+          "end": "Total revenue $106,531 $63,887",
+          "distance": 147
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-purchase-commitments-130b",
+      "type": "commitment",
+      "category": "经营与财务",
+      "source_trust": "official",
+      "status": "pending",
+      "announced_date": "2026-12-16",
+      "ddl": "2028-11",
+      "title": "不可撤销采购承诺一年暴增 988 倍至 1,304.7 亿美元（FY2028 单年高达 965 亿）",
+      "summary": "截至 2026-11-01，博通不可撤销采购承诺（主要为先进制程晶圆、HBM、封装等库存锁单）从一年前的 1.32 亿美元（FY2025 10-K）垂直拉升至 1,304.71 亿美元，其中 FY2027 为 273.18 亿、FY2028 单年高达 964.99 亿、FY2029 为 57.89 亿。",
+      "quote": "Total $130,471 (FY2027: $27,318, FY2028: $96,499, FY2029: $5,789)",
+      "impact": "以千亿美元级硬性产能锁单印证了未来两年 AI XPU 爆发的可视度，但也意味着公司资产负债表外刚性义务骤增，一旦下游大模型 CapEx 出现消化周期波动，库存跌价与违约敞口将远超历史常态。",
+      "source": {
+        "doc": "FY2026 10-K Note 14 vs FY2025 10-K Note 14",
+        "ref": "id 0001730168-26-000094 / 0001730168-25-000121"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Note 14（不可撤销采购承诺飙至 1,304.71 亿美元）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "2027 $27,318 $819",
+          "end": "Total $130,471 $3,660",
+          "distance": 61
+        },
+        {
+          "label": "FY2025 10-K Note 14（上年同期采购承诺仅 1.32 亿美元）",
+          "short_label": "FY2025 10-K",
+          "announcement_id": "0001730168-25-000121",
+          "start": "2026 $106 $777",
+          "end": "Total $132 $4,114",
+          "distance": 48
+        }
+      ]
+    },
+    {
+      "id": "avgo-2026-customer-concentration-49pct",
+      "type": "fact",
+      "category": "监管与诉讼",
+      "source_trust": "official",
+      "announced_date": "2026-12-16",
+      "title": "单一分销商客户营收占比升至 49%（应收账款占比 68%），叠加 Dell 免税分拆赔偿风险",
+      "summary": "FY2026 10-K 披露，单一半导体分销商客户贡献营收占比由 FY2024 的 28%、FY2025 的 32% 飙升至 FY2026 的 49%，且截至 2026-11-01 单一客户占应收账款净额高达 68%（上年 44%）；同时前五大终端客户占总营收约 50%。此外风险因素保留了对戴尔（Dell）VMware 免税分拆若失格的重大税务赔偿风险。",
+      "quote": "During fiscal years 2026, 2025 and 2024, direct sales to one semiconductor solutions customer, which is a distributor, accounted for 49%, 32% and 28% of our revenue, respectively. One customer accounted for 68% and 44% of our net accounts receivable balance",
+      "impact": "应收账款期末从 71.5 亿暴增至 199.1 亿美元且高度集中，与 1,305 亿采购承诺及 430 亿 SPE 担保共同构成了博通 AI 狂飙期最需盯防的三大结构性风险锚。",
+      "source": {
+        "doc": "FY2026 10-K Note 13 & Risk Factors",
+        "ref": "id 0001730168-26-000094"
+      },
+      "citations": [
+        {
+          "label": "FY2026 10-K Note 13（单一客户占营收 49%、占应收账款 68%）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "direct sales to one semiconductor solutions customer, which is a distributor, accounted for 49%",
+          "end": "68% and 44% of our net accounts receivable balance",
+          "distance": 117913
+        },
+        {
+          "label": "FY2026 10-K（Dell/VMware 免税分拆税务赔偿或有风险）",
+          "short_label": "FY2026 10-K",
+          "announcement_id": "0001730168-26-000094",
+          "start": "failing to qualify as a tax-free transaction under Section 355",
+          "end": "indemnify Dell and its affiliates",
+          "distance": 129
+        }
+      ]
+    }
+  ]
+}
