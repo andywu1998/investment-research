@@ -1,0 +1,20 @@
+{
+  "name_zh": "平安银行",
+  "name_hans": "平安银行",
+  "name_en": "Ping An Bank Co., Ltd.",
+  "code": "000001",
+  "exchange": "SZSE",
+  "cninfo_org_id": "gssz0000001",
+  "cninfo_column": "szse",
+  "listing_date": "1991-04-03",
+  "industry": "全国性股份制商业银行（零售与对公综合银行）",
+  "website": "https://bank.pingan.com",
+  "ir_page": "https://bank.pingan.com",
+  "notes": "A 股（000001.SZ）。巨潮资讯网内部 orgId=gssz0000001，column=szse；如 orgId 变更可用 topSearch 重新解析（见 scripts/fetch_manifest.py）。默认收录 1991-01-01 至今的全部官方公告。",
+  "aliases": [
+    "平安银行",
+    "000001",
+    "000001.SZ",
+    "Ping An Bank Co., Ltd."
+  ]
+}
