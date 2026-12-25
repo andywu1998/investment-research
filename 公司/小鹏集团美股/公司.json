@@ -1,0 +1,21 @@
+{
+  "name_zh": "小鹏集团美股",
+  "name_hans": "小鹏集团美股",
+  "name_en": "XPENG INC.",
+  "code": "XPEV",
+  "exchange": "NYSE",
+  "sec_cik": "0001810997",
+  "listing_date": "2020-08-27",
+  "industry": "智能电动汽车 / 物理 AI（Robotaxi · 人形机器人）",
+  "website": "https://ir.xiaopeng.com",
+  "ir_page": "https://ir.xiaopeng.com",
+  "notes": "美股（XPEV.US / NYSE，2020-08-27 上市，与港股小鹏集团 09868.HK 独立建档）。SEC EDGAR CIK=0001810997。收录 2020-08-01 至今的核心 SEC 申报文件（F-1/F-1MEF/20-F/6-K）以及高管与大股东权益变动申报表（Form 3/4/5/144/SC 13D/SC 13G），保留英文原文。",
+  "aliases": [
+    "小鹏集团美股",
+    "小鹏美股",
+    "小鹏汽车美股",
+    "XPEV",
+    "XPEV.US",
+    "XPENG INC."
+  ]
+}

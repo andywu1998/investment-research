@@ -1,0 +1,52 @@
+{
+  "_note": "财务口径的唯一出处：数字全部取自 SEC 官方 Form 20-F（sources 里的 id 为 SEC accessionNumber，可在 公告/markdown/ 回查），单位亿元人民币。小鹏美股按人民币报告、股价以美元计价。",
+  "currency": "CNY",
+  "unit": "亿元",
+  "revenue": {
+    "FY2020": 58.44,
+    "FY2021": 209.88,
+    "FY2022": 268.55,
+    "FY2023": 306.76,
+    "FY2024": 408.66,
+    "FY2025": 767.2
+  },
+  "ttm": {
+    "formula": "SEC 20-F 年度口径（最新已披露全年 FY2025）；季度 6-K 封面不含报表全文，季报口径参见港股档案",
+    "fy": "FY2025",
+    "current": "",
+    "prior": ""
+  },
+  "sources": {
+    "FY2025": {
+      "value_thousand_cny": 76719742,
+      "announcement_id": "0001193125-26-157849",
+      "where": "FY2025 Form 20-F Consolidated Statements of Comprehensive Loss - Total revenues"
+    },
+    "FY2024": {
+      "value_thousand_cny": 40866309,
+      "announcement_id": "0001193125-26-157849",
+      "where": "FY2025 Form 20-F comparative FY2024 Total revenues"
+    },
+    "FY2023": {
+      "value_thousand_cny": 30676067,
+      "announcement_id": "0001193125-26-157849",
+      "where": "FY2025 Form 20-F comparative FY2023 Total revenues"
+    },
+    "FY2022": {
+      "value_thousand_cny": 26855119,
+      "announcement_id": "0001193125-23-098408",
+      "where": "FY2022 Form 20-F Total revenues"
+    },
+    "FY2021": {
+      "value_thousand_cny": 20988131,
+      "announcement_id": "0001193125-23-098408",
+      "where": "FY2022 Form 20-F comparative FY2021 Total revenues"
+    },
+    "FY2020": {
+      "value_thousand_cny": 5844321,
+      "announcement_id": "0001193125-23-098408",
+      "where": "FY2022 Form 20-F comparative FY2020 Total revenues"
+    }
+  },
+  "comparability": "本档案按美股 SEC 20-F 年报口径维护（人民币报告）；与港股 09868.HK 档案独立。"
+}
