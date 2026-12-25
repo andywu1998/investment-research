@@ -1,7 +1,7 @@
 ---
 doc_id: doc_inv_xpev_portal_readme
 title: 小鹏集团美股（XPEV.US）研究与披露档案
-summary: 小鹏集团美股（XPeng Inc.，NYSE: XPEV）独立档案，覆盖 2020-08 至今 SEC EDGAR 官方公告英文原文（含 20-F/6-K/F-1 及高管与大股东 Form 3/4/5/144/13D/13G）与时间轴。
+summary: "小鹏集团美股（XPeng Inc.，NYSE: XPEV）独立档案，覆盖 2020-08 至今 SEC EDGAR 官方公告英文原文（含 20-F/6-K/F-1 及高管与大股东 Form 3/4/5/144/13D/13G）与时间轴。"
 wiki:
   sync: true
   order: 0
