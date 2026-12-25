@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_tencent_agents
+doc_id: doc_inv_36ac8f35599f
 title: 中远海控公告库 · agent 入口
 summary: 港股中远海控（01919.HK）港交所披露档案的 Agent 检索命令、字段契约与刷新流程。
 wiki:

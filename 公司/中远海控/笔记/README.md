@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_tencent_notes_readme
+doc_id: doc_inv_04fb0844e59c
 title: 笔记：人的判断，不是档案
 summary: 腾讯控股（00700.HK）一手披露之外的自研结论：业绩拆解、游戏与广告、AI 资本开支、回购注销与估值跟踪。
 wiki:

@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_axera_source_research
+doc_id: doc_inv_c11cf917e027
 title: 爱芯元智（00600.HK）公告来源调研
 summary: 港交所披露易（HKEXnews）抓取爱芯元智（00600.HK，stockId=1000291040）公告的接口参数与口径说明。
 wiki:

@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_tencent_portal_readme
+doc_id: doc_inv_0015f9bbbf1b
 title: 中国平安（02318.HK）研究与披露档案
 summary: 中国平安自研笔记、研报与专题槽位及港交所公告主题分类索引总览。
 wiki:

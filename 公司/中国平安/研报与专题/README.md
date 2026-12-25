@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_tencent_reports_portal
+doc_id: doc_inv_9cdf39c453fc
 title: 腾讯控股 · 研报与专题推算
 summary: 腾讯控股（00700.HK）外部机构研报与公开数据专题标准归档目录。
 wiki:

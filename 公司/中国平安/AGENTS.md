@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_tencent_agents
+doc_id: doc_inv_04e0a43e46c0
 title: 中国平安公告库 · agent 入口
 summary: 港股中国平安（02318.HK）港交所披露档案的 Agent 检索命令、字段契约与刷新流程。
 wiki:

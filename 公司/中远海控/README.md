@@ -1,5 +1,5 @@
 ---
-doc_id: doc_inv_tencent_portal_readme
+doc_id: doc_inv_f56e2868e664
 title: 中远海控（01919.HK）研究与披露档案
 summary: 中远海控自研笔记、研报与专题槽位及港交所公告主题分类索引总览。
 wiki:
