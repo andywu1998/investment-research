@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_90528853e7d4
+title: "优必选（`09880.HK`）目录规范"
+summary: 遵守仓库根目录 ../../AGENTS.md。
+wiki:
+  sync: true
+  order: 10
+---
+
 # 优必选（`09880.HK`）目录规范
 
 遵守仓库根目录 `../../AGENTS.md`。

@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_8e20384ef2a5
+title: 台积电（TSM.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 台积电（TSM.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

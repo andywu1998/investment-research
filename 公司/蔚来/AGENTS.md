@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_641e60544ed1
+title: "蔚来（`09866.HK`）目录规范"
+summary: 遵守仓库根目录 ../../AGENTS.md。
+wiki:
+  sync: true
+  order: 10
+---
+
 # 蔚来（`09866.HK`）目录规范
 
 遵守仓库根目录 `../../AGENTS.md`。

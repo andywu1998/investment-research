@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_ea5e0c5d3da2
+title: "小米集团（`01810.HK`）目录规范"
+summary: 遵守仓库根目录 ../../AGENTS.md。
+wiki:
+  sync: true
+  order: 10
+---
+
 # 小米集团（`01810.HK`）目录规范
 
 遵守仓库根目录 `../../AGENTS.md`。

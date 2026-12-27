@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_ae34bf2df04d
+title: "速腾聚创（`02498.HK`）目录规范"
+summary: 遵守仓库根目录 ../../AGENTS.md。
+wiki:
+  sync: true
+  order: 10
+---
+
 # 速腾聚创（`02498.HK`）目录规范
 
 遵守仓库根目录 `../../AGENTS.md`。

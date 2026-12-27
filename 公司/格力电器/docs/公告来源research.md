@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_6d29ec4a01c0
+title: 格力电器（000651.SZ）公告来源说明
+summary: "- 官方平台：巨潮资讯网（CNINFO，证监会指定信息披露网站）"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 格力电器（000651.SZ）公告来源说明
 
 - **官方平台**：巨潮资讯网（CNINFO，证监会指定信息披露网站）

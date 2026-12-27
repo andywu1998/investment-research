@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_7c884951c156
+title: "零跑汽车（`09863.HK`）"
+summary: "- 交易所：香港交易所（HKEX）"
+wiki:
+  sync: true
+  order: 0
+---
+
 # 零跑汽车（`09863.HK`）
 
 - **交易所**：香港交易所（HKEX）

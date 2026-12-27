@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_7d7686c1a75e
+title: 博通（AVGO.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 博通（AVGO.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

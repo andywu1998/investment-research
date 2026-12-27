@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_802b6701973c
+title: "优必选（`09880.HK`）"
+summary: "- 交易所：香港交易所（HKEX）"
+wiki:
+  sync: true
+  order: 0
+---
+
 # 优必选（`09880.HK`）
 
 - **交易所**：香港交易所（HKEX）

@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_c8f37ce6a73f
+title: 高通（QCOM.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 高通（QCOM.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

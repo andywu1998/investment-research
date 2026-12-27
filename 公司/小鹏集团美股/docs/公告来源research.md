@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_e33932e7c96c
+title: 小鹏集团美股（XPEV.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 小鹏集团美股（XPEV.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

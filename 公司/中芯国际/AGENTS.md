@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_c3a87a141934
+title: "中芯国际（`00981.HK`）目录规范"
+summary: 遵守仓库根目录 ../../AGENTS.md。
+wiki:
+  sync: true
+  order: 10
+---
+
 # 中芯国际（`00981.HK`）目录规范
 
 遵守仓库根目录 `../../AGENTS.md`。

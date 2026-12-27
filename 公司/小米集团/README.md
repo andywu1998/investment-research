@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_23999e40639e
+title: "小米集团（`01810.HK`）"
+summary: "- 交易所：香港交易所（HKEX）"
+wiki:
+  sync: true
+  order: 0
+---
+
 # 小米集团（`01810.HK`）
 
 - **交易所**：香港交易所（HKEX）

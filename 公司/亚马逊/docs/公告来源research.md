@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_ade79d449928
+title: 亚马逊（AMZN.US）SEC EDGAR 公告来源说明
+summary: "- 官方平台：U.S. SEC EDGAR"
+wiki:
+  sync: true
+  order: 50
+---
+
 # 亚马逊（AMZN.US）SEC EDGAR 公告来源说明
 
 - **官方平台**：U.S. SEC EDGAR

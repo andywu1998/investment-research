@@ -18,8 +18,6 @@ wiki:
 | [`研报与专题/README.md`](./研报与专题/README.md) | 外部券商研报与行业专题标准落点 |
 | [`index.md`](./index.md) | 港交所官方公告主题分类索引（2024 至今） |
 | [`AGENTS.md`](./AGENTS.md) | Agent 检索命令、字段契约与核数注意事项 |
-| [`docs/公告来源research.md`](./docs/公告来源research.md) | 港交所披露易抓取接口研究记录 |
-| [`docs/建库记录.md`](./docs/建库记录.md) | 初始建库与数据对账记录 |
 <!-- AUTO-INDEX:END -->
 
 增量刷新港交所公告流程见 [`AGENTS.md`](./AGENTS.md)。

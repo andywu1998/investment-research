@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_90e12ef991e5
+title: "中芯国际（`00981.HK`）"
+summary: "- 交易所：香港交易所（HKEX）"
+wiki:
+  sync: true
+  order: 0
+---
+
 # 中芯国际（`00981.HK`）
 
 - **交易所**：香港交易所（HKEX）

@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_faeb46dbdaf5
+title: "速腾聚创（`02498.HK`）"
+summary: "- 交易所：香港交易所（HKEX）"
+wiki:
+  sync: true
+  order: 0
+---
+
 # 速腾聚创（`02498.HK`）
 
 - **交易所**：香港交易所（HKEX）

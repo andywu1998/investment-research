@@ -1,3 +1,12 @@
+---
+doc_id: doc_inv_3f96446d54f3
+title: "黑芝麻智能（`02533.HK`）"
+summary: "- 交易所：香港交易所（HKEX）"
+wiki:
+  sync: true
+  order: 0
+---
+
 # 黑芝麻智能（`02533.HK`）
 
 - **交易所**：香港交易所（HKEX）
